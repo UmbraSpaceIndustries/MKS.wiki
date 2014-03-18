@@ -30,12 +30,14 @@ Probably your next module will be a terraformer.  This is needed to create anoth
 Terraformers have two generators:  Cultivate, which combines substrate, compost, and water into EnrichedSoil, and Purify, which takes the waste water from your plants and kerbals and uses organic purifiers to produce clean water.  As a result, Terraformers have roles both in initial colonization setup and ongoing maintenance.
 
 **The Greenhouse**
-A single greenhouse can create enough biomass to feed a single kerbal with tiny bit left over.  Note that Kerbals cannot eat biomass - it has to be transformed into food.  Additionally, you will need a Terraformer operating it's Purify generator to convert your wastewater to water.  A Terraformer can support approximately five Kerbals and their attendant greenhouses. 
+A single greenhouse can create enough biomass to feed a single kerbal.  Note that Kerbals cannot eat biomass - it has to be transformed into food with a Kerbitat.  Additionally, you will need a Terraformer operating it's Purify generator to convert your wastewater to water.  A Terraformer can support approximately five Kerbals and their attendant greenhouses. 
 
 Greenhouses have a single generator that takes in compost, CO2, and water and produces BioMass, oxygen, and wastewater.  Hence you will still need a terraformer to get clean water back, and will also need a Kerbitat module to convert biomass into food.
 
 **The Kerbitat**
 This is the main habitation module for your Kerbal.  It's main function is to convert biomass into food, and waste into compost.  You will still need a greenhouse for oxygen generation (one per kerbal), and a terraformer to purify the water.  As noted above, the usual ratio is 1:1 for Kerbals to Kerbitats, and Kerbals to Greenhouses, with 5:1 for terraformers (that is, a single terraformer, five greenhouses, and five kerbitats can support five kerbals).  
+
+Kerbitats have TWO generators - Habitat to turn BioMass into food, and Composter to turn Waste into Compost.  You will want to activate both of these.
 
 **The BioLab**  
 You'll probably only use this in the event of wanting to generate biomass without Kerbals feeding the system with waste and co2.  It is really just a bunch of space algae that grow very slowly, and give off a small amount of excess CO2, compost, and water to be used to help kickstart a greenhouse.  If mixed with Kerbals at the usual 1:1 ratio, the resources generated would be wasted, so only use this in a place where you have less kerbals than greenhouses.
