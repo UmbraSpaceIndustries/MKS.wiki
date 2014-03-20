@@ -2,9 +2,9 @@ One of the key parts of MKS is the idea of extending gameplay to include resourc
 
 Players harvest three types of resources (also called Tier 1 - Raw Materials):
 
-**Minerals **(rare elements, chemical deposits, etc.)
-**Ore **(common metals)
-**BioMass **(organic matter)
+**Minerals** (rare elements, chemical deposits, etc.)
+**Ore** (common metals)
+**BioMass** (organic matter)
 
 These are then refined into the three Tier 2 Refined Resources:
 
