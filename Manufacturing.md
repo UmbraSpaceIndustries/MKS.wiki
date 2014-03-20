@@ -1,3 +1,5 @@
+NOTE - this is a PHASE 2 document which is currently in development.  Refer to the tutorial for operations in phase 1.
+
 One of the key parts of MKS is the idea of extending gameplay to include resource exploitation, manufacturing, and logistics.  To keep things engaging but still relatively simple, an abstract series of materials and processes has been put in place.  This can be broken down as follows:
 
 Players harvest three types of resources (also called Tier 1 - Raw Materials):
