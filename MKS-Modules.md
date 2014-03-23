@@ -8,3 +8,5 @@ Clear Dome (used for Greenhouses)
 Windowed (used for Colony Hubs and Kerbitats)
 Solid Dome (used for all other modules)
 Inline (Used in place of any of the modules above).
+
+You will have to make sure you attach (either as a parent or as a child) a cap of the appropriate type to MKS modules.  Note that you can do interesting tricks like attaching two modules to the same cap, etc. - this is allowable by design, just bear in mind that in a later phase, the quantity of various workspaces will have an impact on efficiency (including workspaces not attached directly to an MKS module).
