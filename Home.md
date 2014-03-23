@@ -35,4 +35,4 @@ License:
 This parts pack is licenced under Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0), which in layman's terms means:
  - You are permitted to use, copy, redistribute my work as-is
  - You may remix your own derivatives (new models, alternative textures), and release them under your own name
- - You must credit the following people when publishing your derivatives in the download and forum posts: Alex "fusty" Sterling (Original FusTek Karmony parts), Robin "sumghai" Chang (FusTek Station Parts Expansion), Taranis Elsu (TAC Life Support), ZZZ (greenhouse part), RoverDude (MKS parts, KolonyTools dll)
+ - You must credit the following people when publishing your derivatives in the download and forum posts: Taranis Elsu (TAC Life Support), RoverDude (MKS parts, KolonyTools dll)
