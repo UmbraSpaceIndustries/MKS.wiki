@@ -16,7 +16,7 @@ Players will first launch their colony hub.  This structure is the central manag
 
 The player must then manage either extracting the raw materials on site or shipping them in, and can make choices on where it makes sense to ship finished goods, or exploit the resources of nearby celestial bodies.
 
-For more info, be sure to check out the [FAQ](https://github.com/BobPalmer/MKS/wiki/FAQ)as well as the [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial).  
+For more info, be sure to check out the [FAQ](https://github.com/BobPalmer/MKS/wiki/FAQ) as well as the [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial).  
 
 ### Where is development?
 The code is done, as are most of the initial models.  Currently the core of MKS is in alpha testing, mostly for balance issues.  Efficiency, final models, etc. will be added in during later phases.  Public release is targeted for some time soon after the release of KSP 0.24
