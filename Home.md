@@ -14,7 +14,9 @@ MKS introduces a series of parts specifically designed to provide self-sustainin
 ### How it works:
 Players will first launch their colony hub.  This structure is the central management core for the colony, and a single hub can control about 20 different colony structures.  They can then expand to include other modules such as construction hubs, terraformers, habitation modules, and greenhouses.  Most of these are too heavy when complete to land easily (most will end in the 20t-50t range on completion), but can be fitted out in-situ from lighter shells (usually around 2t).
 
-The player must then manage either extracting the raw materials on site or shipping them in, and can make choices on where it makes sense to ship finished goods, or exploit the resources of nearby celestial bodies.  
+The player must then manage either extracting the raw materials on site or shipping them in, and can make choices on where it makes sense to ship finished goods, or exploit the resources of nearby celestial bodies.
+
+For more info, be sure to check out the [FAQ](https://github.com/BobPalmer/MKS/wiki/FAQ)as well as the [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial).  
 
 ### Where is development?
 The code is done, as are most of the initial models.  Currently the core of MKS is in alpha testing, mostly for balance issues.  Efficiency, final models, etc. will be added in during later phases.  Public release is targeted for some time soon after the release of KSP 0.24
