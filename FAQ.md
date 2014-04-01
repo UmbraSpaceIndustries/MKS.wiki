@@ -1,15 +1,15 @@
 ### How do I make food?
-A Kerbitat's Habitat generator can convert Biomass to Food.
-Biomass is created by a Greenhouse module.
-A Greenhouse module requires a Kerbitat to supply it's compost via the Compost generator and a Terraformer to supply water via it's Purify generator.
+A [Kerbitat](https://github.com/BobPalmer/MKS/wiki/Kerbitat)'s Habitat generator can convert [Biomass](https://github.com/BobPalmer/MKS/wiki/Biomass) to [Food](https://github.com/BobPalmer/MKS/wiki/Food).
+[Biomass](https://github.com/BobPalmer/MKS/wiki/Biomass) is created by a [Greenhouse](https://github.com/BobPalmer/MKS/wiki/Greenhouse) module.
+A [Greenhouse](https://github.com/BobPalmer/MKS/wiki/Greenhouse) module requires a [Kerbitat](https://github.com/BobPalmer/MKS/wiki/Kerbitat) to supply it's [compost](https://github.com/BobPalmer/MKS/wiki/Compost) via the Compost generator and a [Terraformer](https://github.com/BobPalmer/MKS/wiki/Terraformer) to supply [water](https://github.com/BobPalmer/MKS/wiki/Water) via it's Purify generator.
 
 ### What is EnrichedSoil?
-Enriched Soil is a non-consumed resource needed to operate a Greenhouse or a BioLab.
+[Enriched Soil](https://github.com/BobPalmer/MKS/wiki/Enriched-Soil) is a [non-consumed resource](https://github.com/BobPalmer/MKS/wiki/Non-Consumed-Resource) needed to operate a [Greenhouse](https://github.com/BobPalmer/MKS/wiki/Greenhouse) or a [BioLab](https://github.com/BobPalmer/MKS/wiki/Biolab).
 
 ### How do I make EnrichedSoil?
-Enriched soil is made via a Terraformer's Cultivate generator (or added via tweakables).  It requires Substrate, water, and Compost.
-Substrate and water can be located and mined in the same way as Kethane. 
-Compost is made via a BioLab's Algae generator, and also requires Substrate and Water.
+[Enriched soil](https://github.com/BobPalmer/MKS/wiki/Enriched-Soil) is made via a [Terraformer](https://github.com/BobPalmer/MKS/wiki/Terraformer)'s Cultivate generator (or added via tweakables).  It requires [Substrate](https://github.com/BobPalmer/MKS/wiki/Substrate), [water](https://github.com/BobPalmer/MKS/wiki/Water), and [Compost](https://github.com/BobPalmer/MKS/wiki/Compost).
+[Substrate](https://github.com/BobPalmer/MKS/wiki/Substrate) and [water](https://github.com/BobPalmer/MKS/wiki/Water) can be located and mined in the same way as Kethane. 
+[Compost](https://github.com/BobPalmer/MKS/wiki/Compost) is made via a [BioLab](https://github.com/BobPalmer/MKS/wiki/BioLAb)'s Algae generator, and also requires [Substrate](https://github.com/BobPalmer/MKS/wiki/Substrate) and [Water](https://github.com/BobPalmer/MKS/wiki/Water).
 
 ### What are ConstructionParts?
 ConstructionParts are a non-consumed resource required for all MKS generators.  They represent the equipment and structure inside of the light MKS shell.  They can either be added via tweakables (if weight is not an issue), or to conserve weight for long journeys, can be built in-situ.  Modules without 250 ConstructionParts will be unable to operate.  ConstructionParts must be transferred between parts manually - they do not flow.
