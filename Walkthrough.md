@@ -42,16 +42,16 @@ For our first colonization mission, we'll focus on our initial site and add in a
 * 1 Supply Storage Unit (either Jumbo or Inline)
 
 **Other Equipment:**
-Pioneer Crew (a single Kerbal will work, two is better for safety/backup)
-Drilling unit (All Kethane drills have been modified to also mine Ore/Substrate/Water/Kethane)
-Life Support (Enough to support our crew for 500 days)
-ColonySupplies (A 500 day supply, or 100 units with this MKS payload)
-Connectivity (KAS, Docking Ports, etc.) to ensure all four MKS modules above are connected.
+* Pioneer Crew (a single Kerbal will work, two is better for safety/backup)
+* Drilling unit (All Kethane drills have been modified to also mine Ore/Substrate/Water/Kethane)
+* Life Support (Enough to support our crew for 500 days)
+* ColonySupplies (A 500 day supply, or 100 units with this MKS payload)
+* Connectivity (KAS, Docking Ports, etc.) to ensure all four MKS modules above are connected.
 
 **Mission Objective:**
-1. Land our MKS Modules at our Colony site
-2. Connect all modules
-3. Begin creation of ConstructionParts through mined resources
+* 1. Land our MKS Modules at our Colony site
+* 2. Connect all modules
+* 3. Begin creation of ConstructionParts through mined resources
 
 At mission completion, you will need to have the following generators operational:
 * The Construction generator of the ConstructionHub.  Once you have at least 750 ConstructionParts, you can switch to Rapid Construction.
