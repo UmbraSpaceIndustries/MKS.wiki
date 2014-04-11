@@ -68,9 +68,31 @@ To provide Life Support, we need three things:  Food, Water, and Oxygen.
 
 We can use the Purify module on the Terraformer MKS module to clean our water.  The Greenhouse can provide Oxygen, and Biomass that can be used by a Kerbitat to make food.
 
-MKS Payload (mission 3)
+**MKS Payload**
 * 2 Kerbitat Module
 * 2 Greenhouse Module
 * 1 Terraformer Module 
 
 Also, ensure that each greenhouses is tweaked to have 750 EnrichedSoil.  You may also want to stock up on ColonySupplies and 200 Water while you are at it.
+
+**Constructing your new Colony Modules**
+Your new modules, once landed, will not be functional.  This is because most MKS modules require ConstructionParts to operate.  These are a non-consumed resource, meaning that once the appropriate amount is installed in the module, they will not be consumed.
+
+You will use your previously landed ConstructionHub to create ConstructionParts.  It can do this via two generators.  The first, Construct, is slower but requires no ConstructionParts.  the second, Rapid Construction, requires you to leave at least 750 ConstructionParts in your ConstructionHub,
+
+To outfit a new MKS Module:
+* Mine enough Ore and Minerals to make the required ConstructionParts
+* Create enough ContructionParts to completely fill the module you are outfitting (i.e. 750 for a Kerbitat, 500 for a Greenhouse)
+* Transfer the ConstructionParts to the empty MKS module (your generators will now be active).
+
+You will need to enable the following generators for Life Support.  When operating in unison, these form a closed loop:
+* The Terraformer's Purify generator converts WasteWater to Water
+* The Greenhouse's Greenhouse generator convers CarbonDioxide, Water, and Compost into BioMass, WasteWater, and Oxygen.
+* The Kerbitat's Composter generator converts Waste into Compost.
+* The Kerbitat's Habitat generator converts Biomass into Food.
+
+**Mission Objective:**
+* Land all five MKS modules near your Colony and connect the new modules to your existing modules.
+* Use your ConstructionHub's Construct generators to create ConstructionParts for all of your landed MKS modules
+* Enable MKS module generators to begin producing Life Support supplies for your two-Kerbal crew
+* Confirm LS is operational by timewarping.  Your Water, Food, and Oxygen levels should remain static.
