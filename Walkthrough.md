@@ -33,7 +33,7 @@ _**For our scenario, we will place our colony on Duna, centered on a Metal/Ore h
 
 Before we begin construction, we'll want plan out all of the structures we will need to support our Colony.  To faciltiate this, an MKS worksheet is included in the GitHub repo.  Our end-game is to have all of the stuff we need to be 100% self sufficient and support our colony of 10 Kerbals.  To keep things simple, we'll build up our Colony in phases.  As you become more comfortable with MKS, you may change your mission planning to aim for optimum efficiency, faster build times, etc.
 
-For our first colonization mission, we'll focus on our initial site and add in all of the modules needed to build ConstructionParts.  These parts are required for almost all of our MKS modules, and can work (although less efficiently) with minerals and ore, bypassing the need for refining when we're bootstrapping a colony.  Once we bootstrap with these, we can begin more efficient construction techniques and start building out our additional modules.
+For our first colonization mission, we'll focus on our initial site and add in all of the modules needed to build ConstructionParts.  These parts are required for almost all of our MKS modules, and can be built(although less efficiently) with a bare-bones COnstructionHub (i.e. one not outfitted with ConstructionParts yet), and only require minerals and ore, bypassing the need for refining when we're bootstrapping a colony.  Once we bootstrap with these, we can begin more efficient construction techniques and start building out our additional modules.
 
 **Mission MKS Payload:**
 * 1 ColonyHub
