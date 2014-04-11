@@ -1,9 +1,9 @@
-**So you want to build a colony?**
+### **So you want to build a colony?**
 
 This tutorial will walk through the steps for incrementally building a colony.  When complete, our colony will be completely self sufficent and support up to ten Kerbals.
 
 
-**Mission 1:  Planetary Survey**
+### **Mission 1:  Planetary Survey**
 
 The first thing you will need to do is survey the planet or moon you plan on colonizing.  If the system you're colonizing has multiple orbiting bodies, consider doing a system wide survey.  What we're doing is looking for all of the natural resources we'll need for our colony (Minerals, Ore, Substrate, Kethane, and Water) and selecting the best potential site for our colony.
 
@@ -27,29 +27,28 @@ Minerals and Ore are used for all of the manufacturing and construction processe
 
 _**For our scenario, we will place our colony on Duna, centered on a Metal/Ore hybrid deposit.  We will have to ship in our substrate and water for agriculture.**_
 
+### **Mission 2:  Pioneer Colony Construction** ###
+
 **Mission Preplanning:  Colony Planning**
 
 Before we begin construction, we'll want plan out all of the structures we will need to support our Colony.  To faciltiate this, an MKS worksheet is included in the GitHub repo.  Our end-game is to have all of the stuff we need to be 100% self sufficient and support our colony of 10 Kerbals.  To keep things simple, we'll build up our Colony in phases.  As you become more comfortable with MKS, you may change your mission planning to aim for optimum efficiency, faster build times, etc.
 
-**Mission 2:  Pioneer Colony Construction**
-
 For our first colonization mission, we'll focus on our initial site and add in all of the modules needed to build ConstructionParts.  These parts are required for almost all of our MKS modules, and can work (although less efficiently) with minerals and ore, bypassing the need for refining when we're bootstrapping a colony.  Once we bootstrap with these, we can begin more efficient construction techniques and start building out our additional modules.
 
-Mission MKS Payload:
+**Mission MKS Payload:**
 1 ColonyHub
 1 ConstructionHub
 1 Mining Storage Unit (either Jumbo or Inline)
 1 Supply Storage Unit (either Jumbo or Inline)
 
-Other Equipment:
+**Other Equipment:**
 Pioneer Crew (a single Kerbal will work, two is better for safety/backup)
 Drilling unit (All Kethane drills have been modified to also mine Ore/Substrate/Water/Kethane)
 Life Support (Enough to support our crew for 500 days)
 ColonySupplies (A 500 day supply, or 100 units with this MKS payload)
 Connectivity (KAS, Docking Ports, etc.) to ensure all four MKS modules above are connected.
 
-Mission Objective:
-
+**Mission Objective:**
 1. Land our MKS Modules at our Colony site
 2. Connect all modules
 3. Begin creation of ConstructionParts through mined resources
