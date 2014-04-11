@@ -58,23 +58,19 @@ At mission completion, you will need to have the following generators operationa
 * The Construction generator of the ConstructionHub.  Once you have at least 750 ConstructionParts, you can switch to Rapid Construction.
 * The Command generator of the ColonyHub.  This makes PunchCards that all MKS modules consume to remain operational.
 
+Note that for the rest of this walkthrough, you will also need to do periodic supply runs of ColonySupplies and Life Support supplies (Food, Water, Oxygen) until you can produce those resources yourself.
+
 ### **Mission 3:  Life Support** ###
 
 For this mission, we will transition from needing to haul in our Life Support supplies to a being able to produce these locally.  We'll still need to haul in our Colony Supplies for now, but this is still a positive step towards self sufficiency.  
 
-TO provide Life Support, we need three things:  Food, Water, and Oxygen.
+To provide Life Support, we need three things:  Food, Water, and Oxygen.
 
 We can use the Purify module on the Terraformer MKS module to clean our water.  The Greenhouse can provide Oxygen, and Biomass that can be used by a Kerbitat to make food.
 
-To ease landing, this mission will take place via two **unmanned** launches:
-
-MKS Payload (mission 3-A)
-* 1 Kerbitat Module
-* 1 Greenhouse Module
+MKS Payload (mission 3)
+* 2 Kerbitat Module
+* 2 Greenhouse Module
 * 1 Terraformer Module 
 
-MKS Payload (mission 3-B)
-* 1 Kerbitat Module
-* 1 Greenhouse Module 
-* 1 Agriculture Supply Unit (either jumbo or inline)
-
+Also, ensure that each greenhouses is tweaked to have 750 EnrichedSoil.  You may also want to stock up on ColonySupplies and 200 Water while you are at it.
