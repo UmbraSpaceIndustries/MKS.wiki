@@ -36,10 +36,10 @@ Before we begin construction, we'll want plan out all of the structures we will 
 For our first colonization mission, we'll focus on our initial site and add in all of the modules needed to build ConstructionParts.  These parts are required for almost all of our MKS modules, and can work (although less efficiently) with minerals and ore, bypassing the need for refining when we're bootstrapping a colony.  Once we bootstrap with these, we can begin more efficient construction techniques and start building out our additional modules.
 
 **Mission MKS Payload:**
-1 ColonyHub
-1 ConstructionHub
-1 Mining Storage Unit (either Jumbo or Inline)
-1 Supply Storage Unit (either Jumbo or Inline)
+* 1 ColonyHub
+* 1 ConstructionHub
+* 1 Mining Storage Unit (either Jumbo or Inline)
+* 1 Supply Storage Unit (either Jumbo or Inline)
 
 **Other Equipment:**
 Pioneer Crew (a single Kerbal will work, two is better for safety/backup)
