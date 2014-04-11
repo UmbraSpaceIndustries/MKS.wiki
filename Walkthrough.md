@@ -76,6 +76,7 @@ We can use the Purify module on the Terraformer MKS module to clean our water.  
 Also, ensure that each greenhouses is tweaked to have 750 EnrichedSoil.  You may also want to stock up on ColonySupplies and 200 Water while you are at it.
 
 **Constructing your new Colony Modules**
+
 Your new modules, once landed, will not be functional.  This is because most MKS modules require ConstructionParts to operate.  These are a non-consumed resource, meaning that once the appropriate amount is installed in the module, they will not be consumed.
 
 You will use your previously landed ConstructionHub to create ConstructionParts.  It can do this via two generators.  The first, Construct, is slower but requires no ConstructionParts.  the second, Rapid Construction, requires you to leave at least 750 ConstructionParts in your ConstructionHub,
