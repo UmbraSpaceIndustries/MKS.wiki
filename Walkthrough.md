@@ -49,11 +49,9 @@ For our first colonization mission, we'll focus on our initial site and add in a
 * Connectivity (KAS, Docking Ports, etc.) to ensure all four MKS modules above are connected.
 
 **Mission Objective:**
-1. Land our MKS Modules at our Colony site
-
-2. Connect all modules
-
-3. Begin creation of ConstructionParts through mined resources
+* Land our MKS Modules at our Colony site
+* Connect all modules
+* Begin creation of ConstructionParts through mined resources
 
 
 At mission completion, you will need to have the following generators operational:
