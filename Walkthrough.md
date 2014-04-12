@@ -62,18 +62,20 @@ Note that for the rest of this walkthrough, you will also need to do periodic su
 
 ### **Mission 3:  Life Support** ###
 
-For this mission, we will transition from needing to haul in our Life Support supplies to a being able to produce these locally.  We'll still need to haul in our Colony Supplies for now, but this is still a positive step towards self sufficiency.  
+For this mission, we will transition from needing to haul in our Life Support supplies to a being able to produce these locally.  We'll still need to haul in our Colony Supplies for now, but we're another step closer to self sufficiency, and keeping a colony supplied with ColonySupplies is a lot more fuel efficient than shipping life support supplies.
 
-To provide Life Support, we need three things:  Food, Water, and Oxygen.
+To provide Life Support for our colonists, we will need three things:  Oxygen, Water, and Food.
 
 We can use the Purify module on the Terraformer MKS module to clean our water.  The Greenhouse can provide Oxygen, and Biomass that can be used by a Kerbitat to make food.
 
 **MKS Payload**
-* 2 Kerbitat Module
-* 2 Greenhouse Module
+* 1 Kerbitat Module
+* 1 Greenhouse Module
 * 1 Terraformer Module 
 
-Also, ensure that each greenhouses is tweaked to have 750 EnrichedSoil.  You may also want to stock up on ColonySupplies and 200 Water while you are at it.  Use as many launches as appropriate, since these can get heavy with the addition of EnrichedSoil.  An alternative would be to create your own EnrichedSoil in-situ, although unless you land on a supply of Substrate and Water, it would not be worth shipping resources cross-planet except on low gravity bodies like Minmus.
+Also, ensure that the greenhouse is tweaked to have 500 EnrichedSoil.  You may also want to stock up on ColonySupplies and 200 Water while you are at it, just be wary of weight, as EnrichedSoil is fairly heavy.  An alternative would be to create your own EnrichedSoil in-situ, although unless you land on a supply of Substrate and Water, it may not be worth shipping resources cross-planet except on low gravity bodies like Minmus.
+
+Since the modules above can support up to three Kerbals with Life Support supplies, assuming they have access to electricity and ColonySupplies, send a single Kerbal as the crew for this mission, bringing your total on Duna to three.
 
 **Constructing your new Colony Modules**
 
@@ -95,5 +97,5 @@ You will need to enable the following generators for Life Support.  When operati
 **Mission Objective:**
 * Land all five MKS modules near your Colony and connect the new modules to your existing modules.
 * Use your ConstructionHub's Construct generators to create ConstructionParts for all of your landed MKS modules
-* Enable MKS module generators to begin producing Life Support supplies for your two-Kerbal crew
-* Confirm LS is operational by timewarping.  Your Water, Food, and Oxygen levels should remain static.
+* Enable MKS module generators to begin producing Life Support supplies for your three-Kerbal crew
+* Confirm Life Support is operational by timewarping.  Your Water, Food, and Oxygen levels should remain static.
