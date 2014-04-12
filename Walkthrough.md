@@ -73,7 +73,7 @@ We can use the Purify module on the Terraformer MKS module to clean our water.  
 * 2 Greenhouse Module
 * 1 Terraformer Module 
 
-Also, ensure that each greenhouses is tweaked to have 750 EnrichedSoil.  You may also want to stock up on ColonySupplies and 200 Water while you are at it.
+Also, ensure that each greenhouses is tweaked to have 750 EnrichedSoil.  You may also want to stock up on ColonySupplies and 200 Water while you are at it.  Use as many launches as appropriate, since these can get heavy with the addition of EnrichedSoil.  An alternative would be to create your own EnrichedSoil in-situ, although unless you land on a supply of Substrate and Water, it would not be worth shipping resources cross-planet except on low gravity bodies like Minmus.
 
 **Constructing your new Colony Modules**
 
