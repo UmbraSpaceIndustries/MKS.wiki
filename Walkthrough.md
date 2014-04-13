@@ -89,7 +89,8 @@ Part of MKS's depth is that how you arrange your colony and the workers in the c
 * Kerbals will not travel to disconnected ships to work.  This can help efficiency by disconnecting less critical systems (i.e. the Terraformer) or those where time is less of an issue (i.e. the Contruction Hub) while concentrating manpower on more critical modules (like the Kerbitat and Greenhouse).
 * Smarter Kerbals will yield more efficiency, stupider Kerbals less.  a rule of thumb is that a Kerbal with zero stupidity will yield the same efficiency bonus as two Kerbals with maximum stupidity.
 
-_**Challenge**_
+**Challenge**
+
 Given the constraints shown above, arrange your Colony in the most efficient way that ensures you have at least 150% efficiency on the Kerbitat and Greenhouse (with that stat you can support your three Kerbals).
 
 **Constructing your new Colony Modules**
