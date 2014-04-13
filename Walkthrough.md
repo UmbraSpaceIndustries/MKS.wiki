@@ -62,7 +62,7 @@ Note that for the rest of this walkthrough, you will also need to do periodic su
 
 ### **Mission 3:  Life Support** ###
 
-For this mission, we will transition from needing to haul in our Life Support supplies to a being able to produce these locally.  We'll still need to haul in our Colony Supplies for now, but we're another step closer to self sufficiency, and keeping a colony supplied with ColonySupplies is a lot more fuel efficient than shipping life support supplies.
+For this mission, we will transition from needing to haul in our Life Support supplies to a being able to produce these locally.  We'll still need to haul in our Colony Supplies for now, but we're another step closer to self sufficiency, and keeping a colony supplied with ColonySupplies is a lot more fuel efficient (to the tune of having to ship about half the mass) than shipping life support supplies.
 
 To provide Life Support for our colonists, we will need three things:  Oxygen, Water, and Food.
 
@@ -76,6 +76,21 @@ We can use the Purify module on the Terraformer MKS module to clean our water.  
 Also, ensure that the greenhouse is tweaked to have 500 EnrichedSoil.  You may also want to stock up on ColonySupplies and 200 Water while you are at it, just be wary of weight, as EnrichedSoil is fairly heavy.  An alternative would be to create your own EnrichedSoil in-situ, although unless you land on a supply of Substrate and Water, it may not be worth shipping resources cross-planet except on low gravity bodies like Minmus.
 
 Since the modules above can support up to three Kerbals with Life Support supplies, assuming they have access to electricity and ColonySupplies, send a single Kerbal as the crew for this mission, bringing your total on Duna to three.
+
+**Efficiency and Crew/Ship Placement**
+Part of MKS's depth is that how you arrange your colony and the workers in the colony can have a dramatic effect on production.  Each module will have an overall efficiency that is a function of how many Kerbals are not only in the colony, but actively working in that module, but also workspace to Kerbal ratio, number of Kerbals, etc.  In short:
+
+* Efficiency is capped at 200%
+* A Kerbal can take advantage of, at max, two Crew Capacity
+* A module is more efficient if Kerbals directly crew it versus just having Kerbals in the ship
+* The more active generators you have, the more Kerbals you will need to maintain efficiency
+* You can turn off generators to increase efficiency
+* Resources can transfer between ships on the ground within 100 meters - _even if they are not connected!_
+* Kerbals will not travel to disconnected ships to work.  This can help efficiency by disconnecting less critical systems (i.e. the Terraformer) or those where time is less of an issue (i.e. the Contruction Hub) while concentrating manpower on more critical modules (like the Kerbitat and Greenhouse).
+* Smarter Kerbals will yield more efficiency, stupider Kerbals less.  a rule of thumb is that a Kerbal with zero stupidity will yield the same efficiency bonus as two Kerbals with maximum stupidity.
+
+_**Challenge**_
+Given the constraints shown above, arrange your Colony in the most efficient way that ensures you have at least 150% efficiency on the Kerbitat and Greenhouse (with that stat you can support your three Kerbals).
 
 **Constructing your new Colony Modules**
 
