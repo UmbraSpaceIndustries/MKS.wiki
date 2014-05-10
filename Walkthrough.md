@@ -97,6 +97,9 @@ The goal of this mission is to put in all of the pieces to build our infrastruct
 **Mission Preplanning:  Resources**
 In order to support farming, we need Enriched Soil.  This represents the nutrients our plants need, and the soil beds we'll need to support bacteria, earthworks, etc. to rejuvinate those nutrients.  Enriched Soil can either be shipped in (which in some cases may make sense), or created in-situ by combining compost, water, and substrate.  As noted above, water can be hauled, mined, or converted from Kethane or LFO.  For our tutorial, we'll be converting some leftover fuel into water.
 
+**Construction Crews**
+As you add a second base, you will quickly begin to have issues with efficiency, since even two very smart Kerbals quickly become less effective as you add additional sub-bases and modules.  At this point, you will need to begin making choices - do you add more Kerbals at the cost of more life support supplies, or juggle two Kerbals between modules, sacrificing build time.  The choice will really depend on how fast you want your colony operational, and the logistical cost of transporting and supplying Kerbals.  
+
 **MKS Payload**
 * 1 Agriculture Storage Hut (NOT inline - the jumbo one with the red cap!)
 * 1 Supply Storage Hut (NOT inline - the jumbo one with the red cap!)
