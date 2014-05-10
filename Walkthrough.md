@@ -188,3 +188,9 @@ Given the constraints of efficiency, arrange your Colony in the most efficient w
 ### **Mission 5B-5X:  Colonization** ###
 
 At this point, you will have all of the basics for life support, but still require Colony Supplies.  You are also likely running into efficiency issues due to a lack of Kerbals.  For the next series of missions, continue to deploy sub-bases matching the profile of Mission 5A until you have enough to support ten Kerbals.  The number you will need will vary based on Kerbal intelligence and how you allocate them, as well as what modules you leave active.  A reasonable goal would be to accomplish life support for ten Kerbals with only one more mission.  An impressive (Scott Manley mode) goal would be to do this with just the single pod from Mission 5-A.
+
+
+### **Next Steps - Self Sufficiency** ####
+The next step in colonization will involve making your colony completely self sufficient - i.e. allow it to manufacture it's own supplies.  To do this, you will need to set up a supply chain that can convert your raw materials through the manufacturing process and onto finished goods.  Additional walkthroughs will be created for this, but in the interim you can get a feel for the modules required (ten in all, plus three new specialized supply hubs for Proximity Logistics) by viewing the Wiki page on Manufacturing.
+
+Lastly, with the addition of a recycler, you can convert your recyclable refuse into it's component metals, polymers, and chemicals for reuse in the manufacturing process.  Once in place, you will no longer need to harvest raw materials, thus making your colony completely enclosed.
