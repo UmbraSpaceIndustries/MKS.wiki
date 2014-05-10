@@ -150,7 +150,7 @@ Note that there is no ColonyHub in this mission, yet as noted in Mission 3, we n
 Experiment with efficiency and watch how Kerbal placement affects these numbers.  Note that you will have to start/stop a generator to recalculate the efficiency ratings (they are also reset on load). 
 
 
-### **Mission 5:  Life Support** ###
+### **Mission 5A:  Life Support** ###
 
 For this mission, we will transition from needing to haul in our Life Support supplies to a being able to produce these locally.  We'll still need to haul in our Colony Supplies for now, but we're another step closer to self sufficiency, and keeping a colony supplied with ColonySupplies is a lot more fuel efficient (to the tune of having to ship about half the mass) than shipping life support supplies.
 
@@ -159,8 +159,8 @@ To provide Life Support for our colonists, we will need three things:  Oxygen, W
 We can use the Purify module on the Terraformer MKS module to clean our water.  The Greenhouse can provide Oxygen, and Biomass that can be used by a Kerbitat to make food.  We'll also need power to supply the modules, and storage for both building materials and for our supplies.  Like Mission 4, we will wire everything up using Proximity Logistics.
 
 **MKS Payload**
-* 1 Kerbitat Module
-* 1 Greenhouse Module
+* 2 Kerbitat Modules
+* 2 Greenhouse Modules
 * 1 Agriculture Storage Hut (NOT inline - the jumbo one with the red cap!)
 * 1 Supply Storage Hut (NOT inline - the jumbo one with the red cap!)
 * 1 Power Distribution Unit (PDU)
@@ -184,3 +184,7 @@ You will need to enable the following generators for Life Support.  When operati
 
 **Challenge**
 Given the constraints of efficiency, arrange your Colony in the most efficient way that ensures you have maximum efficiency on the Kerbitat and Greenhouse.  At this point. most of the other modules can either be turned off (i.e. construction), or operate at a reduced capacity (water purification, control).  
+
+### **Mission 5B-5X:  Colonization** ###
+
+At this point, you will have all of the basics for life support, but still require Colony Supplies.  You are also likely running into efficiency issues due to a lack of Kerbals.  For the next series of missions, continue to deploy sub-bases matching the profile of Mission 5A until you have enough to support ten Kerbals.  The number you will need will vary based on Kerbal intelligence and how you allocate them, as well as what modules you leave active.  A reasonable goal would be to accomplish life support for ten Kerbals with only one more mission.  An impressive (Scott Manley mode) goal would be to do this with just the single pod from Mission 5-A.
