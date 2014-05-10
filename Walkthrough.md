@@ -183,7 +183,7 @@ You will need to enable the following generators for Life Support.  When operati
 * Confirm Life Support is operational by timewarping.  Your Water, Food, and Oxygen levels should remain static.
 
 **Challenge**
-Given the constraints of efficiency, arrange your Colony in the most efficient way that ensures you have maximum efficiency on the Kerbitat and Greenhouse.  At this point. most of the other modules can either be turned off (i.e. construction), or operate at a reduced capacity (water purification, control).  
+Given the constraints of efficiency, arrange your Colony in the most efficient way that ensures you have maximum efficiency on the Kerbitat and Greenhouse.  At this point. most of the other modules can either be turned off (i.e. construction), or operate at a reduced capacity (water purification, control).  Bear in mind that since hitting these numbers will consume a lot of power, you will likely need to add a second PDU.
 
 ### **Mission 5B-5X:  Colonization** ###
 
