@@ -25,7 +25,7 @@ Minerals and Ore are used for all of the manufacturing and construction processe
 
 **Worst case**:  If you cannot find overlapping resources, you will have to plan for multiple resource harvesting operations.  To keep resource constraints light, plan on harvesting resources in their raw form with conventional craft, then handle refining in a central location.
 
-_**For our scenario, we will place our colony on Duna, centered on a Metal/Ore hybrid deposit.  We will have to ship in our substrate and water for agriculture.**_
+_**For our scenario, we will place our colony on the Mun, centered on a Metal/Ore hybrid deposit.  We will have to ship in our substrate and water for agriculture from a secondary site.**_
 
 ### **Mission 2:  Pioneer Colony Construction** ###
 
@@ -33,13 +33,14 @@ _**For our scenario, we will place our colony on Duna, centered on a Metal/Ore h
 
 Before we begin construction, we'll want plan out all of the structures we will need to support our Colony.  To faciltiate this, an MKS worksheet is included in the GitHub repo.  Our end-game is to have all of the stuff we need to be 100% self sufficient and support our colony of 10 Kerbals.  To keep things simple, we'll build up our Colony in phases.  As you become more comfortable with MKS, you may change your mission planning to aim for optimum efficiency, faster build times, etc.
 
-For our first colonization mission, we'll focus on our initial site and add in all of the modules needed to build ConstructionParts.  These parts are required for almost all of our MKS modules, and can be built(although less efficiently) with a bare-bones COnstructionHub (i.e. one not outfitted with ConstructionParts yet), and only require minerals and ore, bypassing the need for refining when we're bootstrapping a colony.  Once we bootstrap with these, we can begin more efficient construction techniques and start building out our additional modules.
+For our first colonization mission, we'll focus on our initial site and add in all of the modules needed to build ConstructionParts.  These parts are required for almost all of our MKS modules, and can be built with a ConstructionHub.  The ConstructionHub is one of the few modules (others include the ColonyHub, and (to a limited extent) the PDU) that do not require ConstructionParts to operate.
 
-**Mission MKS Payload:**
+**Mission MKS Payload (May require multiple launches):**
 * 1 ColonyHub
 * 1 ConstructionHub
 * 1 Mining Storage Unit (either Jumbo or Inline)
 * 1 Supply Storage Unit (either Jumbo or Inline)
+* 1 Power Distribution Unit (PDU)
 
 **Other Equipment:**
 * Pioneer Crew (Two Kerbals)
@@ -47,18 +48,22 @@ For our first colonization mission, we'll focus on our initial site and add in a
 * Life Support (Enough to support our crew for 500 days)
 * ColonySupplies (A 500 day supply, or 100 units with this MKS payload)
 * Connectivity (KAS, Docking Ports, etc.) to ensure all four MKS modules above are connected.
+* Power (The PDU should be able to support our initial colony, but having supplemental solar power can help, especially in mining operations)
 
 **Mission Objective:**
 * Land our MKS Modules at our Colony site
 * Connect all modules
 * Begin creation of ConstructionParts through mined resources
 
-
 At mission completion, you will need to have the following generators operational:
-* The Construction generator of the ConstructionHub.  Once you have at least 750 ConstructionParts, you can switch to Rapid Construction.
+* The Construction generator of the ConstructionHub.  We'll need the ConstructionParts to bring our PDU fully online, and for our next modules
 * The Command generator of the ColonyHub.  This makes PunchCards that all MKS modules consume to remain operational.
+* The PDU's generator.  This will provide our power and recharge our batteries.
 
 Note that for the rest of this walkthrough, you will also need to do periodic supply runs of ColonySupplies and Life Support supplies (Food, Water, Oxygen) until you can produce those resources yourself.
+
+**A word on power:**
+If you find that you are draining power too quickly, you may want to turn the Governor feature on your generators that are operating at over 100% efficiency.  Efficiency is a function of Kerbal intelligence and placement, and can result in an increased generator conversion rate of up to 250%, including consumption of resources like power.
 
 ### **Mission 3:  Life Support** ###
 
