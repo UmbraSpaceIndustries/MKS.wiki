@@ -1,7 +1,7 @@
 A world leader in corrugated paper products, Green Mesa Industries is now applying their formidable boxing and packaging skills into their latest product - the Modular Kolonization System - a series of interlocking modules for building long-term, self sustaining colonies on other planets and moons.
 
 ### What it does:
-MKS introduces a series of parts specifically designed to provide self-sustaining life support for multiple Kerbals for users of TAC-Life Support.  While the parts will function without TAC-LS, the design is centered around providing an appropriate challenge where players will weight the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.
+MKS introduces a series of parts specifically designed to provide self-sustaining life support for multiple Kerbals for users of TAC-Life Support.  While the parts will function without TAC-LS, the design is centered around providing an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.
 
 ### Design goals:
 * Provide an option to build 100% self-sufficiency, but provide this at a significant cost in both time and effort in line with the reward.
