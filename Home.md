@@ -1,7 +1,7 @@
-A world leader in corrugated paper products, Green Mesa Industries is now applying their formidable boxing and packaging skills into their latest product - the Modular Kolonization System - a series of interlocking modules for building long-term, self sustaining colonies on other planets and moons.
+A world leader in corrugated paper products, Umbra Space Industries is now applying their formidable boxing and packaging skills into their latest product - the Modular Kolonization System - a series of interlocking modules for building long-term, self sustaining colonies on other planets and moons.
 
 ### What it does:
-MKS introduces a series of parts specifically designed to provide self-sustaining life support for multiple Kerbals for users of TAC-Life Support.  While the parts will function without TAC-LS, the design is centered around providing an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.
+MKS introduces a series of parts specifically designed to provide self-sustaining life support for multiple Kerbals for users of TAC-Life Support.  While the parts will function without TAC-LS, the design is centered around providing an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.
 
 ### Design goals:
 * Provide an option to build 100% self-sufficiency, but provide this at a significant cost in both time and effort in line with the reward.
@@ -16,16 +16,17 @@ Players will first launch their colony hub.  This structure is the central manag
 
 The player must then manage either extracting the raw materials on site or shipping them in, and can make choices on where it makes sense to ship finished goods, or exploit the resources of nearby celestial bodies.
 
-For more info, be sure to check out the [FAQ](https://github.com/BobPalmer/MKS/wiki/FAQ) as well as the [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial).  
+For more info, be sure to check out the [FAQ](https://github.com/BobPalmer/MKS/wiki/FAQ) as well as the [walkthrough](https://github.com/BobPalmer/MKS/wiki/Walkthrough).  
 
 ### Where is development?
-The code is done, as are most of the initial models.  Currently the core of MKS is in alpha testing, mostly for balance issues.  Efficiency, final models, etc. will be added in during later phases.  Public release is targeted for some time soon after the release of KSP 0.24
+We are at release!  The core functionality, including Proximity Logistics, Efficiency, and all of the core parts are now at a state where the mod can stand on it's own for an initial launch.
 
 ### What's next?
-Balancing and polishing off the final modules and models.  After that, I'll move on to phase 3, which introduces the idea of catastrophic events to your colonies (earthquakes, space madness, plagues, mechanical failures, etc.) giving players good replay value and turning MKS into a quasi-mission spawner.  Additionally, once currency is worked into the game and properly exposed, there will be the option of returning manufactured goods and resources back to Kerbin for cash.
+Crew health and psychology.  Skill specialty and custom uniform textures.  Larger structures and larger models.  An optional event system where you have to respond to plagues, mechanical failures, and other unfortunate events.  Integration with the contract system, and methods for exploiting your colonies for profit!
 
 ### License:
-This parts pack is licenced under Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0), which in layman's terms means:
+MKS is licenced under Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0), which in layman's terms means:
  - You are permitted to use, copy, redistribute my work as-is
  - You may remix your own derivatives (new models, alternative textures), and release them under your own name
- - You must credit the following people when publishing your derivatives in the download and forum posts: Taranis Elsu (TAC Life Support), RoverDude (MKS parts, KolonyTools dll)
+ - You must credit the following people when publishing your derivatives in the download and forum posts: Taranis Elsu (TAC Life Support), RoverDude (MKS parts, KolonyTools dll), Garibaldi2257 (Inline Resource Model)
+ 
