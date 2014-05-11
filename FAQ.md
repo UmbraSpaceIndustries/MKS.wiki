@@ -28,5 +28,3 @@ ColonySupplies are a consumable used by every MKS generator.  They represent wea
 ### How do I build ColonySupplies?
 Colony Supplies have the longest supply chain of any of the MKS resources.  They are built by an AssemblyPlant which combines Robotics, Computers, and ModularParts to make ColonySupplies.  An overview of the entire manufacturing chain can be found in the aticle on [manufacturing](https://github.com/BobPalmer/MKS/wiki/Manufacturing).
 
-### My module says 'Not attached to xxx' and won't work!
-Modules work in pairs - an MKS Module with an interchangeable top (so that there can be both inline and non-inline models without cluttering up the VAB parts catalog).  See [MKS Modules](https://github.com/BobPalmer/MKS/wiki/MKS-Modules) for more info.
