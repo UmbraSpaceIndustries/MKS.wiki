@@ -4,13 +4,12 @@ At the heart of things, MKS is primarilly a logistics and resource management mo
 
 The resource system and the modules can be pretty overwhelming to take in all at once, so we will be learning about the MKS features through a series of missions, including suggested mission payloads.
 
+### Mission 1 - Resource Scanning
 
-<Working Notes>
-M1 - Survey
-M2 - Landing Site
-M3 - Resource Exploitation
-- Colony Hub
-- Harvester
-- Refinery
-- PDU
-- 
+Resources will be critical for your new colony, since gathering raw materials in-situ will, in the long haul, be more efficient than shipping it in.  And to build out our completely self sufficient colony, we not only need basic things like food, oxygen, and water - but also things like replacement parts for equipment, etc.
+
+### Mission Payload
+A ScanOMatic resource scanner 
+
+### Mission Objective
+Using the ScanOMatic 
