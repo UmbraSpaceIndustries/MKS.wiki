@@ -28,3 +28,13 @@ Using the ScanOMatic, survey your planet of choice (we will be using the Mun for
 
 ### Tips
 * Use the ScanSat settings tab to enable the ORS Resources overlay.  If this is not available, be sure to grab the config from the ScanSat install and drop it in your gamedata folder.
+
+### Mission 2 - Site Survey
+
+Once you have completed your scan, you will want to drop a Rover on the ground (or a brave Kerbal) and find a suitably flat area to build your main base.  
+
+### Mission Payload
+1 Rover (of your own design)
+
+### Mission Objective
+Find a location on the mun that has not only a good resource mix, but also has easy access to some relatively flat terrain to build out your base.
