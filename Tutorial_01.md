@@ -30,3 +30,4 @@ There will be some elements of more complex machinery in an MKS module, though o
 
 Lastly, there will be some pieces that are just too specialized to manufacture on-site (Yet!).  These represent the specialized tools, instruments, and equipment that give an MKS module a lot of it's core functionality.  While these too are only 10% of the equipment payload, they are unique in that you will not be able to self-produce these till the very end of your colony's growth and maturity.  Like Class-A machinery, these will be included in the VAB by default.
 
+[Next:  MKS Mission 1](https://github.com/BobPalmer/MKS/wiki/Tutorial_02)
