@@ -17,12 +17,12 @@ The components of an MKS module include:
 **The MKS Core (1.3t)**
 This is the outer shell, support cage, hatches, windows, airlocks, and basic fittings.  Essentially a very nice pressurized tub with no internal functions or equipment.  But one thing it does have going for it is modular racks for attaching the machinery and specialized equipment needed to kit it out.
 
-**Class-B Machinery (15.1t)
+**Class-B Machinery (15.1t)**
 Most of the machinery in an MKS module is relatively simple, and designed in a way that as your colony evolves, you can produce most of the equipment you need to expand your colony in-situ.  Hence, most MKS modules are launched without this equipment in place, though some will be needed to help 'bootstrap' your colony.  For example, once you can transform ore and polymers into metal and plastic, you can build simple machines to help build more complex ones.  
 
-**Class-A Machinery (1.9t)
+**Class-A Machinery (1.9t)**
 There will be some elements of more complex machinery in an MKS module, though only about 10% of it's equipment payload.  Like class-B machinery, these will get more complex as the module's outputs increase in complexity.  Since you can usually not self-produce these at a given tier level, they will be included in your MKS module in the VAB automatically.
 
-**MEP Assemblies (Modular Equipment Package) (1.9t)
+**MEP Assemblies (Modular Equipment Package) (1.9t)**
 Lastly, there will be some pieces that are just too specialized to manufacture on-site (Yet!).  These represent the specialized tools, instruments, and equipment that give an MKS module a lot of it's core functionality.  While these too are only 10% of the equipment payload, they are unique in that you will not be able to self-produce these till the very end of your colony's growth and maturity.  Like Class-A machinery, these will be included in the VAB by default.
 
