@@ -21,7 +21,7 @@ Water either trapped in rock or freely available
 Crushed rock, soil, etc. with some chemical components
 
 ### Mission Payload
-1 ScanOMatic Soil Sample Systme
+1 ScanOMatic Soil Sample System
 
 ### Mission Objective
 Using the ScanOMatic, survey your planet of choice (we will be using the Mun for our tutorial), and find a location with the best mix of all four of the MKS resources.
