@@ -25,3 +25,6 @@ Crushed rock, soil, etc. with some chemical components
 
 ### Mission Objective
 Using the ScanOMatic, survey your planet of choice (we will be using the Mun for our tutorial), and find a location with the best mix of all four of the MKS resources.
+
+### Tips
+* Use the ScanSat settings tab to enable the ORS Resources overlay.  If this is not available, be sure to grab the config from the ScanSat install and drop it in your gamedata folder.
