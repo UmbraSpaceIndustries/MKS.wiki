@@ -57,7 +57,7 @@ With resource exploitation well underway, it's time to convert these resources i
 * 1 PDU with Repair Module Base
 * 1 Storage Tank (the cylindrical, inline one without a red cap) - Refinery with Repair Module Base
 * 1 Storage Tub (The red capped one, not the inline one) - Mining with Repair Module Base
-* 1 Storage Tub (The red capped one, not the inline one) - Life Support with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Life Support with Waste Module Base
 * NO additional crew - either use a probe, or return the crew that delivers these (we still need to conserve life support supplies)
 
 Tweak all storage units and Module Bases down to zero, except for ReplacementParts, RepairParts, and PatchKits, Food, Oxygen, and Water (except for the mining storage tank).
