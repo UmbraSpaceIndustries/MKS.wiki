@@ -1,26 +1,28 @@
 ## Mission 3 - Poineer Mission (Resource Extraction)
 
-Now that we have found a good source of resources, it's time to begin harvesting.  For this, we will send in our first actual MKS modules - specifically, a Colony Hub, a PDU, and a Harvester.
+Now that we have found a good source of resources, it's time to begin harvesting.  For this, we will send in our first actual MKS modules - specifically, a Colony Hub, a PDU, and a Harvester.  You can refer to the diagram below as you go through an overview of the new modules, parts, resources, and concepts.
+
+![](http://i.imgur.com/DL7ViJV.png)
 
 #### New MKS Module:  Harvester
 #### New MKS Module:  PDU
 #### New MKS Module:  Colony Hub
 
-### New MKS Part:  Module Base
-### New MKS Part:  Tweakable Tanks
-### New MKS Part:  ExpandOTubes
-### New MKS Part:  FlexOTubes
+#### New MKS Part:  Module Base
+#### New MKS Part:  Tweakable Tanks
+#### New MKS Part:  ExpandOTubes
+#### New MKS Part:  FlexOTubes
 
-### New Resource:  PunchCards
-### New Resource:  ReplacementParts
-### New Resource:  Recyclables
+#### New Resource:  PunchCards
+#### New Resource:  ReplacementParts
+#### New Resource:  Recyclables
 
-### New Concept:  Repair Supplies
-### New Concept:  MKS Generators
-### New Concept:  Efficiency
-### New Concept:  Generator Governors
+#### New Concept:  Repair Supplies
+#### New Concept:  MKS Generators
+#### New Concept:  Efficiency
+#### New Concept:  Generator Governors
 
-### Mission Payload
+#### Mission Payload
 1 Colony Hub with Life Support Module Base
 1 PDU with Waste Module Base
 1 Harvester with Repair Parts Module Base
