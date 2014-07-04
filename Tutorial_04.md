@@ -1,0 +1,73 @@
+## Mission 4 - Refining
+
+With resource exploitation well underway, it's time to convert these resources into more refined raw materials.  Later, we will use these to help build components for the next steps in our new colony.
+
+![](http://i.imgur.com/5n7l6dI.png)
+
+#### New MKS Module:  BioLab
+
+#### New MKS Module:  Refinery
+
+#### New MKS Part:  Antennas
+(WIP)
+
+#### New Resource:  Basic Machinery
+(WIP)
+
+#### New Resource:  Patch Kits
+(WIP)
+
+#### New Resource:  Repair Kits
+(WIP)
+
+#### New Resource:  Polymers
+(WIP)
+
+#### New Resource:  Metal
+(WIP)
+
+#### New Resource:  Rare Metals
+(WIP)
+
+#### New Resource:  Chemicals
+(WIP)
+
+#### New Resource:  Exotic Minerals
+(WIP)
+
+#### New Resource:  BioMass
+(WIP)
+
+#### New Resource:  EnrichedSoil
+(WIP)
+
+#### New Concept:  Required Parts
+(WIP)
+
+#### New Concept:  Proximity Logistics
+(WIP)
+
+#### New Concept:  Commodities
+(WIP)
+
+#### Mission Payload
+* 1 Stock dish antenna
+* 1 BioLab with Agriculture Module Base
+* 1 Refinery with Commodities Module Base
+* 1 PDU with Repair Module Base
+* 1 Storage Tank (the cylindrical, inline one without a red cap) - Refinery with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Mining with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Life Support with Repair Module Base
+* NO additional crew - either use a probe, or return the crew that delivers these (we still need to conserve life support supplies)
+
+Tweak all storage units and Module Bases down to zero, except for ReplacementParts, RepairParts, and PatchKits, Food, Oxygen, and Water (except for the mining storage tank).
+
+### Mission Objective
+Expand our outpost to begin refining our raw materials into workable resources.
+
+### Tips
+* 
+
+### An example of a completed base
+
+![](http://i.imgur.com/T29Qo5T.png?1)
