@@ -1,4 +1,5 @@
-## Mission 3 - Poineer Mission (Resource Extraction)
+## Mission 3 - Poineer Mission 
+(Resource Harvesting)
 
 Now that we have found a good source of resources, it's time to begin harvesting.  For this, we will send in our first actual MKS modules - specifically, a Colony Hub, a PDU, and a Harvester.  You can refer to the diagram below as you go through an overview of the new modules, parts, resources, and concepts.
 
