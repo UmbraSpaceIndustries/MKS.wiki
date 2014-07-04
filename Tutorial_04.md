@@ -62,6 +62,8 @@ With resource exploitation well underway, it's time to convert these resources i
 
 Tweak all storage units and Module Bases down to zero, except for ReplacementParts, RepairParts, and PatchKits, Food, Oxygen, and Water (except for the mining storage tank).
 
+You will also need to get 1800 units of Basic Machinery to your base to bootstrap it (We'll make our own basic machinery after the next mission).  You can either tweak the two MKS modules (the BioLab and Refinery), or ship it in later.  Since these are required resources, the modules will not operate without them.
+
 ### Mission Objective
 Expand our outpost to begin refining our raw materials into workable resources.
 
