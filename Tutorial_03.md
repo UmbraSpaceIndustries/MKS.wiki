@@ -6,22 +6,49 @@ Now that we have found a good source of resources, it's time to begin harvesting
 ![](http://i.imgur.com/DL7ViJV.png)
 
 #### New MKS Module:  Harvester
+The Harvester is used to gather resources from planetary crust (ore, minerals, substrate, and water) at the expense of a pretty hefty power requirement.  
+
 #### New MKS Module:  PDU
+The PDU is a very large-scale, nuclear-powered module similar to the RTG.  Unlike normal KSP parts however, the efficiency of a PDU can increase (up to 250%) or decrease (to as low as 50%) based on module efficiency (covered below).  About half of a PDU's power is automatic, the other half varies by efficiency, so you will always have some power.  For our first base, one PDU should be able to supply all of our power needs if we're careful.
+
 #### New MKS Module:  Colony Hub
+(WIP)
 
 #### New MKS Part:  Module Base
+(WIP)
+
 #### New MKS Part:  Tweakable Tanks
+(WIP)
+
 #### New MKS Part:  ExpandOTubes
+(WIP)
+
 #### New MKS Part:  FlexOTubes
+(WIP)
 
 #### New Resource:  PunchCards
+(WIP)
+
 #### New Resource:  ReplacementParts
+(WIP)
+
 #### New Resource:  Recyclables
+(WIP)
+
+#### New Concept:  Technology Tiers
+(WIP)
 
 #### New Concept:  Repair Supplies
+(WIP)
+
 #### New Concept:  MKS Generators
+(WIP)
+
 #### New Concept:  Efficiency
+(WIP)
+
 #### New Concept:  Generator Governors
+(WIP)
 
 #### Mission Payload
 * 1 Colony Hub with Life Support Module Base
