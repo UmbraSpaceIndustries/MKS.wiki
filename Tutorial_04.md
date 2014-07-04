@@ -1,6 +1,8 @@
 ## Mission 4 - Refining
 
-With resource exploitation well underway, it's time to convert these resources into more refined raw materials.  Later, we will use these to help build components for the next steps in our new colony.  We'll also be covering a unique feature of MKS - Proximity Logistics.  To showcase this, you will want to create a second base within 1KM of your current base.  While you will want to interconnect all of the modules in this mission's payload section, do not connect them to your current base from Mission 3!  We'll use the magic that is Proxy Logistics to share resources.
+With resource exploitation well underway, it's time to convert these resources into more refined raw materials.  Later, we will use these to help build components for the next steps in our new colony.  We'll also be covering a unique feature of MKS - Proximity Logistics.  
+
+To showcase this, you will want to create a second base within 1KM of your current base.  While you will want to interconnect all of the modules in this mission's payload section, do not connect them to your current base from Mission 3!  We'll use the magic that is Proxy Logistics to share resources.
 
 ![](http://i.imgur.com/5n7l6dI.png)
 
@@ -66,6 +68,10 @@ You will also need to get 1800 units of Basic Machinery to your base to bootstra
 
 ### Mission Objective
 Expand our outpost to begin refining our raw materials into workable resources.
+
+Once you have the new base assembled, begin using the Refinery's three refining generators, and the BioLab Biomass generator (we need these to make polymers).
+
+You will want to take one of your two Kerbals and place them in the second ship, otherwise you will have efficiency issues.
 
 ### Tips
 * 
