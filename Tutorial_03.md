@@ -33,13 +33,13 @@ The PDU is a very large-scale, nuclear-powered module similar to the RTG.  Unlik
 (WIP)
 
 #### New Resource:  Recyclables
-(WIP)
+Just as the Life Support system generates waste products, the repair and replacement parts consumed by an MKS module (see Concept: Repair Supplies below) leave behind waste products in the form of recyclables.  These can be turned back into refined materials and re-used via a Repair Shop (we'll launch one up in a later mission).
 
 #### New Concept:  Technology Tiers
 (WIP)
 
 #### New Concept:  Repair Supplies
-(WIP)
+Just as Kerbals need Life Support to continue to function, most MKS modules with generators will require some kind of repair/replacement supply as part of their generator inputs.  These are small amounts, based on the technology tier of the module/generator in question.  The net is that at first, it's more work to supply a colony than to just ship lots of life support, but as the colony grows, the dependency on outside supply gradually drops, until the colony is mature enough to build their own advanced parts and technology on-site.  At that point, the colony can enter a fully closed loop, with recycled materials being used to make more repair/replacement parts.
 
 #### New Concept:  MKS Generators
 (WIP)
@@ -48,7 +48,7 @@ The PDU is a very large-scale, nuclear-powered module similar to the RTG.  Unlik
 (WIP)
 
 #### New Concept:  Generator Governors
-(WIP)
+Sometimes, you may not want to operate at full efficiency.  An example would be when operating a converter, or generating PunchCards, where the excess resource generation is wasted (but you still pay the price in ElectricCharge).  In those cases, you can turn on the 'Governor' feature of an MKS module via the context menu.  This will cap a module's efficiency at 100% regardless of crew placement, etc. - this excess capacity is lost, meaning you do not gain efficiency in other modules if you turn on governors.  It's purpose is primarily power management.
 
 #### Mission Payload
 * 1 Colony Hub with Life Support Module Base
@@ -58,7 +58,7 @@ The PDU is a very large-scale, nuclear-powered module similar to the RTG.  Unlik
 * 1 Storage Tub (The red capped one, not the inline one) - Life Support with Repair Module Base
 * 2 Kerbals with very low stupidity (this matters for efficiency) to pilot the Colony Hub
 
-Tweak all storage units and Module Bases down to zero, except for ReplacementParts, Oxygen, Food, and Water (except for the mining one, leave that one's water empty).
+Tweak all storage units and Module Bases down to zero, except for ReplacementParts, Oxygen, Food, and Water, or you may have difficulty launching due to the weight.
 
 ### Mission Objective
 Establish an outpost using the modules above (multiple launches may be required)
