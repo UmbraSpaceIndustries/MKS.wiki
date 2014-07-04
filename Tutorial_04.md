@@ -1,6 +1,6 @@
 ## Mission 4 - Refining
 
-With resource exploitation well underway, it's time to convert these resources into more refined raw materials.  Later, we will use these to help build components for the next steps in our new colony.
+With resource exploitation well underway, it's time to convert these resources into more refined raw materials.  Later, we will use these to help build components for the next steps in our new colony.  We'll also be covering a unique feature of MKS - Proximity Logistics.  To showcase this, you will want to create a second base within 1KM of your current base.  Do not connect them!  We'll use the magic that is Proxy Logistics to share resources.
 
 ![](http://i.imgur.com/5n7l6dI.png)
 
