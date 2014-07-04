@@ -2,9 +2,9 @@
 
 Now that we have found a good source of resources, it's time to begin harvesting.  For this, we will send in our first actual MKS modules - specifically, a Colony Hub, a PDU, and a Harvester.
 
-### New MKS Module:  Harvester
-### New MKS Module:  PDU
-### New MKS Module:  Colony Hub
+#### New MKS Module:  Harvester
+#### New MKS Module:  PDU
+#### New MKS Module:  Colony Hub
 
 ### New MKS Part:  Module Base
 ### New MKS Part:  Tweakable Tanks
