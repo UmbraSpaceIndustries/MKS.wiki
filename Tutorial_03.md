@@ -1,0 +1,34 @@
+## Mission 3 - Poineer Mission (Resource Extraction)
+
+Now that we have found a good source of resources, it's time to begin harvesting.  For this, we will send in our first actual MKS modules - specifically, a Colony Hub, a PDU, and a Harvester.
+
+### New MKS Module:  Harvester
+### New MKS Module:  PDU
+### New MKS Module:  Colony Hub
+
+### New MKS Part:  Module Base
+### New MKS Part:  Tweakable Tanks
+### New MKS Part:  ExpandOTubes
+### New MKS Part:  FlexOTubes
+
+### New Resource:  PunchCards
+### New Resource:  ReplacementParts
+### New Resource:  Recyclables
+
+### New Concept:  Repair Supplies
+### New Concept:  MKS Generators
+### New Concept:  Efficiency
+### New Concept:  Generator Governors
+
+### Mission Payload
+1 Colony Hub with Life Support Module Base
+1 PDU with Waste Module Base
+1 Harvester with Repair Parts Module Base
+1 Storage Tub (The red one, not the inline one) - Mining
+
+### Mission Objective
+Establish an outpost using the modules above (multiple launches may be required)
+
+
+### Tips
+* Use KAS pylons with wheels attached, and attach the pylons to the modules you need to move around.  You can then drop them in with a sky crane and, using ExpandoTubes, move them into position.
