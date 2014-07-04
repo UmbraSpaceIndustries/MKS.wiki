@@ -42,3 +42,9 @@ Establish an outpost using the modules above (multiple launches may be required)
 * Set these pieces up as subassemblies to make setting up future launches easier
 * Use the Governor feature of the Colony Hub to keep power usage down, since you don't need it operating even close to full capacity at this phase.
 * If you are running short on power, turn the lights off.  The PDU with 250% efficiency (make sure a Kerbal is inside) should be able to power your entire colony even with all four extractors running.
+* [(VIDEO)](https://www.youtube.com/watch?v=gFWMw2Vfxtw&feature=youtu.be) Example of connecting modules with ExpandOTubes, wheels, etc. including adjusting the Expando's to free pivot and counter base wobble.
+
+### An example of a completed base
+
+![](http://i.imgur.com/T29Qo5T.png?1)
+
