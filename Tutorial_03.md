@@ -24,10 +24,14 @@ Now that we have found a good source of resources, it's time to begin harvesting
 #### New Concept:  Generator Governors
 
 #### Mission Payload
-1 Colony Hub with Life Support Module Base
-1 PDU with Waste Module Base
-1 Harvester with Repair Parts Module Base
-1 Storage Tub (The red one, not the inline one) - Mining
+* 1 Colony Hub with Life Support Module Base
+* 1 PDU with Waste Module Base
+* 1 Harvester with Repair Parts Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Mining with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Life Support with Repair Module Base
+* 2 Kerbals with very low stupidity (this matters for efficiency) to pilot the Colony Hub
+
+Tweak all storage units and Module Bases down to zero, except for ReplacementParts, Oxygen, Food, and Water (except for the mining one, leave that one's water empty).
 
 ### Mission Objective
 Establish an outpost using the modules above (multiple launches may be required)
@@ -35,3 +39,4 @@ Establish an outpost using the modules above (multiple launches may be required)
 
 ### Tips
 * Use KAS pylons with wheels attached, and attach the pylons to the modules you need to move around.  You can then drop them in with a sky crane and, using ExpandoTubes, move them into position.
+* Set these pieces up as subassemblies to make setting up future launches easier
