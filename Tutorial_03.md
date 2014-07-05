@@ -14,11 +14,15 @@ The PDU is a very large-scale, nuclear-powered module similar to the RTG.  Unlik
 #### New MKS Module:  Colony Hub
 (WIP)
 
-#### New MKS Part:  Module Base
-(WIP)
-
 #### New MKS Part:  Tweakable Tanks
 (WIP)
+
+#### New MKS Part:  Module Base
+To help people achieve a consistent height profile of their MKS modules and to reduce partcount, the Module Base was introduced.  This incorporates four landing struts and a central hub to attach various base connection parts to.  It can also be surface attached, allowing you to connect a hub to a radial attachment point versus just the other way around.
+
+All Module Bases are also tweakable tanks and can store a small amount of supplies.  Use this for cases where you need a limited amount or expect limited harvesting.
+
+Lastly, Module Bases have built in inertial dampeners that can be engaged at low speed, and will bleed off any exceess velocity.  Examples would be the case where your base 'hops' or 'walks' after leaving timewarp.  Engaging the inertial dampener will fix this issue.
 
 #### New MKS Part:  ExpandOTubes
 (WIP)
@@ -70,6 +74,7 @@ Establish an outpost using the modules above (multiple launches may be required)
 * Use the Governor feature of the Colony Hub to keep power usage down, since you don't need it operating even close to full capacity at this phase.
 * If you are running short on power, turn the lights off.  The PDU with 250% efficiency (make sure a Kerbal is inside) should be able to power your entire colony even with all four extractors running.
 * [(VIDEO)](https://www.youtube.com/watch?v=gFWMw2Vfxtw&feature=youtu.be) Example of connecting modules with ExpandOTubes, wheels, etc. including adjusting the Expando's to free pivot and counter base wobble.
+* Module Bases have built in inertial dampeners that can be engaged once landed!  This will help kraken-proof your base, and prevent bouncing, wobble, etc.
 
 ### An example of a completed base
 
