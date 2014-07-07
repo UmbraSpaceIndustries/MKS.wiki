@@ -7,8 +7,10 @@ To showcase this, you will want to create a second base within 1KM of your curre
 ![](http://i.imgur.com/5n7l6dI.png)
 
 #### New MKS Module:  BioLab
+The BioLab serves two functions.  First, it can help create small amounts of biomass needed to create polymers (this is what we'll be using it for in this mission).  Second, it can be used to create plant waste in the form of compost and CO2 (useful when you want to grow plants but lack Kerbals).  Unlike the previous modules we worked with however, the BioLab makes use of non-consumed required resources (see below)
 
 #### New MKS Module:  Refinery
+The Refinery has three separage generators used to create the three tier 2 resources:  Metal (from Ore), Chemicals (from Minerals), and Polymers (from Substrate and Biomass).  It will also, as part of the refining process, generate very small amounts of the commodities RareMetals and ExoticMinerals (see below).
 
 #### New MKS Part:  Antennas
 (WIP)
