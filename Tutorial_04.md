@@ -59,7 +59,7 @@ The Refinery has three separage generators used to create the three tier 2 resou
 * 1 BioLab with Agriculture Module Base
 * 1 Refinery with Commodities Module Base
 * 1 PDU with Repair Module Base
-* 1 Storage Tank (the cylindrical, inline one without a red cap) - Refinery with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Refinery with Repair Module Base
 * 1 Storage Tub (The red capped one, not the inline one) - Mining with Repair Module Base
 * 1 Storage Tub (The red capped one, not the inline one) - Life Support with Waste Module Base
 * One additional Kerbal.  
@@ -78,6 +78,3 @@ You will want to take two of your three Kerbals and place them in the second shi
 ### Tips
 * 
 
-### An example of a completed base
-
-![](http://i.imgur.com/T29Qo5T.png?1)
