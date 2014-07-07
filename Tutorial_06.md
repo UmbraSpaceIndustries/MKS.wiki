@@ -2,6 +2,12 @@
 
 We will soon run into two major issues when creating our base.  First, that it is difficult to get everything we need in the same place (you probably experienced this already in earlier missions).  Second, that very large bases can get laggy.  In MKS we solve both of these problems through the use of Orbital Logistics.  
 
+We'll be splitting our colony into two major outposts.  The first (what we've built for the first missions of this walkthrough) will handle the initial resource exploitation and manufacturing for our colony.  The second (the one we'll start in this mission) will focus on ongoing food supplies.  
+
+For your own colonies, feel free to use whatever combination of outposts, proxy logistics, and colony logistics you feel makes sense.
+
+One consideration is that unlike default generators or proxy logistics, orbital logistics does not allow for automated transfers while on rails, so you will always have to, at some point, schedule a new shipment for your colonies.  One way around this is to ensure that outposts that are separated have a capacity of several years for supplies so you can keep these visits to a minimum (and use tools like Kerbal Alarm Clock) to help set reminders.
+
 #### New MKS Part:  Logistics Hub
 (WIP)
 
