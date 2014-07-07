@@ -1,4 +1,4 @@
-## Mission 5 - Orbital Logistics
+## Mission 4A - Orbital Logistics
 
 We will soon run into two major issues when creating our base.  First, that it is difficult to get everything we need in the same place (you probably experienced this already in earlier missions).  Second, that very large bases can get laggy.  In MKS we solve both of these problems through the use of Orbital Logistics.  
 
