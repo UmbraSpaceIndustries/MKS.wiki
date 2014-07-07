@@ -1,22 +1,39 @@
-## Mission 4A - Orbital Logistics
+## Mission 5 - Basic Construction
 
-We will soon run into two major issues when creating our base.  First, that it is difficult to get everything we need in the same place (you probably experienced this already in earlier missions).  Second, that very large bases can get laggy.  In MKS we solve both of these problems through the use of Orbital Logistics.  
+With refining underway, our next step is to begin a path towards self sufficiency by introducing some very basic construction components.  Once in place, we will be able to create many of our own repair supplies, and also create most of the machinery required to fill out MKS modules.
 
-#### New MKS Part:  Logistics Hub
+![](http://i.imgur.com/fzJCR03.png)
+
+#### New MKS Module:  Machinery Plant
 (WIP)
 
-#### New Concept:  Orbital Logistics
+#### New MKS Module:  Repair Shop
+(WIP)
+
+#### New Concept:  Upgradable Modules
 (WIP)
 
 #### Mission Payload
-* 1 Logistics Hub
-* A large quantity of Liquid Fuel/Oxidizer to pay for transfers
-* At least one Storage Tank (the cylindrical, inline one without a red cap) - Refinery
+* 1 Stock dish antenna
+* 1 Machinery Plant with Repair Module Base
+* 1 Repair Shop with Repair Module Base
+* 1 PDU with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Machinery with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Repair with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Refinery with Repair Module Base
+* 1 Storage Tub (The red capped one, not the inline one) - Life Support with Waste Module Base
+* One additional Kerbal.  
 
-Tweak all storage units down to zero, except for fuel/oxidizer
+Tweak all storage units and Module Bases down to zero, except for ReplacementParts, RepairParts, and PatchKits, Food, Oxygen, and Water.
+
+You will also need to get another 1800 units of Basic Machinery to your base to bootstrap it.  You can either tweak the two MKS modules (the Machinery Plant and Repair Shop), or ship it in later.  Since these are required resources, the modules will not operate without them.
 
 ### Mission Objective
-Establish an orbital base around the Mun and transfer excess Metal, Chemicals, and Polymers to orbit.
+Expand our outpost to begin basic manufacturing
+
+Once you have the new base assembled, begin using the Machinery Plant's Basic Machinery module, and the Repair Shop's Patch Kit Module.
+
+Your Kerbal will probably be most efficient if they work in the Machinery Plant, as this is one where we need the most efficiency.
 
 ### Tips
 * 
