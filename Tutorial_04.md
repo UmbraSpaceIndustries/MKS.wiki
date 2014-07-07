@@ -60,7 +60,7 @@ To showcase this, you will want to create a second base within 1KM of your curre
 * 1 Storage Tank (the cylindrical, inline one without a red cap) - Refinery with Repair Module Base
 * 1 Storage Tub (The red capped one, not the inline one) - Mining with Repair Module Base
 * 1 Storage Tub (The red capped one, not the inline one) - Life Support with Waste Module Base
-* NO additional crew - either use a probe, or return the crew that delivers these (we still need to conserve life support supplies)
+* One additional Kerbal.  
 
 Tweak all storage units and Module Bases down to zero, except for ReplacementParts, RepairParts, and PatchKits, Food, Oxygen, and Water (except for the mining storage tank).
 
@@ -71,7 +71,7 @@ Expand our outpost to begin refining our raw materials into workable resources.
 
 Once you have the new base assembled, begin using the Refinery's three refining generators, and the BioLab Biomass generator (we need these to make polymers).
 
-You will want to take one of your two Kerbals and place them in the second ship, otherwise you will have efficiency issues.
+You will want to take two of your three Kerbals and place them in the second ship, otherwise you will have efficiency issues.  Generally the best place for these would be in the refinery and the BioLab, while leaving (in your first ship) a Kerbal in the PDU.
 
 ### Tips
 * 
