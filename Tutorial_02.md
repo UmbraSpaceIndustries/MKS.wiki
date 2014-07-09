@@ -8,6 +8,9 @@ The resource system and the modules can be pretty overwhelming to take in all at
 
 Resources will be critical for your new colony, since gathering raw materials in-situ will, in the long haul, be more efficient than shipping it in.  And to build out our completely self sufficient colony, we not only need basic things like food, oxygen, and water - but also things like replacement parts for equipment, etc.
 
+### New MKS Part:  ScanOMatic
+The ScanOMatic will show you relative concentrations of the four harvestable resources - ore, minerals, substrate, and water.  It can also be used to perform science experiments.
+
 ### New Concept:  Resources
 There are four key resources that can be harvested in the MKS mod, either via the Kethane mod (optional), the Open Resource System (included), or even both.  For Kethane, all drills and scanners have been updated to support MKS via Module Manager.  For ORS, a new scanner (the ScanOMatic Soil Sampler) and a new harvester (the MKS Harvester module) have been included.
 
