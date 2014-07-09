@@ -38,6 +38,12 @@ A marvel of technology, the expando tube is surface attachable and can be expand
 #### New MKS Part:  FlexOTubes
 Sometimes you want to hook a base up at odd angles, or in situations where an ExpandOTube is not appropriate.  In those cases, use a FelxOTube.  The FlexOTube is exactly like a KAS Pipe connector, except the tube is a lot larger, as are the connection points, so it fits a lot better with the MKS aesthetic.  So use these in the same way you would use a KAS pipe to connect ships/base parts.
 
+#### New MKS Part:  Hab Modules
+(WIP)
+
+#### New Concept:  Crew Happiness
+(WIP)
+
 #### New Resource:  PunchCards
 (WIP)
 
