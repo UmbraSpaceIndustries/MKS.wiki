@@ -12,10 +12,18 @@ The Harvester is used to gather resources from planetary crust (ore, minerals, s
 The PDU is a very large-scale, nuclear-powered module similar to the RTG.  Unlike normal KSP parts however, the efficiency of a PDU can increase (up to 250%) or decrease (to as low as 50%) based on module efficiency (covered below).  About half of a PDU's power is automatic, the other half varies by efficiency, so you will always have some power.  For our first base, one PDU should be able to supply all of our power needs if we're careful.
 
 #### New MKS Module:  Colony Hub
-(WIP)
+The Colony Hub serves as the centerpiece of your Colony, and you will want to have exactly one of these.  Colony Hubs produce PunchCards, a resource for measuring colony command and control, and consumed by all MKS processes.
+
+[TODO:  Ongoing Science]
+[TODO:  Planetary Logistics]
 
 #### New MKS Part:  Tweakable Tanks
-(WIP)
+Because there are so many different resources available, and to reduce part count, MKS makes use of the FireSpitter plugin to allow texture/resource changing in the VAB, handling 38 resources accross 12 tank configurations.  Simply toggle between textures in the VAB for the configuration you'd like to use.
+
+[TODO:  Known Issue]
+There are currently two known issues.  First is interaction between FireSpitter and TweakScale - be sure to select your tank type FIRST, then change the scale.  Otherwise you may end up with quantities at the wrong scale.
+
+Second, currently FireSpitter does not allow for the removal of resources by default, so everything has had to be overriden to be tweakable, and you will want to remove contents for certain tanks before taking off (i.e. harvested resources, waste products, etc.)
 
 #### New MKS Part:  Module Base
 To help people achieve a consistent height profile of their MKS modules and to reduce partcount, the Module Base was introduced.  This incorporates four landing struts and a central hub to attach various base connection parts to.  It can also be surface attached, allowing you to connect a hub to a radial attachment point versus just the other way around.
@@ -25,10 +33,10 @@ All Module Bases are also tweakable tanks and can store a small amount of suppli
 Lastly, Module Bases have built in inertial dampeners that can be engaged at low speed, and will bleed off any exceess velocity.  Examples would be the case where your base 'hops' or 'walks' after leaving timewarp.  Engaging the inertial dampener will fix this issue.
 
 #### New MKS Part:  ExpandOTubes
-(WIP)
+A marvel of technology, the expando tube is surface attachable and can be expanded on command, and will grab onto any ship it attaches to.  It's mechanic is exactly the same as the Claw included with KSP 23.5, and has the same limitiations (i.e. never bump into an active claw/expando-tube on a ship you are not controlling or you fall through the world).  [This video](https://www.youtube.com/watch?v=gFWMw2Vfxtw) shows an example of the ExpandOTube in action.
 
 #### New MKS Part:  FlexOTubes
-(WIP)
+Sometimes you want to hook a base up at odd angles, or in situations where an ExpandOTube is not appropriate.  In those cases, use a FelxOTube.  The FlexOTube is exactly like a KAS Pipe connector, except the tube is a lot larger, as are the connection points, so it fits a lot better with the MKS aesthetic.  So use these in the same way you would use a KAS pipe to connect ships/base parts.
 
 #### New Resource:  PunchCards
 (WIP)
