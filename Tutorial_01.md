@@ -31,4 +31,43 @@ There will be some elements of more complex machinery in an MKS module, though o
 
 Lastly, there will be some pieces that are just too specialized to manufacture on-site (Yet!).  These represent the specialized tools, instruments, and equipment that give an MKS module a lot of it's core functionality.  While these too are only 10% of the equipment payload, they are unique in that you will not be able to self-produce these till the very end of your colony's growth and maturity.  Like Class-A machinery, these will be included in the VAB by default.
 
+## Other types of base components
+
+MKS is, as the name implies, a modular system.  In addition to the MKS modules themselves, there are other parts you will make use of.
+
+**Module Base**
+
+<Module Base image>
+
+The Module Base is designed to sit under an MKS module (the cages will actually interlock when the connection nodes snap together).  It contains landing struts, serves as a high-capacity KAS container, and even includes inertial stabilizers that, when engaged, can help prevent bases wiggling, hopping, jupmping, or spontaneously exploding.  These should always be the bottom piece of a given MKS module.
+
+**Inflatable Expansion Modules**
+(WIP)
+
+**Inflatable Logistics Modules**
+(WIP)
+
+**Workspace Module**
+(WIP)
+
+**Rigid Storage Modules**
+
+**Expand-O-Tubes**
+(WIP)
+
+**Rigid Tubes**
+(WIP)
+
+**Docking Ports**
+(WIP)
+
+**Flex-O-Tubes**
+(WIP)
+
+## Assembling an MKS base
+MKS bases should be assembled by spreading out, not up.  Because of the component weight, they are not suited for stacking.  And some, like the inflatable logistics modules, should never have items mounted on top since this can cause issues during inflation.
+
+<<Example of a base>>
+<<Video:  Base Assembly>>
+
 [Next:  <TUT2 TITLE>](https://github.com/BobPalmer/MKS/wiki/Tutorial_02)
