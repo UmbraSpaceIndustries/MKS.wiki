@@ -1,14 +1,15 @@
-### **NOTE:  This Tutorial refers to an upcoming (unreleased) version that includes some significant changes.  This is provided as a WIP and early review only.  See Walkthrough for a tutorial on the current (0.17.x) version of MKS.**
-
 ## So you want to build a Colony?
 The Modular Kolonization System (MKS) is designed to provide an extensive end-game experience to KSP.  Building colonies is tough.  It takes time, resources, logistics, planning, and lots of launches.  Fortunately, with the newest version of MKS, this can be done in a series of graduated steps, where the benefits of a permanent base can be realized early on, with an end goal of your self-sufficient colony breaking all dependencies from Kerbin.
 
 ## Introducing the MKS Module
+
+<Module Image>
+
 Most spacecraft and components are designed either for a single mission, or at most for a few years.  They are definitely not designed to handle decades of continuous use by Kerbals of dubious intelligence, nor are things like repair and spare parts even considered.  The result is that most spacecraft parts are very light, single purposed, and with a short working lifespan.
 
 Colonies on the other hand need more rugged components, modular equipment, easily replaceable parts, and a very long working lifespan.  The rub is that as we build more durable and robust equipment with more interchangeable parts, weight and bulk increase.
 
-Enter the MKS Module.  An MKS module consists of a shell filled with various components.  These are optimized for simplicity, durability, and their ability to be fabricated on-site from available raw materials.  This is a slow, expensive process and represents a considerable investment, but can pay big dividends in the long run.
+Enter the MKS Module.  An MKS module consists of a shell filled with various components.  These are optimized for simplicity, durability, and their ability to be fabricated on-site from available raw materials.  This is a slow, expensive process and represents a considerable investment, but can pay big dividends in the long run. 
 
 A typical MKS module, fully kitted out, weighs in at about 20.2 tons.  This is a hefty payload, tough to control, and tougher to land (without smashing into the planet/moon at high velocity).  Hence, MKS modules are designed to have removable components that can be re-fitted post landing.
 
@@ -30,4 +31,4 @@ There will be some elements of more complex machinery in an MKS module, though o
 
 Lastly, there will be some pieces that are just too specialized to manufacture on-site (Yet!).  These represent the specialized tools, instruments, and equipment that give an MKS module a lot of it's core functionality.  While these too are only 10% of the equipment payload, they are unique in that you will not be able to self-produce these till the very end of your colony's growth and maturity.  Like Class-A machinery, these will be included in the VAB by default.
 
-[Next:  MKS Mission 1](https://github.com/BobPalmer/MKS/wiki/Tutorial_02)
+[Next:  <TUT2 TITLE>](https://github.com/BobPalmer/MKS/wiki/Tutorial_02)
