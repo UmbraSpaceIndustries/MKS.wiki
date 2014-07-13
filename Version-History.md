@@ -1,80 +1,166 @@
-Version 0.17.0 - KSP Version: 0.23.5
-* ORS Support (Experimental)
-* Orbital Logistics (Experimental)
+### 0.18.2 - KSP Version: 0.23.5
+* Fixed config typo for recyclables
 
-Version 0.16.7 - KSP Version: 0.23.5
-* New models with integrated lights, thinner cage bars, and updated textures (still WIP)
-* Identifying markers on all MKS modules (Currently just a number, will add iconography in a future release)
-* Two new ExpandOTube sizes - XL and Mini
-* Tube-style KAS pipe (Flex-O-Tube)
-* Fixed bug where the generator either showed no space, or drained batteries
+### 0.18.0 - KSP Version: 0.23.5
+**General Changes**
+* New 'Tier' system to slowly graduate to self sufficiency. All MKS modules moved to 'Utility', and spread across four techs:
 
-Version 0.16.6
-* Hotfix for issue where ORS lags out when entering the Mun SOI
+**TIER 1 [Advanced Construction]**
+* Colony Hub [MODEL CHANGED]
+* Harvester [NEW]
+* Logistics Hub
+* Machinery Plant [NEW]
+* Module Base [NEW]
+* PDU
+* Repair Shop [NEW]
+* Storage Hut [MERGED]
+* Storage Tank [MERGED]
+* Workspace Module
 
-Version 0.16.5 - KSP Version: 0.23.5
-* Fixed Recyclables (again)
-* Experimental ORS support - Not official, but assets are there along with Kerbin/Mun for testing
-* ScanOMatic to support ORS (+ science)
-* Tweaks to the ExpandoTube - Better KAS support, less random grappling and explosions when compressed
+**TIER 2 [Specialized Construction]**
+* Aeroponics Module [FORMERLY GREENHOUSE]
+* Agriculture Module [NEW - INFLATABLE]
+* BioLab
+* Habitation Module [NEW - INFLATABLE]
+* Kerbitat
+* Refinery [MERGED]
+* Terraformer
 
-Version 0.16.4 - KSP Version: 0.23.5
-* Fixed typos, made prettier module info
-* New KAS-able, radially attached, inflatable docking tube
+**TIER 3 [Advanced MetalWorks]**
+* Fabricator [MERGED]
 
-Version 0.16.2 - KSP Version: 0.23.5
-* Fixed issue with Workspace model
+**TIER 4/5 [Composites]**
+* Assembly Plant
+* Factory [MERGED]
 
-Version 0.16.1 - KSP Version: 0.23.5
-* Added CoolBeer configs to download
-* Changed Recycleables to Recyclables
+**Deprecated Modules**
+* All refineries, fabricators, and factories have been consolidated into a single part per tier.
+* Water plant has been merged with the terraformer.
+* Recycler has been merged into the new repair shop.
+* The large red/white storage tubs have been deprecated, and are replaced by Inflatable Logistics Modules.
+* The rover tank is deprecated and will be replaced by radial tanks.
+* The Colony Antenna is deprecated, and stock dish antennas used instead (via a new MM config).
+* The old Colony Hub has been replaced with a new Colony Command Center (C3).
 
-Version 0.16.0 - KSP Version: 0.23.5
-* Initial Release
+**Resources**
+* ConstructionParts and ColonySupplies have been deprecated.
 
-Version 0.15.0 - KSP Version: 0.23.5
-* Folder reorganization to support better asset reuse
-* Rebalancing of power consumption
-* New emmissives for all modules with windows
-* New Workspace module (a nice cap to hub/tube junctions, also helps efficiency)
-* Increased crew capacity in modules
-* New cageless hub (more aesthetic)
-* Minor texture/model tweaks
+**Construction Parts have been replaced by Machinery:**
+* Basic Machinery - Used by Tiers 1-3, crafted in Tier 2
+* Advanced Machinery - Used by Tiers 3-4, crafted in Tier 3
+* Specialized Machinery - Used by Tiers 4-5, crafted in Tier 4
+* MEP (Modular Equipment Packages - Six types) - Used by Tiers 1-5, crafted in Tier 5
 
-Version 0.14.2 - KSP Version: 0.23.5
-* Proxy Logistics is now limited to Storage parts, as well as a rotating antenna for transferring in PunchCards
-* New PDU unit (about 20 times the weight and power as an RTG)
-* Changed efficiency range from 10-200 to 25-250
-* Adjusted build times of construction parts
-* Code optimizations and less crashes
+**ColonySupplies have been replaced by repair consumables:**
+* Patch Kits - Used by Tiers 1-2, crafted in Tier 2
+* Repair Kits - Used by Tiers 2-3, crafted in Tier 3
+* Replacement Parts - Used by Tiers 3-5, crafted in Tier 4
 
-Version 0.14.1 - KSP Version: 0.23.5
-* Fixed a collider and hatch issue with all refinery models
+**Structural Parts**
+* The two ball-style hubs are deprecated. These have been replaced with a Module Base (see below).
+* New Module Base part that integrates a hub along with landing gear, designed to snap in place below all MKS modules. Includes glow in the dark stickers and a hefty KAS container capacity.
+* The ExpandOTube has been renamed to the ExpandOTube4 for consistency with the 2 and 8.
+* The Radial Port is deprecated, as everything is pretty much surface attachable (and the fixed tube will also be configured to surface attach properly).
+
+**Efficiency**
+* Concept of 'Workspaces' vs. just using Crew Capacity (though you still get a bonus for crew cap).
+* Concept of 'Living Spaces' that affects crew happiness, which in turn affects productivity.
+
+**Other Changes**
+* Tech Tree integration - In addition to moving stuff to the right tier, categories have also been updated.
+* Storage modules will see a 66% reduction in storage space because sometimes I suck at math, and miscalculated volume on a lot of the units.
+* The greenhouse has been broken into two parts - An Aeroponics Module (the current model, and what things will transform into) and a separate, inflatable greenhouse module with new efficiency mechanics based on having lots of crop space vs. 'growing stuff faster' in the same cooped up module.
+* Overhaul of RMB info with required supplies, timeframes in Kerbin days, etc.
+* Proxy Logistics is now fixed to a 2KM range.
+* Massive increase in resource and manufacturing rates (other than LS). Resources went up 100x, manufacturing about 30x.
+* New concept - Efficiency Parts. Cases (like the greenhouse) where you need more space, not faster construction (you can't make food grow faster). Flat rate efficiency increases (100%) per module, minimum 1. Applies to Kerbitats and the Aeroponics Module (formerly greenhouse).
+* Inertial Dampeners that can be engaged on the new Module Base - Prevents bases from wiggling/jumping.
+* Integration with Connected Living Spaces.
+* All MKS modules can now also work as EL workshops.
+* A climbable cargo net!
+* Separated lights and floodlights for better lag and light management.
+* TAC-LS 0.9 integration.
+* The C3 does **NOT** have built in proxy logistics for PunchCards - You will need to use one of the stock dish antennas.
+* ScoopOMatic is now a surface only (no mapview) device more for field science. The stock dish antennas have been turned into SCANsat compatible scanners for finding ORS resources.
+* Resources have been consolidated into six categories with matching ILM modules and tweakable inline tanks.
+
+### Version 0.17.0 - KSP Version: 0.23.5
+* ORS Support (Experimental).
+* Orbital Logistics (Experimental).
+
+### Version 0.16.7 - KSP Version: 0.23.5
+* New models with integrated lights, thinner cage bars, and updated textures (still WIP).
+* Identifying markers on all MKS modules (Currently just a number, will add iconography in a future release).
+* Two new ExpandOTube sizes - XL and Mini.
+* Tube-style KAS pipe (FlexOTube).
+* Fixed bug where the generator either showed no space, or drained batteries.
+
+### Version 0.16.6 - KSP Version: 0.23.5
+* Hotfix for issue where ORS lags out when entering the Mun SOI.
+
+### Version 0.16.5 - KSP Version: 0.23.5
+* Fixed Recyclables (again).
+* Experimental ORS support - Not official, but assets are there along with Kerbin/Mun for testing.
+* ScanOMatic to support ORS (+ science).
+* Tweaks to the ExpandoTube - Better KAS support, less random grappling and explosions when compressed.
+
+### Version 0.16.4 - KSP Version: 0.23.5
+* Fixed typos, made prettier module info.
+* New KAS-able, radially attached, inflatable docking tube.
+
+### Version 0.16.2 - KSP Version: 0.23.5
+* Fixed issue with Workspace model.
+
+### Version 0.16.1 - KSP Version: 0.23.5
+* Added CoolBeer configs to download.
+* Changed Recycleables to Recyclables.
+
+### Version 0.16.0 - KSP Version: 0.23.5
+* Initial Release!
+
+### Version 0.15.0 - KSP Version: 0.23.5
+* Folder reorganization to support better asset reuse.
+* Rebalancing of power consumption.
+* New emmissives for all modules with windows.
+* New Workspace module (a nice cap to hub/tube junctions, also helps efficiency).
+* Increased crew capacity in modules.
+* New cageless hub (more aesthetic).
+* Minor texture/model tweaks.
+
+### Version 0.14.2 - KSP Version: 0.23.5
+* Proxy Logistics is now limited to Storage parts, as well as a rotating antenna for transferring in PunchCards.
+* New PDU unit (about 20 times the weight and power as an RTG).
+* Changed efficiency range from 10-200 to 25-250.
+* Adjusted build times of construction parts.
+* Code optimizations and less crashes.
+
+### Version 0.14.1 - KSP Version: 0.23.5
+* Fixed a collider and hatch issue with all refinery models.
 * Complete revamp of proximity logistics - Now requires proximity to a Storage Hut (pancake style) or Colony Hub to operate, and is more expansive in what it will transfer. Requires CFG mod to work, but will not break saves.
-* Made efficiency output a bit less verbose (one line not two now)
-* Added new MKS-styled parts for four-way hubs, tubes, and a custom docking port
+* Made efficiency output a bit less verbose (one line not two now).
+* Added new MKS-styled parts for four-way hubs, tubes, and a custom docking port.
 
-Version 0.14.0 - KSP Version: 0.23.5
-* New models based off of the NASA Mars DRM concept art. This will be the look and feel for go-live
-* Efficiency - Crew members, available working space, and even factors like crew's location in the colony and their stupidity score all affect module efficiency
-* Water Conversion Module (Liquid Fuel + Oxidizer -> Water, Kethane + Oxygen -> Water)
-* Proximity Logistics - Tired of Krakens eating your base, or pretending Kerbals can walk through a 6" pipe? Proximity Logistics lets MKS modules store or retrieve resources they need for operation from other landed ships within a set radius. KAS and docking ports are still supported as well
+### Version 0.14.0 - KSP Version: 0.23.5
+* New models based off of the NASA Mars DRM concept art. This will be the look and feel for go-live.
+* Efficiency - Crew members, available working space, and even factors like crew's location in the colony and their stupidity score all affect module efficiency.
+* Water Conversion Module (Liquid Fuel + Oxidizer -> Water, Kethane + Oxygen -> Water).
+* Proximity Logistics - Tired of Krakens eating your base, or pretending Kerbals can walk through a 6" pipe? Proximity Logistics lets MKS modules store or retrieve resources they need for operation from other landed ships within a set radius. KAS and docking ports are still supported as well.
 
-Version 0.13.1 - KSP Version: 0.23.5
-* Updated models for the control cap, and a new Kerbitat cap
-* New storage models (three types)
-* New Rover-friendly storage models (two types)
-* Review of all resource masses and storage capacities
-* New Recycler module
-* Removed Construction Block requirement for Colony Hubs and Construction Hubs
-* Added 'Rapid Construct' for Construction Hubs (same as old spec.) New default without construction parts is much slower, but lets you bootstrap easier
-* RemoteTech integration with Colony Hub
-* Brought back legacy Storage Hut
+### Version 0.13.1 - KSP Version: 0.23.5
+* Updated models for the control cap, and a new Kerbitat cap.
+* New storage models (three types).
+* New Rover-friendly storage models (two types).
+* Review of all resource masses and storage capacities.
+* New Recycler module.
+* Removed Construction Block requirement for Colony Hubs and Construction Hubs.
+* Added 'Rapid Construct' for Construction Hubs (same as old spec.) New default without construction parts is much slower, but lets you bootstrap easier.
+* RemoteTech integration with Colony Hub.
+* Brought back legacy Storage Hut.
 
-Version 0.12 - KSP Version: 0.23
-* Fixed issue where some of the configs for Secondary and Tertiary manufacturing were not working
+### Version 0.12 - KSP Version: 0.23
+* Fixed issue where some of the configs for Secondary and Tertiary manufacturing were not working.
 
-Version 0.11 - KSP Version: 0.23
-* Replaced all working models with new models (these should remain pretty static)
-* Implemented inter-part dependencies (modules need caps)
-* Finished up resource lists and all supply chain modules (module list should also remain pretty static)
+### Version 0.11 - KSP Version: 0.23
+* Replaced all working models with new models (these should remain pretty static).
+* Implemented inter-part dependencies (modules need caps).
+* Finished up resource lists and all supply chain modules (module list should also remain pretty static).
