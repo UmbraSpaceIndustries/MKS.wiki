@@ -1,9 +1,9 @@
-## So you want to build a Colony?
+#### So you want to build a Colony?
 The Modular Kolonization System (MKS) is designed to provide an extensive end-game experience to KSP.  Building colonies is tough.  It takes time, resources, logistics, planning, and lots of launches.  Fortunately, with the newest version of MKS, this can be done in a series of graduated steps, where the benefits of a permanent base can be realized early on, with an end goal of your self-sufficient colony breaking all dependencies from Kerbin.
 
-## Introducing the MKS Module
+#### Introducing the MKS Module
 
-<Module Image>
+![](http://i.imgur.com/ZIa6O2T.png?1)
 
 Most spacecraft and components are designed either for a single mission, or at most for a few years.  They are definitely not designed to handle decades of continuous use by Kerbals of dubious intelligence, nor are things like repair and spare parts even considered.  The result is that most spacecraft parts are very light, single purposed, and with a short working lifespan.
 
@@ -37,12 +37,17 @@ MKS is, as the name implies, a modular system.  In addition to the MKS modules t
 
 **Module Base**
 
-<Module Base image>
+<<< Module Base image >>>>
 
-The Module Base is designed to sit under an MKS module (the cages will actually interlock when the connection nodes snap together).  It contains landing struts, serves as a high-capacity KAS container, and even includes inertial stabilizers that, when engaged, can help prevent bases wiggling, hopping, jupmping, or spontaneously exploding.  These should always be the bottom piece of a given MKS module.
+The Module Base is designed to sit under an MKS module (the cages will actually interlock when the connection nodes snap together).  It contains landing struts, serves as a high-capacity KAS container, and even includes inertial stabilizers that, when engaged, can help prevent bases wiggling, hopping, jumping, or spontaneously exploding.  These should always be the bottom piece of a given MKS module.
 
 **Inflatable Expansion Modules**
-(WIP)
+
+Where the MKS module will contain a lot of machinery and equipment, there are some modules where physical space is the real constraint.  Two examples are the Kerbitat (where space is used for comfort, food preparation, and composting), and the Aeroponics Module (which needs space to actually grow plants).  Thus, each of these modules has a corresponding inflatable that can be used to extend it's capacity (and always needs at least one of it's inflatables to function).  
+
+The Aeroponics Module can be extended through the use of inflatable Agriculture Modules, each of which will extend life support capacity by two Kerbals for oxygen and biomass production.
+
+The Kerbitat can be extended through the use of inflatable Hab Domes, each of which will extend life support capacity by two Kerbals for food and compost production.  In addition, the presence of Hab Domes affect a Kerbal's happiness (they need space to roam and be comfortable).  A rule of thumb is one Hab Dome per pair of Kerbals.
 
 **Inflatable Logistics Modules**
 (WIP)
