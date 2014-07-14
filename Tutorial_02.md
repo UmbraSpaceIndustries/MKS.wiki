@@ -1,7 +1,11 @@
-At the heart of things, MKS is primarilly a logistics and resource management mod, and will take you through the steps of establishing your fledgling outpost and take you all the way through to having a vibrant and self sustaining colony on another world.  This is hard.  Seriously.  You will not do it in one launch, or one mission.  It will take years of launches, construction, and supply runs, with all of the requisite planning and the occassional unplaneed disaster.
+#### Mission 1 - Site Selection
 
-The resource system and the modules can be pretty overwhelming to take in all at once, so we will be learning about the MKS features through a series of missions, including suggested mission payloads.
+Since this is the Basic tutorial, and we're skipping over resource harvesting, etc. for now, your primary consideration for a base should be a nice, flat space and easy access from orbit.  If you'd like to think ahead, you can use the stock antennas (with or without SCANSat) to show concentrations of the four MKS raw resources on a planet - Ore, Water, Minerals, and Substrate.  
 
-### Mission 1 - Site Selection
+Ore and Minerals are the most important, as they have the longest term use, and are much more rare than Substrate (which is almost everywhere).  So if you are adding resources as a consideration to your colony site, try to find one that has excellent access to both ore and minerals.
 
-[WIP - For now, find a nice flat spot with your Rover!]
+Your first missions, therefor, should be to send an unmanned rover to identify your colony site.
+
+![](http://i.imgur.com/u0Zd6vI.png?1)
+
+
