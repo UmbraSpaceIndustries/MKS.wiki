@@ -31,7 +31,7 @@ There will be some elements of more complex machinery in an MKS module, though o
 
 Lastly, there will be some pieces that are just too specialized to manufacture on-site (Yet!).  These represent the specialized tools, instruments, and equipment that give an MKS module a lot of it's core functionality.  While these too are only 10% of the equipment payload, they are unique in that you will not be able to self-produce these till the very end of your colony's growth and maturity.  Like Class-A machinery, these will be included in the VAB by default.
 
-## Other types of base components
+#### Other types of base components
 
 MKS is, as the name implies, a modular system.  In addition to the MKS modules themselves, there are other parts you will make use of.
 
@@ -57,22 +57,37 @@ The Kerbitat can be extended through the use of inflatable Hab Domes, each of wh
 
 **Rigid Storage Modules**
 
+####Connectivity Parts
+
+While there may be fifty ways to leave your lover, there are only about half a dozen ways you can connect MKS modules together.  In general, all MKS modules attach on top of a Module Base, and the Module Bases are connected together through the components detailed below.  A diagram is shown below to go along with the details afforded in the part descriptions.
+
+![](http://i.imgur.com/H4tY66c.png)
+
 **Expand-O-Tubes**
-(WIP)
+Expand-O-Tubes utilize the same code as the ARM Claw part included in stock, except that their opening animation extends the collider and the grappling node either 2, 4, or 8 meters.  These are radially attached, and can latch directly onto another ship (usually a module base).  The contact should ALWAYS be initiated from the ship that has the Expand O Tube radially attached to it.
 
 **Rigid Tubes**
-(WIP)
+Rigid tubes are both surface attachable and node attachable 4m tubes used as structural elements, and are connected in the VAB.  You can then radially attach another module base to these in the VAB.
 
 **Docking Ports**
-(WIP)
+These are standard docking ports, just with an MKS-like texture and model, and also are a lot more aggressive.
 
 **Flex-O-Tubes**
-(WIP)
+These are retextured and resized versions of a KAS pipe that you can use to connect ships together.  Good for places where an expand-o-tube won't fit, or for temporary connections.
+
+**Inflatables**
+The inflatables extension modules are radially attached, generally to the module base.  If properly centered on the port image on the module base, their colliders will line up properly with a deployed module base's leg colliders.
+
 
 ## Assembling an MKS base
 MKS bases should be assembled by spreading out, not up.  Because of the component weight, they are not suited for stacking.  And some, like the inflatable logistics modules, should never have items mounted on top since this can cause issues during inflation.
 
-<<Example of a base>>
+Here is an example of a typical MKS base:
+
+![](http://i.imgur.com/GbF8iXf.png?1)
+
+And a video showing how to properly use ExpandOTubes:
+
 <<Video:  Base Assembly>>
 
-[Next:  <TUT2 TITLE>](https://github.com/BobPalmer/MKS/wiki/Tutorial_02)
+[Next:  TUT2 TITLE](https://github.com/BobPalmer/MKS/wiki/Tutorial_02)
