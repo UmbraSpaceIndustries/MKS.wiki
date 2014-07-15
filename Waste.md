@@ -1,1 +1,0 @@
-**Waste** is a TAC Life Support resource produced when Kerbals consume Food.
