@@ -25,7 +25,7 @@ We are at release!  The core functionality, including Proximity Logistics, Effic
 Crew health and psychology.  Skill specialty and custom uniform textures.  Larger structures and larger models.  An optional event system where you have to respond to plagues, mechanical failures, and other unfortunate events.  Integration with the contract system, and methods for exploiting your colonies for profit!
 
 ### License:
-MKS is licenced under Creative Commons Attribution-ShareAlike 3.0 Unported (CC BY-SA 3.0), which in layman's terms means:
+MKS is licenced under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International Public License, which in layman's terms means:
  - You are permitted to use, copy, redistribute my work as-is
  - You may remix your own derivatives (new models, alternative textures), and release them under your own name
  - You must credit the following people when publishing your derivatives in the download and forum posts: Taranis Elsu (TAC Life Support), RoverDude (MKS parts, KolonyTools dll), Garibaldi2257 (Inline Resource Model)
