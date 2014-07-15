@@ -37,7 +37,7 @@ MKS is, as the name implies, a modular system.  In addition to the MKS modules t
 
 **Module Base**
 
-<<< Module Base image >>>>
+http://i.imgur.com/8MoTuD0.png?1
 
 The Module Base is designed to sit under an MKS module (the cages will actually interlock when the connection nodes snap together).  It contains landing struts, serves as a high-capacity KAS container, and even includes inertial stabilizers that, when engaged, can help prevent bases wiggling, hopping, jumping, or spontaneously exploding.  These should always be the bottom piece of a given MKS module.
 
