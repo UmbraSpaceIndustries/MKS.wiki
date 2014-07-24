@@ -3,19 +3,19 @@ Both the Modular Kolonization System (MKS) and the Orbital Kolonization System (
 
 #### Introducing the MKS and OKS base Modules
 
-![](http://i.imgur.com/ZIa6O2T.png?1)
+![](http://i.imgur.com/y4iurDS.png)
 
 Most spacecraft and components are designed either for a single mission, or at most for a few years.  They are definitely not designed to handle decades of continuous use by Kerbals of dubious intelligence, nor are things like repair and spare parts even considered.  The result is that most spacecraft parts are very light, single purposed, and with a short working lifespan.
 
 Colonies on the other hand need more rugged components, modular equipment, easily replaceable parts, and a very long working lifespan.  The rub is that as we build more durable and robust equipment with more interchangeable parts, weight and bulk increase.
 
-Enter the MKS Module.  An MKS module consists of a shell filled with various components.  These are optimized for simplicity, durability, and their ability to be fabricated on-site from available raw materials.  This is a slow, expensive process and represents a considerable investment, but can pay big dividends in the long run. 
+Enter the MKS/OKS Module.  Each module module consists of a shell filled with various components.  These are optimized for simplicity, durability, and their ability to be fabricated on-site from available raw materials.  This is a slow, expensive process and represents a considerable investment, but can pay big dividends in the long run. 
 
-A typical MKS module, fully kitted out, weighs in at about 20.2 tons.  This is a hefty payload, tough to control, and tougher to land (without smashing into the planet/moon at high velocity).  Hence, MKS modules are designed to have removable components that can be re-fitted post landing.
+A typical MKS/OKS module, fully kitted out, weighs in at about 20.2 tons.  This is a hefty payload, tough to control, and tougher to land (without smashing into the planet/moon at high velocity).  Hence, modules are designed to have removable components that can be re-fitted post landing.
 
-The components of an MKS module include:
+The components of an MKS/OKS module include:
 
-**The MKS Core (1.3t)**
+**The Core (1.3t)**
 
 This is the outer shell, support cage, hatches, windows, airlocks, and basic fittings.  Essentially a very nice pressurized tub with no internal functions or equipment.  But one thing it does have going for it is modular racks for attaching the machinery and specialized equipment needed to kit it out.
 
@@ -33,7 +33,7 @@ Lastly, there will be some pieces that are just too specialized to manufacture o
 
 #### Other types of base components
 
-MKS is, as the name implies, a modular system.  In addition to the MKS modules themselves, there are other parts you will make use of.
+Both MKS and OKS are, as the names imply, modular systems.  In addition to the modules themselves, there are other parts you will make use of.
 
 **Module Base**
 
@@ -56,6 +56,7 @@ The Kerbitat can be extended through the use of inflatable Hab Domes, each of wh
 (WIP)
 
 **Rigid Storage Modules**
+(WIP)
 
 ####Connectivity Parts
 
@@ -75,9 +76,29 @@ These are standard docking ports, just with an MKS-like texture and model, and a
 **Flex-O-Tubes**
 These are retextured and resized versions of a KAS pipe that you can use to connect ships together.  Good for places where an expand-o-tube won't fit, or for temporary connections.
 
-**Inflatables**
+**OKS End Caps**
+(WIP)
+
+**OKS Connector Tubes**
+(WIP)
+
+**OKS Station Hubs**
+(WIP)
+
+####Connectivity Parts
+
+**MKS Inflatables**
 The inflatables extension modules are radially attached, generally to the module base.  If properly centered on the port image on the module base, their colliders will line up properly with a deployed module base's leg colliders.
 
+**OKS Inflatables**
+(WIP)
+
+## Assembling an OKS Outpost
+(WIP)
+
+Here is an example of an OKS base using all of the modules available:
+
+![](http://http://i.imgur.com/miORgWK.png)
 
 ## Assembling an MKS base
 MKS bases should be assembled by spreading out, not up.  Because of the component weight, they are not suited for stacking.  And some, like the inflatable logistics modules, should never have items mounted on top since this can cause issues during inflation.
