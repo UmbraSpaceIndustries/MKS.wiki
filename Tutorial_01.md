@@ -98,7 +98,7 @@ The inflatables extension modules are radially attached, generally to the module
 
 Here is an example of an OKS base using all of the modules available:
 
-![](http://http://i.imgur.com/miORgWK.png)
+![](http://i.imgur.com/miORgWK.png)
 
 ## Assembling an MKS base
 MKS bases should be assembled by spreading out, not up.  Because of the component weight, they are not suited for stacking.  And some, like the inflatable logistics modules, should never have items mounted on top since this can cause issues during inflation.
