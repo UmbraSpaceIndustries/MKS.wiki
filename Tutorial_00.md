@@ -10,8 +10,6 @@ These will get you up and running with an initial colony as quickly as possible.
 
 You can also, technically, just stick with the basic tutorials and still have colonies that are considerably more supply efficient than one where you supply life support resources (you will send repair supplies instead), and your supply load will be only a few tons per year, so still very achievable to stock up for decades if need be without going down the advanced path to 100% self sufficiency.
 
-**Basic Tutorials**
-
 1. [Introduction](https://github.com/BobPalmer/MKS/wiki/Tutorial_01)
 2. [Mission 1:  An Orbital Outpost](https://github.com/BobPalmer/MKS/wiki/Tutorial_02)
 3. [Mission 2:  Site Selection](https://github.com/BobPalmer/MKS/wiki/Tutorial_03)
