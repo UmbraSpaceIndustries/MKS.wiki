@@ -1,7 +1,7 @@
 #### So you want to build a Colony?
-The Modular Kolonization System (MKS) is designed to provide an extensive end-game experience to KSP.  Building colonies is tough.  It takes time, resources, logistics, planning, and lots of launches.  Fortunately, with the newest version of MKS, this can be done in a series of graduated steps, where the benefits of a permanent base can be realized early on, with an end goal of your self-sufficient colony breaking all dependencies from Kerbin.
+Both the Modular Kolonization System (MKS) and the Orbital Kolonization System (OKS) are designed to provide an extensive end-game experience to KSP.  Building colonies and outposts is tough.  It takes time, resources, logistics, planning, and lots of launches.  Fortunately, with the newest version of MKS, this can be done in a series of graduated steps, where the benefits of a permanent base can be realized early on, with an end goal of your self-sufficient colony breaking all dependencies from Kerbin.  And with the addition of OKS, the learning curve drops even more, since you can build your first colony as a space outpost, and eliminate headaches like site selection, terrain issues, and some of the challenges involved in landing and assembling components on the ground.
 
-#### Introducing the MKS Module
+#### Introducing the MKS and OKS base Modules
 
 ![](http://i.imgur.com/ZIa6O2T.png?1)
 
