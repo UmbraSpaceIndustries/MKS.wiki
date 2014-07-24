@@ -10,6 +10,8 @@ For reference, here's a diagram of how Life Support in MKS works (the different 
 
 ####Mission Payload
 
+Note:  All of these are OKS components, not MKS components.  This is especially important for the Kerbitat, Aeroponics Module, and the inflatables as the station versions have a larger capacity (and are also a lot larger) than their planetside counterparts.
+
 **1 Kerbitat**
 
 The Kerbitat handles some basic life support conversions, by converting biomass into food, and converting waste into compost.
