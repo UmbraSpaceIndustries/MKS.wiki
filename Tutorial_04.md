@@ -42,14 +42,14 @@ All of the modules above require computing power in the form of the PunchCard re
 
 We will need storage space - both for general supplies, but also to store intermediary products.  For this, the ILU is the most efficient package, so we will pack three of them, each with one of the three configurations noted above.  
 
-Lastly, we will need some supplies - since MKS modules need Class A, B, and MEP resources, some will either have to be tweaked in the VAB, or added in-situ.  In short, we will need:
+Additionally, we will need some supplies - since MKS modules need Class A, B, and MEP resources, some will either have to be tweaked in the VAB, or added in-situ.  In short, we will need:
 
 * 2700 basic machinery
 * 750 enriched soil
 
-Lastly, since all MKS modules slowly consume spare parts and repair supplies, you will want a stockpile of ReplacementParts. PatchKits, and RepairParts.  A ton of each will last us over a decade, so this is a pretty easy requirement.
+Since all MKS modules slowly consume spare parts and repair supplies, you will want a stockpile of ReplacementParts. PatchKits, and RepairParts.  A ton of each will last us over a decade, so this is a pretty easy requirement.
 
-Lastly, include two Kerbals with very low stupidity values (this affects efficiency), and get all of this stuff to your colony site.  You will very likely need multiple launches, as these can be bulky components.
+Finally, include two Kerbals with very low stupidity values (this affects efficiency), and get all of this stuff to your colony site.  You will very likely need multiple launches, as these can be bulky components.
 
 Once on site, assemble your base based on the connectivity parts and techniques from the last tutorial.  When done, your base should look something like this:
 
