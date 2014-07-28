@@ -6,6 +6,9 @@ Ore and Minerals are the most important, as they have the longest term use, and 
 
 Your first missions, therefor, should be to send an unmanned rover to identify your colony site.
 
+Note that since MKS/OKS uses the Open Resource System, resources are handled in terms of concentration, not in static, exhaustible deposits.  So you will be able to find trace elements almost everywhere (anything where PPM > 0 or you have a %).  This is VERY different from Kethane which is hit or miss, and where deposits can be depleted.  So don't get hung up on trying to find the right combo of resources (at least for your first site or two).
+
+
 ![](http://i.imgur.com/u0Zd6vI.png?1)
 
 
