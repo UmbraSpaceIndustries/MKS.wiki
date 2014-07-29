@@ -13,7 +13,7 @@
 * Config fixes/updates.
 * Cost updates.
 * New FireSpitter/TweakScale versions.
-* ORS Patch (THIS IS A USI VERSION - SEE ROVERDUDE'S FORK FOR SOURCE).
+* ORS Patch (THIS IS A USI VERSION - SEE MY FORK FOR SOURCE).
 * Fix for TextureReplacer (for reals this time... I think).
 
 #### Version 0.18.8 - KSP Version: 0.24
