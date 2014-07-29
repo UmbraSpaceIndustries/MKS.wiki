@@ -1,6 +1,6 @@
 ####Introduction
 
-MKS is a pretty daunting system to take in all at once, so we have developed a tutorial series to take you through it one step at a time, introducing new concepts along the way.  To keep things easy and to get your colonial dreams on the fast track, we have broken MKS and OKS into three main tutorial tracks - Basic, Intermediate, and Advanced.  We'll be using both mods along the way, generally using OKS to introduce concepts as it is an easier system for new players, then expanding and applying those concepts to OKS.
+MKS is a pretty daunting system to take in all at once, so we have developed a tutorial series to take you through it one step at a time, introducing new concepts along the way.  To keep things easy and to get your colonial dreams on the fast track, we have broken MKS and OKS into three main tutorial tracks - Basic, Intermediate, and Advanced.  We'll be using both mods along the way, generally using OKS to introduce concepts as it is an easier system for new players, then expanding and applying those concepts to MKS.
 
 We strongly recommend following these in their entirety before attempting to strike out on your own, as there are a lot of parts, resources, and tough concepts to go over.  Trust me, it's worth it!
 
