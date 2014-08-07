@@ -1,3 +1,21 @@
+#### Version 0.19.5 - KSP Version: 0.24.2
+* Fixed an issue with Required Resources spamming the log.
+* Fixed EfficiencyParts to... you know... actually work.
+
+#### Version 0.19.4 - KSP Version: 0.24.2
+* New Module Manager version.
+* CLS Compatibility for the FlexOTube and Workspace.
+* Migration to KSP-I Experimentals ORS DLL pending 24.2 fix from Fractal.
+* Pricing fix for the Equipment rigid storage tank.
+* Reduced required equipment by 66% (MEP by 75%) to help with costing, launching, and mass.
+
+#### Version 0.19.3 - KSP Version: 0.24.2
+* Fixed conversion rates (oops!).
+* Slightly increased consumables rates.
+* New TweakScale bundled.
+* New TextureReplacer config (hope this one works).
+* Merged in WaveFunction's KSPI-Experimentals version of ORS for a 24.2 bugfix.
+
 #### Version 0.19.2 - KSP Version: 0.24.2
 * Updated costs.
 * Updated conversion rates to mitigate any issues with floating point math.
@@ -13,7 +31,7 @@
 * Config fixes/updates.
 * Cost updates.
 * New FireSpitter/TweakScale versions.
-* ORS Patch (THIS IS A USI VERSION - SEE MY FORK FOR SOURCE).
+* ORS Patch (THIS IS A USI VERSION - SEE ROVERDUDE'S FORK FOR SOURCE).
 * Fix for TextureReplacer (for reals this time... I think).
 
 #### Version 0.18.8 - KSP Version: 0.24
