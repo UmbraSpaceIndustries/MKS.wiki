@@ -25,11 +25,11 @@ Most of the machinery in an MKS module is relatively simple, and designed in a w
 
 **Class-A Machinery (1.9t)**
 
-There will be some elements of more complex machinery in an MKS module, though only about 10% of it's equipment payload.  Like class-B machinery, these will get more complex as the module's outputs increase in complexity.  Since you can usually not self-produce these at a given tier level, they will be included in your MKS module in the VAB automatically.
+There will be some elements of more complex machinery in an MKS module, though only about 10% of its equipment payload.  Like class-B machinery, these will get more complex as the module's outputs increase in complexity.  Since you can usually not self-produce these at a given tier level, they will be included in your MKS module in the VAB automatically.
 
 **MEP Assemblies (Modular Equipment Package) (1.9t)**
 
-Lastly, there will be some pieces that are just too specialized to manufacture on-site (Yet!).  These represent the specialized tools, instruments, and equipment that give an MKS module a lot of it's core functionality.  While these too are only 10% of the equipment payload, they are unique in that you will not be able to self-produce these till the very end of your colony's growth and maturity.  Like Class-A machinery, these will be included in the VAB by default.
+Lastly, there will be some pieces that are just too specialized to manufacture on-site (Yet!).  These represent the specialized tools, instruments, and equipment that give an MKS module a lot of its core functionality.  While these too are only 10% of the equipment payload, they are unique in that you will not be able to self-produce these till the very end of your colony's growth and maturity.  Like Class-A machinery, these will be included in the VAB by default.
 
 #### Other types of base components
 
@@ -43,7 +43,7 @@ The Module Base is designed to sit under an MKS module (the cages will actually 
 
 **Inflatable Expansion Modules**
 
-Where the MKS module will contain a lot of machinery and equipment, there are some modules where physical space is the real constraint.  Two examples are the Kerbitat (where space is used for comfort, food preparation, and composting), and the Aeroponics Module (which needs space to actually grow plants).  Thus, each of these modules has a corresponding inflatable that can be used to extend it's capacity (and always needs at least one of it's inflatables to function).  
+Where the MKS module will contain a lot of machinery and equipment, there are some modules where physical space is the real constraint.  Two examples are the Kerbitat (where space is used for comfort, food preparation, and composting), and the Aeroponics Module (which needs space to actually grow plants).  Thus, each of these modules has a corresponding inflatable that can be used to extend its capacity (and always needs at least one of its inflatables to function).  
 
 The Aeroponics Module can be extended through the use of inflatable Agriculture Modules, each of which will extend life support capacity by two Kerbals for oxygen and biomass production.
 
