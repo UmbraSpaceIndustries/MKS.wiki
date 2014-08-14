@@ -53,7 +53,7 @@ This is the Kerbal living quarters, and you will need one of these per ten Kerba
 
 ![](http://i.imgur.com/1Vlf2xJ.png)
 
-This module takes in CO2, Water, and Compost, and produced Oxygen, Biomass, and WasteWater, thus handling the balance of life support not covered by the Kerbitat.
+This module takes in CO2, Water, and Compost, and produces Oxygen, Biomass, and WasteWater, thus handling the balance of life support not covered by the Kerbitat.
 
 #####1 Inflatable Agriculture Module
 
