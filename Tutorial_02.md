@@ -95,7 +95,7 @@ If you chose not to stock modules in the VAB with resources you will need to lau
 * 2700 basic machinery
 * 750 enriched soil
 
-These can be launched with multiple Storage Tanks. be sure to fill them with the correct resources in the VAB. The Equipment tank for basic machinery and the Mining/Agriculture tank for enriched soil.
+These can be launched with multiple Storage Tanks. Be sure to fill them with the correct resources in the VAB. The Equipment tank for basic machinery and the Mining/Agriculture tank for enriched soil.
 
 ![](http://i.imgur.com/iVhTNX3.png)
 
