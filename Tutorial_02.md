@@ -114,7 +114,7 @@ Each module will have functions to activate and will indicate the status to help
 
 #####Governor
 
-Each module has a Governor which should be activated in most cases. This limits efficiency to 100% and saves on power consumption. If you Kerbals have low stupidity and you don’t turn this on you can get up to 250% efficiency to produce outputs faster but use more power and resources. Think of this like an overdrive option.
+Each module has a Governor which should be activated in most cases. This limits efficiency to 100% and saves on power consumption. If your Kerbals have low stupidity and you don’t turn this on you can get up to 250% efficiency to produce outputs faster but use more power and resources. Think of this like an overdrive option.
 
 #####Kerbitat
 
