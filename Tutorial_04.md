@@ -1,4 +1,4 @@
-#### Mission 3 - Poineer Mission 
+#### Mission 3 - Pioneer Mission 
 
 Let's go ahead and get our base built!  Our goal is to build an outpost that can furnish all of the life support needs for a pair of Kerbals, and ensure it has enough spare parts on hand to last ten plus years (this is only about 30t of supplies).
 
