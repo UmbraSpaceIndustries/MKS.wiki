@@ -15,13 +15,12 @@ Cost (dry): 8000 &#x20ad;
 
 **Resource** | **Max [units]** | **Mass (max) [t]** | **Cost (max) [&#x20ad;]**
 :-------- | :--------: | :--------: | :--------: 
-[[BioMass|Resources#biomass]] | 350 | 6.3 | 875
-[[Compost|Resources#compost]] | 350 | 6.3 | 875
-[[EnrichedSoil|Resources#enrichedsoil]] | 350 | 4.55 | 875
-[[Minerals|Resources#minerals]] | 350 | 6.23 | 1400
-[[Ore|Resources#ore]] | 350 | 9.63 | 1225
-[[Substrate|Resources#substrate]] | 350 | 2.8 | 525
-[[Water|Resources#water]] | 350 | 0.35 | 0
+[[BioMass|Resources#biomass]] | 415 | 7.47 | 1037
+[[Compost|Resources#compost]] | 415 | 7.47 | 1037
+[[Minerals|Resources#minerals]] | 415 | 7.39 | 1660
+[[Ore|Resources#ore]] | 415 | 11.41 | 1452
+[[Substrate|Resources#substrate]] | 415 | 3.32 | 622
+[[Water|Resources#water]] | 415 | 0.42 | 0
 
 
 ##### Storage Tank - Life Support
