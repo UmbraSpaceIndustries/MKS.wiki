@@ -3,7 +3,6 @@
 * [[Aeroponics Module|Aeroponics Module]]
 * [[BioLab|BioLab]]
 * [[Colony Control Center (C3)|Colony Control Center (C3)]]
-* [[Harvester|Harvester]]
 * [[Kerbitat(tm)|Kerbitat(tm)]]
 * [[Power Distribution Unit|Power Distribution Unit]]
 * [[Terraformer|Terraformer]]
