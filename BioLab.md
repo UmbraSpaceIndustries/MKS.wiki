@@ -3,10 +3,10 @@ Really just a bunch of fish tanks and a rubber scraper, but we prefer the techni
 
 #### Basic Parameters
 * Mass (dry): 1.25 t
-* Mass (functional): 7.53 t
+* Mass (functional): 7.33 t
 * Crew capacity: 2
 * Cost (dry): 35000 &#x20ad;
-* Cost (functional): 57688 &#x20ad;
+* Cost (functional): 57650 &#x20ad;
 * Category: [[MKS Tier 1 (Life Support)|MKS Tier 1 (Life Support)]]
 * Tech required: specializedConstruction
 
@@ -15,7 +15,6 @@ Really just a bunch of fish tanks and a rubber scraper, but we prefer the techni
 :---------- | :----------: | :----------: | :----------: | :----------:
 [[BasicMachinery|Resources#basicmachinery]] | 0 | 300 | &#x2713; | 5.67
 [[ElectricCharge|Resources#electriccharge]] | 10000 | 10000 |   | 0.0
-[[EnrichedSoil|Resources#enrichedsoil]] | 15 | 15 | &#x2713; | 0.19
 [[MEP-Laboratory|Resources#mep-laboratory]] | 25 | 25 | &#x2713; | 0.41
 
 #### Generators
