@@ -41,13 +41,12 @@ Cost (dry): 4000 &#x20ad;
 
 **Resource** | **Max [units]** | **Mass (max) [t]** | **Cost (max) [&#x20ad;]**
 :-------- | :--------: | :--------: | :--------: 
-[[BioMass|Resources#biomass]] | 2000 | 36.0 | 5000
-[[Compost|Resources#compost]] | 2000 | 36.0 | 5000
-[[EnrichedSoil|Resources#enrichedsoil]] | 2000 | 26.0 | 5000
-[[Minerals|Resources#minerals]] | 2000 | 35.6 | 8000
-[[Ore|Resources#ore]] | 2000 | 55.0 | 7000
-[[Substrate|Resources#substrate]] | 2000 | 16.0 | 3000
-[[Water|Resources#water]] | 2000 | 2.0 | 0
+[[BioMass|Resources#biomass]] | 2333 | 41.99 | 5832
+[[Compost|Resources#compost]] | 2333 | 41.99 | 5832
+[[Minerals|Resources#minerals]] | 2333 | 41.53 | 9332
+[[Ore|Resources#ore]] | 2333 | 64.16 | 8165
+[[Substrate|Resources#substrate]] | 2333 | 18.66 | 3499
+[[Water|Resources#water]] | 2333 | 2.33 | 0
 
 
 ##### Inflatable Logistics Module (ILM) - Life Support
