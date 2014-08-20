@@ -1,12 +1,12 @@
 ### Aeroponics Module
-Tired of subsisting on stale snacks and koylent green?  Grow your own food with our newly improved greenhouse - Just add fresh compost, water and sunlight!  Kitchenette not included.  Requires at least one Agriculture Module to operate!  NOTE:  The Air Filter allows the module to operate without CO2, but also removes O2 production (for places like Laythe and Kerbin)
+Tired of subsisting on stale snacks and koylent green?  Grow your own food with our newly improved greenhouse - Just add fresh compost, water and sunlight!  Kitchenette not included.  Requires at least one Agriculture Module to operate!
 
 #### Basic Parameters
 * Mass (dry): 1.25 t
-* Mass (functional): 10.6 t
+* Mass (functional): 7.35 t
 * Crew capacity: 2
 * Cost (dry): 35000 &#x20ad;
-* Cost (functional): 58275 &#x20ad;
+* Cost (functional): 57650 &#x20ad;
 * Category: [[MKS Tier 1 (Life Support)|MKS Tier 1 (Life Support)]]
 * Tech required: specializedConstruction
 
@@ -15,7 +15,6 @@ Tired of subsisting on stale snacks and koylent green?  Grow your own food with 
 :---------- | :----------: | :----------: | :----------: | :----------:
 [[BasicMachinery|Resources#basicmachinery]] | 0 | 300 | &#x2713; | 5.67
 [[ElectricCharge|Resources#electriccharge]] | 10000 | 10000 |   | 0.0
-[[EnrichedSoil|Resources#enrichedsoil]] | 0 | 250 | &#x2713; | 3.25
 [[MEP-Environmental|Resources#mep-environmental]] | 25 | 25 | &#x2713; | 0.43
 
 #### Generators
@@ -43,6 +42,17 @@ Tired of subsisting on stale snacks and koylent green?  Grow your own food with 
 [[PunchCards|Resources#punchcards]] | -18.4
 [[RepairKits|Resources#repairkits]] | -0.00459
 [[Water|Resources#water]] | -0.899
+(additionally requires [[Inflatable Agriculture Module|Inflatable Agriculture Module]])
+
+#### Purify
+**Resource** | **Units (per Kerbin day)** 
+------------ | ------------- 
+[[Water|Resources#water]] | **404.0**
+[[ElectricCharge|Resources#electriccharge]] | -54000.0
+[[PatchKits|Resources#patchkits]] | -0.00459
+[[PunchCards|Resources#punchcards]] | -18.4
+[[RepairKits|Resources#repairkits]] | -0.00459
+[[WasteWater|Resources#wastewater]] | -445.0
 (additionally requires [[Inflatable Agriculture Module|Inflatable Agriculture Module]])
 
 
