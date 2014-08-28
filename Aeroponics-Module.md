@@ -57,12 +57,12 @@ Tired of subsisting on stale snacks and koylent green?  Grow your own food with 
 
 
 #### FAQ
-1) Those are some nice numbers, but what do they mean for my Kerbals? How many little green men can this module support?
+**Those are some nice numbers, but what do they mean for my Kerbals? How many little green men can this module support?**
 
 First, remember that all of the Aeroponics processes require an [[Inflatable Agriculture Module|Inflatable Agriculture Module]] (IAM). This is important because it is the [[IAMs|Inflatable Agriculture Module]] which determine the maximum number of kerbals an Aeroponics module can support, not the Aeroponics module. *(see the [[Inflatable Agriculture Module|Inflatable Agriculture Module]] for more information)* 
 
 Basically, you will only need **one** Aeroponics module on a station or base.
 
-2) My module isn't working!
+**My module isn't working!**
 
 Please visit the main [[FAQ|FAQ]] for troubleshooting. (Most issues you encounter are shared by modules.)
