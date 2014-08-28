@@ -41,7 +41,7 @@ You will also need to setup the modules so they can be connected together in orb
 
 ![](http://i.imgur.com/eJuONu8.png)
 
-The Kerbitat handles some basic life support conversions, by converting biomass into food, and converting waste into compost.
+The Kerbitat handles some basic life support conversions, by converting biomass into food, and converting waste into compost. As of 0.19 the Kerbitat also took over the Terraformer's role as a water purifier, turning waste water back into water.
 
 #####1 Inflatable Hab-Ring
 
@@ -65,7 +65,7 @@ Like the Hab Ring, you will need one of these for the actual plant-growing space
 
 ![](http://i.imgur.com/x6qh58c.png)
 
-We will be using one of this module's two generators - the Purify generator.  This takes in waste water, and converts it back to water, thus closing our life support loop.
+The Terraformer is deprecated, and its purify function has been taken over by the Kerbitat in both OKS and MKS configurations.
 
 #####1 Power Distribution Unit (PDU)
 
