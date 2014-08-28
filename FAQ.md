@@ -1,1 +1,28 @@
 [WIP]
+
+
+## Help! My (insert module here) isn't working!
+
+To trouble shoot any MKS module, you should start by right clicking on the module and examining the information provided in the right click menu. Near the top will be the reactions currently enabled in the module, along with their status. The headings below address the various error messages the MKS system will give.
+
+Alternatively, go through the following checklist:
+
+* Are all of my modules connected? (KAS pipes, MKS/OKS tubes, and docking via docking ports are all valid connections)
+* Are the [[necessary inflatables|FAQ#No Habitation/Agricultural Module]] attached and inflated?
+* Are all the [[required resources|Reactions]] for the reaction present?
+
+If you can confirm that you have done all of the above, and the system still isn't working, consider taking your problem to the [[forums|http://forum.kerbalspaceprogram.com/threads/79588-0-24-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-20-6%29-2014-08-26]]. (Remember to include your error_log.txt and screenshots if possible. It helps a lot!)
+
+***
+
+###Not enough (insert a given resource here)
+
+The module is lacking a specific resource. Make sure that you have enough the necessary resources available on the station or base.
+
+NOTE: Some resources, such as [[BasicMachinery|Resources#basicmachinery]] are not consumed; however, they are required, and they *cannot be shared between simultaneously active modules.* E.G., if I have a one module that requires 300 BasicMachinery to operate, and another that requires 100, I will need 400 total if I wish to have both modules active simultaneously. 
+
+However, modules with multiple reactions on the same module will not require separate quantities of the non-consumable resources to function. I.E., if a module has two reactions on a module which require 300 BasicMachinery, I will still only need 300 BasicMachinery stored in the module if I activate both reactions at the same time. (Not 600)
+
+###No Habitation/Agricultural Module
+
+The [[Kerbitat(tm)|Kerbitat(tm)]] and the [[Aeroponics Module|Aeroponics Module]] both require at least one [[Habitation Module|Inflatable Habitation Module]] or [[Agriculture Module|Inflatable Agriculture Module]] respectively in order to function. The required modules do *not* need to be directly attached to the Kerbitat or Aeroponics module in order to function. However, they do need to be attached to the same vessel, and they do need to be inflated.
