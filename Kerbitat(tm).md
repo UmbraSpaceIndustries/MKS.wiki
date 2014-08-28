@@ -43,3 +43,12 @@ No more being stuffed into a Lander Can for decades at a time!  Our newly improv
 
 
 #### FAQ
+**Those are some nice numbers, but what do they mean for my Kerbals? How many little green men can this module support?**
+
+First, remember that all of the Kerbitat(tm) processes require an [[Inflatable Habitation Module|Inflatable Habitation Module]] (IHM). This is important because it is the [[IHMs|Inflatable Habitation Module]] which determine the maximum number of kerbals a Kerbitat(tm) module can support, *not* the Kerbitat(tm) module itself. *(see the [[Inflatable Habitation Module|Inflatable Habitation Module]] for more information)* 
+
+Basically, you will only need **one** Kerbitat(tm) module on a station or base.
+
+**My module isn't working!**
+
+Please visit the main [[FAQ|FAQ]] for troubleshooting. (Most issues you encounter are shared by modules.)
