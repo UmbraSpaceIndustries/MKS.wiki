@@ -1,6 +1,9 @@
 ### BioLab
 Really just a bunch of fish tanks and a rubber scraper, but we prefer the technical term 'Glowing Space Algae'.  Not necessarily edible, but the stuff goes like crazy, and you can use it to feed your plants.
 
+NOTE: This is an industrial module and is not required for a life support loop.
+
+
 #### Basic Parameters
 * Mass (dry): 1.25 t
 * Mass (functional): 7.33 t
