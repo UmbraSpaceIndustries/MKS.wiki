@@ -21,7 +21,7 @@ Designed to work in conjunction with an aeroponics module, these inflatable comp
 Yes; however, you do not need more [[Aeroponics modules|Aeroponics Module]]. The efficiency of an Aeroponics Module is multiplied by the number of attached and inflated agricultural modules. Thus, if you want to support two kerbals, you will only need one Aeroponics module and one Agricultural module. If you want to support six kerbals, you will still need only one Aeroponics module, but you will need three Agricultural modules. (Remember this rule also applies to [[Kerbitats|Kerbitat(tm)]] and their associated [[Inflatable Habitation Module|Inflatable Habitation Module]].
 
 
-**Do my Agricultural Modules need to be directly attached to my [[Aeroponics module|Aeroponics Module]]?**
+**Do my Agriculture Modules need to be directly attached to my [[Aeroponics module|Aeroponics Module]]?**
 
 No. They simply need to be attached to the same "vessel" in order to function. 
 
