@@ -1,4 +1,4 @@
-This article covers Life Support for [TAC Life Support v0.9.x](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-9-1).
+This article covers Life Support for v0.20.6 with [TAC Life Support v0.9.x](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-9-1).
 
 (**Warning: TAC Life Support v0.10 has other consumption rates**)
 
@@ -43,15 +43,14 @@ These circuits are self sustaining. You do not need to add additional resources 
 
 ### Water
 
-The [[Purify|Aeroponics Module#Purify]] Converter of The Aeroponics Module can convert WasteWater back to Water.
+The [[Purify|Aeroponics Module#Purify]] Converter of the Aeroponics Module can convert WasteWater back to Water.
 
-![Water Circuit](http://i.imgur.com/4XgqLMS.png)
-
+[![Water Circuit](http://i.imgur.com/4XgqLMS.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
 ### Oxygen
 
 The [[Greenhouse|Aeroponics Module#Greenhouse]] Converter of the Aeroponics Module can convert CarbonDioxide back to Oxygen.
 
-![Oxygen Circuit](http://i.imgur.com/9lQThLK.png)
+[![Oxygen Circuit](http://i.imgur.com/9lQThLK.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
 
 ### Food
 
@@ -59,7 +58,7 @@ The Food Circuit is a little bit more complex than the other two.
 
 It requires both the [[Aeroponics Module|Aeroponics Module]] and [[Kerbitat(tm)|Kerbitat(tm)]].
 
-![Food Circuit](http://i.imgur.com/wlB2048.png)
+[![Food Circuit](http://i.imgur.com/wlB2048.png))](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
 
 ## Additional Resources
 
@@ -76,10 +75,6 @@ While the essential Life-Support-Resources are in a closed circuit, the processi
 * [[Inflatable Agriculture Modules|Inflatable Agriculture Module]] and [[Inflatable Habitation Modules|Inflatable Habitation Module]] for MKS
 * [[OKS Agricultural Modules|OKS Agricultural Module]] and [[Habitation Rings|Habitation Ring]] for OKS
 
-A rough estimation is that a sinlge Inflatable Agriculture Module can support 2, a Inflatable Habitation Module 2, a OKS Agricultural Module 5 and a Habitation Ring 10 Kerbals.
+A rough estimation is that a sinlge Inflatable Agriculture Module can support 2, an Inflatable Habitation Module 2, an OKS Agricultural Module 5 and a Habitation Ring 10 Kerbals.
 
-You can easily calculate how many Kerbals can be supported. Look at the efficiency of the Kerbitat and Aeroponics Module (in %), take which one is smaller, divide it by 100% and multiply it by 2. So for each 50%, one Kerbal can be sustained.
-
-***
-Source for the Graphics are [available here](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport).
-
+You can easily calculate how many Kerbals can be supported. Look at the efficiency of the Kerbitat(tm) and Aeroponics Module (in %), take which one is smaller, divide it by 100% and multiply it by 2. So for each 50%, one Kerbal can be sustained.
