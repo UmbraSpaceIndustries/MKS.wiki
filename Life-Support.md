@@ -58,7 +58,7 @@ The Food Circuit is a little bit more complex than the other two.
 
 It requires both the [[Aeroponics Module|Aeroponics Module]] and [[Kerbitat(tm)|Kerbitat(tm)]].
 
-[![Food Circuit](http://i.imgur.com/wlB2048.png))](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
+[![Food Circuit](http://i.imgur.com/wlB2048.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
 
 ## Additional Resources
 
