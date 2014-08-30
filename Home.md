@@ -26,7 +26,7 @@ One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules.  Eac
 
 The very best place to start is the [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial_00). This will take you through a series of missions where each one introduces a new aspect of the different colonization systems without overwhelming you with too much detail at once.
 
-There is also an [overview of the resources and their usage](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases/latest) available.
+There is also an [overview of the resources and their usage](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases) and a description how [[Life Support|Life Support]] works available.
 
 If you're curious what's next, you can also take a look at the project [roadmap](https://github.com/BobPalmer/MKS/wiki/Tutorial_00). 
 
