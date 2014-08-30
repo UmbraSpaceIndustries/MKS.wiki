@@ -14,3 +14,7 @@ Attach to the bottom of your MKS modules - Includes plenty of space for attachin
 [[ElectricCharge|Resources#electriccharge]] | 400 | 400 | 0.0
 
 #### FAQ
+
+Q: How many dampeners should I have active on my Base?
+
+A: [A single one is enough](http://forum.kerbalspaceprogram.com/threads/79588?p=1384134#post1384134).
