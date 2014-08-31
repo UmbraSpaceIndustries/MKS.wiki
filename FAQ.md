@@ -26,3 +26,11 @@ However, modules with multiple reactions on the same module will not require sep
 ###No Habitation/Agricultural Module
 
 The [[Kerbitat(tm)|Kerbitat(tm)]] and the [[Aeroponics Module|Aeroponics Module]] both require at least one [[Habitation Module|Inflatable Habitation Module]] or [[Agriculture Module|Inflatable Agriculture Module]] respectively in order to function. The required modules do *not* need to be directly attached to the Kerbitat or Aeroponics module in order to function. However, they do need to be attached to the same vessel, and they do need to be inflated.
+
+## The right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
+
+[See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836&viewfull=1#post1386836): 0 Kerbals in the module
+1.5 workspaces (a Kerbal can use up to three)
+1 module is currently active
+0 effective crew in this module
+
