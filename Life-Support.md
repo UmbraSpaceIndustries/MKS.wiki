@@ -77,4 +77,4 @@ While the essential Life-Support-Resources are in a closed circuit, the processi
 
 A rough estimation is that a sinlge Inflatable Agriculture Module can support 2, an Inflatable Habitation Module 2, an OKS Agricultural Module 5 and a Habitation Ring 10 Kerbals.
 
-You can easily calculate how many Kerbals can be supported. Look at the efficiency of the Kerbitat(tm) and Aeroponics Module (in %), take which one is smaller, divide it by 100% and multiply it by 2. So for each 50%, one Kerbal can be sustained.
+For MKS you can easily calculate how many Kerbals can be supported. Look at the efficiency of the Kerbitat(tm) and Aeroponics Module (in %), take which one is smaller, divide it by 100% and multiply it by 2. So for each 50%, one Kerbal can be sustained.
