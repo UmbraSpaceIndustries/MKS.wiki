@@ -1,6 +1,4 @@
-This article covers Life Support for v0.20.6 with [TAC Life Support v0.9.x](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-9-1).
-
-(**Warning: TAC Life Support v0.10 has other consumption rates**)
+This article covers Life Support for v0.20.9 with [TAC Life Support v0.10](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
 
 # Short Version
 
@@ -17,6 +15,8 @@ In order to keep Kerbals alive, you will need
 * Enough Energysupply to keep the Modules running
 
 # Long Version
+
+This description shows the values of TAC LS v0.9.x. 
 
 ## Overview
 
