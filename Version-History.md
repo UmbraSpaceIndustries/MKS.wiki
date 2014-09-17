@@ -1,3 +1,136 @@
+#### Version 0.20.9 - KSP Version: 0.24.2
+* Switched converters to support TAC-LS 0.10.
+* Latest USI tools.
+* Latest Module Manager.
+* Latest FireSpitter.
+* Latest CRP.
+* Water for Kerbin and Tylo.
+* Replaced Karbonite Antenna with a new scanning antenna for MKS resources (At this time the deploy is purely cosmetic).
+* Added new MKS-style drills derived from the BahamutoD drill model, deprecated the Karbonite re-modeled ones.
+* Corrected ILM to say Karbonite not Kethane.
+* Corrected typo on Aeroponics Module.
+* Moved ORS into the USI folder to resolve version conflict issues.
+* Removed Karbonite_PartsPack from the release as these bits are now redundant. These will be deprecated after KSP 0.25, along with other legacy parts.
+
+**NOTE:** This will be the last version with Karbonite bundled as all hard dependencies to it are being removed (We will of course share a common dependency on CRP and ORS).
+
+#### Version 0.20.8 - KSP Version: 0.24.2
+* Fixed a bug in the Module Base config.
+
+#### Version 0.20.7 - KSP Version: 0.24.2
+* 40A and 40B drills now have more clear labeling (Ore/Sub/H20/Min vs Karbonite).
+* Fixed resource name issue with the detection array (Aquifer vs Water).
+* Added Anchor Module to the Module Base - Dynamic mass/com adjustments - Less wiggling bases.
+* Added RemoteTech2 support.
+* Fixed issue where Logistics Hub could cause an overflow.
+* Added the new Station Manager tool by Cyrik - All kinds of MKS status goodness.
+* Added refueling ILM's for OKS/MKS that have LiquidFuel, Oxidizer, and Karbonite.
+
+#### Version 0.20.6 - KSP Version: 0.24.2
+* Logistics Hub fixes (thanks Cyrik!).
+* Bundled CRP 0.1.0.
+* Recompiled against ORS 0.1.2.
+* More license stuff.
+
+#### Version 0.20.5 - KSP Version: 0.24.2
+* Tweaked Life Support contents in the radial tank.
+* Refreshed ORS.dll.
+* Updated to latest Karbonite version 0.3.2.
+* Removed ORS folder from MKS as this is now part of CRP.
+* Removed machinery input on the Machinery Plant to fix an issue where it was cannibalizing operational modules.
+* Removed surface attachment from OKS Hub.
+
+#### Version 0.20.4 - KSP Version: 0.24.2
+* Removed ORS detection from stock antennas.
+* More Logistics Hub improvements.
+* Fixed issue with radial tanks where they were short several resources.
+* Removed anything filled with hobos and bees from the VAB (Legacy parts).
+* Fixed radial tank costs - No more free money!
+* KSP-AVC Support included (Stable only - No Pre-Release).
+* Reduced cost of OKS cap.
+* Updated to latest CRP.
+
+#### Version 0.20.3 - KSP Version: 0.24.2
+**THIS WILL INCLUDE DEPRECATED MODULES! See Deprecation Instructions below.**
+
+**DEPRECATED MODULES:**
+* MKS_Harvester
+* MKS_Terraformer
+* OKS_Terraformer
+
+**CHANGED MODULES:**
+* MKS_Greenhouse
+* OKS_Greenhouse
+
+**Feature List:**
+* Updated Active Texture Management and TextureReplacer support.
+* Community Resource Pack Integration.
+* Karbonite now bundled in the download.
+* Removed BahamutoD drills (as these do not work with ORS).
+* The Logistics Hub is now open for business again!
+* Corrected Karbonite values for Minmus (CRP Fix).
+* Added a new radial tank with more discreet resource selection.
+* Updated FireSpitter and TweakScale versions.
+* Governor toggle now persists.
+* Deprecated the EnrichedSoil requirement and resource.
+* Deprecated Terraformer (Purify has been moved to Greenhouse).
+* Deprecated Harvester.
+* Added an MM config to add Ore, Minerals, Aquifer, and Substrate extraction to the two Karbonite drills.
+* The Karbonite Detection Array will now also scan for Ore, Substrate, Minerals, and Aquifer. This is bundled with Karbonite.
+* Added CLS support to the OKS AgModule.
+* Added new 'Deprecated' textures for deprecated modules and moved these to a LEGACY folder. Better to fill modules with space hobos and bees than to break bases.
+* Implemented new USI_Converter module, so there is no longer a dependency on TAC-LS. TAC still works, but life support is not required.
+* Monoprop can now be shipped via the logistics hub, which is now free of bees.
+* Added Toolbar support for Colony Logistics.
+* Updated Active Texture Management and TextureReplacer support.
+* Community Resource Pack Integration.
+* Karbonite now bundled in the download.
+* Removed BahamutoD drills (as these do not work with ORS).
+* The Logistics Hub is now open for business again!
+* Corrected Karbonite values for Minmus (CRP Fix).
+* Added a new radial tank with more discreet resource selection.
+* Updated FireSpitter and TweakScale versions.
+* Governor toggle now persists.
+* Deprecated the EnrichedSoil requirement and resource.
+* Deprecated Terraformer (Purify has been moved to Greenhouse).
+* Deprecated Harvester.
+* Added an MM config to add Ore, Minerals, Aquifer, and Substrate extraction to the two Karbonite drills.
+* The Karbonite Detection Array will now also scan for Ore, Substrate, Minerals, and Aquifer. This is bundled with Karbonite.
+* Added CLS support to the OKS AgModule.
+* Added new 'Deprecated' textures for deprecated modules and moved these to a LEGACY folder. Better to fill modules with space hobos and bees than to break bases.
+* Implemented new USI_Converter module, so there is no longer a dependency on TAC-LS. TAC still works, but life support is not required.
+* Monoprop can now be shipped via the logistics hub, which is now free of bees.
+* Added Toolbar support for Colony Logistics.
+
+**Deprecation Instructions:**
+Deprecated modules have been moved to a LEGACY folder, and will be replaced with subdued textures and have all functions removed. this will prevent saves from breaking, and new users can easily delete the LEGACY folder. This folder will be reset with KSP 0.25.
+
+#### Pre-Release 0.20.1 - KSP Version: 0.24.2 (Pre-Release)
+* Updated to the new Karbonite Pre-Release (0.3.0).
+* Added Karbonite PartPack (new drills).
+* Removed TweakScale as an included library (less breaky stuff).
+
+#### Pre-Release 0.20.0 - KSP Version: 0.24.2
+* Updated Active Texture Management and TextureReplacer support.
+* Community Resource Pack Integration.
+* Karbonite now bundled in the download.
+* Removed BahamutoD drills (as these do not work with ORS).
+* The Logistics Hub is now open for business again!
+* Corrected Karbonite values for Minmus (CRP Fix).
+* Added a new radial tank with more discreet resource selection.
+* Updated FireSpitter and TweakScale versions.
+* Governor toggle now persists.
+* Deprecated the EnrichedSoil requirement and resource.
+* Deprecated Terraformer (Purify has been moved to Greenhouse).
+* Deprecated Harvester.
+* Added an MM config to add Ore, Minerals, Aquifer, and Substrate extraction to the two Karbonite drills.
+* The Karbonite Detection Array will now also scan for Ore, Substrate, Minerals, and Aquifer. This is bundled with Karbonite.
+* Added CLS support to the OKS AgModule.
+* Added new 'Deprecated' textures for deprecated modules and moved these to a LEGACY folder. Better to fill modules with space hobos and bees than to break bases.
+* Implemented new USI_Converter module, so there is no longer a dependency on TAC-LS. TAC still works, but life support is not required.
+* Monoprop can now be shipped via the logistics hub, which is now free of bees.
+* Added Toolbar support for Colony Logistics.
+
 #### Version 0.19.5 - KSP Version: 0.24.2
 * Fixed an issue with Required Resources spamming the log.
 * Fixed EfficiencyParts to... you know... actually work.
@@ -5,7 +138,7 @@
 #### Version 0.19.4 - KSP Version: 0.24.2
 * New Module Manager version.
 * CLS Compatibility for the FlexOTube and Workspace.
-* Migration to KSP-I Experimentals ORS DLL pending 24.2 fix from Fractal.
+* Migration to KSP-I Experimentals ORS.dll pending 24.2 fix from Fractal.
 * Pricing fix for the Equipment rigid storage tank.
 * Reduced required equipment by 66% (MEP by 75%) to help with costing, launching, and mass.
 
@@ -31,7 +164,7 @@
 * Config fixes/updates.
 * Cost updates.
 * New FireSpitter/TweakScale versions.
-* ORS Patch (THIS IS A USI VERSION - SEE ROVERDUDE'S FORK FOR SOURCE).
+* ORS Patch (THIS IS A USI VERSION - SEE MY FORK FOR SOURCE).
 * Fix for TextureReplacer (for reals this time... I think).
 
 #### Version 0.18.8 - KSP Version: 0.24
