@@ -14,9 +14,11 @@ In order to keep Kerbals alive, you will need
 * A stack of [[PatchKits|Resources#patchkits]] and [[RepairKits|Resources#repairkits]]
 * Enough Energysupply to keep the Modules running
 
+In such a setup do not switch on the Air Filter, since this will drain your Oxygen suppy.
+
 # Long Version
 
-This description shows the values of TAC LS v0.9.x. 
+This values are taken from TAC LS v0.9.x, but the desription also fits the latest version.
 
 ## Overview
 
