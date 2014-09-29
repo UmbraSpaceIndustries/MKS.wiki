@@ -1,4 +1,4 @@
-This article covers Life Support for v0.20.9 with [TAC Life Support v0.10](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
+This article covers Life Support for v0.21 with [TAC Life Support v0.10](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
 
 # Short Version
 
@@ -12,26 +12,24 @@ In order to keep Kerbals alive, you will need
 * An initial amount of [[Food|Resources#food]], [[Oxygen|Resources#oxygen]] and [[Water|Resources#water]]
 * 1 [[Colony Control Center (C3)|Colony Control Center (C3)]] with a stack of [[ReplacementParts|Resources#replacementparts]]
 * A stack of [[PatchKits|Resources#patchkits]] and [[RepairKits|Resources#repairkits]]
-* Enough Energysupply to keep the Modules running
+* Enough Energysupply to keep the Modules running (a rough estimation is 4 Energy per second and Kerbal)
 
 In such a setup do not switch on the Air Filter, since this will drain your Oxygen suppy.
 
 # Long Version
 
-This values are taken from TAC LS v0.9.x, but the desription also fits the latest version.
-
 ## Overview
 
 To survive, Kerbals need each (Kerbin-)Day
-* Water (0,449 u)
-* Oxygen (76,07 u)
-* Food (0,234 u)
+* Water (0,242 u)
+* Oxygen (37,01 u)
+* Food (0,366 u)
 * Electricity
 
 and they produce each (Kerbin-)Day:
-* WasteWater (0,494 u)
-* CarbonDioxide (65,44 u)
-* Waste (0,169 u)
+* WasteWater (0,308 u)
+* CarbonDioxide (31,97 u)
+* Waste (0,033 u)
 
 USI Kolonization Systems provide Converters to extend Life Support.
 * [[Aeroponics Module|Aeroponics Module]]
@@ -47,18 +45,20 @@ These circuits are self sustaining. You do not need to add additional resources 
 
 The [[Purify|Aeroponics Module#Purify]] Converter of the Aeroponics Module can convert WasteWater back to Water.
 
-[![Water Circuit](http://i.imgur.com/4XgqLMS.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
+[![Water Circuit](http://i.imgur.com/Ubs5LQp.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
 ### Oxygen
 
 The [[Greenhouse|Aeroponics Module#Greenhouse]] Converter of the Aeroponics Module can convert CarbonDioxide back to Oxygen.
 
-[![Oxygen Circuit](http://i.imgur.com/9lQThLK.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
+[![Oxygen Circuit](http://i.imgur.com/oav811L.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
 
 ### Food
 
 The Food Circuit is a little bit more complex than the other two.
 
 It requires both the [[Aeroponics Module|Aeroponics Module]] and [[Kerbitat(tm)|Kerbitat(tm)]].
+
+The values of this chart are taken from TAC LS v0.9.x, but the used modules are the same.
 
 [![Food Circuit](http://i.imgur.com/wlB2048.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
 
