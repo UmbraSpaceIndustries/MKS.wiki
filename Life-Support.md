@@ -1,4 +1,4 @@
-This article covers Life Support for v0.21 with [TAC Life Support v0.10](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
+This article covers Life Support for v0.21.1 with [TAC Life Support v0.10](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
 
 # Short Version
 
