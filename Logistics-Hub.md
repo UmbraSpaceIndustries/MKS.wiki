@@ -8,7 +8,14 @@ A logistics hub with accompanying automated delivery drones that can shuttle res
 * Category: [[MKS Tier 2 (Manufacturing)|MKS Tier 2 (Manufacturing)]]
 * Tech required: advConstruction
 
-#### FAQ
+#### Usage
 
-Q: Can all resources be transferred with the Logistics Hub?
-A: No, [Karborundum](http://forum.kerbalspaceprogram.com/threads/93054) for example [can not be transferred](http://forum.kerbalspaceprogram.com/threads/79588-0-24-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-20-9%29-2014-09-12?p=1423228&viewfull=1#post1423228).
+The Logistics Hub is used to send resources within a SOI. This can be to or from the vessel/base with the hub, or between any two vessels in that SOI. The transfer fuel will always be deducted from the vessel attached to the hub, so it is typically a good idea to have it connected to a large fuel supply or a mining setup (Drilling or skimming work great) It takes about 7 hours to transfer from surface to orbit, and about an hour for orbit to orbit. Exact times are dependent on the distance and gravity well. The fuel cost is also effected by the difference in inclination, and gravity wells and is then multiplied by transfer mass.
+
+#### Limitations
+
+The Logistics Hub is not able to start or finish a transfer to hyperbolic orbits, orbits with very high eccentricity or when it is between two planes that are too different. For best results use circular equatorial orbits.
+
+The hub cannot initiate transfers when it is actively on the launchpad, and has to be wheeled off for that to be done while at the KSC.
+
+[Karborundum](http://forum.kerbalspaceprogram.com/threads/93054) [can not be transferred](http://forum.kerbalspaceprogram.com/threads/79588-0-24-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-20-9%29-2014-09-12?p=1423228&viewfull=1#post1423228).
