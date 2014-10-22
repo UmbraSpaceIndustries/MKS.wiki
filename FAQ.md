@@ -19,9 +19,9 @@ If you can confirm that you have done all of the above, and the system still isn
 
 The module is lacking a specific resource. Make sure that you have enough the necessary resources available on the station or base.
 
-NOTE: Some resources, such as [[BasicMachinery|Resources#basicmachinery]] are not consumed; however, they are required, and they *cannot be shared between simultaneously active modules.* E.G., if I have a one module that requires 300 BasicMachinery to operate, and another that requires 100, I will need 400 total if I wish to have both modules active simultaneously. 
+NOTE: Some resources, such as [[Machinery|Resources#machinery]] are not consumed; however, they are required, and they *cannot be shared between simultaneously active modules.* E.G., if I have a one module that requires 350 Machinery to operate, and another that requires 350, I will need 700 total if I wish to have both modules active simultaneously. 
 
-However, modules with multiple reactions on the same module will not require separate quantities of the non-consumable resources to function. I.E., if a module has two reactions on a module which require 300 BasicMachinery, I will still only need 300 BasicMachinery stored in the module if I activate both reactions at the same time. (Not 600)
+However, modules with multiple reactions on the same module will not require separate quantities of the non-consumable resources to function. I.E., if a module has two reactions on a module which require 350 Machinery, I will still only need 350 Machinery stored in the module if I activate both reactions at the same time. (Not 700)
 
 ###No Habitation/Agricultural Module
 
