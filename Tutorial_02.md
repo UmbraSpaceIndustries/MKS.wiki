@@ -17,7 +17,7 @@ Launches are possible by the time the OKS modules are unlocked, but things becom
 
 #####Station location
 
-While space stations can be created at any altitude about 70KM an easier altitude is 200KM. This allows you to circularize launches at 125KM which provides for a reasonable ability to time accelerate in order to line up a transfer to the station at any time.
+While space stations can be created at any altitude above 70KM an easier altitude is 200KM. This allows you to circularize launches at 125KM which provides for a reasonable ability to time accelerate in order to line up a transfer to the station at any time.
 
 ####Mission Payload
 
