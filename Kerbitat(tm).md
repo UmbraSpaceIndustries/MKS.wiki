@@ -24,6 +24,7 @@ No more being stuffed into a Lander Can for decades at a time!  Our newly improv
 ------------ | ------------- 
 [[Compost|Resources#compost]] | **0.73125**
 [[ElectricCharge|Resources#electriccharge]] | -27000.0
+[[PunchCards|Resources#punchcards]] | -18.4
 [[SpareParts|Resources#spareparts]] | -0.00918
 [[Waste|Resources#waste]] | -0.0665
 (additionally requires [[Inflatable Habitation Module|Inflatable Habitation Module]])
@@ -34,6 +35,7 @@ No more being stuffed into a Lander Can for decades at a time!  Our newly improv
 [[Food|Resources#food]] | **0.731**
 [[BioMass|Resources#biomass]] | -0.731
 [[ElectricCharge|Resources#electriccharge]] | -54000.0
+[[PunchCards|Resources#punchcards]] | -18.4
 [[SpareParts|Resources#spareparts]] | -0.00918
 (additionally requires [[Inflatable Habitation Module|Inflatable Habitation Module]])
 
