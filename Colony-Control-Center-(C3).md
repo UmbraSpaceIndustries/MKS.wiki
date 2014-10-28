@@ -12,7 +12,6 @@ Using the latest paper punch card technology, the Colony Control Center (C3) all
 **Resource** | **Initial** | **Max** | **Max required<br>for generators** | **Mass (max) [t]**
 :---------- | :----------: | :----------: | :----------: | :----------:
 [[ElectricCharge|Resources#electriccharge]] | 10000 | 10000 |   | 0.0
-[[MEP-Computing|Resources#mep-computing]] | 25 | 25 |   | 0.39
 [[PunchCards|Resources#punchcards]] | 0 | 500 |   | 2.5
 
 #### Generators
@@ -22,7 +21,7 @@ Using the latest paper punch card technology, the Colony Control Center (C3) all
 ------------ | ------------- 
 [[PunchCards|Resources#punchcards]] | **459.0**
 [[ElectricCharge|Resources#electriccharge]] | -27000.0
-[[ReplacementParts|Resources#replacementparts]] | -0.00918
+[[SpareParts|Resources#replacementparts]] | -0.00918
 
 
 #### FAQ
