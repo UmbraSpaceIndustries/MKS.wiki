@@ -3,7 +3,7 @@ Tired of subsisting on stale snacks and koylent green?  Grow your own food with 
 
 #### Basic Parameters
 * Mass (dry): 1.25 t
-* Mass (functional): 7.35 t
+* Mass (functional): 7.91225 t
 * Crew capacity: 2
 * Cost (dry): 35000 &#x20ad;
 * Cost (functional): 57650 &#x20ad;
@@ -13,46 +13,41 @@ Tired of subsisting on stale snacks and koylent green?  Grow your own food with 
 #### Storage Capacity
 **Resource** | **Initial** | **Max** | **Max required<br>for generators** | **Mass (max) [t]**
 :---------- | :----------: | :----------: | :----------: | :----------:
-[[BasicMachinery|Resources#basicmachinery]] | 0 | 300 | &#x2713; | 5.67
+[[Machinery|Resources#basicmachinery]] | 0 | 350 | &#x2713; | 6.615
 [[ElectricCharge|Resources#electriccharge]] | 10000 | 10000 |   | 0.0
-[[MEP-Environmental|Resources#mep-environmental]] | 25 | 25 | &#x2713; | 0.43
+[[SpareParts|Resources#spareparts]] | 2.5 | 2.5 |  | 0.04725 |
 
 #### Generators
 (most generators produce [[Recyclables|Resources#recyclables]])
-#### Air Filter
+#### Air Circulator
 **Resource** | **Units (per Kerbin day)** 
 ------------ | ------------- 
-[[CarbonDioxide|Resources#carbondioxide]] | **131.0**
-[[Oxygen|Resources#oxygen]] | -152.0
-[[PatchKits|Resources#patchkits]] | -0.00459
+[[Oxygen|Resources#oxygen]] | **370.1**
+[[CarbonDioxide|Resources#carbondioxide]] | -319.7
 [[PunchCards|Resources#punchcards]] | -18.4
-[[RepairKits|Resources#repairkits]] | -0.00459
+[[SpareParts|Resources#spareparts]] | -0.00918
 (additionally requires [[Inflatable Agriculture Module|Inflatable Agriculture Module]])
 
 #### Greenhouse
 **Resource** | **Units (per Kerbin day)** 
 ------------ | ------------- 
-[[BioMass|Resources#biomass]] | **0.467**
-[[Oxygen|Resources#oxygen]] | **152.0**
-[[WasteWater|Resources#wastewater]] | **0.988**
-[[CarbonDioxide|Resources#carbondioxide]] | -131.0
-[[Compost|Resources#compost]] | -0.337
+[[BioMass|Resources#biomass]] | **0.731**
+[[WasteWater|Resources#wastewater]] | **0.616**
+[[Compost|Resources#compost]] | -0.731
 [[ElectricCharge|Resources#electriccharge]] | -108000.0
-[[PatchKits|Resources#patchkits]] | -0.00459
 [[PunchCards|Resources#punchcards]] | -18.4
-[[RepairKits|Resources#repairkits]] | -0.00459
-[[Water|Resources#water]] | -0.899
+[[SpareParts|Resources#spareparts]] | -0.00918
+[[Water|Resources#water]] | -0.483
 (additionally requires [[Inflatable Agriculture Module|Inflatable Agriculture Module]])
 
 #### Purify
 **Resource** | **Units (per Kerbin day)** 
 ------------ | ------------- 
-[[Water|Resources#water]] | **404.0**
-[[ElectricCharge|Resources#electriccharge]] | -54000.0
-[[PatchKits|Resources#patchkits]] | -0.00459
+[[Water|Resources#water]] | **217.4**
+[[ElectricCharge|Resources#electriccharge]] | -108000
 [[PunchCards|Resources#punchcards]] | -18.4
-[[RepairKits|Resources#repairkits]] | -0.00459
-[[WasteWater|Resources#wastewater]] | -445.0
+[[SpareParts|Resources#spareparts]] | -0.00918
+[[WasteWater|Resources#wastewater]] | -277.0
 (additionally requires [[Inflatable Agriculture Module|Inflatable Agriculture Module]])
 
 
