@@ -21,7 +21,7 @@ Using the latest paper punch card technology, the Colony Control Center (C3) all
 ------------ | ------------- 
 [[PunchCards|Resources#punchcards]] | **459.0**
 [[ElectricCharge|Resources#electriccharge]] | -27000.0
-[[SpareParts|Resources#replacementparts]] | -0.00918
+[[SpareParts|Resources#spareparts]] | -0.00918
 
 
 #### FAQ
