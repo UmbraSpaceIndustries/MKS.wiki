@@ -3,7 +3,7 @@ No more being stuffed into a Lander Can for decades at a time!  Our newly improv
 
 #### Basic Parameters
 * Mass (dry): 1.25 t
-* Mass (functional): 7.35 t
+* Mass (functional): 7.91225 t
 * Crew capacity: 2
 * Cost (dry): 35000 &#x20ad;
 * Cost (functional): 57650 &#x20ad;
@@ -13,32 +13,28 @@ No more being stuffed into a Lander Can for decades at a time!  Our newly improv
 #### Storage Capacity
 **Resource** | **Initial** | **Max** | **Max required<br>for generators** | **Mass (max) [t]**
 :---------- | :----------: | :----------: | :----------: | :----------:
-[[BasicMachinery|Resources#basicmachinery]] | 0 | 300 | &#x2713; | 5.67
+[[Machinery|Resources#basicmachinery]] | 0 | 350 | &#x2713; | 6.615
 [[ElectricCharge|Resources#electriccharge]] | 10000 | 10000 |   | 0.0
-[[MEP-Environmental|Resources#mep-environmental]] | 25 | 25 | &#x2713; | 0.43
+[[SpareParts|Resources@spareparts]] | 2.5 | 2.5 |  | 0.04725 |
 
 #### Generators
-(most generators produce [[Recyclables|Resources#recyclables]])
+(most generators produce [[Recyclables|Resources#recyclables]] and )
 #### Composter
 **Resource** | **Units (per Kerbin day)** 
 ------------ | ------------- 
-[[Compost|Resources#compost]] | **0.337**
+[[Compost|Resources#compost]] | **0.73125**
 [[ElectricCharge|Resources#electriccharge]] | -27000.0
-[[PatchKits|Resources#patchkits]] | -0.00459
-[[PunchCards|Resources#punchcards]] | -18.4
-[[RepairKits|Resources#repairkits]] | -0.00459
-[[Waste|Resources#waste]] | -0.337
+[[SpareParts|Resources#spareparts]] | -0.00918
+[[Waste|Resources#waste]] | -0.0665
 (additionally requires [[Inflatable Habitation Module|Inflatable Habitation Module]])
 
 #### Habitat
 **Resource** | **Units (per Kerbin day)** 
 ------------ | ------------- 
-[[Food|Resources#food]] | **0.467**
-[[BioMass|Resources#biomass]] | -0.467
+[[Food|Resources#food]] | **0.731**
+[[BioMass|Resources#biomass]] | -0.731
 [[ElectricCharge|Resources#electriccharge]] | -54000.0
-[[PatchKits|Resources#patchkits]] | -0.00459
-[[PunchCards|Resources#punchcards]] | -18.4
-[[RepairKits|Resources#repairkits]] | -0.00459
+[[SpareParts|Resources#spareparts]] | -0.00918
 (additionally requires [[Inflatable Habitation Module|Inflatable Habitation Module]])
 
 
