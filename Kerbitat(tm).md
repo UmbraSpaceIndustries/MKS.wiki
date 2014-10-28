@@ -15,7 +15,7 @@ No more being stuffed into a Lander Can for decades at a time!  Our newly improv
 :---------- | :----------: | :----------: | :----------: | :----------:
 [[Machinery|Resources#basicmachinery]] | 0 | 350 | &#x2713; | 6.615
 [[ElectricCharge|Resources#electriccharge]] | 10000 | 10000 |   | 0.0
-[[SpareParts|Resources@spareparts]] | 2.5 | 2.5 |  | 0.04725 |
+[[SpareParts|Resources#spareparts]] | 2.5 | 2.5 |  | 0.04725 |
 
 #### Generators
 (most generators produce [[Recyclables|Resources#recyclables]] and )
