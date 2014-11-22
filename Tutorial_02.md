@@ -6,7 +6,7 @@ So while our first outpost will not be a 100% closed system, it will be incredib
 
 For reference, here's a diagram of how Life Support in MKS works (the different modules are explained below)
 
-**Note for the picture below**: in the latest version the Greenhouse is called "Aeroponics Module" and the Terraformer no longer exists and its Purify functionality is now available via the Aeroponics Module.
+**Note for the picture below**: in the latest version the Greenhouse is called "Aeroponics Module" and the Terraformer no longer exists - its Purify functionality is now available via the Aeroponics Module.
 
 ![](http://i.imgur.com/0X4IIya.png)
 
