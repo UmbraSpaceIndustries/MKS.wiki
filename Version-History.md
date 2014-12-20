@@ -1,3 +1,140 @@
+#### Version 0.22.1 - KSP Version: 0.90
+* Updated USITools to fix an ILM resource bug.
+* Added an USI Agency.
+* Updated CRP.
+* Updated Regolith to fix a biome bug.
+* Fixed conversion rate of LFO on the Fuel Refinery.
+* Fixed Machinery Plant's RocketParts production.
+* Updated FireSpitter and MM.
+
+#### Version 0.22.0 - KSP Version: 0.90
+* Tweakscale for the radial supply tank.
+* Fixed RemoteTech config.
+* Updated the colliders for the ILM - This will make attaching tubes and such a lot easier.
+
+**NOTE** that if you have ILMs that clip, you will want to correct this before installing this update!
+
+* Added Uraninite to the Ore/Substrate drill.
+* Added Uraninite as an option for the radial supply tank.
+* Removed need for SpareParts from repair shop.
+* Swapped recipe for SpareParts to be metal/polymers/chemicals.
+* Added LiquidHydrogen to the refinery ILM.
+* Added automatic SpareParts distribution to the Repair Shop (if fully manned).
+* Added automatic EnrichedUranium distribution to Science Lab (if fully manned).
+* New model for manufacturing modules (MKS Mark III).
+* Ocagonal to 3.75m adapter.
+* EL integration!
+* Removed all old LEGACY parts - we need the space for more mods...
+* Converted ILMs and storage tanks to use FireSpitter texture switch - Less parts!
+* Added RocketParts to the radial tank.
+* Required Resources (Machinery, etc.) now scale efficiency, so a module half-full of Machinery can operate at 50% of it's usual capacity.
+* PDU's now trickle charge (as can be seen by the flow) so they use less fuel when not at full capacity, extending their life.
+* Moved over to the stock toolbar (deprecating Toolbar support).
+* New MKS Mark III modules. These can be used for MKS or OKS. They are also a larger form factor.
+* The following modules are now MKS-III's:
+    * Fabrication Plant
+    * Machinery Plant
+    * Refinery
+    * Repair Shop
+* The following modules have both OKS and MKS-II form factors:
+    * BioLab
+    * Aeroponics
+    * Kerbitat
+    * Science Lab
+    * C3
+
+**NOTE:** Mark-III modules do not require a C3.
+
+* The Outfitter drone has been deprecated. The model is now used for new iterations of the pioneer module better suited to the Mk-III modules.
+* The Machinery Plant can now make RocketParts!
+* New Module: Fuel Refinery. This module can create LFO and LH2/MonoPropellant from Water, and also has the same BioMass generator as the BioLab (for making Polymers in the field).
+* Both SpareParts and Machinery are now used over time. Machinery's reduction will reduce module efficiency (SpareParts just cause operation to cease when they hit zero). As a result, time without a maintenance program have been doubled.
+* The BioLab now requires the same efficiency part as the Aeroponics module.
+* Efficiency is no longer based on Stupidity. Rather, it is based on the experience level and trait of the crew members. Engineers are best, Scientists are second best, Pilots are worst.
+* Deprecated a bunch of unused textures/iconography in the interest of RAM overhead.
+* Engineer Kerbals can perform EVA maintenance and automatically transfer in SpareParts from suitable sources (ILMs, storage containers, etc.).
+* CTT Integration:
+    * Scanners, radial tank, and pioneer kits moved to 'Resource Utilization'.
+    * Nukes moved to 'Nuclear Power'.
+    * Drills moved to 'Off-World Mining'.
+    * All things OKS moved to 'Short Term Habitation'.
+    * All things MKS-II plus all ILMs moved to 'Long Term Habitation'.
+    * MKS-III Repair Facility moved to 'Self Sufficient Outposts'.
+    * MKS-III Refinery and the new Fuel Refinery moved to 'Advanced Off-World Mining'.
+    * MKS-III Fabricator and Machinery Plant moved to 'Orbital Assembly'.
+    * Logistics Hub and the EL parts moved to 'Orbital Megastructures'.
+
+**NOTE:** The EL orbital dock and Recycler are not in yet!
+
+#### Version 0.21.3 - KSP Version: 0.25
+* Updated KERT version.
+* Updated CRP.
+* Updated ORSX.
+* Moved MKS/OKS below a Kolonization folder for better package management compatibility.
+* Updated USI Tools.
+* Added new maintenance drone for resupplying your modules.
+* Buffed all modules to 5 SpareParts, 50 for those with efficiency parts, and 150 for the Repair Shop.
+* Increased range of EVA repair modules.
+* Updated the MKS planetary survey camera for SCANSat (It can find Water, Ore, Minerals, and Substrate).
+
+#### Version 0.21.2 - KSP Version: 0.25
+* Fixed bug with the OKS Science Lab.
+* Converted MKS/OKS PDUs to nuclear reactors.
+* New PDU models.
+* Radial tank for nuclear fuels.
+* Deprecated Air Filter, switched the O2/CO2 portion of the Greenhouse to an Air Circluator generator.
+* USI/ORSX updates.
+* Bundled KERT to aid in resource transfer.
+* The science lab will be able to convert Uraninite into EnrichedUranium. So now a refueling option exists.
+* LqdHelium is being removed from the reactors as a coolant since I gave them all pretty new models with built in radiators.
+* The MEP-* resources and all storage bits are being removed.
+* Machinery types are being collapsed into one type - Machinery.
+* The three repair resources are being collapsed into one type - ReplacementParts.
+* The six manufactured goods are being collapsed into three - two old and one new (StructuralParts, ElectronicParts, MechanicalParts).
+* The combination of all three T1 resources can make ReplacementParts.
+* The combination of all three T2 resources can make Machinery.
+* Deprecate the Assembly Plant.
+* Deprecate the MEP ILM/ISU.
+* Deprecate the MEP tank.
+* Deprecate the Factory.
+
+**NOTE:** You will need a method of transporting EnrichedUranium for maintenance transfers. There are three ways of doing this. All utilize the Kerbal EVA Resource Transfer mod by Marce (bundled).
+
+* Via a KAS container with EnrichedUranium (a bottle container is included), or a container from the USI Exploration Pack.
+* Via a container attached to the Maintenance Pod from the USI Exploration Pack and moved within 2.5m of the part to refuel.
+* Via a container attached to a Packrat Rover from the USI Exploration Pack and moved within 2.5m of the part to refuel.
+* Also - You can refuel SRBs through manual maintenance using this same mechanic.
+
+#### Version 0.21.1 - KSP Version: 0.24.2
+* Added option for opaque glass on the ag module.
+* ORSX/CRP version sync.
+* Added identifying colored bands to the inflatable storage modules.
+* New 2.5m tube.
+* New inflatable workspace module.
+* ATM fix for the toolbar icons (Thanks Taverius!).
+* Added SolidFuel to the ILMs.
+
+#### Version 0.21.0 - KSP Version: 0.24.2
+* Added FireSpitter version file.
+* Removed Karbonite as part of the bundle to ease download pressure.
+* Removed ORS from the current bundle.
+* Moved Karbonite-based drills to a legacy folder.
+* Better DRE and ATM support (Thanks Taverius!).
+* Target info for Orbital Logistics (Thanks Marce!).
+* Update to the RemoteTech config to be more neighborly.
+* NEW MODULE: Science Lab. Same functionality as stock science lab in MKS/OKS form factors, with a greater mass combined with a better transmission rate.
+* Moved Survey Camera to science.
+* Fixed missing Water from the ScanOMatic.
+* Gave the ILM for refueling it's own decal.
+* Adjusted LFO ratio in the refueling ILM, added monopropellant. These changes are generally not retroactive, be aware.
+* Added a new OKS 0.25m hub (essentially a 1.25m with large docking rings added).
+* OKS modules now have flags!
+* New texture and a rotating ring for the HabRing.
+* New texture for the ILM modules.
+* New texture for the OKS ag module.
+* The Pathfinder Module - An all-in-one module with just the right level of supplies and storage for a fledgling colony.
+* Due to the instability with ORS, I have created a new project based off of ORS (ORSX) and migrated all of my resource mods to it. The ORS folder and DLLs are deprecated, and ORSX will not interfere (or be interfered with by) ORS. CRP will be ORSX based going forward as well.
+
 #### Version 0.20.9 - KSP Version: 0.24.2
 * Switched converters to support TAC-LS 0.10.
 * Latest USI tools.
