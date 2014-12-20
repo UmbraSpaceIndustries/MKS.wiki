@@ -5,16 +5,14 @@ This article covers Life Support for v0.21.1 with [TAC Life Support v0.10](http:
 Just want to know how to keep your Kerbals alive, read this. If you want more details skip to the sections below.
 
 In order to keep Kerbals alive, you will need
-* 1 [[Aeroponics Module|Aeroponics Module]]
-* 1 [[Kerbitat(tm)|Kerbitat(tm)]]
+* 1 [[Aeroponics Module|Aeroponics Module]] with 350 [[Machinery|Resources#machinery]]
+* 1 [[Kerbitat(tm)|Kerbitat(tm)]] with 350 [[Machinery|Resources#machinery]]
 * for MKS: 1 [[Inflatable Agriculture Module|Inflatable Agriculture Module]] per 2 Kerbals and 1 [[Inflatable Habitation Module|Inflatable Habitation Module]] per 2 Kerbals
 * for OKS: 1 [[OKS Agricultural Module|OKS Agricultural Module]] per 5 Kerbals and 1 [[Habitation Ring|Habitation Ring]] per 10 Kerbals
 * An initial amount of [[Food|Resources#food]], [[Oxygen|Resources#oxygen]] and [[Water|Resources#water]]
-* 1 [[Colony Control Center (C3)|Colony Control Center (C3)]] with a stack of [[ReplacementParts|Resources#replacementparts]]
-* A stack of [[PatchKits|Resources#patchkits]] and [[RepairKits|Resources#repairkits]]
+* 1 [[Colony Control Center (C3)|Colony Control Center (C3)]] with a stack of [[SpareParts|Resources#spareparts]]
+* A stack of [[SpareParts|Resources#spareparts]]
 * Enough Energysupply to keep the Modules running (a rough estimation is 4 Energy per second and Kerbal)
-
-In such a setup do not switch on the Air Filter, since this will drain your Oxygen suppy.
 
 # Long Version
 
@@ -67,8 +65,7 @@ The values of this chart are taken from TAC LS v0.9.x, but the used modules are 
 While the essential Life-Support-Resources are in a closed circuit, the processing will need additional Resources to function.
 
 * [[PunchCards|Resources#punchcards]]
-* [[PatchKits|Resources#patchkits]]
-* [[RepairKits|Resources#repairkits]]
+* [[SpareParts|Resources#spareparts]]
 * Energy
 
 ## Efficiency
@@ -77,6 +74,6 @@ While the essential Life-Support-Resources are in a closed circuit, the processi
 * [[Inflatable Agriculture Modules|Inflatable Agriculture Module]] and [[Inflatable Habitation Modules|Inflatable Habitation Module]] for MKS
 * [[OKS Agricultural Modules|OKS Agricultural Module]] and [[Habitation Rings|Habitation Ring]] for OKS
 
-A rough estimation is that a sinlge Inflatable Agriculture Module can support 2, an Inflatable Habitation Module 2, an OKS Agricultural Module 5 and a Habitation Ring 10 Kerbals.
+A rough estimation is that for MKS, a single Inflatable Agriculture Module with a single Inflatable Habitation Module can support 2 Kerbals. For OKS, two Agricultural Modules and a Habitation Ring will support 10 Kerbals.
 
 For MKS you can easily calculate how many Kerbals can be supported. Look at the efficiency of the Kerbitat(tm) and Aeroponics Module (in %), take which one is smaller, divide it by 100% and multiply it by 2. So for each 50%, one Kerbal can be sustained.
