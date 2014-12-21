@@ -12,5 +12,5 @@ Manual transfer of resources from one specific vessel to another isn't possible.
 
 ILM modules will not draw from regular storage tanks or other resource storage on any vessels, if you wish to make a resource available for transfer, it needs to be in the ILM.
 
-Currently (0.20.5.1) 2 of the stock antennas are capable of Proxy Logistics, the Comms DTS-M1 and Communotron 88-88. These function in the same way as the ILM storage containers, with the exception that they only transfer Punchcards. 
+Currently (0.22.1) 2 of the stock antennas are capable of Proxy Logistics, the Comms DTS-M1 and Communotron 88-88. These function in the same way as the ILM storage containers, with the exception that they only transfer Punchcards. 
 
