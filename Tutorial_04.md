@@ -8,7 +8,7 @@ For reference, here's a diagram of how Life Support in MKS works (the different 
 
 **Note: The Terraformer has gone away. The Kerbitat and the Aeroponics Module provide everything in the graph below.**
 
-![](http://i.imgur.com/0X4IIya.png)
+[![Flow chart of resources](http://i.imgur.com/0X4IIya.png)](http://i.imgur.com/0X4IIya.png)
 
 ####Mission Payload
 
@@ -51,4 +51,4 @@ Finally, include two Kerbals with very low stupidity values (this affects effici
 
 Once on site, assemble your base based on the connectivity parts and techniques from the last tutorial.  When done, your base should look something like this:
 
-![](http://i.imgur.com/GbF8iXf.png?1)
+[![Base preview upon completion](http://i.imgur.com/GbF8iXf.png?1)](http://i.imgur.com/0X4IIya.png)
