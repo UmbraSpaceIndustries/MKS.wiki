@@ -6,6 +6,8 @@ So while our first outpost will not be a 100% closed system, it will be incredib
 
 For reference, here's a diagram of how Life Support in MKS works (the different modules are explained below)
 
+** Note: The Terraformer has gone away. The Kerbitat and the Aeroponics Module provide everything in the graph below. **
+
 ![](http://i.imgur.com/0X4IIya.png)
 
 ####Mission Payload
