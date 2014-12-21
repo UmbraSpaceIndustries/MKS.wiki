@@ -26,10 +26,6 @@ This module takes in CO2, Water, and Compost, and produced Oxygen, Biomass, and 
 
 Like the Hab Dome, you will need one of these for the actual plant-growing space for the Aeroponics Module.  Each inflatable module can support two Kerbals.
 
-**1 Terraformer**
-
-We will be using one of this module's two generators - the Purify generator.  This takes in waste water, and converts it back to water, thus closing our life support loop.
-
 **1 Power Distribution Unit (PDU)**
 
 This module will provide most of our power via a very large radioisotope thermoelectric generator.
@@ -42,12 +38,12 @@ All of the modules above require computing power in the form of the PunchCard re
 
 We will need storage space - both for general supplies, but also to store intermediary products.  For this, the ILU is the most efficient package, so we will pack three of them, each with one of the three configurations noted above.  
 
-Additionally, we will need some supplies - since MKS modules need Class A, B, and MEP resources, some will either have to be tweaked in the VAB, or added in-situ.  In short, we will need:
+Additionally, we will need some supplies - since MKS modules need resources, some will either have to be tweaked in the VAB, or added in-situ.  In short, we will need:
 
-* 2700 basic machinery
-* 750 enriched soil
+* 700 Machinery
+* at least 105 SpareParts
 
-Since all MKS modules slowly consume spare parts and repair supplies, you will want a stockpile of ReplacementParts. PatchKits, and RepairParts.  A ton of each will last us over a decade, so this is a pretty easy requirement.
+Since all MKS modules slowly consume SpareParts, you will want a small stockpile. 
 
 Finally, include two Kerbals with very low stupidity values (this affects efficiency), and get all of this stuff to your colony site.  You will very likely need multiple launches, as these can be bulky components.
 
