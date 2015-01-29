@@ -79,6 +79,8 @@ The PDU is essentially a small nuclear reactor, capable of providing enough powe
    
 ## 2. Typical Launch Payloads
 
+### Orbital
+
 For a basic station supporting 10 Kerbals, you will need:
 - 1x Colony Control Centre
 - 1x Kerbitat
@@ -91,7 +93,7 @@ For a basic station supporting 10 Kerbals, you will need:
 
 Fully loaded with the necessary machinery, all this weighs around 40 tons, or 25 tons without the Machinery (which can be sent separately). Feel free to split it up into separate launches and dock in orbit of your preferred planetary body!
 
-Here's an example of a pre-assembled station in the VAB:
+Here's an example of a pre-assembled station in the VAB, using the OKS Hub and Station Tubes to provide some structure and spacing:
 
 [pic here]
 
@@ -99,4 +101,32 @@ Note the size of the inflatable modules - be careful they don't collide when inf
 
 [pic here]
 
-The machinery and spare parts are very slowly consumed over time, so the station won't last forever, but it will support ten Kerbals for a long time. The modules above have enough spare parts to last around 8 years. 
+That's all you need! 
+
+The machinery and spare parts are very slowly consumed over time, so the station won't last forever, but it will support ten Kerbals for a long time. The modules above have enough spare parts to last around 8 Kerbal years. 
+
+---
+
+### Landed
+
+An MKS Base requires the same basic modules, but can be more difficult to set up, requiring some EVA assembly with the use of KAS. The required equipment for a base supporting ten Kerbals is as follows:
+- 1x Colony Control Centre
+- 1x Kerbitat
+- 5x MKS Habitation Dome (each one supports two Kerbals)
+- 1x Aeroponics Module
+- 5x MKS Agriculture Modules (each one supports two Kerbals)
+- 1x Power Distribution Unit (OR an alternative power source)
+- A number (up to you!) of connecting tubes. I recommend the flex-o-tube, 4 for each module.
+
+You may remember that the MKS Habitation Domes and MKS Agriculture modules have some advantages over their OKS counterparts; They can be stored in KAS-compatible containers, such as the MKS Integrated Module Base. 
+
+Here is an example of a Kerbitat with a skycrane and a module base, with wheels attached to help positioning. The Module base can be used to contain the 4 flex-o-tubes and 5 habitation modules, which can be attached once landed. Note that the Module Base can also hold machinery and spare parts in addition to whatever the module itself is carrying - handy if you forgot Machinery on a previous module or want to make some lighter landings later:
+
+[pic here]
+
+[container pic here]
+
+This skycrane can land a single fully-loaded module on Minmus, and with the module weighs just over 17 tons. Once there, it can even drive around to get closer if required. Note the wheels are positioned high enough so that the landing legs are lower when deployed.
+
+---
+
