@@ -1,12 +1,19 @@
 ## MKS Tier 2 (Manufacturing)
+
+Manufacturing begins with raw materials from mining: Water, Substrate, Ore, and Minerals.
+
+The Mobile Refinery converts Ore to Metal and Minerals to Chemicals; this also generates valuable RareMetals and ExoticMinerals, which can be shipped back to Kerbin and recovered for profit. It also converts Substrate and BioMass into Polymers; creating BioMass (without drawing from life support) requires Substrate and Water at the BioLab or Fuel Refinery. 
+
+The Repair Shop converts Metals, Polymers, and Chemicals into SpareParts. It also converts Recyclables back into Metals, Polymers, and Chemicals for reuse. 
+
+The Fabricator converts Polymers, Chemicals, and Metal into ElectronicParts, MechanicalParts, and StructuralParts. The Machinery Plant converts those into Machinery or RocketParts.
+
 #### Modules
-* [[Assembly Plant|Assembly Plant]]
-* [[Fabrication Module|Fabrication Module]]
+* [[Fabricator|Fabricator]]
 * [[Logistics Hub|Logistics Hub]]
 * [[Machinery Plant|Machinery Plant]]
 * [[Mobile Refinery|Mobile Refinery]]
 * [[Mobile Repair Shop|Mobile Repair Shop]]
-* [[Modular Factory|Modular Factory]]
 * [[Workspace Module|Workspace Module]]
 
 #### All Categories
