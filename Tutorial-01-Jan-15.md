@@ -8,7 +8,7 @@ No matter whether you choose to build a base or a station, it's probably best to
 
 The Colony Control Centre is the central hub of any new station or base. It generates the punch cards that all the other modules require to operate. It only has one function: To serve as a command module for the rest of your base or station.
 
-#### Right click option: Start/Stop Command. Controls the generation of punch cards. Requires electric charge to function. 
+- Right click option: Start/Stop Command. Controls the generation of punch cards. Requires electric charge to function. 
 
 
 ### The Aeroponics Module
@@ -19,8 +19,8 @@ The Aeroponics Module houses the equipment for performing basic life support fun
 
 The Aeroponics Module cannot grow lots of edible plants without space to grow them in, and as such requires at least one Agriculture Module to operate. 
 
-#### Right click option: Start/Stop Air Circulator. Turn this on to convert CO2 into Oxygen.
-#### Right click option: Start/Stop Purify. Turn this on to convert Waste Water back into Water. 
+- Right click option: Start/Stop Air Circulator. Turn this on to convert CO2 into Oxygen.
+- Right click option: Start/Stop Purify. Turn this on to convert Waste Water back into Water. 
 **Requires Machinery and Spare Parts to function.** 
 
 ### The Agriculture Module
