@@ -7,6 +7,9 @@ Modules require Kerbals in the same base/station to operate efficiently, and the
 
 Once your station or base is all set up and linked together, your Kerbals will share their time around the jobs that need to be done, so if you're just setting out, you needn't worry too much about making sure each module has a Kerbal in it. 
 
+**Important!**
+ALL modules (except the machinery plant) must have Machinery and Spare Parts in them to function. The amount of available Machinery affects the efficiency of the module (50% Machinery = 50% efficiency), but running out of spare parts causing the module to stop functioning. Both are slowly consumed over time, so you will need to either resupply or use the more advanced modules to fabricate them on site.
+
 # Features
 
 ## Life support: 
