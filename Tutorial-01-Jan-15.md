@@ -55,6 +55,7 @@ The Kerbitat, and associated habitation modules, are where your Kerbals will spe
 - Right click option: Start/Stop Composter. Converts Waste into Compost.
 - Right click option: Start/Stop Habitat. Converts Biomass into Food. 
    
+**Important: Does not have any storage for Biomass or Compost!**
 **Requires Machinery and Spare Parts to function.**
    
 ---
@@ -64,6 +65,14 @@ The Kerbitat, and associated habitation modules, are where your Kerbals will spe
 [Habitation Module pic Here]
 
 The Habitation Module does not have to be directly attached to the Kerbitat to function, it just needs to be connected to your station/base and inflated. Like the Agriculture module, it comes in a KAS-attachable MKS version, or standard OKS inflatable version that provide space for 2 and 10 Kerbals respectively. 
+
+---
+
+### Pioneer Module - Life Support
+
+[module pic]
+
+This pioneer module holds some life support supplies, and importantly, provides storage space for the Biomass and Compost produced by your Aeroponics module and Kerbitat. You can do without it if you're taking other Life support supplies, but you'll still need somewhere to store the Biomass and Compost!
 
 ---
 
@@ -88,10 +97,11 @@ For a basic station supporting 10 Kerbals, you will need:
 - 1x Aeroponics Module
 - 2x Agriculture Modules (Inflatable)
 - 1x Power Distribution Unit (OR an alternative power source)
+- 1x Pioneer Module - Life Support
 
 **The Kerbitat and Aeroponics Module require Machinery to work!**
 
-Fully loaded with the necessary machinery, all this weighs around 40 tons, or 25 tons without the Machinery (which can be sent separately). Feel free to split it up into separate launches and dock in orbit of your preferred planetary body!
+Fully loaded with the necessary machinery, all this weighs around 42 tons, or about 27 tons without the Machinery (which can be sent separately). Feel free to split it up into separate launches and dock in orbit of your preferred planetary body!
 
 Here's an example of a pre-assembled station in the VAB, using the OKS Hub and Station Tubes to provide some structure and spacing:
 
@@ -101,7 +111,7 @@ Note the size of the inflatable modules - be careful they don't collide when inf
 
 [pic here]
 
-That's all you need! 
+That's all you need! Aside from the Kerbals that is. You'll want to fill the modules with Engineers first, then scientists and pilots. The efficiency page will tell you why you want Engineers first, for now - you just do. Fill the modules up (you'll need eight Kerbals) and fire it into space.
 
 The machinery and spare parts are very slowly consumed over time, so the station won't last forever, but it will support ten Kerbals for a long time. The modules above have enough spare parts to last around 8 Kerbal years. 
 
@@ -116,6 +126,7 @@ An MKS Base requires the same basic modules, but can be more difficult to set up
 - 1x Aeroponics Module
 - 5x MKS Agriculture Modules (each one supports two Kerbals)
 - 1x Power Distribution Unit (OR an alternative power source)
+- 1x Pioneer Module - Life Support
 - A number (up to you!) of connecting tubes. I recommend the flex-o-tube, 4 for each module.
 
 You may remember that the MKS Habitation Domes and MKS Agriculture modules have some advantages over their OKS counterparts; They can be stored in KAS-compatible containers, such as the MKS Integrated Module Base. 
@@ -130,3 +141,20 @@ This skycrane can land a single fully-loaded module on Minmus, and with the modu
 
 ---
 
+## 3. Getting Started - Orbital version
+
+Once you have your station in orbit, position it accordingly for an appropriate glamour shot:
+
+[pic here]
+
+If the Kerbals are not in the appropriate modules already, transfer them around by clicking on the hatches and fill up your modules. 
+
+[pic here]
+
+Next, Right click on each module and activate everything:
+
+[pic here]
+
+That's it!
+
+## 4. Getting Started - Ground version
