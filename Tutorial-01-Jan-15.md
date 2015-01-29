@@ -63,7 +63,7 @@ The Kerbitat, and associated habitation modules, are where your Kerbals will spe
 
 [Habitation Module pic Here]
 
-The Habitation Module does not have to be directly attached to the Kerbitat to function, it just needs to be connected to your station/base and inflated. Like the Agriculture module, it comes in a KAS-attachable MKS version, or standard OKS inflatable version that provide space for 2 and 5 Kerbals respectively. 
+The Habitation Module does not have to be directly attached to the Kerbitat to function, it just needs to be connected to your station/base and inflated. Like the Agriculture module, it comes in a KAS-attachable MKS version, or standard OKS inflatable version that provide space for 2 and 10 Kerbals respectively. 
 
 ---
 
@@ -78,3 +78,25 @@ The PDU is essentially a small nuclear reactor, capable of providing enough powe
 ---
    
 ## 2. Typical Launch Payloads
+
+For a basic station supporting 10 Kerbals, you will need:
+- 1x Colony Control Centre
+- 1x Kerbitat
+- 1x Habitation Ring (Inflatable)
+- 1x Aeroponics Module
+- 2x Agriculture Modules (Inflatable)
+- 1x Power Distribution Unit (OR an alternative power source)
+
+**The Kerbitat and Aeroponics Module require Machinery to work!**
+
+Fully loaded with the necessary machinery, all this weighs around 40 tons, or 25 tons without the Machinery (which can be sent separately). Feel free to split it up into separate launches and dock in orbit of your preferred planetary body!
+
+Here's an example of a pre-assembled station in the VAB:
+
+[pic here]
+
+Note the size of the inflatable modules - be careful they don't collide when inflated:
+
+[pic here]
+
+The machinery and spare parts are very slowly consumed over time, so the station won't last forever, but it will support ten Kerbals for a long time. The modules above have enough spare parts to last around 8 years. 
