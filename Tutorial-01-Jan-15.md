@@ -1,4 +1,4 @@
-# Your first venture into USI Kolonization Systems
+# Your first Kolonization
 
 No matter whether you choose to build a base or a station, it's probably best to start at the beginning. Any venture will probably start with the basic life support modules, explained here. If you already know how the C3, Kerbitat, Aeroponics and PDU modules work, feel free to move on to the next tutorial - Resource Utilization. 
 
