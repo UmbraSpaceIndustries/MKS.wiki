@@ -1,8 +1,16 @@
 # Your first venture into USI Kolonization Systems
 
-No matter whether you choose to build a base or a station, it's probably best to start at the beginning. Any venture will probably start with the basic life support modules, explained here. If you already know how the C3, Kerbitat, Aeroponics and PDU modules work, feel free to move on to the next tutorial - Resource Utilization.   
-   
+No matter whether you choose to build a base or a station, it's probably best to start at the beginning. Any venture will probably start with the basic life support modules, explained here. If you already know how the C3, Kerbitat, Aeroponics and PDU modules work, feel free to move on to the next tutorial - Resource Utilization. 
+
+In this tutorial we'll look at:
+
+1. The Basic Life Support Equipment you'll be using
+2. Typical Launch Payloads (to help get you started)
+3. Getting Started - Orbital version
+4. Getting Started - Ground version
 ---
+   
+## 1. Basic Life Support Equipment
    
 ### The Colony Control Centre (C3)
 
@@ -34,4 +42,38 @@ The Aeroponics Module cannot grow lots of edible plants without space to grow th
 [AGModule pic here]
 
 Agriculture modules don't have to be directly attached to the Aeroponics module, but do need to be connected to your station or base. All they require is to be attached and inflated to function. MKS and OKS versions provide for 2 and 5 Kerbals respectively, and the MKS version has the added benefit of being attachable by Kerbal on EVA (with KAS installed), so you can easily store multiple agriculture modules inside an [link]MKS Integrated Module Base[/link], for example.
+   
+---
+   
+### The Kerbitat
 
+[Kerbitat pic here]
+
+The Kerbitat, and associated habitation modules, are where your Kerbals will spend most of their spare time. There are facilities for Kerbals to relieve themselves when the situation requires, and basic cooking and food preparation. For obvious reasons these facilities are kept separate from one another. The waste collected is stored internally and turned into compost for supply to the Aeroponics module. Additionally, any edible plants supplied from the Aeroponics module can be prepared in the modest kitchen included. Like the Aeroponics module, the Kerbitat requires at least one Habitation module to operate.
+
+- Right click option: Start/Stop Composter. Converts Waste into Compost.
+- Right click option: Start/Stop Habitat. Converts Biomass into Food. 
+   
+**Requires Machinery and Spare Parts to function.**
+   
+---
+   
+### The Habitation Module 
+
+[Habitation Module pic Here]
+
+The Habitation Module does not have to be directly attached to the Kerbitat to function, it just needs to be connected to your station/base and inflated. Like the Agriculture module, it comes in a KAS-attachable MKS version, or standard OKS inflatable version that provide space for 2 and 5 Kerbals respectively. 
+
+---
+
+### The Power Distribution Unit (PDU)
+
+[PDU pic here]
+
+The PDU is essentially a small nuclear reactor, capable of providing enough power to run a fully functional base or station. It comes with a supply of Enriched Uranium which is gradually turned into Depleted Uranium over time, and scales production to meet demand. 
+
+- Right click option: Start/Stop PDU. Starts or stops the power supply, and consumption of Enriched Uranium. 
+   
+---
+   
+## 2. Typical Launch Payloads
