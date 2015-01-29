@@ -1,19 +1,19 @@
 # Your first venture into USI Kolonization Systems
 
-No matter whether you choose to build a base or a station, it's probably best to start at the beginning. Any venture will probably start with the basic life support modules, explained here. If you already know how the C3, Kerbitat, Aeroponics and PDU modules work, feel free to move on to the next tutorial - Resource Utilization.
-
-
-
+No matter whether you choose to build a base or a station, it's probably best to start at the beginning. Any venture will probably start with the basic life support modules, explained here. If you already know how the C3, Kerbitat, Aeroponics and PDU modules work, feel free to move on to the next tutorial - Resource Utilization.   
+   
+---
+   
 ### The Colony Control Centre (C3)
 
 [C3 Pic here]
 
 The Colony Control Centre is the central hub of any new station or base. It generates the punch cards that all the other modules require to operate. It only has one function: To serve as a command module for the rest of your base or station.
 
-- Right click option: Start/Stop Command. Controls the generation of punch cards. Requires electric charge to function. 
-
-
-
+- Right click option: Start/Stop Command. Controls the generation of punch cards. Requires electric charge to function.   
+   
+---
+   
 ### The Aeroponics Module
 
 [Aeroponics pic here]
@@ -26,9 +26,9 @@ The Aeroponics Module cannot grow lots of edible plants without space to grow th
 - Right click option: Start/Stop Purify. Turn this on to convert Waste Water back into Water.
 
 **Requires Machinery and Spare Parts to function.** 
-
-
-
+   
+---
+   
 ### The Agriculture Module
 
 [AGModule pic here]
