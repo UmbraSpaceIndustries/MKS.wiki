@@ -50,9 +50,9 @@ By adding a BioLab to our base, with some drills to get Water, Substrate and Min
 
 So what about Chemicals, Polymers and Metals? 
 
-[MK3 Refinery pic]
+[MK3 Mobile Refinery pic]
 
-The MK3 Refinery is the first of the MK3 modules we'll be using, introduced in MKS 0.22.0. They're big, they're shiny, and we'll eventually be using all of them, starting with this one. 
+The MK3 Mobile Refinery is the first of the MK3 modules we'll be using, introduced in MKS 0.22.0. They're big, they're shiny, and we'll eventually be using all of them, starting with this one. 
 
 - Right click option: Start/Stop Metals. Makes Metal (and a little Rare Metals) from Ore.
 - Right click option: Start/Stop Polymers. Makes Polymers from Biomass and a little substrate. 
@@ -126,21 +126,21 @@ If it doesn't make sense yet, don't worry, a full tutorial will be up later.
 
 ## 3. Using these resources - Landed 
 
-So, we've found all this stuff, now we have to get it. Using the base I put down in the first tutorial, I've prepared a Biolab and MK3 Refinery for transport to Minmus:
+So, we've found all this stuff, now we have to get it. Using the base I put down in the first tutorial, I've prepared a Biolab and MK3 Mobile Refinery for transport to Minmus:
 
 [VAB pics of BioLab and Refinery]
 
 There's a simple checklist you can use when setting up or adding to a station or base:
 - Does my new module have enough **Machinery + Spare Parts**?
 - Do I have **storage** for the required resources, intermediate and end products?
-- Can I get it there and **attach** it?
+- Can I **attach** it?
 - Do I need to bring more **Kerbals**?
 
-Neither of the modules I'm shipping can store Tier 1 resources, so I'll need a couple of storage modules as well. I chose the Inflatable Storage Modules, and for convenience I just put one on top of each module to save on transport. I'm not taking any Kerbals this time, I'll just take some Kerbals out of the full modules and sacrifice some efficiency for now. 
+Neither of the modules I'm shipping can store Tier 1 resources, so I'll need a couple of storage modules as well. I chose the Inflatable Storage Modules, and for convenience I just put one on top of each module to save on transport. They can just as easily be shipped and attached separately! I'm not taking any more Kerbals this time, I'll just take some Kerbals out of the full modules and sacrifice some efficiency for now.    
 
 [ILMs on module in VAB]
 
-Next we land them, and attach. If you're not sure how to do this, check the previous tutorial. Here it is all set up. 
+Next we land them, and attach. If you're not sure how to do this, check the previous tutorial. Here it is all set up. I've gone with the quick and dirty approach to getting a MK3 on the ground. There are much neater, nicer ways!
 
 [pics of deployed extras]. 
 
@@ -150,31 +150,66 @@ Finally, we activate the drills, and turn on our modules:
 
 [pics of modules activated]. 
 
+Total new equipment:
+- Biolab
+- MK3 Mobile Refinery
+- MEU-500 Ore/Substrate/Uraninite Drill
+- MEU-750 Water/Minerals Drill
+- Minerals/Substrate/Ore Storage
+- Chemicals/Metals/Polymers Storage
+- A number of flex-o-tubes
+   
 That's it!
-
+   
 We're now producing more Life support resources from local materials, and have started our production of Tier 1 resources. 
 
 ## 4. Using these Resources - Orbital Logistics
 
-So you've opted instead for an orbital station, and have probably read through the last section and thought "How am I supposed to do that from orbit?". Well fortunately, USI Kolonization Systems has a solution for you. You'll still need the storage for the mined resources and Tier 1 resources on your station, as well as one very important piece of technology. 
+So you've opted instead for an orbital station, and have probably read through the last section and thought "How am I supposed to do that from orbit?". Well fortunately, USI Kolonization Systems has a solution for you. You'll still the OKS versions of everything we've just used. The short list of required equipment:
 
-### The Orbital Logistics Hub
+- OKS Biolab
+- MK3 Mobile Refinery
+- Minerals/Substrate/Ore Storage
+- Chemicals/Metals/Polymers Storage
+- A small amount of LFO to get you started
+- And one other thing:
+
+### The Logistics Hub
 
 [pic here]
 
-At a not-insignificant 15 tons, the Orbital Logistics Hub is a wonderful piece of equipment designed to make the life of a station commander that much simpler. What does it do? I'm glad you asked. It allows **the transfer of resources within the same SOI** (Sphere of Influence) for a small cost in LFO / Karbonite. It contains a small number of computer-controlled drones that will ship resources between any two locations you choose - all you have to do is pay the cost of transport in LFO or Karbonite. 
+At a not-insignificant 15 tons, the Orbital Hub is a wonderful piece of equipment designed to make the life of a station commander that much simpler. What does it do? I'm glad you asked. It allows **the transfer of resources within the same SOI** (Sphere of Influence) for a small cost in LFO / Karbonite. It contains a small number of computer-controlled drones that will ship resources between any two locations you choose - all you have to do is pay the cost of transport in LFO or Karbonite. 
 
 **It does not let you transfer between different planets (e.g. Mun to Kerbin orbit), only within the same SOI - e.g. Munar orbit to the surface of the Mun**
 
 So how does it work?
 
-First, you need to attach one to your station. As you're shipping it up, you might as well bring a spare tank of LFO to get you started, and some storage for the mined and Tier 1 resources. Here's the station I built earlier with the new modules attached:
+First, you need to attach one to your station. As you're shipping it up, you might as well bring a spare tank of LFO to get you started shipping materials, and some storage for the mined and Tier 1 resources. The Inflatable Storage modules are a good choice, just use the texture switch in the VAB to choose what storage you want:
+
+[pic of VAB texture switch]
+
+Here's the station I built earlier with the new modules attached:
 
 [pic of station with modules]
+
+Don't forget - you also need the Biolab and MK3 Mobile Refinery to do the processing, complete with Machinery and Spare Parts!
+
+[pic of Biolab and MK3 Mobile Refinery attached]
 
 Now, we need somewhere to get the resources from. For this, all you need is a suitably designed Mining ship (probe-controlled is fine) with an antenna capable of proxy logistics. Check your antennae for information, but I know this one works so I've attached it to a simple miner:
 
 [pic of miner in VAB].
+
+All it needs is some storage for Minerals, Substrate, Ore and Water (Karbonite as well if you can find a place with all that!). The equipment list for this miner is:
+
+- MEU-500 Ore/Substrate/Uraninite Drill
+- MEU-750 Water/Minerals Drill
+- Karbonite Drill (optional)*
+- Karbonite Converter (optional)*
+- Karbelectric Generator (optional)*
+- Storage for Ore, Substrate, Minerals, Water and Karbonite
+- Communotron 88-88
+- landing legs, an engine, fuel, probe core etc 
 
 One short journey later and it's landed on Minmus, the planet my station is orbiting. The drills are deployed and the storage tanks are filling up. 
 
