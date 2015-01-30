@@ -204,11 +204,9 @@ Once everything is attached and deployed, much like with the Orbital tutorial, y
 
 Finally, you may have noticed that MKS modules have a few extra options compared to OKS modules. 
 
-Deploying the module bases will extend the landing legs. 
-Dropping the anchor will engage a KAS-operated anchor. 
-Engaging the dampener will attempt to stop any and all remaining bouncing/wiggling your base may experience. 
-
-I'd suggest using them in that order!
+- Deploying the module bases will extend the landing legs. 
+- Dropping the anchor will engage adjust the vessel's centre of mass (where the camera looks) closer to the module with the dropped anchor. 
+- Engaging the dampener will attempt to stop any and all remaining bouncing/wiggling your base may experience. 
 
 ---
 
