@@ -6,8 +6,8 @@ In this tutorial we'll look at:
 
 1. Basic Resources
 2. Finding Resources
-3. Using these Resources
-4. Orbital Logistics
+3. Using these Resources - Landed
+4. Using these Resources - Orbital Logistics
 
 ---
 
@@ -122,6 +122,34 @@ So if your first landing is on the Mun at the highlands, you will see the varian
 
 If it doesn't make sense yet, don't worry, a full tutorial will be up later. 
 
-##3. Using these resources. 
+## 3. Using these resources - Landed 
 
-So, we've found all this stuff, now we have to get it.   
+So, we've found all this stuff, now we have to get it. Using the base I put down in the first tutorial, I've prepared a Biolab and MK3 Refinery for transport to Minmus:
+
+[VAB pics of BioLab and Refinery]
+
+There's a simple checklist you can use when setting up or adding to a station or base:
+- Does my new module have enough **Machinery + Spare Parts**?
+- Do I have **storage** for the required resources, intermediate and end products?
+- Can I get it there and **attach** it?
+- Do I need to bring more **Kerbals**?
+
+Neither of the modules I'm shipping can store Tier 1 resources, so I'll need a couple of storage modules as well. I chose the Inflatable Storage Modules, and for convenience I just put one on top of each module to save on transport. I'm not taking any Kerbals this time, I'll just take some Kerbals out of the full modules and sacrifice some efficiency for now. 
+
+[ILMs on module in VAB]
+
+Next we land them, and attach. If you're not sure how to do this, check the previous tutorial. Here it is all set up. 
+
+[pics of deployed extras]. 
+
+Finally, we activate the drills, and turn on our modules:
+
+[pics of drills]
+
+[pics of modules activated]. 
+
+That's it!
+
+We're now producing more Life support resources from local materials, and have started our production of Tier 1 resources. 
+
+## 4. Using these Resources - Orbital Logistics
