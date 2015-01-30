@@ -88,19 +88,21 @@ So how do we find them?
 
 If you've never used Kethane, ScanSat, or any planetary scanning before then this is for you. If you have, skip to the next section which discusses the new method of finding planetary resources.   
 
-We're going to make a quick and dirty satellite, and launch it into a scanning (polar) orbit around the Mun, and check out the cool maps ScanSat makes for us. First, we attach a Planetary Survey Camera to a simple satellite. Here's one ready in the VAB:
+We're going to make a quick and dirty satellite, and launch it into a scanning (polar) orbit around the Mun, and check out the cool maps ScanSat makes for us. First, we attach a Planetary Survey Camera to a simple satellite. Here's one ready in the VAB. 
 
 [satellite VAB pic]
 
-Next, we put it into a polar orbit. Why? Well, if we put it into a 0 degrees orbit, it'll only scan the equator. That's no good. So we'll put it into a polar orbit, about 90 degrees (I use 85-86). 
+It helps to put a Karbonite scanner (the KA-100 detection array) and basic radar scanner as well, so you can correlate the deposits with mountains, flats, slopes etc.    
+
+Next, we put it into a polar orbit. Why? Well, if we put it into a 0 degrees orbit, it'll only scan the equator. That's no good. So we'll put it into a polar orbit, about 90 degrees (I use 85-86). To find the best altitude, check the tooltip information on each scanner. 
 
 [pic of sat in orbit]
 
-Next, we engage the scanner. Notice the tool tip information:
+Next, we deploy the scanner. Notice the tool tip information:
 
 [tool tip pic]
 
-Let it run for a while, and if you have ScanSat, use the map to find the resource hotspots. If you don't you'll have to remember roughly where the satellite was and make a landing there later (so ScanSat is definitely recommended). 
+This shows you abundances at your current location. With ScanSat installed, you can start resource scanning and generating maps for later use. Let it run for a while, and use the map to find the resource hotspots. If you don't you'll have to remember roughly where the good spots were and make a landing there later (so ScanSat is definitely recommended). 
 
 [pics of ScanSat in action]
 
