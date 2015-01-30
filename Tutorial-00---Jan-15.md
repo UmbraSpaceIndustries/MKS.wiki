@@ -34,3 +34,5 @@ The Machinery plant only requires spare parts to function.
 Sound good? Want to know more? Check out the second tutorial for a more in-depth how-to on your first orbital station!
 
 [Insert Simple Flow Chart Here]
+
+[Tutorial 01 - Your first station/base](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15)
