@@ -145,6 +145,8 @@ Here is an example of a Kerbitat with a skycrane and a module base, with wheels 
 
 This skycrane can land a single fully-loaded module on Minmus, and with the module weighs just over 17 tons. Once there, it can even drive around to get closer if required. Note the wheels are positioned high enough so that the landing legs are lower when deployed.
 
+Don't forget to save your module base as a subassembly to save time in future!
+
 ---
 
 ## 3. Getting Started - Orbital version
@@ -167,9 +169,9 @@ That's it! Each module will tell you it's how efficient it is working (check out
 
 First, land your modules in close proximity. Wheels are almost essential for positioning:
 
-[pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5970290/ef9cdfbe-a828-11e4-9f25-a1830aeb8ee9.png)
 
-Line up your modules so that they're relatively close, and EVA a Kerbal. We'll use this Kerbal to connect the modules together. The basic steps are as follows:
+Line up your modules so that they're relatively close, and EVA a Kerbal. We'll use this Kerbal to connect the modules together. The basic steps are as follows, all done from a Kerbal in EVA:
 
 1. Retrieve a flex-o-tube from a module base. 
 2. Right click the carried tube and attach it to the module base. 
@@ -178,38 +180,51 @@ Line up your modules so that they're relatively close, and EVA a Kerbal. We'll u
 
 The tubes function just like KAS pipe end points. You attach one end flex-o-tube to each module, then right click one, link, walk to the other one and right click, link again:
 
-[Holding tube pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5970287/ef0771cc-a828-11e4-8831-14a9878de846.png)
 
-[attached tube pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5970289/ef4d5caa-a828-11e4-8e97-aa487f719066.png)
 
-[pic of two modules with attached tubes]
+![](https://cloud.githubusercontent.com/assets/10761194/5970288/ef24fde6-a828-11e4-9381-7aa9c25c563b.png)
 
-[right click link, and right click link]
+![](https://cloud.githubusercontent.com/assets/10761194/5970291/ef9db290-a828-11e4-952a-c99735e5b23d.png)
+
+![](https://cloud.githubusercontent.com/assets/10761194/5970292/efa86262-a828-11e4-8c26-7a9d55af5883.png)
 
 Provided the angles aren't too steep and it's not too far, a tube will link the modules together. 
 
-[pic of linked modules]
+![](https://cloud.githubusercontent.com/assets/10761194/5970293/efb11650-a828-11e4-8ff8-3f5cfa6e786a.png)
 
 Once you have all your modules connected with tubes, you can start attaching and inflating the Habitation Domes and Agriculture Modules. The steps are very similar:
 
 1. EVA a Kerbal
 2. Retrieve an inflatable Hab Dome / Agriculture Module from a module base (You did remember to bring them, right?)
 3. Right click the carried item, and attach to a module base (or an inflated module).
+4. Deploy (inflate) the module
+
+![](https://cloud.githubusercontent.com/assets/10761194/5970285/eef8e2c4-a828-11e4-97f5-641efb01e121.png)
+
+![](https://cloud.githubusercontent.com/assets/10761194/5970281/ee625d0e-a828-11e4-8662-7d3995bb403b.png)
+
+![](https://cloud.githubusercontent.com/assets/10761194/5970284/eef004a6-a828-11e4-9a34-1e53f79072b6.png)
 
 You can daisy-chain Habitation modules and Agriculture modules to save attachment points, just be careful with how you position them as they may bounce around a bit depending on where you attach them!
 
-[pic of chained inflatable modules].
+![](https://cloud.githubusercontent.com/assets/10761194/5970282/ee67fc32-a828-11e4-94d6-1ab8bf85b9fa.png)
 
 Once everything is attached and deployed, much like with the Orbital tutorial, you must put your Kerbals into modules (they just laze around in Habitation domes) if they're not already, and right click on each module to activate it's facilities. Once you've done that you should be up and running!
+
+![](https://cloud.githubusercontent.com/assets/10761194/5970283/eea24c3e-a828-11e4-92c3-4e4c055e1170.png)
 
 Finally, you may have noticed that MKS modules have a few extra options compared to OKS modules. 
 
 - Deploying the module bases will extend the landing legs. 
-- Dropping the anchor will engage adjust the vessel's centre of mass (where the camera looks) closer to the module with the dropped anchor. 
-- Engaging the dampener will attempt to stop any and all remaining bouncing/wiggling your base may experience. 
+- Dropping the anchor will engage adjust the vessel's centre of mass (where the camera looks) closer to the module with the dropped anchor, and turn physics off for the entire vessel. 
+- Engaging the dampener will attempt to stop any and all bouncing/wiggling your base may experience. 
+
+It is advisable to not use anchors and dampeners together, and only use the anchor once per vessel. 
 
 ---
 
-If everything's gone well you can breathe a sigh of relief and pat yourself on the back - your Kerbals are safe for now. 
+Assuming everything's gone well you can breathe a sigh of relief and pat yourself on the back - your Kerbals are safe for now. 
 
 Move on to the next tutorial if you want to find out how the USI Kolonization does resource utilization!
