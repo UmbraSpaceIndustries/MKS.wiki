@@ -228,3 +228,5 @@ It is advisable to not use anchors and dampeners together, and only use the anch
 Assuming everything's gone well you can breathe a sigh of relief and pat yourself on the back - your Kerbals are safe for now. 
 
 Move on to the next tutorial if you want to find out how the USI Kolonization does resource utilization!
+
+[Tutorial 02 - Basic Resource Utilization](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15)
