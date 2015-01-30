@@ -161,7 +161,7 @@ Total new equipment:
    
 That's it!
    
-We're now producing more Life support resources from local materials, and have started our production of Tier 1 resources. 
+We're now producing more Life support resources from local materials, and have started our production of Tier 1 resources. You can add extra storage for Life Support resources to take advantage of the new production, by now you should know how. 
 
 ## 4. Using these Resources - Orbital Logistics
 
@@ -181,6 +181,7 @@ So you've opted instead for an orbital station, and have probably read through t
 At a not-insignificant 15 tons, the Orbital Hub is a wonderful piece of equipment designed to make the life of a station commander that much simpler. What does it do? I'm glad you asked. It allows **the transfer of resources within the same SOI** (Sphere of Influence) for a small cost in LFO / Karbonite. It contains a small number of computer-controlled drones that will ship resources between any two locations you choose - all you have to do is pay the cost of transport in LFO or Karbonite. 
 
 **It does not let you transfer between different planets (e.g. Mun to Kerbin orbit), only within the same SOI - e.g. Munar orbit to the surface of the Mun**
+**You cannot transfer Karborundum (from K+) with the Logistics Hub**
 
 So how does it work?
 
@@ -200,7 +201,7 @@ Now, we need somewhere to get the resources from. For this, all you need is a su
 
 [pic of miner in VAB].
 
-All it needs is some storage for Minerals, Substrate, Ore and Water (Karbonite as well if you can find a place with all that!). The equipment list for this miner is:
+All it needs is some storage for Minerals, Substrate, Ore and Water (Karbonite as well if you can find a place with all that!). Don't bother designing it to take off again, it just needs to land, drill, and store. The equipment list for this miner is:
 
 - MEU-500 Ore/Substrate/Uraninite Drill
 - MEU-750 Water/Minerals Drill
@@ -213,9 +214,7 @@ All it needs is some storage for Minerals, Substrate, Ore and Water (Karbonite a
 
 One short journey later and it's landed on Minmus, the planet my station is orbiting. The drills are deployed and the storage tanks are filling up. 
 
-Fast forward, and the miner is full. Time to ship to orbit!
-
-Select the "Kolony Logistics" option from your Logistics hub at your station:
+Fast forward, and the miner is full. Time to ship to orbit! Switch to your station, and select the "Kolony Logistics" option from your Logistics hub:
 
 [pic of log hub context menu]
 
@@ -223,7 +222,7 @@ Use the interface to select the source and destination, as well as exactly what 
 
 [pic of tranfer ui in action]
 
-When finished, the cost in LFO/Karbonite is deducted, and you can see how long it will take:
+You have to click 'set' for each resource once you have entered the amount to transfer. When finished, the cost in LFO/Karbonite is deducted, and you can see how long it will take:
 
 [pic of ETA]
 
@@ -231,7 +230,6 @@ Fast forward a bit, and the resources are transferred to your station!
 
 [resources full!]
 
-There we go. Orbital Logistics 101! Congratulate yourself, transfer more resources if you want and play to your heart's content. 
-
+There we go. Orbital Logistics 101! Congratulate yourself, turn on all your modules if you haven't already, and transfer more resources if you want. 
 
 When you're ready, feel free to check out the next tutorial on Intermediate Resources. 
