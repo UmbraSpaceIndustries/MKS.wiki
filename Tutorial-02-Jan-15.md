@@ -234,6 +234,10 @@ Fast forward a bit, and the resources are transferred to your station!
 
 ![](https://cloud.githubusercontent.com/assets/10761194/5981431/032c5ef4-a8b2-11e4-877f-c951d692a010.png)
 
-There we go. Orbital Logistics 101! Congratulate yourself, turn on all your modules if you haven't already, and transfer more resources if you want. 
+There we go. Orbital Logistics 101! We have successfully put a Logistics Hub, Storage, and additional modules into orbit, landed a miner and transferred resources to an orbital station. Congratulate yourself, turn on all your modules if you haven't already, and transfer more resources if you want.    
+
+Be aware that when you transfer resources from a ship using this method, you will have to switch to the mining vessel for it to fill up again. It will not automatically drill in the background - not yet at least. Bear in mind that the smaller your storage, the more often you will have to transfer to keep up with the rate of consumption for your station. By using large storage spaces on your miner and station, you can get away with transferring resources much less frequently.     
+
+The Logistics hub does not have to be deployed in Orbit either - it will work just as well as part of a base on the ground.   
 
 When you're ready, feel free to check out the next tutorial on Intermediate Resources. 
