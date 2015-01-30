@@ -93,9 +93,9 @@ The PDU is essentially a small nuclear reactor, capable of providing enough powe
 For a basic station supporting 10 Kerbals, you will need:
 - 1x Colony Control Centre
 - 1x Kerbitat
-- 1x Habitation Ring (Inflatable)
+- 1x OKS Habitation Ring (Inflatable)
 - 1x Aeroponics Module
-- 2x Agriculture Modules (Inflatable)
+- 2x OKS Agriculture Modules (Inflatable)
 - 1x Power Distribution Unit (OR an alternative power source)
 - 1x Pioneer Module - Life Support
 
@@ -164,3 +164,54 @@ Next, Right click on each module and activate everything:
 That's it! Each module will tell you it's how efficient it is working (check out the efficiency wiki page for more information on that) and it's current load (usage).
 
 ## 4. Getting Started - Ground version
+
+First, land your modules in close proximity. Wheels are almost essential for positioning:
+
+[pic]
+
+Line up your modules so that they're relatively close, and EVA a Kerbal. We'll use this Kerbal to connect the modules together. The basic steps are as follows:
+
+1. Retrieve a flex-o-tube from a module base. 
+2. Right click the carried tube and attach it to the module base. 
+3. Repeat steps 1+2 for the other module you're attaching to. 
+4. Link the two (attached) flex-o-tubes together by right-clicking each one and selecting 'link'.
+
+The tubes function just like KAS pipe end points. You attach one end flex-o-tube to each module, then right click one, link, walk to the other one and right click, link again:
+
+[Holding tube pic]
+
+[attached tube pic]
+
+[pic of two modules with attached tubes]
+
+[right click link, and right click link]
+
+Provided the angles aren't too steep and it's not too far, a tube will link the modules together. 
+
+[pic of linked modules]
+
+Once you have all your modules connected with tubes, you can start attaching and inflating the Habitation Domes and Agriculture Modules. The steps are very similar:
+
+1. EVA a Kerbal
+2. Retrieve an inflatable Hab Dome / Agriculture Module from a module base (You did remember to bring them, right?)
+3. Right click the carried item, and attach to a module base (or an inflated module).
+
+You can daisy-chain Habitation modules and Agriculture modules to save attachment points, just be careful with how you position them as they may bounce around a bit depending on where you attach them!
+
+[pic of chained inflatable modules].
+
+Once everything is attached and deployed, much like with the Orbital tutorial, you must put your Kerbals into modules (they just laze around in Habitation domes) if they're not already, and right click on each module to activate it's facilities. Once you've done that you should be up and running!
+
+Finally, you may have noticed that MKS modules have a few extra options compared to OKS modules. 
+
+Deploying the module bases will extend the landing legs. 
+Dropping the anchor will engage a KAS-operated anchor. 
+Engaging the dampener will attempt to stop any and all remaining bouncing/wiggling your base may experience. 
+
+I'd suggest using them in that order!
+
+---
+
+If everything's gone well you can breathe a sigh of relief and pat yourself on the back - your Kerbals are safe for now. 
+
+Move on to the next tutorial if you want to find out how the USI Kolonization does resource utilization!
