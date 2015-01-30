@@ -3,7 +3,7 @@ _The following information is drawn from the source code and comments for v0.22.
 Each crew member’s value is half their **level** times the value of their **profession**. If a
 crew member’s level is zero, it is counted as 0.1. The profession value for an Engineer
 is 1.5; Scientist is 1.0; and Pilot is 0.5. Therefore crew member values can vary from
-0.05 (a level 0 pilot) to 3.25 (a level 5 engineer).
+0.05 (a level 0 pilot) to 3.75 (a level 5 engineer).
 
 The crew’s value is the sum of each member’s value multiplied by their **happiness**,
 which is the ratio of living spaces to crew size. Each MKS habitat dome has two living
