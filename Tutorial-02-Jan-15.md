@@ -34,7 +34,7 @@ We use these resources to make all the Tier 1 resources:
 
 Compost and Biomass have been covered in the previous tutorial - we can make these with the Aeroponics and Kerbitat modules. These modules operate in a closed system, so as long as we keep the modules supplied with Machinery and Spare Parts, the amount of Food, Water and Oxygen available from recycled CO2, Waste and Waste Water will remain fairly constant. So how do we make more?   
 
-[biolab pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5981422/0226e6d2-a8b2-11e4-8a4c-9d195054fe80.png)![](https://cloud.githubusercontent.com/assets/10761194/5981423/024577aa-a8b2-11e4-9c3c-17b776030365.png)
 
 The BioLab introduces two new production methods to _generate_ more life support resources:
 - Substrate and Water -> Waste Water + Biomass + CO2
@@ -50,7 +50,7 @@ By adding a BioLab to our base, with some drills to get Water, Substrate and Min
 
 So what about Chemicals, Polymers and Metals? 
 
-[MK3 Mobile Refinery pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5981439/03f54238-a8b2-11e4-8fea-5208d631f697.png)
 
 The MK3 Mobile Refinery is the first of the MK3 modules we'll be using, introduced in MKS 0.22.0. They're big, they're shiny, and we'll eventually be using all of them, starting with this one. 
 
@@ -90,25 +90,27 @@ If you've never used Kethane, ScanSat, or any planetary scanning before then thi
 
 We're going to make a quick and dirty satellite, and launch it into a scanning (polar) orbit around the Mun, and check out the cool maps ScanSat makes for us. First, we attach a Planetary Survey Camera to a simple satellite. Here's one ready in the VAB. 
 
-[satellite VAB pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5981447/0552f5c6-a8b2-11e4-849c-658aa914ebab.png)
 
-It helps to put a Karbonite scanner (the KA-100 detection array) and basic radar scanner as well, so you can correlate the deposits with mountains, flats, slopes etc.    
+It helps to put a Karbonite scanner (the KA-100 detection array) and basic radar scanner as well, so you can correlate the deposits with mountains, flats, slopes etc:
+
+![](https://cloud.githubusercontent.com/assets/10761194/5981441/0432dd64-a8b2-11e4-9782-5b3d541c726e.png)    
 
 Next, we put it into a polar orbit. Why? Well, if we put it into a 0 degrees orbit, it'll only scan the equator. That's no good. So we'll put it into a polar orbit, about 90 degrees (I use 85-86). To find the best altitude, check the tooltip information on each scanner. 
 
-[pic of sat in orbit]
+![](https://cloud.githubusercontent.com/assets/10761194/5981442/0464fdb2-a8b2-11e4-855e-cd4a355feaf6.png)
 
 Next, we deploy the scanner. Notice the tool tip information:
 
-[tool tip pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5981443/047e140a-a8b2-11e4-8d32-f74f3ff42888.png)
 
-This shows you abundances at your current location. With ScanSat installed, you can start resource scanning and generating maps for later use. Let it run for a while, and use the map to find the resource hotspots. If you don't you'll have to remember roughly where the good spots were and make a landing there later (so ScanSat is definitely recommended). 
+This shows you abundances at your current location. With ScanSat installed, you can start resource scanning and generating maps for later use. Let it run for a while, and use the map to find the resource hotspots. If you don't you'll have to remember roughly where the good spots were and make a landing there later (so ScanSat is definitely recommended). The purple spots below indicate the good mineral deposits:
 
-[pics of ScanSat in action]
+![](https://cloud.githubusercontent.com/assets/10761194/5981444/0504cc3e-a8b2-11e4-98ef-f2cdc7da099a.png)
 
 I also use MapResourceOverlay, which shows the resources overlayed directly onto the planet:
 
-[MapResourceOverlay Pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5981445/053cbee6-a8b2-11e4-9303-253f8de2ad0e.png)
 
 Check out the resources in turn and identify a spot that has decent amounts of Substrate, Minerals, Water and Ore. 
 
@@ -128,7 +130,8 @@ If it doesn't make sense yet, don't worry, a full tutorial will be up later.
 
 So, we've found all this stuff, now we have to get it. Using the base I put down in the first tutorial, I've prepared a Biolab and MK3 Mobile Refinery for transport to Minmus:
 
-[VAB pics of BioLab and Refinery]
+![](https://cloud.githubusercontent.com/assets/10761194/5981452/0668f2ee-a8b2-11e4-8460-f4020e721c41.png)
+![](https://cloud.githubusercontent.com/assets/10761194/5981453/06c9790c-a8b2-11e4-9be2-9448df1ac787.png)
 
 There's a simple checklist you can use when setting up or adding to a station or base:
 - Does my new module have enough **Machinery + Spare Parts**?
@@ -138,17 +141,17 @@ There's a simple checklist you can use when setting up or adding to a station or
 
 Neither of the modules I'm shipping can store Tier 1 resources, so I'll need a couple of storage modules as well. I chose the Inflatable Storage Modules, and for convenience I just put one on top of each module to save on transport. They can just as easily be shipped and attached separately! I'm not taking any more Kerbals this time, I'll just take some Kerbals out of the full modules and sacrifice some efficiency for now.    
 
-[ILMs on module in VAB]
+![](https://cloud.githubusercontent.com/assets/10761194/5981449/05dd63c8-a8b2-11e4-991b-274bf1434086.png)
 
 Next we land them, and attach. If you're not sure how to do this, check the previous tutorial. Here it is all set up. I've gone with the quick and dirty approach to getting a MK3 on the ground. There are much neater, nicer ways!
 
-[pics of deployed extras]. 
+![](https://cloud.githubusercontent.com/assets/10761194/5981437/03ceb154-a8b2-11e4-8c3b-328f4599022f.png)
 
 Finally, we activate the drills, and turn on our modules:
 
 [pics of drills]
 
-[pics of modules activated]. 
+![](https://cloud.githubusercontent.com/assets/10761194/5981436/03acccd8-a8b2-11e4-8d6e-2c1484616cc1.png) 
 
 Total new equipment:
 - Biolab
@@ -176,7 +179,7 @@ So you've opted instead for an orbital station, and have probably read through t
 
 ### The Logistics Hub
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5981433/0358516c-a8b2-11e4-8f83-c79725aae462.png)
 
 At a not-insignificant 15 tons, the Orbital Hub is a wonderful piece of equipment designed to make the life of a station commander that much simpler. What does it do? I'm glad you asked. It allows **the transfer of resources within the same SOI** (Sphere of Influence) for a small cost in LFO / Karbonite. It contains a small number of computer-controlled drones that will ship resources between any two locations you choose - all you have to do is pay the cost of transport in LFO or Karbonite. 
 
@@ -187,19 +190,16 @@ So how does it work?
 
 First, you need to attach one to your station. As you're shipping it up, you might as well bring a spare tank of LFO to get you started shipping materials, and some storage for the mined and Tier 1 resources. The Inflatable Storage modules are a good choice, just use the texture switch in the VAB to choose what storage you want:
 
-[pic of VAB texture switch]
+![](https://cloud.githubusercontent.com/assets/10761194/5981448/0565f810-a8b2-11e4-89cc-958d09bd99aa.png)
 
-Here's the station I built earlier with the new modules attached:
+Here's the station I built earlier with the new modules attached. Don't forget - you also need the Biolab and MK3 Mobile Refinery to do the processing, complete with Machinery and Spare Parts!
 
-[pic of station with modules]
-
-Don't forget - you also need the Biolab and MK3 Mobile Refinery to do the processing, complete with Machinery and Spare Parts!
-
-[pic of Biolab and MK3 Mobile Refinery attached]
+![](https://cloud.githubusercontent.com/assets/10761194/5981440/040dc8b2-a8b2-11e4-8e2d-79b72b4f7e0d.png)
 
 Now, we need somewhere to get the resources from. For this, all you need is a suitably designed Mining ship (probe-controlled is fine) with an antenna capable of proxy logistics. Check your antennae for information, but I know this one works so I've attached it to a simple miner:
 
-[pic of miner in VAB].
+![](https://cloud.githubusercontent.com/assets/10761194/5981424/026adc0c-a8b2-11e4-8fe0-5b6bffcc2744.png)
+![](https://cloud.githubusercontent.com/assets/10761194/5981434/036df29c-a8b2-11e4-8f26-7586a09adec7.png)
 
 All it needs is some storage for Minerals, Substrate, Ore and Water (Karbonite as well if you can find a place with all that!). Don't bother designing it to take off again, it just needs to land, drill, and store. The equipment list for this miner is:
 
@@ -216,19 +216,22 @@ One short journey later and it's landed on Minmus, the planet my station is orbi
 
 Fast forward, and the miner is full. Time to ship to orbit! Switch to your station, and select the "Kolony Logistics" option from your Logistics hub:
 
-[pic of log hub context menu]
+![](https://cloud.githubusercontent.com/assets/10761194/5981425/02826eee-a8b2-11e4-8f13-e96889f81922.png)
 
 Use the interface to select the source and destination, as well as exactly what resources you want to transfer:
 
-[pic of tranfer ui in action]
-
+![](https://cloud.githubusercontent.com/assets/10761194/5981426/029380f8-a8b2-11e4-8ffe-25d6d233cd57.png)
+![](https://cloud.githubusercontent.com/assets/10761194/5981427/02a55aee-a8b2-11e4-97fc-a8679ba671a0.png)
+![](https://cloud.githubusercontent.com/assets/10761194/5981428/02c3a2e2-a8b2-11e4-956a-ea53252d1a99.png)
 You have to click 'set' for each resource once you have entered the amount to transfer. When finished, the cost in LFO/Karbonite is deducted, and you can see how long it will take:
 
-[pic of ETA]
-
+![](https://cloud.githubusercontent.com/assets/10761194/5981429/02f4e096-a8b2-11e4-823c-9b4df44478f3.png)
+![](https://cloud.githubusercontent.com/assets/10761194/5981430/031520ae-a8b2-11e4-958b-9b6288e1fa38.png)
 Fast forward a bit, and the resources are transferred to your station!
 
-[resources full!]
+**Important: If the vessel receiving the resources is not the active vessel when the time is up the resources may be lost!**
+
+![](https://cloud.githubusercontent.com/assets/10761194/5981431/032c5ef4-a8b2-11e4-877f-c951d692a010.png)
 
 There we go. Orbital Logistics 101! Congratulate yourself, turn on all your modules if you haven't already, and transfer more resources if you want. 
 
