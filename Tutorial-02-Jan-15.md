@@ -195,7 +195,7 @@ Here's the station I built earlier with the new modules attached. Don't forget -
 
 ![](https://cloud.githubusercontent.com/assets/10761194/5981440/040dc8b2-a8b2-11e4-8e2d-79b72b4f7e0d.png)
 
-Now, we need somewhere to get the resources from. For this, all you need is a suitably designed Mining ship (probe-controlled is fine) with an antenna. 
+Now, we need somewhere to get the resources from. For this, all you need is a suitably designed Mining ship (probe-controlled is fine).
 
 ![](https://cloud.githubusercontent.com/assets/10761194/5981434/036df29c-a8b2-11e4-8f26-7586a09adec7.png)
 
@@ -207,7 +207,6 @@ All it needs is some storage for Minerals, Substrate, Ore and Water (Karbonite a
 - Karbonite Converter (optional)*
 - Karbelectric Generator (optional)*
 - Storage for Ore, Substrate, Minerals, Water and Karbonite
-- An Antenna
 - landing legs, an engine, fuel, probe core etc 
 
 One short journey later and it's landed on Minmus, the planet my station is orbiting. The drills are deployed and the storage tanks are filling up.    
