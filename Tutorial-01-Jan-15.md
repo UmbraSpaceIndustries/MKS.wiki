@@ -15,7 +15,7 @@ In this tutorial we'll look at:
    
 ### The Colony Control Centre (C3)
 
-[C3 Pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5968807/e6cbee9e-a813-11e4-85a8-08d2d0452f06.png)![](https://cloud.githubusercontent.com/assets/10761194/5968806/e6c451de-a813-11e4-9ae3-c5975fd67689.png)
 
 The Colony Control Centre is the central hub of any new station or base. It generates the punch cards that all the other modules require to operate. It only has one function: To serve as a command module for the rest of your base or station.
 
@@ -25,7 +25,7 @@ The Colony Control Centre is the central hub of any new station or base. It gene
    
 ### The Aeroponics Module
 
-[Aeroponics pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5968805/e6be7cdc-a813-11e4-8bad-486b7b21d3f4.png)![](https://cloud.githubusercontent.com/assets/10761194/5968821/e73e248c-a813-11e4-9105-8ff0d8874d94.png)
 
 The Aeroponics Module houses the equipment for performing basic life support functions for your Kerbals. Here you can purify Carbon Dioxide into Oxygen, and turn Waste Water back into fresh Water. It's designed to work in conjunction with the Kerbitat, and can take compost (produced by the Kerbitat) and turn it into BioMass.
 
@@ -40,7 +40,7 @@ The Aeroponics Module cannot grow lots of edible plants without space to grow th
    
 ### The Agriculture Module
 
-[AGModule pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5968815/e711881e-a813-11e4-8c42-609757e27eb2.png)![](https://cloud.githubusercontent.com/assets/10761194/5968812/e6ee9462-a813-11e4-9cd0-a4409cbc07bc.png)
 
 Agriculture modules don't have to be directly attached to the Aeroponics module, but do need to be connected to your station or base. All they require is to be attached and inflated to function. MKS and OKS versions provide for 2 and 5 Kerbals respectively, and the MKS version has the added benefit of being attachable by Kerbal on EVA (with KAS installed), so you can easily store multiple agriculture modules inside an [link]MKS Integrated Module Base[/link], for example.
    
@@ -48,7 +48,7 @@ Agriculture modules don't have to be directly attached to the Aeroponics module,
    
 ### The Kerbitat
 
-[Kerbitat pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5968810/e6dad5e4-a813-11e4-8c99-2ccc62c58748.png)![](https://cloud.githubusercontent.com/assets/10761194/5968809/e6d1cd50-a813-11e4-92c4-b9a4d3fbca1d.png)
 
 The Kerbitat, and associated habitation modules, are where your Kerbals will spend most of their spare time. There are facilities for Kerbals to relieve themselves when the situation requires, and basic cooking and food preparation. For obvious reasons these facilities are kept separate from one another. The waste collected is stored internally and turned into compost for supply to the Aeroponics module. Additionally, any edible plants supplied from the Aeroponics module can be prepared in the modest kitchen included. Like the Aeroponics module, the Kerbitat requires at least one Habitation module to operate.
 
@@ -62,7 +62,7 @@ The Kerbitat, and associated habitation modules, are where your Kerbals will spe
    
 ### The Habitation Module 
 
-[Habitation Module pic Here]
+![](https://cloud.githubusercontent.com/assets/10761194/5968817/e71e6f16-a813-11e4-8618-ff6f01f11c8a.png)![](https://cloud.githubusercontent.com/assets/10761194/5968813/e6fdc752-a813-11e4-9f14-1427ab024a3a.png)
 
 The Habitation Module does not have to be directly attached to the Kerbitat to function, it just needs to be connected to your station/base and inflated. Like the Agriculture module, it comes in a KAS-attachable MKS version, or standard OKS inflatable version that provide space for 2 and 10 Kerbals respectively. 
 
@@ -70,7 +70,7 @@ The Habitation Module does not have to be directly attached to the Kerbitat to f
 
 ### Pioneer Module - Life Support
 
-[module pic]
+![](https://cloud.githubusercontent.com/assets/10761194/5968820/e7356216-a813-11e4-9fe4-1ed2fa09bdb2.png)
 
 This pioneer module holds some life support supplies, and importantly, provides storage space for the Biomass and Compost produced by your Aeroponics module and Kerbitat. You can do without it if you're taking other Life support supplies, but you'll still need somewhere to store the Biomass and Compost!
 
@@ -78,7 +78,7 @@ This pioneer module holds some life support supplies, and importantly, provides 
 
 ### The Power Distribution Unit (PDU)
 
-[PDU pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5968819/e72fd94a-a813-11e4-9bd3-48c79e3d4806.png)![](https://cloud.githubusercontent.com/assets/10761194/5968818/e7263160-a813-11e4-9b17-d87fca45d673.png)
 
 The PDU is essentially a small nuclear reactor, capable of providing enough power to run a fully functional base or station. It comes with a supply of Enriched Uranium which is gradually turned into Depleted Uranium over time, and scales production to meet demand. 
 
@@ -105,11 +105,15 @@ Fully loaded with the necessary machinery, all this weighs around 42 tons, or ab
 
 Here's an example of a pre-assembled station in the VAB, using the OKS Hub and Station Tubes to provide some structure and spacing:
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5968816/e714cfba-a813-11e4-8e93-8b72dc0a0600.png)
+
+Make sure to max out the Machinery!
+
+![](https://cloud.githubusercontent.com/assets/10761194/5968811/e6e0ef92-a813-11e4-9df0-4abed2806aea.png)
 
 Note the size of the inflatable modules - be careful they don't collide when inflated:
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5969016/544e0efa-a816-11e4-9242-50246b383089.png)
 
 That's all you need! Aside from the Kerbals that is. You'll want to fill the modules with Engineers first, then scientists and pilots. The efficiency page will tell you why you want Engineers first, for now - you just do. Fill the modules up (you'll need eight Kerbals) and fire it into space.
 
@@ -133,9 +137,11 @@ You may remember that the MKS Habitation Domes and MKS Agriculture modules have 
 
 Here is an example of a Kerbitat with a skycrane and a module base, with wheels attached to help positioning. The Module base can be used to contain the 4 flex-o-tubes and 5 habitation modules, which can be attached once landed. Note that the Module Base can also hold machinery and spare parts in addition to whatever the module itself is carrying - handy if you forgot Machinery on a previous module or want to make some lighter landings later:
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5969015/54435c4e-a816-11e4-8eed-6071916052a4.png)
 
-[container pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5969012/540f3112-a816-11e4-9361-b64f2e5a3104.png)
+
+![](https://cloud.githubusercontent.com/assets/10761194/5969013/541ccb2e-a816-11e4-8641-8a0cab3af49b.png)
 
 This skycrane can land a single fully-loaded module on Minmus, and with the module weighs just over 17 tons. Once there, it can even drive around to get closer if required. Note the wheels are positioned high enough so that the landing legs are lower when deployed.
 
@@ -143,18 +149,18 @@ This skycrane can land a single fully-loaded module on Minmus, and with the modu
 
 ## 3. Getting Started - Orbital version
 
-Once you have your station in orbit, position it accordingly for an appropriate glamour shot:
+Once you have your station in orbit, position it accordingly for an appropriate glamour shot, and deploy the inflatable modules:
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5969008/53b26eaa-a816-11e4-8c87-f66eab71a1f6.png)
 
 If the Kerbals are not in the appropriate modules already, transfer them around by clicking on the hatches and fill up your modules. 
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5969011/5401f11e-a816-11e4-83b9-961d99e46acd.png)
 
 Next, Right click on each module and activate everything:
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5969010/53f21abe-a816-11e4-9ff0-c2f53a93668a.png)
 
-That's it!
+That's it! Each module will tell you it's how efficient it is working (check out the efficiency wiki page for more information on that) and it's current load (usage).
 
 ## 4. Getting Started - Ground version
