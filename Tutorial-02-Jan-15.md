@@ -153,3 +153,48 @@ That's it!
 We're now producing more Life support resources from local materials, and have started our production of Tier 1 resources. 
 
 ## 4. Using these Resources - Orbital Logistics
+
+So you've opted instead for an orbital station, and have probably read through the last section and thought "How am I supposed to do that from orbit?". Well fortunately, USI Kolonization Systems has a solution for you. You'll still need the storage for the mined resources and Tier 1 resources on your station, as well as one very important piece of technology. 
+
+### The Orbital Logistics Hub
+
+[pic here]
+
+At a not-insignificant 15 tons, the Orbital Logistics Hub is a wonderful piece of equipment designed to make the life of a station commander that much simpler. What does it do? I'm glad you asked. It allows **the transfer of resources within the same SOI** (Sphere of Influence) for a small cost in LFO / Karbonite. It contains a small number of computer-controlled drones that will ship resources between any two locations you choose - all you have to do is pay the cost of transport in LFO or Karbonite. 
+
+**It does not let you transfer between different planets (e.g. Mun to Kerbin orbit), only within the same SOI - e.g. Munar orbit to the surface of the Mun**
+
+So how does it work?
+
+First, you need to attach one to your station. As you're shipping it up, you might as well bring a spare tank of LFO to get you started, and some storage for the mined and Tier 1 resources. Here's the station I built earlier with the new modules attached:
+
+[pic of station with modules]
+
+Now, we need somewhere to get the resources from. For this, all you need is a suitably designed Mining ship (probe-controlled is fine) with an antenna capable of proxy logistics. Check your antennae for information, but I know this one works so I've attached it to a simple miner:
+
+[pic of miner in VAB].
+
+One short journey later and it's landed on Minmus, the planet my station is orbiting. The drills are deployed and the storage tanks are filling up. 
+
+Fast forward, and the miner is full. Time to ship to orbit!
+
+Select the "Kolony Logistics" option from your Logistics hub at your station:
+
+[pic of log hub context menu]
+
+Use the interface to select the source and destination, as well as exactly what resources you want to transfer:
+
+[pic of tranfer ui in action]
+
+When finished, the cost in LFO/Karbonite is deducted, and you can see how long it will take:
+
+[pic of ETA]
+
+Fast forward a bit, and the resources are transferred to your station!
+
+[resources full!]
+
+There we go. Orbital Logistics 101! Congratulate yourself, transfer more resources if you want and play to your heart's content. 
+
+
+When you're ready, feel free to check out the next tutorial on Intermediate Resources. 
