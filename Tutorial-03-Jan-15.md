@@ -4,7 +4,7 @@ So far we've established a station/base, found and harvested resources, started 
 
 1. Intermediate Resources
 2. Refueling
-3. Maintenance
+3. Maintenance - Spare Parts and Machinery
      
 If you're reading this I will assume you know how to establish a base, add and attach modules, harvest resources etc. If you're not sure about any of that, check out the previous tutorials.      
 
@@ -22,7 +22,7 @@ So you've managed to create some Metal, Polymers and Chemicals. Congratulations.
 
 [pic here]
 
-Welcome to the dawn of your industrial complex, starting with the MK3 Fabricator. It contains all the necessary equipment (providing you remember to include the Machinery and Spare Parts!) to turn all those basic resources into the intermediate Tier 2 resources - **Electronic, Structural and Mechanical Parts.** Everything else you'll need is fabricated from these parts; Spare Parts, Machinery and even Rocket Parts and made from these three resources. 
+Welcome to the dawn of your industrial complex, starting with the MK3 Fabricator. It contains all the necessary equipment (providing you remember to include the Machinery and Spare Parts!) to turn all those basic resources into the intermediate Tier 2 resources - **Electronic, Structural and Mechanical Parts.** Everything else you'll need is fabricated from these parts; Machinery and Rocket Parts and made from these three resources. 
 
 - Right click option: Start/Stop Electronic Parts. Made from Polymers and Chemicals. 
 - Right click option: Start/Stop Structural Parts. Made from Metal and Polymers. 
@@ -63,3 +63,43 @@ Additionally, the MK3 Fuel Refinery can assist the Biolab by creating additional
 - Right click option: Start/Stop Biomass. Converts Substrate and Water into Waste Water, Biomass and CO2.      
 
 **A word of caution:** It is not advisable to leave the MK3 Fuel Refinery's modules activated and unattended. Each converter consumes 30 units of water per second, a total of 60 when running at 100% efficiency, more if the efficiency rating is higher. As Kerbals require Water to stay alive, it is advisable to have a large storage of water before using the MK3 Fuel Refinery as the conversion process **cannot be reversed**!
+
+## 3. Maintenance - Spare Parts and Machinery
+
+(WIP)
+
+By now you've probably noticed that the modules you're using have much less spare parts available compared to the initial Life Support modules. The MK3 modules for example, may only have a few hundred days worth of spare parts when running at 100% efficiency. You may have also noticed something else:    
+
+**All modules (except the Machinery Plant) slowly consume Machinery and SpareParts to function, converting them to recyclables in the process.**   
+
+So eventually, you're going to need a way to replenish these spares, and replace the worn-out machinery that is slowly being used up. As your spare parts will probably run out first, and are not a resource that can be transferred between parts, lets look at replacing them first. 
+
+### 1. EVA maintenance
+
+Provided you have a suitable container of spares attached to your base, all you need is an engineer and a quick EVA to replenish these parts. Just EVA your engineer, walk over to the module, right click on it and select "perform maintenance". 
+
+[pic of maintenance]
+
+This will transfer any spare parts and machinery from available storage to your module. 
+
+**Note: At the time of writing this feature is temporarily broken and WIP**
+
+### 2. Automatic Transfer
+
+[pic of mobile repair shop]
+
+Introducing the MK3 Mobile Repair Shop. This module can recycle your recyclables, and create spare parts out of Metals, Polymers and Chemicals. In addition to this, **if the module is fully manned, it will automatically distribute Spare Parts to all the attached modules.**    
+
+- Right click option: Start/Stop SpareParts. Creates Spare Parts out of Metal, Polymers and Chemicals. 
+- Right click option: Start/Stop Recycle: Convert Recyclables back into Chemicals, Polymers and Metal. 
+     
+Simply add one of this to your station/base and you'll never have to worry about spare parts again - provided it's kept supplied of course!    
+
+But what about Machinery, I hear you ask?
+
+[pic of Machinery Plant]
+
+The MK3 Machinery Plant, for all your Machinery needs. This module can take all those Electronic, Structural and Mechanical parts you've been making and turn them into Machinery and Rocket Parts. As Machinery can be transferred between parts, it will automatically fill up all available storage spaces as they're produced, so you don't have to worry about manually transferring or going on EVA.       
+
+- Right click option: Start/Stop Machinery. Makes Machinery out of Electronic, Structural and Mechanical Parts. 
+- Right click option: Start/Stop Rocket Parts: Makes Rocket Parts out of Electronic, Structural and Mechanical Parts. 
