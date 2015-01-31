@@ -36,12 +36,17 @@ Sound good? Want to know more? Check out the firsttutorial for a more in-depth h
 [Insert Simple Flow Chart Here]
 
 [Tutorial 01 - Your first station/base](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15)     
-[-- Basic Life Support Equipment](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15#1-basic-life-support-equipment)     
-[-- Typical Launch Payloads](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15#2-typical-launch-payloads)     
-[-- Getting Started - Orbital version](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15#3-getting-started---orbital-version)     
-[-- Getting Started - Ground version](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15#4-getting-started---ground-version)     
+[-- 1. Basic Life Support Equipment](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15#1-basic-life-support-equipment)     
+[-- 2. Typical Launch Payloads](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15#2-typical-launch-payloads)     
+[-- 3. Getting Started - Orbital version](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15#3-getting-started---orbital-version)     
+[-- 4. Getting Started - Ground version](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15#4-getting-started---ground-version)     
 
    
 [Tutorial 02 - Basic Resource Utilization](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15)     
+[-- 1. Basic Resources](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15#1-basic-resources)     
+[-- 2. Finding Resources](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15#2-finding-resources)     
+[-- 3. Using Resources - Landed](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15#3-using-these-resources---landed)     
+[-- 4. Using Resources - Orbital Logistics](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15#4-using-these-resources---orbital-logistics)     
+
 [Tutorial 03 - Intermediate Resources and Maintenance](https://github.com/BobPalmer/MKS/wiki/Tutorial-03-Jan-15)    
 [Tutorial 04 - Building and Refueling Rockets](https://github.com/BobPalmer/MKS/wiki/Tutorial-04-Jan-15)
