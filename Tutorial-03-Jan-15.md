@@ -103,3 +103,9 @@ The MK3 Machinery Plant, for all your Machinery needs. This module can take all 
 
 - Right click option: Start/Stop Machinery. Makes Machinery out of Electronic, Structural and Mechanical Parts. 
 - Right click option: Start/Stop Rocket Parts: Makes Rocket Parts out of Electronic, Structural and Mechanical Parts. 
+     
+---
+
+There we have it. We've introduced intermediate Tier 2 resources, discussed refueling options and introduced two additional modules to make your station/base more self-sufficient.     
+
+Move on to the [final tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-04-Jan-15) to find out how to use those Rocket Parts!
