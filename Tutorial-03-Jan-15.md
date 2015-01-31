@@ -29,4 +29,23 @@ Welcome to the dawn of your industrial complex, starting with the MK3 Fabricator
 - Right click option: Start/Stop Mechanical Parts. Made from Chemicals and Metal. 
      
 Add one of these to your station or base, complete with the necessary storage for the parts you'll be making, and you'll be one step closer to a self-sufficient industrial complex. 
+      
 
+## 2. Refueling
+
+Arguably one of the most important features of any station or base is creating the ability to refuel and replenish ships. Now that we've created additional Food, Water and Oxygen from local resources (check [the previous tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15) if you missed it), we'll look at the two ways we can use local resources to make Liquid Fuel, Oxidizer and more. 
+
+### 1. Karbonite-based refueling
+
+[pics of drills, converters and distillers]
+
+The most straight-forward method of obtaining fuel is through the use of the Karbonite mod, developed to work with USI Kolonization Systems. The drills and converters will be familiar to anyone who's used Kethane or similar mods before. It works as follows:
+
+- **Karbonite drills** extract the Karbonite from the surface
+- **Karbonite tanks** store the extracted Karbonite
+- **Karbonite converters** convert Karbonite into either Liquid Fuel or Oxidizer (or LFO mix, which does both at the same time)
+- **Karbonite distillers** distill Karbonite into either Liquid Hydrogen or Monopropellant.     
+
+The converters and distillers come in two distinct sizes; 1.25m and 2.5m. The 1.25m variants are much lighter, but much less efficient - converting at a ratio of about 8 Karbonite per 1 unit of LFO mix. The 2.5m variants are the most efficient, but at a significant cost in weight.     
+
+Karbonite components are not manned modules, they're simple pieces of equipment that can be added onto your base or station to provide a cheap and easy method of converting local Karbonite into useful resources. All they require is power, and storage for the raw and finished resources. 
