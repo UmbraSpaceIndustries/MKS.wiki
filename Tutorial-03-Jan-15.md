@@ -48,4 +48,18 @@ The most straight-forward method of obtaining fuel is through the use of the Kar
 
 The converters and distillers come in two distinct sizes; 1.25m and 2.5m. The 1.25m variants are much lighter, but much less efficient - converting at a ratio of about 8 Karbonite per 1 unit of LFO mix. The 2.5m variants are the most efficient, but at a significant cost in weight.     
 
-Karbonite components are not manned modules, they're simple pieces of equipment that can be added onto your base or station to provide a cheap and easy method of converting local Karbonite into useful resources. All they require is power, and storage for the raw and finished resources. 
+Karbonite components are not manned modules, they're simple pieces of equipment that can be added onto your base or station to provide a cheap and easy method of converting local Karbonite into useful resources. All they require is power, and storage for the raw and finished resources. For more information, check out the Karbonite mod. 
+
+### 2. The MK3 Fuel Refinery
+
+[pic here]
+
+Not to be confused with the MK3 Refinery, the MK3 Fuel Refinery is capable of turning large quantities of water into either LFO mix (Liquid Fuel and Oxidizer) or LH2 and MP (Liquid Hydrogen and Monopropellant). Like all other USI Kolonization System modules, it must be manned, connected to your base/station, and have enough available Machinery, Spare Parts and storage for it's modules to work correctly. 
+     
+Additionally, the MK3 Fuel Refinery can assist the Biolab by creating additional Biomass from Substrate and Water. 
+
+- Right click option: Start/Stop LFO. Converts large quantities of Water into LFO. 
+- Right click option: Start/Stop LH2/MP. Converts large quantities of Water into Liquid Hydrogen and Monopropellant. 
+- Right click option: Start/Stop Biomass. Converts Substrate and Water into Waste Water, Biomass and CO2.      
+
+**A word of caution:** It is not advisable to leave the MK3 Fuel Refinery's modules activated and unattended. Each converter consumes 30 units of water per second, a total of 60 when running at 100% efficiency, more if the efficiency rating is higher. As Kerbals require Water to stay alive, it is advisable to have a large storage of water before using the MK3 Fuel Refinery as the conversion process **cannot be reversed**!
