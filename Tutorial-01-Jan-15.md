@@ -4,10 +4,10 @@ No matter whether you choose to build a base or a station, it's probably best to
 
 In this tutorial we'll look at:
 
-1. The Basic Life Support Equipment you'll be using
-2. Typical Launch Payloads (to help get you started)
-3. Getting Started - Orbital version
-4. Getting Started - Ground version
+1. [The Basic Life Support Equipment you'll be using](#1-basic-life-support-equipment)
+2. [Typical Launch Payloads](#2-typical-launch-payloads) (to help get you started)
+3. [Getting Started - Orbital version](#3-getting-started---orbital-version)
+4. [Getting Started - Ground version](#4-getting-started---ground-version)
 
 ---
    
