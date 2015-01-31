@@ -10,8 +10,8 @@ If you're reading this I will assume you know how to establish a base, add and a
 
 **Remember, before you launch any new payloads for your station/base, use the checklist:**
 - Does my new module have enough **Machinery + Spare Parts**?
-- Do I have **storage **for the required resources, intermediate and end products?
-- Can I **attach **it?
+- Do I have **storage** for the required resources, intermediate and end products?
+- Can I **attach** it?
 - Do I need to bring more **Kerbals**?
      
 ## 1. Intermediate Resources
