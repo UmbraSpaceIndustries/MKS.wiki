@@ -31,8 +31,11 @@ The Machinery plant only requires spare parts to function.
 ## Advanced resource utilization:
 - Use structural, mechanical, and electronic parts to make replacement machinery for your modules, spare parts, and even rocket parts to build ships.
 
-Sound good? Want to know more? Check out the second tutorial for a more in-depth how-to on your first orbital station!
+Sound good? Want to know more? Check out the firsttutorial for a more in-depth how-to on your first orbital station!
 
 [Insert Simple Flow Chart Here]
 
-[Tutorial 01 - Your first station/base](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15)
+[Tutorial 01 - Your first station/base](https://github.com/BobPalmer/MKS/wiki/Tutorial-01-Jan-15)     
+[Tutorial 02 - Basic Resource Utilization](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15)     
+[Tutorial 03 - Intermediate Resources and Maintenance](https://github.com/BobPalmer/MKS/wiki/Tutorial-03-Jan-15)    
+[Tutorial 04 - Building and Refueling Rockets](https://github.com/BobPalmer/MKS/wiki/Tutorial-04-Jan-15)
