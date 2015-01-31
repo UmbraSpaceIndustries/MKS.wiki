@@ -20,7 +20,7 @@ So you've managed to create some Metal, Polymers and Chemicals. Congratulations.
 
 ### The MK3 Fabricator
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5989396/71e3f3b2-a97e-11e4-8bff-a04761924b7f.png)     
 
 Welcome to the dawn of your industrial complex, starting with the MK3 Fabricator. It contains all the necessary equipment (providing you remember to include the Machinery and Spare Parts!) to turn all those basic resources into the intermediate Tier 2 resources - **Electronic, Structural and Mechanical Parts.** Everything else you'll need is fabricated from these parts; Machinery and Rocket Parts and made from these three resources. 
 
@@ -37,7 +37,7 @@ Arguably one of the most important features of any station or base is creating t
 
 ### 1. Karbonite-based refueling
 
-[pics of drills, converters and distillers]
+![](https://cloud.githubusercontent.com/assets/10761194/5989392/716cde80-a97e-11e4-975e-02a787108e6c.png)![](https://cloud.githubusercontent.com/assets/10761194/5989390/713dbfd8-a97e-11e4-98d6-54ce93f26d1a.png)![](https://cloud.githubusercontent.com/assets/10761194/5989391/7151a656-a97e-11e4-879f-9da0b540abce.png)     
 
 The most straight-forward method of obtaining fuel is through the use of the Karbonite mod, developed to work with USI Kolonization Systems. The drills and converters will be familiar to anyone who's used Kethane or similar mods before. It works as follows:
 
@@ -52,7 +52,7 @@ Karbonite components are not manned modules, they're simple pieces of equipment 
 
 ### 2. The MK3 Fuel Refinery
 
-[pic here]
+![](https://cloud.githubusercontent.com/assets/10761194/5989389/7129025a-a97e-11e4-98c7-8863fa96f546.png)     
 
 Not to be confused with the MK3 Refinery, the MK3 Fuel Refinery is capable of turning large quantities of water into either LFO mix (Liquid Fuel and Oxidizer) or LH2 and MP (Liquid Hydrogen and Monopropellant). Like all other USI Kolonization System modules, it must be manned, connected to your base/station, and have enough available Machinery, Spare Parts and storage for it's modules to work correctly. 
      
@@ -78,7 +78,7 @@ So eventually, you're going to need a way to replenish these spares, and replace
 
 Provided you have a suitable container of spares attached to your base, all you need is an engineer and a quick EVA to replenish these parts. Just EVA your engineer, walk over to the module, right click on it and select "perform maintenance". 
 
-[pic of maintenance]
+[wip]
 
 This will transfer any spare parts and machinery from available storage to your module. 
 
@@ -86,7 +86,7 @@ This will transfer any spare parts and machinery from available storage to your 
 
 ### 2. Automatic Transfer
 
-[pic of mobile repair shop]
+![](https://cloud.githubusercontent.com/assets/10761194/5989395/71bcbd88-a97e-11e4-9985-4eef7d35dcd0.png)     
 
 Introducing the MK3 Mobile Repair Shop. This module can recycle your recyclables, and create spare parts out of Metals, Polymers and Chemicals. In addition to this, **if the module is fully manned, it will automatically distribute Spare Parts to all the attached modules.**    
 
@@ -97,7 +97,7 @@ Simply add one of this to your station/base and you'll never have to worry about
 
 But what about Machinery, I hear you ask?
 
-[pic of Machinery Plant]
+![](https://cloud.githubusercontent.com/assets/10761194/5989393/717e9238-a97e-11e4-8b70-8622ba416acf.png)     
 
 The MK3 Machinery Plant, for all your Machinery needs. This module can take all those Electronic, Structural and Mechanical parts you've been making and turn them into Machinery and Rocket Parts. As Machinery can be transferred between parts, it will automatically fill up all available storage spaces as they're produced, so you don't have to worry about manually transferring or going on EVA.       
 
