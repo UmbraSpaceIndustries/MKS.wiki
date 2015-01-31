@@ -48,5 +48,5 @@ Sound good? Want to know more? Check out the firsttutorial for a more in-depth h
 [-- 3. Using Resources - Landed](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15#3-using-these-resources---landed)     
 [-- 4. Using Resources - Orbital Logistics](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15#4-using-these-resources---orbital-logistics)     
 
-[Tutorial 03 - Intermediate Resources and Maintenance](https://github.com/BobPalmer/MKS/wiki/Tutorial-03-Jan-15)    
-[Tutorial 04 - Building and Refueling Rockets](https://github.com/BobPalmer/MKS/wiki/Tutorial-04-Jan-15)
+[Tutorial 03 - Intermediate Resources and Maintenance](https://github.com/BobPalmer/MKS/wiki/Tutorial-03-Jan-15) (WIP)        
+[Tutorial 04 - Building and Refueling Rockets](https://github.com/BobPalmer/MKS/wiki/Tutorial-04-Jan-15) (WIP)
