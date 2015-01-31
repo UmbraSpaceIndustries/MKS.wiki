@@ -4,10 +4,10 @@ Now that you have some basic life support up and running, the next logical step 
 
 In this tutorial we'll look at:
 
-1. Basic Resources
-2. Finding Resources
-3. Using these Resources - Landed
-4. Using these Resources - Orbital Logistics
+1. [Basic Resources](#1-basic-resources)
+2. [Finding Resources](#2-finding-resources)
+3. [Using these Resources - Landed](#3-using-these-resources---landed)
+4. [Using these Resources - Orbital Logistics](#4-using-these-resources---orbital-logistics)
 
 ---
 
