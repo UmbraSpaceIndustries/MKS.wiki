@@ -2,9 +2,9 @@
 
 So far we've established a station/base, found and harvested resources, started processing them and developed some improved life support functions. In this tutorial we'll look at:
 
-1. Intermediate Resources
-2. Refueling
-3. Maintenance - Spare Parts and Machinery
+1. [Intermediate Resources](#1-intermediate-resources)
+2. [Refueling](#2-refueling)
+3. [Maintenance - Spare Parts and Machinery](#3-maintenance---spare-parts-and-machinery)
      
 If you're reading this I will assume you know how to establish a base, add and attach modules, harvest resources etc. If you're not sure about any of that, check out the previous tutorials.      
 
