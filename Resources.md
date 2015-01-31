@@ -1,4 +1,11 @@
+#### Simple Resources Flowchart
+
+(Courtesy of NihilRex)
+
+![](http://www.gliffy.com/go/publish/image/6858565/L.png)
+
 #### All Resources
+
 |**Resource** | **Density (t/unit, units/t)** | **Cost (&#x20ad;/unit, &#x20ad;/t)** | **Producers (units/day)** | **Consumers (units/day)** |
 | :------------ | :------------: | :------------: | :------------ | :------------ |
 | <h5>BioMass</h5> | 0.018<br>55.56 | 2.5<br>138.9 | <ul><li><sup>[[Aeroponics Module|Aeroponics Module#greenhouse]] (0.467)</sup></li><li><sup>[[BioLab|BioLab#biomass]] (7.01)</sup></li><ul> | <ul><li><sup>[[Kerbitat(tm)|Kerbitat(tm)#habitat]] (-0.467)</sup></li><li><sup>[[Mobile Refinery|Mobile Refinery#polymers]] (-7.01)</sup></li><ul> |
