@@ -101,7 +101,7 @@ For a basic station supporting 10 Kerbals, you will need:
 
 **The Kerbitat and Aeroponics Module require Machinery to work!**
 
-Fully loaded with the necessary machinery, all this weighs around 42 tons, or about 27 tons without the Machinery (which can be sent separately). Feel free to split it up into separate launches and dock in orbit of your preferred planetary body!
+Fully loaded with the necessary machinery, all this weighs around 42 tons, or about 27 tons without the Machinery (which can be sent separately - check [Tutorial 03 - Maintenance](https://github.com/BobPalmer/MKS/wiki/Tutorial-03-Jan-15#3-maintenance---spare-parts-and-machinery) for information). Feel free to split it up into separate launches and dock in orbit of your preferred planetary body!
 
 Here's an example of a pre-assembled station in the VAB, using the OKS Hub and Station Tubes to provide some structure and spacing:
 
