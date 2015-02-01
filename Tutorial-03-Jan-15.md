@@ -82,7 +82,7 @@ Provided you have a suitable container of spares attached to your base, all you 
 
 This will transfer any spare parts and machinery from available storage to your module. 
 
-**Note: At the time of writing this feature is temporarily broken and WIP**
+**Note: At the time of writing this feature only works with spare parts from radial supply tanks and Inflatable Logistics Modules**
 
 ### 2. Automatic Transfer
 
