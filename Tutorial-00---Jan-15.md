@@ -31,7 +31,7 @@ The Machinery plant only requires spare parts to function.
 ## Advanced resource utilization:
 - Use structural, mechanical, and electronic parts to make replacement machinery for your modules, spare parts, and even rocket parts to build ships.
 
-Sound good? Want to know more? Check out the firsttutorial for a more in-depth how-to on your first orbital station!
+Sound good? Want to know more? Check out the first tutorial for a more in-depth how-to on your first orbital station!
 
 [Insert Simple Flow Chart Here]
 
