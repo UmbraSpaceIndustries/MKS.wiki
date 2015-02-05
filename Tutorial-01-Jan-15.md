@@ -115,7 +115,7 @@ Note the size of the inflatable modules - be careful they don't collide when inf
 
 ![](https://cloud.githubusercontent.com/assets/10761194/5969016/544e0efa-a816-11e4-9242-50246b383089.png)
 
-That's all you need! Aside from the Kerbals that is. You'll want to fill the modules with Engineers first, then scientists and pilots. The efficiency page will tell you why you want Engineers first, for now - you just do. Fill the modules up (you'll need eight Kerbals) and fire it into space.
+That's all you need! Aside from the Kerbals that is. You'll want to fill the modules with Engineers first, then scientists and pilots. The [Efficiency](https://github.com/BobPalmer/MKS/wiki/Efficiency) page will tell you why you want Engineers first, for now - you just do. Fill the modules up (you'll need eight Kerbals) and fire it into space.
 
 The machinery and spare parts are very slowly consumed over time, so the station won't last forever, but it will support ten Kerbals for a long time. The modules above have enough spare parts to last around 8 Kerbal years. 
 
