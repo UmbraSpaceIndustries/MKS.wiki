@@ -238,4 +238,4 @@ Be aware that when you transfer resources from a ship using this method, you wil
 
 The Logistics hub does not have to be deployed in Orbit either - it will work just as well as part of a base on the ground.   
 
-When you're ready, feel free to check out the next tutorial on Intermediate Resources. 
+When you're ready, feel free to check out [the next tutorial on Intermediate Resources](https://github.com/BobPalmer/MKS/wiki/Tutorial-03-Jan-15). 
