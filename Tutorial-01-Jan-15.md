@@ -32,6 +32,7 @@ The Aeroponics Module houses the equipment for performing basic life support fun
 The Aeroponics Module cannot grow lots of edible plants without space to grow them in, and as such requires at least one Agriculture Module to operate. 
 
 - Right click option: Start/Stop Air Circulator. Turn this on to convert CO2 into Oxygen.
+- Right click option: Start/Stop Greenhouse. Turn this on to convert Compost into Biomass.
 - Right click option: Start/Stop Purify. Turn this on to convert Waste Water back into Water.
 
 **Requires Machinery and Spare Parts to function.** 
