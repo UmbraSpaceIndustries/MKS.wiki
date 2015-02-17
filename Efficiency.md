@@ -16,9 +16,11 @@ module has one workspace; each large workshop has five workspaces; each MKS
 dedicated workspace module has two workspaces, and each OKS dedicated workspace
 module has four workspaces.
 
-Efficiency equals the amount of work divided by the number of active **modules**.
-Efficiency is always zero for uncrewed ships; for crewed ships, efficiency has a
-minimum of 25% and a maximum of 250%.
+Efficiency equals the amount of work divided by the number of active **converters on modules**.
+For example, if your PDU is generating electricity, C3 is creating punchcards, Kerbitat is 
+composting and your Aeroponics is running the air purifier and greenhouse, that is a total of 5 
+active converters.  Efficiency is always zero for uncrewed ships; for crewed ships, efficiency 
+has a minimum of 25% and a maximum of 250%.
 
 Efficiency for Kerbitats and Aeroponics Modules is further modified by the number of
 deployed **inflatable** habitat modules and inflatable agricultural modules, respectively.
