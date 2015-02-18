@@ -183,7 +183,7 @@ So you've opted instead for an orbital station, and have probably read through t
 
 At a not-insignificant 15 tons, the Orbital Hub is a wonderful piece of equipment designed to make the life of a station commander that much simpler. What does it do? I'm glad you asked. It allows **the transfer of resources within the same SOI** (Sphere of Influence) for a small cost in LFO / Karbonite. It contains a small number of computer-controlled drones that will ship resources between any two locations you choose - all you have to do is pay the cost of transport in LFO or Karbonite. 
 
-**It does not let you transfer between different planets (e.g. Mun to Kerbin orbit), only within the same SOI - e.g. Munar orbit to the surface of the Mun, and you cannot transfer Karborundum (from K+) with the Logistics Hub.  If the destination changes orbit more than 10%, the transfer will be _LOST_**
+**It does not let you transfer between different planets (e.g. Mun to Kerbin orbit), only within the same SOI - e.g. Munar orbit to the surface of the Mun, and you cannot transfer Karborundum (from K+) with the Logistics Hub.  If the destination vessel changes orbit more than 10% after the transfer is initiated, the transfer will be _LOST_.**
 
 So how does it work?
 
