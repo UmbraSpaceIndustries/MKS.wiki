@@ -10,7 +10,7 @@ A logistics hub with accompanying automated delivery drones that can shuttle res
 
 #### Usage
 
-The Logistics Hub is used to send resources within a SOI. This can be to or from the vessel/base with the hub, or between any two vessels in that SOI. The transfer fuel will always be deducted from the vessel attached to the hub, so it is typically a good idea to have it connected to a large fuel supply or a mining setup (Drilling or skimming work great) It takes about 7 hours to transfer from surface to orbit, and about an hour for orbit to orbit. Exact times are dependent on the distance and gravity well. The fuel cost is also affected by the difference in inclination, and gravity wells and is then multiplied by transfer mass.
+The Logistics Hub is used to send resources within a SOI. This can be to or from the vessel/base with the hub, or between any two vessels in that SOI. The transfer fuel will always be deducted from the vessel attached to the hub, so it is typically a good idea to have it connected to a large fuel supply or a mining setup (Drilling or skimming work great) It takes about 7 hours to transfer from surface to orbit, and about an hour for orbit to orbit. Exact times are dependent on the distance and gravity well. The fuel cost is also affected by the difference in inclination, and gravity wells and is then multiplied by transfer mass.  If the destination changes orbit too greatly, about 10%, the transfer will fail.
 
 You can find a detailed tutorial at the end of [Tutorial 02- Orbital Logistics](https://github.com/BobPalmer/MKS/wiki/Tutorial-02-Jan-15#4-using-these-resources---orbital-logistics).
 
