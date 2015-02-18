@@ -20,6 +20,6 @@ You can find a detailed tutorial at the end of [Tutorial 02- Orbital Logistics](
 
 The Logistics Hub is not able to start or finish a transfer to hyperbolic orbits, orbits with very high eccentricity or when it is between two planes that are too different. For best results use circular equatorial orbits.
 
-The hub cannot initiate transfers when it is actively on the launchpad, and has to be wheeled off for that to be done while at the KSC.
+The hub cannot initiate transfers when it is actively on the launchpad, and has to be wheeled off for that to be done while at the KSC.  The source or destination should also be wheeled off the launchpad/runway before initiating transfers.
 
 [Karborundum](http://forum.kerbalspaceprogram.com/threads/93054) [can not be transferred](http://forum.kerbalspaceprogram.com/threads/79588-0-24-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-20-9%29-2014-09-12?p=1423228&viewfull=1#post1423228).
