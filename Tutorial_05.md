@@ -5,6 +5,8 @@
 
 The Proxy Logistics feature on the MKS Inflatable Storage Modules allows the transfer of resources between vessels without docking or otherwise connecting them as long as they are within 2,000 meters of each other, and landed. These transfers are done automatically by the mod, drawing from any Proxy logistics container in range bring itself to .01% capacity (20 units for most resources). If enough resources does not exist in local ILMs, it will balance the units spreading existing resources evenly.
 
+This feature allows for bases to be built near biome boundaries, with separated landed mining vessels transferring materials back to the base.  Small invisible solar powered rovers are handling the resource delivery in the background.  This can also be used for bases not using KAS/Flex-o-tubes or Kerbitrail Tubes to transfer resources between landed base vessels, including punchcards (using the specified antennas below).
+
 For the feature to be active, each vessel must have an ILM storage container. Any resource stored in the ILMs will be available for transfer between matching resource tanks automatically. 
 Note: matching ILM container types is not required, matching resource is. If you have an Agriculture/Mining ILM on one side, and a Life Support ILM on the other, you will still have automatic transfer of the only matching resource, Water. This means you will generally still want to match ILM types for full effectiveness.
 
