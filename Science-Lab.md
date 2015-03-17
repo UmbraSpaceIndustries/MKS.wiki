@@ -23,16 +23,16 @@ NOTE: This module counts as a Mobile Processing Lab for base contracts.
 [[SpareParts|Resources#spareparts]] | 0 | 5 |   | 0.0
 
 #### Converters
-These numbers assume 100% efficiency.  Adjust numbers according to your actual efficiency base on ratio to 100%.  For example, if you are at 50% efficiency, divide numbers below by 2.
+These numbers assume 100% efficiency.  Adjust numbers according to your actual efficiency, based on a ratio to 100%.  For example, if you are at 50% efficiency, divide numbers below by 2.
 
-Generators only function up to the available inputs or space for outputs.  If an input is being provided at less than the rate below, the converter will run at less than full capacity.
+Converters only function up to the available inputs or space for outputs.  If an input is being provided at less than the rate below, the converter will run at less than full capacity.
 
 #### Enriched Uranium (Centrifuge)
-**Resource** | **Units (per Kerbin day)** 
------------- | ------------- 
       RecipeInputs = Uraninite, 0.00085, ElectricCharge, 6,SpareParts,0.0000002125,Machinery,0.0000002125,PunchCards,0.00085
       RecipeOutputs = EnrichedUranium, 0.00085, False,Recyclables,0.000000425,true
 
+**Resource** | **Units (per Kerbin day)** 
+------------ | ------------- 
 [[EnrichedUranium|Resources#enricheduranium]] | **0**
 [[Recyclables|Resources#recyclables]] | **0**
 [[Uraninite|Resources#uraninite]] | -0
@@ -42,11 +42,11 @@ Generators only function up to the available inputs or space for outputs.  If an
 [[PunchCards|Resources#punchcards]] | -0
 
 #### Enriched Uranium (breeder)
-**Resource** | **Units (per Kerbin day)** 
------------- | ------------- 
       RecipeInputs = DepletedUranium, 0.00085, ElectricCharge, 18,SpareParts,0.0000002125,Machinery,0.0000002125,PunchCards,0.00085
       RecipeOutputs = EnrichedUranium, 0.000425, False,Recyclables,0.000000425,true
 
+**Resource** | **Units (per Kerbin day)** 
+------------ | ------------- 
 [[EnrichedUranium|Resources#enricheduranium]] | **0**
 [[Recyclables|Resources#recyclables]] | **0**
 [[depletedUranium|Resources#depleteduranium]] | -0
