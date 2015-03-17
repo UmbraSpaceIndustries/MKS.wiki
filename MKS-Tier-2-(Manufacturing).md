@@ -8,6 +8,8 @@ The Repair Shop converts Metals, Polymers, and Chemicals into SpareParts. It als
 
 The Fabricator converts Polymers, Chemicals, and Metal into ElectronicParts, MechanicalParts, and StructuralParts. The Machinery Plant converts those into Machinery or RocketParts.
 
+The Science Lab reprocesses spent uranium back into EnrichedUranium, and can centrifuge Uraninite into EnrichedUranium.  It also acts as a full Mobile Processing Lab for science and base contract purposes.
+
 #### Modules
 * [[Fabricator|Fabricator]]
 * [[Logistics Hub|Logistics Hub]]
@@ -15,6 +17,7 @@ The Fabricator converts Polymers, Chemicals, and Metal into ElectronicParts, Mec
 * [[Mobile Refinery|Mobile Refinery]]
 * [[Mobile Repair Shop|Mobile Repair Shop]]
 * [[Workspace Module|Workspace Module]]
+* [[Science Lab|Science Lab]]
 
 #### All Categories
 * [[MKS Tier 1 (Life Support)|MKS Tier 1 (Life Support)]]
