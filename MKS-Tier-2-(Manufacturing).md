@@ -10,8 +10,11 @@ The Fabricator converts Polymers, Chemicals, and Metal into ElectronicParts, Mec
 
 The Science Lab reprocesses spent uranium back into EnrichedUranium, and can centrifuge Uraninite into EnrichedUranium.  It also acts as a full Mobile Processing Lab for science and base contract purposes.
 
+All of these module except Logistic Hub, Science Lab, Workspace Module are at [[MK3]] size that is much bulky than MK2 size modules. Logistic Hub is at its unique form, and Science Lab and Workspace Module is at [[MK2]] size.
+
 #### Modules
 * [[Fabricator|Fabricator]]
+* [[Fuel Refinery|Fuel Refinery]]
 * [[Logistics Hub|Logistics Hub]]
 * [[Machinery Plant|Machinery Plant]]
 * [[Mobile Refinery|Mobile Refinery]]
