@@ -31,7 +31,9 @@ The [[Kerbitat(tm)|Kerbitat(tm)]] and the [[Aeroponics Module|Aeroponics Module]
 
 ##<a name="Kerbal Experience and Skills"></a>Kerbal Experience and Skills
 
-Kerbal Experience and Skill affect how much work each kerbal can do.  Each skill has a base rate (pilots = .5, scientists = 1, engineers 1.5) that is multiplied by 1/2 the number of stars they have, with a minimum of .05.  A 5 star engineer is worth 3.75, a 3 star scientist is worth 2.5, a 0 star pilot .05.
+Kerbal Experience and Skill affect how much work each kerbal can do.  Each skill has a base rate (pilots = .5, scientists = 1, engineers 1.5) multiplied by 1/2 the number of stars they have, with a minimum of .05.  
+
+A 5 star engineer is worth 3.75, a 3 star scientist is worth 1.5, a 0 star pilot .05.
 
 A base with 4 0 star pilots will rapidly devolve into a fraternity house.  A base with 4 5 star engineers will be so clean you could eat snacks off the floor.
 
@@ -52,7 +54,7 @@ This is a difficult question to answer a priori because of the large number of v
 
 A good rule of thumb is that every EXTRA habitat and agriculture inflatable beyond the first adds that much more capacity to the base.  This leaves extra capacity for [[catching up|FAQ#catching-up]] reactions when the station is brought in-focus after long times away.  So if you want an OKS base to hold 10 kerbals, start with 2 hab rings (10 kerbals for each additional) and 4 agriculture domes (5 kerbals for each additional).  Make sure you have at least level 1 engineers in the kerbitat and aeroponics.  The extra reactions will require power from the PDU and more punchcards from the C3, so you might need 1 kerbal in each but for a small base population you can get away with leaving the PDU and C3 empty (empty you get 25% efficiency).
 
-If you have higher-star engineers, you can get away with less inflatables, but remember the inflatable efficiency boost is a flat number, but the efficiency provided per kerbal depends on the number of workspaces and running reactions.  You don't want starting up your fuel refinery to suddenly make your Kerbitat fall behind!
+If you have higher-star engineers, you can get away with less inflatables, but remember the inflatable efficiency boost is a flat number, but the efficiency provided per kerbal depends on the number of workspaces and running reactions.  You don't want starting up your fuel refinery to suddenly make your Kerbitat fall behind!  Or the arrival of a bus full of 0 star pilots getting in everyone's way (lowering workspace/kerbal ratio).
 
 To understand how close to capacity you are running, compare the Efficiency number vs the reaction number after you have completed [[catching up|FAQ#catching-up]] reactions.  If the reaction number is the same as the efficiency number, you are at or above capacity.  Increase inflatables, get better kerbals (experience or skill), or start drawing straws.
 
