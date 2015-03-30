@@ -11,7 +11,7 @@ Alternatively, go through the following checklist:
 * Are the [[necessary inflatables|FAQ#no-habitationagricultural-module]] attached and inflated?
 * Are all the [[required resources|Reactions]] for the reaction present?
 * Is there storage space for the resources required for the module? (e.g. The Kerbitat and Aeroponics use Biomass and Compost but do not have storage for them!)
-* Are you using [[high star engineers and scientists|FAQ#stuff]]?
+* Are you using [[high star engineers and scientists|FAQ#kerbal-experience-and-skills]]?
 
 If you can confirm that you have done all of the above, and the system still isn't working, consider taking your problem to the [[forums|http://forum.kerbalspaceprogram.com/threads/79588-0-24-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-20-6%29-2014-08-26]]. (Remember to include your error_log.txt and screenshots if possible. It helps a lot!)
 
