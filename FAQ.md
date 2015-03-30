@@ -39,10 +39,12 @@ MKS/OKS currently does not utilize the Courage or Stupidity ratings, however EL 
 
 ## The right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
 
-[See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836&viewfull=1#post1386836): 0 effective Kerbals in the module (adjusted by [[kerbal experience and skill|FAQ#kerbal-experience-and-skills]]
-1.5 workspaces in the vessel(a Kerbal can use up to three).
-1 module reaction is currently active across the whole vessel.  More reactions decrease the work available per reaction.
-0 effective crew in this module.  Crew in the module gives a major boost to efficiency.  Crew outside the module gives a small boost.
+[See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836&viewfull=1#post1386836): 
+
+* 0 effective Kerbals in the module (adjusted by [[kerbal experience and skill|FAQ#kerbal-experience-and-skills]]
+* 1.5 workspaces in the vessel(a Kerbal can use up to three).
+* 1 module reaction is currently active across the whole vessel.  More reactions decrease the work available per reaction.
+* 0 effective crew in this module.  Crew in the module gives a major boost to efficiency.  Crew outside the module gives a small boost.
 
 ## How many kerbals can fit in a station?
 
@@ -53,6 +55,15 @@ A good rule of thumb is that every EXTRA habitat and agriculture inflatable beyo
 If you have higher-star engineers, you can get away with less inflatables, but remember the inflatable efficiency boost is a flat number, but the efficiency provided per kerbal depends on the number of workspaces and running reactions.  You don't want starting up your fuel refinery to suddenly make your Kerbitat fall behind!
 
 To understand how close to capacity you are running, compare the Efficiency number vs the reaction number after you have completed [[catching up|FAQ#catching-up]] reactions.  If the reaction number is the same as the efficiency number, you are at or above capacity.  Increase inflatables, get better kerbals (experience or skill), or start drawing straws.
+
+Remember
+
+* Don't mix OKS and MKS inflatables!
+* Each inflatable adds its rating *beyond the first*
+* OKS hab ring = 10 kerbals
+* OKS ag module = 5 kerbals
+* MKS/OKS inflatables = 2 kerbals
+* Kerbal skill and experience matters
 
 ##Catching Up
 (WIP)
