@@ -39,6 +39,8 @@ A base with 4 0 star pilots will rapidly devolve into a fraternity house.  A bas
 
 MKS/OKS currently does not utilize the Courage or Stupidity ratings, however EL does factor Stupidity and Skill in the Productivity and Vessel Productivity calculations.  Hire any Scientists and Engineers with Stupidity < .25 you see in the Astronaut Complex.  For best Productivity, place the Engineers and Scientists in Mk3 Modules.
 
+**NOTE**This makes it dangerous to test a base in Sandbox mode with L5 kerbals and bring it into a Career game with less experienced kerbals.  Design the base in Sandbox, import it into Career, and test it on Kerbin's surface before launching/assembling/sending to Duna.
+
 ##Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
 
 [See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836&viewfull=1#post1386836): 
