@@ -29,30 +29,37 @@ However, modules with multiple reactions on the same module will not require sep
 
 The [[Kerbitat(tm)|Kerbitat(tm)]] and the [[Aeroponics Module|Aeroponics Module]] both require at least one [[Habitation Module|Inflatable Habitation Module]] or [[Agriculture Module|Inflatable Agriculture Module]] respectively in order to function. The required modules do *not* need to be directly attached to the Kerbitat or Aeroponics module in order to function. However, they do need to be attached to the same vessel, and they do need to be inflated.  Each additional inflatable will give an additional 100% efficiency, more or less.
 
-###<a name="Kerbal Experience and Skills"></a>Kerbal Experience and Skills
+##<a name="Kerbal Experience and Skills"></a>Kerbal Experience and Skills
 
 Kerbal Experience and Skill affect how much work each kerbal can do.  Each skill has a base rate (pilots = .5, scientists = 1, engineers 1.5) that is multiplied by 1/2 the number of stars they have, with a minimum of .05.  A 5 star engineer is worth 3.75, a 3 star scientist is worth 2.5, a 0 star pilot .05.
 
 A base with 4 0 star pilots will rapidly devolve into a fraternity house.  A base with 4 5 star engineers will be so clean you could eat snacks off the floor.
 
-MKS/OKS currently does not utilize the Courage or Stupidity ratings, however EL does factor Stupidity in the Productivity and Vessel Productivity calculations.  Hire any Scientists and Engineers with Stupidity < .25 you see in the Astronaut Complex. 
+MKS/OKS currently does not utilize the Courage or Stupidity ratings, however EL does factor Stupidity and SKill in the Productivity and Vessel Productivity calculations.  Hire any Scientists and Engineers with Stupidity < .25 you see in the Astronaut Complex.  For best Productivity, place the Engineers and Scientists in Mk3 Modules.
 
 ## The right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
 
 [See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836&viewfull=1#post1386836): 0 effective Kerbals in the module (adjusted by [[kerbal experience and skill|FAQ#kerbal-experience-and-skills]]
 1.5 workspaces in the vessel(a Kerbal can use up to three).
 1 module reaction is currently active across the whole vessel.  More reactions decrease the work available per reaction.
-0 effective crew in this module
+0 effective crew in this module.  Crew in the module gives a major boost to efficiency.  Crew outside the module gives a small boost.
 
 ## How many kerbals can fit in a station?
 
 This is a difficult question to answer a priori because of the large number of variables.  The best and recommended way is to start small and work your way larger, but who has time for that?
 
-A good rule of thumb is that every EXTRA habitat and agriculture inflatable beyond the first adds that much more capacity to the base.  This leaves extra capacity for [[catching up|FAQ#catching-up]] reactions when the station is brought in-focus after long times away.  So if you want an OKS base to hold 10 kerbals, start with 2 hab rings (10 kerbals for each additional) and 4 agriculture domes (5 kerbals for each additional).  Make sure you have at least level 1 engineers in the kerbitat and aeroponics.  The extra reactions will require power from the PDU and more punchcards from the C3, so you might need 1 kerbal in each.  For a small base population you can get away with leaving the PDU and C3 empty (empty you get 25% efficiency).
+A good rule of thumb is that every EXTRA habitat and agriculture inflatable beyond the first adds that much more capacity to the base.  This leaves extra capacity for [[catching up|FAQ#catching-up]] reactions when the station is brought in-focus after long times away.  So if you want an OKS base to hold 10 kerbals, start with 2 hab rings (10 kerbals for each additional) and 4 agriculture domes (5 kerbals for each additional).  Make sure you have at least level 1 engineers in the kerbitat and aeroponics.  The extra reactions will require power from the PDU and more punchcards from the C3, so you might need 1 kerbal in each but for a small base population you can get away with leaving the PDU and C3 empty (empty you get 25% efficiency).
+
+If you have higher-star engineers, you can get away with less inflatables, but remember the inflatable efficiency boost is a flat number, but the efficiency provided per kerbal depends on the number of workspaces and running reactions.  You don't want starting up your fuel refinery to suddenly make your Kerbitat fall behind!
 
 To understand how close to capacity you are running, compare the Efficiency number vs the reaction number after you have completed [[catching up|FAQ#catching-up]] reactions.  If the reaction number is the same as the efficiency number, you are at or above capacity.  Increase inflatables, get better kerbals (experience or skill), or start drawing straws.
 
 ##Catching Up
-When off-focus, reactions don't actually occur.  When the station is brought back into focus, the reactions are "background processed" immediately.  This might leave some intermediate products since they weren't available for later processing steps until after the background processing completed.
+(WIP)
+When off-focus, reactions don't actually occur.  When the station is brought back into focus, the reactions are "background processed" immediately.  This might leave some intermediate products since they weren't available for later processing steps until after the background processing completed. 
+
+As long as all your waste and intermediate products are going down and your final products going up, you should be fine.
 
 To make sure your base is working, keep plenty of intermediate storage for all intermediate products, and focus your base periodically to give the reactions a chance to run. Start with 1 day, and increment as you feel comfortable.  Use Kerbal Alarm Clock to create a periodic alarm that resets when it triggers.
+
+For example, the C3 at the start of background processing is full, so no more punchcards are produced.  The other reactions draw down the punchards, and so the C3 starts running at max capacity ( Command is running at 25% in an empty C3).  After a few minutes, the C3 refills all the "background used" punchcards, and hits capacity again.  Now command is running 5.44% to refill the punchcards used by the current reactions.  If you did not wait the time for the catchup, during the next background processing step, the C3 would refill the punchcards, which will again be brought down by the reactions.
