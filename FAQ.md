@@ -33,11 +33,23 @@ The [[Kerbitat(tm)|Kerbitat(tm)]] and the [[Aeroponics Module|Aeroponics Module]
 
 Kerbal Experience and Skill affect how much work each kerbal can do.  Each skill has a base rate (pilots = .5, scientists = 1, engineers 1.5) that is multiplied by 1/2 the number of stars they have, with a minimum of .05.  A 5 star engineer is worth 3.75, a 3 star scientist is worth 2.5, a 0 star pilot .05.
 
+A base with 4 0 star pilots will rapidly devolve into a fraternity house.  A base with 4 5 star engineers will be so clean you could eat snacks off the floor.
+
+MKS/OKS currently does not utilize the Courage or Stupidity ratings, however EL does factor Stupidity in the Productivity and Vessel Productivity calculations.  Hire any Scientists and Engineers with Stupidity < .25 you see in the Astronaut Complex. 
+
 ## The right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
 
-[See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836&viewfull=1#post1386836): 0 Kerbals in the module
-1.5 workspaces (a Kerbal can use up to three)
-1 module reaction is currently active
+[See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836&viewfull=1#post1386836): 0 effective Kerbals in the module (adjusted by [[kerbal experience and skill|FAQ#kerbal-experience-and-skills]]
+1.5 workspaces in the vessel(a Kerbal can use up to three).
+1 module reaction is currently active across the whole vessel.  More reactions decrease the work available per reaction.
 0 effective crew in this module
 
-## How do I know how many kerbals I can fit in a station?
+## How many kerbals can fit in a station?
+
+This is a difficult question to answer a priori because of the large number of variables.  The best and recommended way is to start small and work your way larger, but who has time for that?
+
+A good rule of thumb is that every EXTRA habitat and agriculture inflatable beyond the first adds that much more capacity to the base.  This leaves extra capacity for [[catching up|FAQ#catchingup]] reactions when the station is brought in-focus after long times away.  So if you want an OKS base to hold 10 kerbals, start with 2 hab rings (10 kerbals for each additional) and 4 agriculture domes (5 kerbals for each additional).  Make sure you have at least level 1 engineers in the kerbitat and aeroponics.  The extra reactions will require power from the PDU and more punchcards from the C3, so you might need 1 kerbal in each.  For a small base population you can get away with leaving the PDU and C3 empty (empty you get 25% efficiency).
+
+To understand how close to capacity you are running, compare the Efficiency number vs the reaction number after you have completed [[catching up|FAQ#catchingup]] reactions.  If the reaction number is the same as the efficiency number, you are at or above capacity.  Increase inflatables, get better kerbals (experience or skill), or start drawing straws.
+
+##Catching Up
