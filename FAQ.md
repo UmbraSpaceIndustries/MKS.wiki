@@ -25,6 +25,8 @@ NOTE: Some resources, such as [[Machinery|Resources#machinery]] are not converte
 
 However, modules with multiple reactions on the same module will not require separate quantities of the non-consumable resources to function. I.E., if a module has two reactions on a module which require 350 Machinery, I will still only need 350 Machinery stored in the module if I activate both reactions at the same time. (Not 700)
 
+With full machinery, a reaction can run up to the efficiency number.  With less than full machinery, the reaction will run up to a percentage of the efficiency number.  If you have full machinery, and the reaction is less than the efficiency number, that reaction is not at full capacity, and you have headroom up to the efficiency number.
+
 ###<a name="No Habitation/Agricultural Module"></a>No Habitation/Agricultural Module
 
 The [[Kerbitat(tm)|Kerbitat(tm)]] and the [[Aeroponics Module|Aeroponics Module]] both require at least one [[Habitation Module|Inflatable Habitation Module]] or [[Agriculture Module|Inflatable Agriculture Module]] respectively in order to function. The required modules do *not* need to be directly attached to the Kerbitat or Aeroponics module in order to function. However, they do need to be attached to the same vessel, and they do need to be inflated.  Each additional inflatable will give an additional 100% efficiency, more or less.
