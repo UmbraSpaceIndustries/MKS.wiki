@@ -74,10 +74,12 @@ Remember
 
 ##Catching Up
 (WIP)
-When off-focus, reactions don't actually occur.  When the station is brought back into focus, the reactions are "background processed" immediately.  This might leave some intermediate products since they weren't available for later processing steps until after the background processing completed. 
+When off-focus, reactions don't actually occur continuously.  Every 6 hours, Regolith processes the backlog.  Because it can't do all the reaction simultaneously, this might leave some intermediate products since they weren't available for later processing steps until after the background processing completed.  To make sure your base runs effectively, you need to have at minimum, storage for 6 hours of each stage of intermediate products.
 
-As long as all your waste and intermediate products are going down and your final products going up while focused, you should be fine.
+Focus your base periodically to check in on the reactions and intermediate storage. Start with 1 day, and increment as you feel comfortable.  Use Kerbal Alarm Clock to create a periodic alarm that resets when it triggers.
 
-To make sure your base is working, keep plenty of intermediate storage for all intermediate products, and focus your base periodically to give the reactions a chance to run. Start with 1 day, and increment as you feel comfortable.  Use Kerbal Alarm Clock to create a periodic alarm that resets when it triggers.
+For example, starting with a fresh base, the Kerbitat cannot make more food in the first 6 hours because there is no Biomass to source from.  After the first 6 hours, there will be Waste.  The next run in 6 hours will turn that into Compost.  6 hours after that, the Aeroponics will turn that into Biomass.  And 6 hours after that the Kerbitat will turn it into food.  
 
-For example, the C3 at the start of background processing is full, so no more punchcards are produced.  The other reactions draw down the punchards, and so the C3 starts running at max capacity ( Command is running at 25% in an empty C3).  After a few minutes, the C3 refills all the "background used" punchcards, and hits capacity again.  Now command is running 5.44% to refill the punchcards used by the current reactions.  If you did not wait the time for the catchup, during the next background processing step, the C3 would refill the punchcards, which will again be brought down by the reactions.
+Because of the 6 hour Regolith cycle, it might appear that your base isn't processing intermediate products, or that it always has some intermediate left over.  This is normal because of the 6 hour cycling and the need for intermediates to be created for the next cycle.  
+
+When you refocus your base, your reactions will run at full efficiency to catch up with the items not processed while off-focus.  As long as your reactions are showing the intermediates dropping, your base should be fine.
