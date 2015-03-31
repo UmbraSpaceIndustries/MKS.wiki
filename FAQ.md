@@ -74,12 +74,12 @@ Remember
 
 ##Catching Up
 (WIP)
-When off-focus, reactions don't actually occur continuously.  Every 6 hours, Regolith processes the backlog.  Because it can't do all the reaction simultaneously, this might leave some intermediate products since they weren't available for later processing steps until after the background processing completed.  To make sure your base runs effectively, you need to have at minimum, storage for 6 hours of each stage of intermediate products.
+When off-focus, reactions don't actually occur continuously.  Every 6 hours, Regolith processes the backlog.  Because it can't do all the reactions simultaneously, this might leave some intermediate products since they weren't available for later processing steps until after the background processing completed.  To make sure your base runs effectively, you need to have at minimum, storage for 6 hours of each stage of intermediate products.
 
 Focus your base periodically to check in on the reactions and intermediate storage. Start with 1 day, and increment as you feel comfortable.  Use Kerbal Alarm Clock to create a periodic alarm that resets when it triggers.
 
-For example, starting with a fresh base, the Kerbitat cannot make more food in the first 6 hours because there is no Biomass to source from.  After the first 6 hours, there will be Waste.  The next run in 6 hours will turn that into Compost.  6 hours after that, the Aeroponics will turn that into Biomass.  And 6 hours after that the Kerbitat will turn it into food.  
-
 Because of the 6 hour Regolith cycle, it might appear that your base isn't processing intermediate products, or that it always has some intermediate left over.  This is normal because of the 6 hour cycling and the need for intermediates to be created for the next cycle.  
+
+For example, starting with a fresh base, the Kerbitat cannot make more food in the first 6 hours off focus because there is no Biomass to source from.  After the first 6 hours, there will be Waste.  The next run in 6 hours will turn that into Compost.  6 hours after that, the Aeroponics will turn that into Biomass.  And 6 hours after that the Kerbitat will turn it into food.  
 
 When you refocus your base, your reactions will run at full efficiency to catch up with the items not processed while off-focus.  As long as your reactions are showing the intermediates dropping, your base should be fine.
