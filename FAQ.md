@@ -37,7 +37,7 @@ Kerbal Experience and Skill affect how much work each kerbal can do.  Each skill
 
 A 5 star engineer is worth 3.75, a 3 star scientist is worth 1.5, a 0 star pilot .05.
 
-A base with 4 0 star pilots will rapidly devolve into a fraternity house.  A base with 4 5 star engineers will be so clean you could eat snacks off the floor.
+A base with four 0 star pilots will rapidly devolve into a fraternity house.  A base with four 5 star engineers will be so clean you could eat snacks off the floor.
 
 MKS/OKS currently does not utilize the Courage or Stupidity ratings, however EL does factor Stupidity and Skill in the Productivity and Vessel Productivity calculations.  Hire any Scientists and Engineers with Stupidity < .25 you see in the Astronaut Complex.  For best Productivity, place the Engineers and Scientists in Mk3 Modules.
 
