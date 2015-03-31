@@ -54,3 +54,4 @@ A refinery for taking in raw resources to refine them into the metal, polymers a
 
 
 #### FAQ
+Because ExoticMinerals and RareMetals require Chemicals and Metals to produce, the Chemicals and Metals reaction do not stop when their storage is full.
