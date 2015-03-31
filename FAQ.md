@@ -83,3 +83,8 @@ Because of the 6 hour Regolith cycle, it might appear that your base isn't proce
 For example, starting with a fresh base, the Kerbitat cannot make more food in the first 6 hours off focus because there is no Biomass to source from.  After the first 6 hours, there will be Waste.  The next run in 6 hours will turn that into Compost.  6 hours after that, the Aeroponics will turn that into Biomass.  And 6 hours after that the Kerbitat will turn it into food.  
 
 When you refocus your base, your reactions will run at full efficiency to catch up with the items not processed while off-focus.  As long as your reactions are showing the intermediates dropping, your base should be fine.
+
+Remember
+* If your base while focused shows all intermediates at zero, or dropping, you are fine.
+* Keep enough storage of intermediate products for at least 6 hours of production/consumption
+* It is normal for a re-focused base to have some intermediates.
