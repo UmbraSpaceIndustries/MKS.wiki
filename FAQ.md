@@ -88,3 +88,6 @@ Remember
 * If your base while focused shows all intermediates at zero, or dropping, you are fine.
 * Keep enough storage of intermediate products for at least 6 hours of production/consumption
 * It is normal for a re-focused base to have some intermediates.
+
+##My EC is dropping too fast
+The EC usage listed in the VAB is for a 100% efficiency reaction.  As efficiency can go above 100% the EC demand will go up.  This means fully solar powered stations will be difficult to maintain.  Not focusing your station unless it is in sunlight, and leaving your station before it enters a shadow could help.  Really though you should be running a PDU as soon as you unlock the tech.
