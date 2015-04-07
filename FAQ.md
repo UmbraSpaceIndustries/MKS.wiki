@@ -1,5 +1,16 @@
 [WIP]
+## Great mod, but how to do I connect these modules together?!
 
+There are three ways to connect the modules together:
+
+1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (retextured KAS pipes).  Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link.  The link created is a *hard* link - so no moving modules etc around after linking.  If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled.
+
+2. Use Expand-O-Tubes.  These are essentially modified Klaw grabber arms.  When using these, put the EoT on the mobile part of the base, and approach the stationary part.  Do *not* connect to an already expanded EoT on a non-focused vessel, or KRAKEN.
+
+3. Use Kerbitrail Docking Ports (retextured docking ports).  These can be used with Kerbitrail Kolony Tubes to dock, just like in stock.  Will require one on the stationary part of the base, and one on the mobile part of the base.
+
+And a fourth "option":
+4.  Design the whole base in the VAB/SPH, and use the C3 and Extraplanetary Launchpads Rocketparts to build the whole thing.  If you have a Logistics Hub, you can deliver RPs to the C3 without manual docking.  Be sure to place proper Punchcards-carrying antennas on the C3 and the new base, so they can share punchcards; and put a few life support containers (supplies and wastes) on the C3 so the kerbals there can survive in between resupply missions.  
 
 ## Help! My (insert module here) isn't working!
 
