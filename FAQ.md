@@ -29,11 +29,11 @@ Example:
 
 And a fourth "option":
 
-4.  Design the whole base in the VAB/SPH, and use the C3 and Extraplanetary Launchpads Rocketparts to build the whole thing.  If you have a Logistics Hub, you can deliver RPs to the C3 without manual docking.  Be sure to place proper Punchcards-carrying antennas on the C3 and the new base, so they can share punchcards; and put a few life support containers (supplies and wastes) on the C3 so the kerbals there can survive in between resupply missions.  
+4.  Design the whole base in the VAB/SPH, and use the C3 and Extraplanetary Launchpads Rocketparts to build the whole thing.  If you have a Logistics Hub, you can deliver RPs to the C3 without manual docking.  Be sure to place proper Punchcards-carrying antennas on the C3 and the new base, so they can share punchcards; solar panels for EC generation, and a few life support containers (supplies and wastes) on the C3 so the kerbals there can survive in between resupply missions.  
 
 Example:
 
-`(C3) -> Rocketparts Container -> Supplies Container -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc)`
+`(C3) -> Rocketparts Container -> Supplies Container -> Gigantor+Batteries -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc)`
 
 `Deliver Rocketparts using docking, or Logistics Hub`
 
