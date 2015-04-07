@@ -3,7 +3,7 @@
 
 There are three ways to connect the modules together:
 
-1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (retextured KAS pipes).  Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link.  The link created is a *hard* link - so no moving modules etc around after linking.  If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled.  
+1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (retextured KAS pipes).  Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link (range is 30ish meters).  The link created is a *hard* link - so no moving modules etc around after linking.  If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled.  
 
 Example:
 
@@ -17,11 +17,15 @@ Example:
 
 `    (Module)........EoT <- (Module on wheels or skycrane)`
 
+`...........................(this module is focused vessel)`
+
 3. Use Kerbitrail Docking Ports (retextured docking ports).  Use the Kerbitrail Kolony Tubes to extend the DP reach, and then just dock like in stock.  Will require one on the stationary part of the base, and one on the mobile part of the base.  
 
 Example:
 
 `    (Module) -> KDP........KDP <- KKT <- (Module on wheels or skycrane)`
+
+`Approach and dock like a typical docking - make sure ports are same height!`
 
 And a fourth "option":
 
