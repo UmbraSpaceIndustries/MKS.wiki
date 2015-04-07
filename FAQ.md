@@ -10,6 +10,7 @@ There are three ways to connect the modules together:
 3. Use Kerbitrail Docking Ports (retextured docking ports).  These can be used with Kerbitrail Kolony Tubes to dock, just like in stock.  Will require one on the stationary part of the base, and one on the mobile part of the base.
 
 And a fourth "option":
+
 4.  Design the whole base in the VAB/SPH, and use the C3 and Extraplanetary Launchpads Rocketparts to build the whole thing.  If you have a Logistics Hub, you can deliver RPs to the C3 without manual docking.  Be sure to place proper Punchcards-carrying antennas on the C3 and the new base, so they can share punchcards; and put a few life support containers (supplies and wastes) on the C3 so the kerbals there can survive in between resupply missions.  
 
 ## Help! My (insert module here) isn't working!
