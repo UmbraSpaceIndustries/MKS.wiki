@@ -7,9 +7,9 @@ There are three ways to connect the modules together:
 
 Example:
 
-`    (Module) -> FoT........FoT <- (Stationary module, on wheels or skycrane)`
-`........................^`
-`Kerbal on EVA connects using right-mouse-button menu Link option on both FoT`
+`    (Module) -> FoT........FoT <- (Stationary module, on wheels or skycrane)
+........................^
+Kerbal on EVA connects using right-mouse-button menu Link option on both FoT`
 
 2. Use Expand-O-Tubes.  These are essentially modified Klaw grabber arms.  When using these, put the EoT on the mobile part of the base, and approach the stationary part.  Do *not* connect to an already expanded EoT on a non-focused vessel, or KRAKEN (ie, don't put the EoT on the stationary part of your base, or else you will have to run at it with the mobile part, and switch to the stationary before contact).  
 
