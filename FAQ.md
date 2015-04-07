@@ -3,21 +3,29 @@
 
 There are three ways to connect the modules together:
 
-1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (retextured KAS pipes).  Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link.  The link created is a *hard* link - so no moving modules etc around after linking.  If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled.  Example:
+1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (retextured KAS pipes).  Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link.  The link created is a *hard* link - so no moving modules etc around after linking.  If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled.  
+
+Example:
 
 `    (Module) -> FoT........FoT <- (Stationary module, on wheels or skycrane)`
 
-2. Use Expand-O-Tubes.  These are essentially modified Klaw grabber arms.  When using these, put the EoT on the mobile part of the base, and approach the stationary part.  Do *not* connect to an already expanded EoT on a non-focused vessel, or KRAKEN.  Example:
+2. Use Expand-O-Tubes.  These are essentially modified Klaw grabber arms.  When using these, put the EoT on the mobile part of the base, and approach the stationary part.  Do *not* connect to an already expanded EoT on a non-focused vessel, or KRAKEN (ie, don't put the EoT on the stationary part of your base, or else you will have to run at it with the mobile part, and switch to the stationary before contact).  
+
+Example:
 
 `    (Module)........EoT <- (Module on wheels or skycrane)`
 
-3. Use Kerbitrail Docking Ports (retextured docking ports).  Use the Kerbitrail Kolony Tubes to extend the DP reach, and then just dock like in stock.  Will require one on the stationary part of the base, and one on the mobile part of the base.  Example:
+3. Use Kerbitrail Docking Ports (retextured docking ports).  Use the Kerbitrail Kolony Tubes to extend the DP reach, and then just dock like in stock.  Will require one on the stationary part of the base, and one on the mobile part of the base.  
+
+Example:
 
 `    (Module) -> KDP........KDP <- KKT <- (Module on wheels or skycrane)`
 
 And a fourth "option":
 
-4.  Design the whole base in the VAB/SPH, and use the C3 and Extraplanetary Launchpads Rocketparts to build the whole thing.  If you have a Logistics Hub, you can deliver RPs to the C3 without manual docking.  Be sure to place proper Punchcards-carrying antennas on the C3 and the new base, so they can share punchcards; and put a few life support containers (supplies and wastes) on the C3 so the kerbals there can survive in between resupply missions.  Example:
+4.  Design the whole base in the VAB/SPH, and use the C3 and Extraplanetary Launchpads Rocketparts to build the whole thing.  If you have a Logistics Hub, you can deliver RPs to the C3 without manual docking.  Be sure to place proper Punchcards-carrying antennas on the C3 and the new base, so they can share punchcards; and put a few life support containers (supplies and wastes) on the C3 so the kerbals there can survive in between resupply missions.  
+
+Example:
 
 `    (C3) -> Rocketparts Container -> Supplies Container -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc)`
 
