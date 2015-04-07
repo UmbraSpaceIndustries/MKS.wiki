@@ -7,7 +7,7 @@ There are three ways to connect the modules together:
 
 Example:
 
-`    (Module) -> FoT........FoT <- (Stationary module, on wheels or skycrane)`
+`(Module) -> FoT........FoT <- (Stationary module, on wheels or skycrane)`
 
 `Kerbal on EVA connects using right-mouse-button menu Link option on both FoT`
 
@@ -15,15 +15,15 @@ Example:
 
 Example:
 
-`    (Module)........EoT <- (Module on wheels or skycrane)`
+`(Module)........EoT <- (Module on wheels or skycrane)`
 
-`...........................(this module is focused vessel)`
+`.......................(this module is focused vessel)`
 
 3. Use Kerbitrail Docking Ports (retextured docking ports).  Use the Kerbitrail Kolony Tubes to extend the DP reach, and then just dock like in stock.  Will require one on the stationary part of the base, and one on the mobile part of the base.  
 
 Example:
 
-`    (Module) -> KDP........KDP <- KKT <- (Module on wheels or skycrane)`
+`(Module) -> KDP........KDP <- KKT <- (Module on wheels or skycrane)`
 
 `Approach and dock like a typical docking - make sure ports are same height!`
 
@@ -33,8 +33,8 @@ And a fourth "option":
 
 Example:
 
-`    (C3) -> Rocketparts Container -> Supplies Container -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc)`
-
+`(C3) -> Rocketparts Container -> Supplies Container -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc)`
+`Deliver Rocketparts using docking, or Logistics Hub`
 
 ## Help! My (insert module here) isn't working!
 
