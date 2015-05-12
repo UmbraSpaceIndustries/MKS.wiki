@@ -1,6 +1,28 @@
-This article covers Life Support for v0.21.1 with [TAC Life Support v0.10](http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
+This article covers Life Support for the USI collection of mods. USI Life Support Alpha version 0.1.2 is assumed. TAC Life Support is covered below.
 
-# Short Version
+# USI Life Support
+(http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27)
+
+USI Life Support is a simplified life support system that relies on two resources to keep your kernels alive:
+* Electric Charge (EC)
+* 'Supplies', or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
+
+EC is simply what is part of the stock game. Kerbals require 0.01 EC per minute. 
+Supplies are provided by USI Life Support containers. Kerbals consume 1.08 supplies per day (0.00005 per second) and containers provide 100, 500, 4500, 15000 supplies.
+
+Kerbals can go 15 days without supplies without incident. After 15 days, non-exceptional kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided supplies, they'll return to work. Orange-suited kerbals consume supplies, but they'll never quit.
+
+## Resource Loop
+Supplies are part of a simple resource loop: supplies -> mulch -> organics -> supplies
+
+Kerbals automatically produce one unit of mulch for each unit of supplies consumed. Mulch needs to be stored in a suitable container such as the Pioneer Module. Otherwise it's purged as its produced. Mulch can be immediately recycled back to supplies using only EC in a Greenhouse Module with a 50% efficiency rate and can process as much mulch as a single kerbal produces. Pioneer Modules process with a 50% efficiency rate for up to 4 kerbals. These modules bypass the organics resource step and go directly from mulch to supplies without need to have storage for organics. 
+
+An Aeroponics Modules with a Kerbitat processes with a 75% efficiency rate for up to 2 kerbals. Aeroponics processes up to two kerbals worth of mulch into organics and the Kerbitat can then process the organics into supplies. 
+
+# Using TAC Life Support with USI OKS/MKS:
+(http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
+
+## Short Version
 
 Just want to know how to keep your Kerbals alive, read this. If you want more details skip to the sections below.
 
@@ -14,9 +36,9 @@ In order to keep Kerbals alive, you will need
 * A stack of [[SpareParts|Resources#spareparts]]
 * Enough Energysupply to keep the Modules running (a rough estimation is 4 Energy per second and Kerbal)
 
-# Long Version
+## Long Version
 
-## Overview
+### Overview
 
 To survive, Kerbals need each (Kerbin-)Day
 * Water (0,242 u)
@@ -33,7 +55,7 @@ USI Kolonization Systems provide Converters to extend Life Support.
 * [[Aeroponics Module|Aeroponics Module]]
 * [[Kerbitat(tm)|Kerbitat(tm)]]
 
-## Resources Flows
+### Resources Flows
 
 There are three recycling circuits for each pair of the needed/produced Resources.
 
@@ -60,7 +82,7 @@ The values of this chart are taken from TAC LS v0.9.x, but the used modules are 
 
 [![Food Circuit](http://i.imgur.com/wlB2048.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
 
-## Additional Resources
+### Additional Resources
 
 While the essential Life-Support-Resources are in a closed circuit, the processing will need additional Resources to function.
 
@@ -68,7 +90,7 @@ While the essential Life-Support-Resources are in a closed circuit, the processi
 * [[SpareParts|Resources#spareparts]]
 * Energy
 
-## Efficiency
+### Efficiency
 
 [[Aeroponics Module|Aeroponics Module]] and [[Kerbitat(tm)|Kerbitat(tm)]] can support an unlimited number of Kerbals based on the number of available
 * [[Inflatable Agriculture Modules|Inflatable Agriculture Module]] and [[Inflatable Habitation Modules|Inflatable Habitation Module]] for MKS
