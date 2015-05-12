@@ -1,8 +1,6 @@
 This article covers Life Support for the USI collection of mods. USI Life Support Alpha version 0.1.2 is assumed. TAC Life Support is covered below.
 
 # USI Life Support for OKS/MKS
-(http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27)
-
 USI Life Support is a simplified life support system that relies on two resources to keep your kernels alive:
 * Electric Charge (EC)
 * 'Supplies', or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
@@ -18,6 +16,8 @@ Supplies are part of a simple resource loop: supplies -> mulch -> organics -> su
 Kerbals automatically produce one unit of mulch for each unit of supplies consumed. Mulch needs to be stored in a suitable container such as the Pioneer Module. Otherwise it's purged as its produced. Mulch can be immediately recycled back to supplies using only EC in a Greenhouse Module with a 50% efficiency rate and can process as much mulch as a single kerbal produces. Pioneer Modules process with a 50% efficiency rate for up to 4 kerbals. These modules bypass the organics resource step and go directly from mulch to supplies without need to have storage for organics. 
 
 An Aeroponics Modules with a Kerbitat processes with a 75% efficiency rate for up to 2 kerbals. Aeroponics processes up to two kerbals worth of mulch into organics and the Kerbitat can then process the organics into supplies. 
+
+[KSP Forum Thread]((http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27))
 
 # TAC Life Support for OKS/MKS:
 (http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
