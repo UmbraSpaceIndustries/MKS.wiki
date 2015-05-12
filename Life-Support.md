@@ -1,6 +1,6 @@
 This article covers Life Support for the USI collection of mods. USI Life Support Alpha version 0.1.2 is assumed. TAC Life Support is covered below.
 
-# USI Life Support
+# USI Life Support for OKS/MKS
 (http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27)
 
 USI Life Support is a simplified life support system that relies on two resources to keep your kernels alive:
@@ -19,7 +19,7 @@ Kerbals automatically produce one unit of mulch for each unit of supplies consum
 
 An Aeroponics Modules with a Kerbitat processes with a 75% efficiency rate for up to 2 kerbals. Aeroponics processes up to two kerbals worth of mulch into organics and the Kerbitat can then process the organics into supplies. 
 
-# Using TAC Life Support with USI OKS/MKS:
+# TAC Life Support for OKS/MKS:
 (http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
 
 ## Short Version
