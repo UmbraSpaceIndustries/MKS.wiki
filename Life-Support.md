@@ -16,19 +16,29 @@ Kerbals can go 15 days without supplies without incident. After 15 days, non-exc
 * Life Support Tank (1.25): 500 supplies (462 kerbal-days), inline mount
 * Life Support Tank (2.5): 4,500 supplies (4,166 kerbal-days), inline mount
 * Life Support Tank (3.75): 15,000 supplies (13,888 kerbal-days), inline mount
-* Nom-O-Matic 5000 Greenhouse: Converts mulch to supplies using EC
+* Nom-O-Matic 5000 Greenhouse: Produces supplies using mulch, EC
+### Parts in USI Kolonization Install
+* Pioneer Module (OKS/MKS): Produces supplies using mulch, EC and machinery
+* Aeroponics Module (OKS/MKS): Produces organics using mulch, EC and machinery
+* Kerbitat Module (OKS/MKS): Produces supplies using organics, EC and machinery
+Kolonization modules must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
 ## Resource Loop
 Supplies are part of a simple resource loop: supplies -> mulch -> organics -> supplies
 
-Kerbals automatically produce one unit of mulch for each unit of supplies consumed. Mulch needs to be stored in a suitable container such as the Pioneer Module. Otherwise it's purged as its produced. Mulch can be immediately recycled back to supplies using only EC in a Greenhouse Module with a 50% efficiency rate and can process as much mulch as a single kerbal produces. Pioneer Modules process with a 50% efficiency rate for up to 4 kerbals. These modules bypass the organics resource step and go directly from mulch to supplies without need to have storage for organics. 
+Kerbals automatically produce one unit of mulch for each unit of supplies consumed. Mulch needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as its produced. Mulch can be immediately recycled back to supplies using only EC in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much mulch as a single kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from efficiency bonuses. 
 
-An Aeroponics Modules with a Kerbitat processes with a 75% efficiency rate for up to 2 kerbals. Aeroponics processes up to two kerbals worth of mulch into organics and the Kerbitat can then process the organics into supplies. 
+Pioneer Modules process with a 50% efficiency rate. These modules bypass the organics resource step and go directly from mulch to supplies without need to have storage for organics. Throughput is governed by staffing.
 
-Component           | EC       | Supplies | Mulch    | Organics
---------------------|----------|----------|----------|----------
-Kerbal              |  0.01    | -0.0005  |  0.0005  | 
-Greenhouse          |  3.0     |  0.00025 | -0.0005  | 
+An Aeroponics Modules with a Kerbitat processes with a 75% efficiency rate. Aeroponics processes mulch into organics and the Kerbitat can then process the organics into supplies. Approximately two Aeroponics modules will be needed for each Kerbitat. 
+
+Component             | EC        | Supplies  | Mulch     | Organics  | Machinery | Recyclables
+----------------------|-----------|-----------|-----------|-----------|-----------|-----------
+Kerbal                |   0.01    | -0.0005   |  0.0005   |           |           | 
+Greenhouse            |   3.0     |  0.00025  | -0.0005   |           |           | 
+Pioneer (OKS/MKS)     |   6.0     |  0.0001   | -0.0002   |           | -0.000001 |  0.000001
+Aeroponics (OKS/MKS)  |  12.0     |           | -0.00005  |  0.000045 | -0.000001 |  0.000001
+Kerbitat (OKS/MKS)    |  12.0     |  0.0001   |           | -0.0001   | -0.000001 |  0.000001
 
 
 [KSP Forum: USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27)
