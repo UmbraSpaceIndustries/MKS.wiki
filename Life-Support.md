@@ -25,6 +25,12 @@ Kerbals automatically produce one unit of mulch for each unit of supplies consum
 
 An Aeroponics Modules with a Kerbitat processes with a 75% efficiency rate for up to 2 kerbals. Aeroponics processes up to two kerbals worth of mulch into organics and the Kerbitat can then process the organics into supplies. 
 
+Component           | EC       | Supplies | Mulch    | Organics
+--------------------|----------|----------|----------|----------
+Kerbal              |  0.01    | -0.0005  |  0.0005  | 
+Greenhouse          |  3.0     |  0.00025 | -0.0005  | 
+
+
 [KSP Forum: USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27)
 
 # TAC Life Support for OKS/MKS:
