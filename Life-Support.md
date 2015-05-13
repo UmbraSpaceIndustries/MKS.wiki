@@ -17,6 +17,7 @@ Kerbals can go 15 days without supplies without incident. After 15 days, non-exc
 * Life Support Tank (2.5): 4,500 supplies (4,166 kerbal-days), inline mount
 * Life Support Tank (3.75): 15,000 supplies (13,888 kerbal-days), inline mount
 * Nom-O-Matic 5000 Greenhouse: Produces supplies using mulch, EC
+
 ### Parts in USI Kolonization Install
 * Pioneer Module (OKS/MKS): Produces supplies using mulch, EC and machinery
 * Aeroponics Module (OKS/MKS): Produces organics using mulch, EC and machinery
