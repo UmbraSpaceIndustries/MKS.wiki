@@ -1,7 +1,7 @@
 This article covers Life Support for the USI collection of mods. USI Life Support Alpha version 0.1.2 is assumed. TAC Life Support is covered below.
 
 # USI Life Support for OKS/MKS
-USI Life Support is a simplified life support system that relies on two resources to keep your kernels alive:
+USI Life Support is a simplified life support system that relies on two resources to keep your kerbals alive:
 * Electric Charge (EC)
 * 'Supplies', or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
 
