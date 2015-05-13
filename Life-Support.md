@@ -10,7 +10,8 @@ Supplies are provided by USI Life Support containers. Kerbals consume 1.08 suppl
 
 Kerbals can go 15 days without supplies without incident. After 15 days, non-exceptional kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided supplies, they'll return to work. Orange-suited kerbals consume supplies, but they'll never quit.
 
-## USI Life Support Parts
+## USI Parts
+### Parts in USI Life Support Install
 * Life Support MiniPak: 100 supplies (92 kerbal-days), surface mount
 * Life Support Tank (1.25): 500 supplies (462 kerbal-days), inline mount
 * Life Support Tank (2.5): 4,500 supplies (4,166 kerbal-days), inline mount
