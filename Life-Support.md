@@ -6,9 +6,16 @@ USI Life Support is a simplified life support system that relies on two resource
 * 'Supplies', or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
 
 EC is simply what is part of the stock game. Kerbals require 0.01 EC per minute. 
-Supplies are provided by USI Life Support containers. Kerbals consume 1.08 supplies per day (0.00005 per second) and containers provide 100, 500, 4500, 15000 supplies.
+Supplies are provided by USI Life Support containers. Kerbals consume 1.08 supplies per day (0.00005 per second) and produce 1.08 units of mulch per day (0.00005 per second).
 
 Kerbals can go 15 days without supplies without incident. After 15 days, non-exceptional kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided supplies, they'll return to work. Orange-suited kerbals consume supplies, but they'll never quit.
+
+## USI Life Support Parts
+* Life Support MiniPak: 100 supplies (92 kerbal-days), surface mount
+* Life Support Tank (1.25): 500 supplies (462 kerbal-days), inline mount
+* Life Support Tank (2.5): 4,500 supplies (4,166 kerbal-days), inline mount
+* Life Support Tank (3.75): 15,000 supplies (13,888 kerbal-days), inline mount
+* Nom-O-Matic 5000 Greenhouse: Converts mulch to supplies using EC
 
 ## Resource Loop
 Supplies are part of a simple resource loop: supplies -> mulch -> organics -> supplies
