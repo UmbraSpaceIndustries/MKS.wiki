@@ -2,6 +2,14 @@
 
 _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.2_
 
+* [Overview](#overview)
+* [Workload Efficiency Due to Living Space and Crew Composition](#crewEfficiency)
+* [Workload Efficiency Due to Workspace](#workspaceEfficiency)
+* [Workload Efficiency Example](#workloadEfficiencyEx)
+* [Load Due to Machinery](#machineryLoad)
+* [Load Due to Input/Output Resources](#resourceLoad)
+
+##<a name="overview">Overview
 There are two types of _efficiency_ in a UKS system. One is _economic efficiency_. Economic efficiency is the ratio of how one resource gets converted into another resource. The stock ISRU part will convert ore into among other things monopropellant. It will consume 0.5 ore and 30 EC, and produce 1.0 monopropellant and do that every second. The _economic efficiency_ of this conversion could be stated as 1 ore:2 monopropellant, and we'll ignore EC here because we'll assume we're working in an environment where solar panels provide us with limitless EC. The _economic efficiency_ doesn't tell us how quickly we can convert ore to monopropellant, just that we'll need one unit of the former to produce two units of the latter.
 
 There is also a _workload efficiency_ which is what governs the throughput of the conversion. The ISRU part could produce as much as 1.0 monopropellant per second from 0.5 ore per second, but it can't produce more. That would be the 100% _workload efficient_ state of the IRSU. It could produce less, though. If your drill is only extracting 0.25 ore per second, you could only produce 0.5 monopropellant per second. You have a 50% _workload efficiency_. If you need more than 1.0 monopropellant per second, you'll need a 2nd ISRU. Stock component conversions can range from 0% to 100% _workload efficiency_ and are only limited by constraining the supply of input resources (the ore or the EC in this case) or by having no place to store the output resources in the case of a conversion that doesn't dump excess. 
@@ -22,7 +30,7 @@ Each module will display a workload efficiency value in the following format:
 
     Efficiency % [crewInModule k/ workspaces s/ converters m/ vesselCrewEff c] 
     
-#Workload Efficiency Due to Living Space and Crew Composition
+##<a name="crewEfficiency">Workload Efficiency Due to Living Space and Crew Composition
 Each kerbal has an experience level from 0 to 5 (number of stars next to them) and a profession which carries a multiplier of 1.5 for engineers, 1.0 for scientists, 0.5 for pilots. Tourists provide no value. Career factor is ½ their level times the value of their profession, with a minimum value of 0.05 given to level 0 pilots. Examples:
 * level 5 engineer would have an career factor of ½ * 5 * 1.5 = 3.75. 
 * level 3 scientist would have a career factor of ½ * 3 * 1.0 = 1.5. 
@@ -44,7 +52,7 @@ The first efficiency variable _moduleCrewEff_ (k) expressed above is the sum of 
 
 The last display variable _vesselCrewEff_ (c) expressed above is the sum of kerbal effectiveness modifiers for all kerbals on the vessel. For example, if our three kerbals above were on the base with happiness 0.57, all modules on the vessel would have a _vesselCrewEff_ value of (3.75 + 1.5 + 1.0) * 0.57 = 3.5625. This is again rounded to an integer for display purposes.
 
-#Workload Efficiency Due to Workspace
+##<a name="workspaceEfficiency">Workload Efficiency Due to Workspace
 Apart from living space, each module has workspace. The habitation modules and structural components (tubes, hubs, etc.) have 0 workspace. Mark-II modules such as the Pioneer Module, Aeroponics Module, and Kerbitat have workspace values of 1. Mark-III modules such as the Training Akademy and Mobile Refinery have workspace values of 5. The MKS Workspace Module has a workspace value of 2. The OKS Inflatable Workspace has a workspace value of 4. The efficiency modifier _workSpace_ (s) above is the sum of workspaces on the vessel. A bonus of 25% of the vessel capacity _vesselCap_ is given. Examples:
 * station with two Mark-II modules and an Inflatable Workspace and a total capacity of 6 would have (2 * 1) + 4 + (6 * 0.25) = 7.5 workspaces
 * base with 3 Mark-II modules, 2 Workspace Modules, and 1 Mark-III module and a total capcity of 16 would have (3 * 1) + (2 * 2) + (1 * 5) + (16 * 0.25) = 16 workspaces 
@@ -59,7 +67,7 @@ With these 5 variables we can begin to calculate the workload efficiency of a gi
     boundedEfficiency = 0.25 <= (workSpace/vesselCrew*moduleCrewEff + workSpace/vesselCrew/10)/converters <= 2.5
     totalEfficiency = boundedEfficiency + effParts
 
-### Example
+###<a name="workloadEfficiencyEx">Workload Efficiency Example
 Let's assume the following station crew:
 * level 5 engineer with an effectiveness modifier of 3.75
 * level 3 scientist with an effectiveness modifier of 1.5
@@ -125,14 +133,14 @@ And the Aeroponics Module would change again because of the increase to _vesselC
     boundedEfficiency: (11.5 / 4 * 2.25 + 11.5 / 4 / 10) / 4 = 1.69 (169%)
     totalEfficiency: 1.69 + 5 = 6.69 (669%)
 
-#Load Due to Machinery
+##<a name="machineryLoad">Load Due to Machinery
 Your _load_ is the __actual__ rate at which your converters are operating. It's governed by two factors:
 * the amount of machinery stored in the module
 * the amount of input resources available to the module, or the amount of storage for non-dumpable output resources
 
 Many UKS modules require machinery for the converters to operate. Machinery is slowly consumed and recyclables produced. Think of this as wear-and-tear on your equipment. Most modules have storage for 2000 machinery which allows them to realize the _workload efficiency_ above. If, however, the module is lacking machinery and by default modules typically only have 200 machinery stored, then the maximum _load_ for converters in that module would be 200 / 2000 = 10% of the _workload efficiency_ above. If your _workload efficiency_ is 250%, your _load_ with only 200 machinery on board would be limited to 25%. If your _workload efficiency_ is 1250% and you have 1000/2000 machinery, your _load_ would be limited to 1000 / 2000 * 1250% = 625%. Make sure you have a regular supply of machinery, or have set up a production chain to make machinery.
 
-#Load Due to Input/Output Resources
+##<a name="resourceLoad">Load Due to Input/Output Resources
 Your _load_ can fall below the above value if there aren't enough resources to consume. Example: we have a small base with a Pioneer Module with a _workload efficiency_ of 250%. The greenhouse converter can consume 0.0002 mulch/s and produce 0.0001 supplies/s when at a _workload efficiency_ of 100%. With our improved _workload efficiency_ of 250%, it can theoretically consume 0.0005 mulch/s and produce 0.00025 supplies/s. If we have 1000 machinery/2000, our _load_ can go no higher than 1000 / 2000 * 250% = 125% until we bring in more machinery. So we are now limited to consuming 0.00025 mulch/s and producing 0.000125 supplies/s. 
 
 The station has three kerbals on board each producing 0.00005 mulch/s or 0.00015 mulch/s combined. If there is mulch in storage, the greenhouse converter will run with a load of 125% consuming 0.00025 mulch/s. If the storage runs out, the converter will only have 0.00015 mulch/s to consume, which is 0.00015 / 0.0002 = 75% efficiency. Though the converter could run as high as 250% workload efficiency, it's limited to 125% due to the lack of machinery, and then to 75% due to the lack of input resources. 
