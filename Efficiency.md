@@ -1,5 +1,7 @@
 #Efficiency of OKS/MKS Modules
 
+_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.2_
+
 OKS/MKS modules cannot operate unmanned, and their efficiency varies based on the overall structure of your station and of the kerbals that operate it. There are a number of variables:
 * _vesselCap_ : Total capacity of the vessel
 * _workSpace_: Number of workspaces
