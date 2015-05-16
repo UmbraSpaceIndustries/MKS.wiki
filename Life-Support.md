@@ -1,6 +1,9 @@
 This article covers Life Support for the USI collection of mods. [USI Life Support Alpha version 0.1.2 is assumed](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27). TAC Life Support is covered below.
 
-# USI Life Support for UKS
+* [USI Life Support](#usi-ls)
+* [TAC Life Support](#tac-ls)
+
+#<a name="usi-ls">USI Life Support for UKS
 USI Life Support is a simplified life support system that relies on two resources to keep your kerbals alive:
 * Electric Charge (EC)
 * _Supplies_, or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
@@ -47,7 +50,7 @@ In terms of _economic efficiency_, the following recycling economies are possibl
 
 A 50% economic efficiency will double the initial supply. 100 units of supplies will produce 50 units after one recycling generation, another 25 after the 2nd, 12.5 after the 3rd. In the end 200 units of supplies can be consumed. At 90% economic efficiency 100 units of supplies will allow 1000 units to be consumed. There is currently no fully closed loop cycle without some form of ongoing resource extraction.
 
-# TAC Life Support for OKS/MKS:
+#<a name="tac-ls">TAC Life Support for OKS/MKS:
 (http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
 
 ## Short Version
