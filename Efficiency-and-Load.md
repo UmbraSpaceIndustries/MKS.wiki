@@ -64,7 +64,8 @@ There are a number of modules that benefit from having other modules on the vess
 
 With these 5 variables we can begin to calculate the workload efficiency of a given module:
 
-    boundedEfficiency = 0.25 <= (workSpace/vesselCrew*moduleCrewEff + workSpace/vesselCrew/10)/converters <= 2.5
+    boundedEfficiency = 
+      0.25 <= (workSpace/vesselCrew*moduleCrewEff + workSpace/vesselCrew/10)/converters <= 2.5
     totalEfficiency = boundedEfficiency + effParts
 
 ###<a name="workloadEfficiencyEx">Workload Efficiency Example
