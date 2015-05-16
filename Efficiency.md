@@ -87,21 +87,21 @@ The efficiency of the Aeroponics Module (and therefore of all operating converte
     boundedEfficiency: (11.5 / 3 * 2.25 + 11.5 / 3 / 10) / 1 = 9.01, limited to 2.5 (250%)
     totalEfficiency: 2.5 + 0 = 2.5 (250%)
 
-If we then inflate the Agricultural Module, we would have:
+If we then inflate the Agricultural Module we change _effParts_ from 0 to 5:
 
     totalEfficiency: 2.5 + 5 = 7.5 (750%)
 
-If we turn on the PDU in an unmanned module, the efficiency for the PDU converter would be:
+If we turn on the PDU in an unmanned module, we have _moduleCrewEff_ of 0 and we increase _converters_ from 1 to 2:
 
     boundedEfficiency: (11.5 / 3 * 0 + 11.5 / 3 / 10) / 2 = 0.191, limited to 0.25 (25%)
     totalEfficiency: 0.25 + 0 = 0.25 (25%)
 
-If we also turn on the greenhouse converter in the Pioneer manned by the pilot:
+If we also turn on the greenhouse converter in the Pioneer manned by the pilot, we have _moduleCrewEff_ of 1 and increase _converters_ from 2 to 3:
 
     boundedEfficiency: (11.5 / 3 * 1 + 11.5 / 3 / 10) / 3 = 1.41 (141%)
     totalEfficiency: 1.41 + 0 = 1.41 (141%)
 
-If we then also turn on the greenhouse in the Aeroponics Module, it would then change to:
+If we then also turn on the greenhouse in the Aeroponics Module, we then change _converters_ from 3 to 4:
 
     boundedEfficiency: (11.5 / 3 * 2.25 + 11.5 / 3 / 10) / 4 = 2.25 (225%)
     totalEfficiency: 2.25 + 5 = 7.25 (725%)
@@ -109,12 +109,12 @@ If we then also turn on the greenhouse in the Aeroponics Module, it would then c
 As would the efficiency of all of the other modules change as each converter is activated. Adding a 4th kerbal:
 * level 1 engineer with an effectiveness modifier of (1/2 * 1 * 1.5) * 1.5 = 1.125
 
-If stationed in the PDU would change it to:
+If stationed in the PDU, _moduleCrewEff_ of 1.125, and _vesselCrew_ increases from 3 to 4 but _converters_ remains unchanged because it was running previously:
 
     boundedEfficiency: (11.5 / 4 * 1.125 + 11.5 / 4 / 10) / 4 = 0.88 (88%)
     totalEfficiency: 0.88 + 0 = 0.88 (88%)
 
-And the Aeroponics Module would change again to:
+And the Aeroponics Module would change again because of the increase to _vesselCrew_:
 
     boundedEfficiency: (11.5 / 4 * 2.25 + 11.5 / 4 / 10) / 4 = 1.69 (169%)
     totalEfficiency: 1.69 + 5 = 6.69 (669%)
