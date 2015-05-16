@@ -28,7 +28,7 @@ Kerbals can go 15 days without supplies without incident. After 15 days, non-exc
 Kolonization modules must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
 ## Resource Economics
-Supplies are part of a simple resource loop: supplies -> mulch -> organics -> supplies
+Supplies are part of a simple resource loop: {supplies} -> {mulch} -> {organics} -> {supplies}
 
 Kerbals automatically produce one unit of mulch for each unit of supplies consumed. Mulch needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as its produced. Mulch can be immediately recycled back to supplies using only EC in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much mulch as a single kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
 
