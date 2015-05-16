@@ -108,9 +108,11 @@ As would the efficiency of all of the other modules change as each converter is 
 * level 1 engineer with an effectiveness modifier of (1/2 * 1 * 1.5) * 1.5 = 1.125
 
 If stationed in the PDU would change it to:
+
     boundedEfficiency: (11.5 / 4 * 1.125 + 11.5 / 4 / 10) / 4 = 0.88 (88%)
     totalEfficiency: 0.88 + 0 = 0.88 (88%)
 
 And the Aeroponics Module would change again to:
+
     boundedEfficiency: (11.5 / 4 * 2.25 + 11.5 / 4 / 10) / 4 = 1.69 (169%)
     totalEfficiency: 1.69 + 5 = 6.69 (669%)
