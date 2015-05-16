@@ -2,7 +2,9 @@
 
 _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.2_
 
-OKS/MKS modules cannot operate unmanned, and their efficiency varies based on the overall structure of your station and of the kerbals that operate it. There are a number of variables:
+OKS/MKS modules cannot operate unmanned, and their efficiency varies based on the overall structure of your station and of the kerbals that operate it. Efficiency does not change the ratio of conversions that take place on it. Three foos will still convert to two widgets, but at 100% efficiency you can convert 3:2 per tick, but at 200% efficiency you would convert 6:4 per tick. Efficiency impacts the total throughput.
+
+There are a number of variables:
 * _vesselCap_ : Total capacity of the vessel
 * _workSpace_: Number of workspaces
 * _livingSpace_: Number of living spaces
