@@ -1,14 +1,14 @@
-This article covers Life Support for the USI collection of mods. USI Life Support Alpha version 0.1.2 is assumed. TAC Life Support is covered below.
+This article covers Life Support for the USI collection of mods. [USI Life Support Alpha version 0.1.2 is assumed](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27). TAC Life Support is covered below.
 
-# USI Life Support for OKS/MKS
+# USI Life Support for UKS
 USI Life Support is a simplified life support system that relies on two resources to keep your kerbals alive:
 * Electric Charge (EC)
-* 'Supplies', or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
+* _Supplies_, or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
 
-EC is simply what is part of the stock game. Kerbals require 0.01 EC per minute. 
+EC is simply the electric charge which is part of the stock game (solar panels, batteries, etc). Kerbals require 0.01 EC per minute which is very little. A small battery will keep a kerbal alive for many, many days. 
 Supplies are provided by USI Life Support containers. Kerbals consume 1.08 supplies per day (0.00005 per second) and produce 1.08 units of mulch per day (0.00005 per second).
 
-Kerbals can go 15 days without supplies without incident. After 15 days, non-exceptional kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided supplies, they'll return to work. Orange-suited kerbals consume supplies, but they'll never quit.
+Kerbals can go 15 days without supplies without incident. After 15 days, non-exceptional kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided supplies, they'll return to work. Orange-suited kerbals consume supplies, but they'll never quit. Additionally, on Kerbin kerbals will not strike if below 50km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage supplies for ground bases and most atmospheric craft on Kerbin. 
 
 ## USI Parts
 ### Parts in USI Life Support Install
@@ -24,25 +24,28 @@ Kerbals can go 15 days without supplies without incident. After 15 days, non-exc
 * Kerbitat Module (OKS/MKS): Produces supplies using organics, EC and machinery
 Kolonization modules must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
-## Resource Loop
+## Resource Economics
 Supplies are part of a simple resource loop: supplies -> mulch -> organics -> supplies
 
-Kerbals automatically produce one unit of mulch for each unit of supplies consumed. Mulch needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as its produced. Mulch can be immediately recycled back to supplies using only EC in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much mulch as a single kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from efficiency bonuses. 
+Kerbals automatically produce one unit of mulch for each unit of supplies consumed. Mulch needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as its produced. Mulch can be immediately recycled back to supplies using only EC in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much mulch as a single kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
 
-Pioneer Modules process with a 50% efficiency rate. These modules bypass the organics resource step and go directly from mulch to supplies without need to have storage for organics. Throughput is governed by staffing.
+Component             | EC        | Supplies  | Mulch     | Organics  
+----------------------|-----------|-----------|-----------|-----------
+Kerbal                |   0.01    | -0.0005   |  0.0005   |           
+Greenhouse            |   3.0     |  0.00025  | -0.0005   |           
+Pioneer (OKS/MKS)     |   6.0     |  0.0001   | -0.0002   |           
+Aeroponics (OKS/MKS)  |  12.0     |           | -0.00005  |  0.000045 
+Kerbitat (OKS/MKS)    |  12.0     |  0.0001   |           | -0.0001   
 
-An Aeroponics Modules with a Kerbitat processes with a 75% efficiency rate. Aeroponics processes mulch into organics and the Kerbitat can then process the organics into supplies. Approximately two Aeroponics modules will be needed for each Kerbitat. 
+In terms of _economic efficiency_, the following recycling economies are possible:
+* `{supplies, EC} -> kerbal -> {mulch, EC} -> Nom-O-Matic Greenhouse -> {supplies}`  
+50% _economic efficiency_ at converting supplies to supplies. Requires a modest amount of EC to power greenhouse. Does not require staffing, 1 Nom-O-Matic will convert 1 kerbal in mulch.
+* `{supplies, EC} -> kerbal -> {mulch, EC} -> Pioneer Module Greenhouse -> {supplies}`  
+50% _economic efficiency_ at converting supplies to supplies. Requires a twice as much EC as Nom-O-Matic, can scale to support up to 10 kerbals worth of mulch but _workload efficiencies_ come into play and may be difficult to operate efficiently early on and will require staffing.
+* `{supplies, EC} -> kerbal -> {mulch, EC} -> Aeroponics Module Greenhouse -> {organics, EC} -> Kerbitat Habitat -> {supplies}`  
+90% _economic efficiency_ at converting supplies to supplies. Requires nearly 100x as much EC as Nom-O-Matic, can scale to support dozens of kerbals worth of mulch but _workload efficiencies_ come into play but can operate with very little staffing later in game. 
 
-Component             | EC        | Supplies  | Mulch     | Organics  | Machinery | Recyclables
-----------------------|-----------|-----------|-----------|-----------|-----------|-----------
-Kerbal                |   0.01    | -0.0005   |  0.0005   |           |           | 
-Greenhouse            |   3.0     |  0.00025  | -0.0005   |           |           | 
-Pioneer (OKS/MKS)     |   6.0     |  0.0001   | -0.0002   |           | -0.000001 |  0.000001
-Aeroponics (OKS/MKS)  |  12.0     |           | -0.00005  |  0.000045 | -0.000001 |  0.000001
-Kerbitat (OKS/MKS)    |  12.0     |  0.0001   |           | -0.0001   | -0.000001 |  0.000001
-
-
-[KSP Forum: USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27)
+A 50% economic efficiency will double the initial supply. 100 units of supplies will produce 50 units after one recycling generation, another 25 after the 2nd, 12.5 after the 3rd. In the end 200 units of supplies can be consumed. At 90% economic efficiency 100 units of supplies will allow 1000 units to be consumed. There is currently no fully closed loop cycle without some form of ongoing resource extraction.
 
 # TAC Life Support for OKS/MKS:
 (http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
