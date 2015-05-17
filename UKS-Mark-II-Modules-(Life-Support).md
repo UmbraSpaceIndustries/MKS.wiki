@@ -11,7 +11,7 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 * [Inflatable Agricultural Module](#agriculture)
 
 ##<a name="overview">Overview
-UKS Mark-II modules are the starting point for new orbiting and ground stations. All modules have a ground base design (MKS) and an orbital design (OKS). Mark-II modules are focused on general life support and are necessary first steps before moving on to Mark-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com/threads/100385-1-02-Community-Tech-Tree-2-1-last-updated-06-05-15).
+UKS Mark-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). Mark-II modules are focused on general life support and are necessary first steps before moving on to Mark-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com/threads/100385-1-02-Community-Tech-Tree-2-1-last-updated-06-05-15).
 
 Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how kerbal life support functions.
 
