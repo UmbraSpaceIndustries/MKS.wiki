@@ -1,9 +1,10 @@
-This article covers Life Support for the USI collection of mods. [USI Life Support Alpha version 0.1.2 is assumed](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27). TAC Life Support is covered below.
+##<a name="usi-ls">Life Support in USI Kolonization System (UKS)
+This is based on [USI Life Support Alpha](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27) version 0.1.2. TAC Life Support is covered below and is not current for KSP 1.0.2.
 
 * [USI Life Support](#usi-ls)
 * [TAC Life Support](#tac-ls)
 
-#<a name="usi-ls">USI Life Support for UKS
+##<a name="usi-ls">USI Life Support for USI Kolonization System (UKS)
 USI Life Support is a simplified life support system that relies on two resources to keep your kerbals alive:
 * Electric Charge (EC)
 * _Supplies_, or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
@@ -13,7 +14,6 @@ Supplies are provided by USI Life Support containers. Kerbals consume 1.08 suppl
 
 Kerbals can go 15 days without supplies without incident. After 15 days, non-exceptional kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided supplies, they'll return to work. Orange-suited kerbals consume supplies, but they'll never quit. Additionally, on Kerbin kerbals will not strike if below 50km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage supplies for ground bases and most atmospheric craft on Kerbin. 
 
-## USI Parts
 ### Parts in USI Life Support Install
 * Life Support MiniPak: 100 supplies (92 kerbal-days), surface mount
 * Life Support Tank (1.25): 500 supplies (462 kerbal-days), inline mount
@@ -27,7 +27,7 @@ Kerbals can go 15 days without supplies without incident. After 15 days, non-exc
 * Kerbitat Module (OKS/MKS): Produces supplies using organics, EC and machinery
 Kolonization modules must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
-## Resource Economics
+### Resource Economics
 Supplies are part of a simple resource loop: {supplies} -> {mulch} -> {organics} -> {supplies}
 
 Kerbals automatically produce one unit of mulch for each unit of supplies consumed. Mulch needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as its produced. Mulch can be immediately recycled back to supplies using only EC in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much mulch as a single kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
@@ -50,10 +50,10 @@ In terms of _economic efficiency_, the following recycling economies are possibl
 
 A 50% economic efficiency will double the initial supply. 100 units of supplies will produce 50 units after one recycling generation, another 25 after the 2nd, 12.5 after the 3rd. In the end 200 units of supplies can be consumed. At 90% economic efficiency 100 units of supplies will allow 1000 units to be consumed. There is currently no fully closed loop cycle without some form of ongoing resource extraction.
 
-#<a name="tac-ls">TAC Life Support for OKS/MKS:
+##<a name="tac-ls">TAC Life Support for OKS/MKS:
 (http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
 
-## Short Version
+### Short Version
 
 Just want to know how to keep your Kerbals alive, read this. If you want more details skip to the sections below.
 
@@ -67,7 +67,7 @@ In order to keep Kerbals alive, you will need
 * A stack of [[SpareParts|Resources#spareparts]]
 * Enough Energysupply to keep the Modules running (a rough estimation is 4 Energy per second and Kerbal)
 
-## Long Version
+### Long Version
 
 ### Overview
 
