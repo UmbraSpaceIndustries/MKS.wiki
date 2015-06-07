@@ -34,4 +34,4 @@
 | <h5>WasteWater</h5> | 0.001<br>1000.0 | 0.0<br>0 | <ul><li><sup>[[One Kerbal|One Kerbal#life-(can-not-be-switched-off)]] (0.494)</sup></li><li><sup>[[Aeroponics Module: Greenhouse|Aeroponics Module#greenhouse]] (0.988)</sup></li><li><sup>[[BioLab: Conpost|BioLab#compost]] (14.8)</sup></li><li><sup>[[BioLab: BioMass|BioLab#biomass]] (14.8)</sup></li><ul> | <ul><li><sup>[[Aeroponics Module: Purify|Aeroponics Module#purify]] (-445.0)</sup></li><ul> |
 | <h5>Water</h5> | 0.001<br>1000.0 | 0.0<br>0.1 | <ul><li><sup>[[Aeroponics Module: Purify|Aeroponics Module#purify]] (404.0)</sup></li><ul> | <ul><li><sup>[[One Kerbal|One Kerbal#life-(can-not-be-switched-off)]] (-0.449)</sup></li><li><sup>[[Aeroponics Module: Greenhouse|Aeroponics Module#greenhouse]] (-0.899)</sup></li><li><sup>[[BioLab: Compost|BioLab#compost]] (-13.5)</sup></li><li><sup>[[BioLab: BioMass|BioLab#biomass]] (-13.5)</sup></li><ul> |
 
-()[https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg]
+[](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg)
