@@ -54,7 +54,7 @@ A 50% economic efficiency will double the initial supply. 100 units of supplies 
 ###<a name="usi-ls-flow">Resource Flow as of USI-LS 0.1.2 and UKS 0.30.4
 <img src='https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg'>
 
-There is currently no fully closed loop cycle without some form of ongoing resource extraction.
+There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to water and substrate is required for self-sustaining colonies.
 
 ##<a name="tac-ls">TAC Life Support for OKS/MKS:
 (http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
