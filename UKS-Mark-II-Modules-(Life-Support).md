@@ -66,7 +66,7 @@ ElectricCharge  | 120,000     | 120,000
 XenonGas        | 0           | 250
 
 ##<a name="habitation">Inflatable Habitation Module
-Inflatable Habitation Modules are the only way currently to create living space on your vessels which contributes to kerbal happiness, and therefore workload efficiency. Inflatable Habitation Modules vary between MKS and OKS. MKS Habitation Module unlocks later and has living space for fewer kerbals, but it is cheaper and is portable and can be moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed. Further, the provide a better efficiency boost to the [Kerbitat Module](#kerbitat). OKS Habitation Module can also be occupied and increases the capacity of the vessel. Modules must be inflated for living space to be recognized for workload efficiency. 
+Inflatable Habitation Modules are the only way currently to create living space on your vessels which contributes to kerbal happiness, and therefore workload efficiency. Inflatable Habitation Modules vary between MKS and OKS. MKS Habitation Module unlocks later and has living space for fewer kerbals, but it is cheaper and is portable and can be moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed. Further, it provides an efficiency boost to the [Kerbitat Module](#kerbitat). OKS Habitation Module can also be occupied and increases the capacity of the vessel. Modules must be inflated for living space to be recognized for workload efficiency. 
 
 ### OKS Inflatable Habitation Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short Term Habitation
