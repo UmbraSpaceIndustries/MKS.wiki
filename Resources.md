@@ -24,30 +24,36 @@ These will be covered separately, but the principles here apply to them as well.
 ##<a name="resources">UKS Resources
 UKS relies on the Community Resource Pack to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types.
 
-Resource        | Density    | Cost      | Flow Mode             | Transfer
-----------------|------------|-----------|-----------------------|---------
-Supplies        | 0.001      |   0.0008  | ALL_VESSEL            | PUMP
-Mulch           | 0.0016     |   0.3     | ALL_VESSEL            | PUMP
+##USI-LS Resources
+These are provided by USI Life Support
 
-Resource        | Density    | Cost      | Flow Mode             | Transfer
-----------------|------------|-----------|-----------------------|---------
-_Water_         | 0.001      |   0.0008  | ALL_VESSEL            | PUMP
-_Substrate_     | 0.0016     |   0.3     | ALL_VESSEL            | PUMP
-_MetallicOre_   | 0.0055     |   1.76    | ALL_VESSEL            | PUMP
-_Minerals_      | 0.0027     |   0.80    | ALL_VESSEL            | PUMP
-_Uraninite_     | 0.0075     |   0.7     | ALL_VESSEL            | PUMP
-Organics        | 0.001      |   5.0     | ALL_VESSEL            | PUMP
-Polymers        | 0.00104    |   8.0     | ALL_VESSEL            | PUMP
-Metals          | 0.0078     |  14.24    | ALL_VESSEL            | PUMP
-Chemicals       | 0.0025     |  16.0     | ALL_VESSEL            | PUMP
-LqdHydrogen     | 0.00007085 |   0.03675 | STACK_PRIORITY_SEARCH | PUMP
-EnrichedUranium | 0.01097    | 865.0     | NO_FLOW               | NONE
-RareMetals      | 0.0078     | 140.0     | ALL_VESSEL            | PUMP
-ExoticMinerals  | 0.0025     | 160.0     | ALL_VESSEL            | PUMP
-DepletedUranium | 0.01097    |   0.0     | NO_FLOW               | NONE
-Recyclables     | 0.00378    |   7.0     | ALL_VESSEL            | PUMP
-Machinery       | 0.00378    |  15.8     | ALL_VESSEL            | PUMP
-RocketParts     | 0.0025     |   5.0     | ALL_VESSEL            | PUMP
+Resource        | Density    | Cost      | Flow Mode      | Transfer
+----------------|------------|-----------|----------------|---------
+Supplies        | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
+Mulch           | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+
+##UKS Resources
+These are provided by USI Kolonization Systems
+
+Resource        | Density    | Cost      | Flow Mode      | Transfer
+----------------|------------|-----------|----------------|---------
+_Water_         | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
+_Substrate_     | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+_MetallicOre_   | 0.0055     |   1.76    | ALL_VESSEL     | PUMP
+_Minerals_      | 0.0027     |   0.80    | ALL_VESSEL     | PUMP
+_Uraninite_     | 0.0075     |   0.7     | ALL_VESSEL     | PUMP
+Organics        | 0.001      |   5.0     | ALL_VESSEL     | PUMP
+Polymers        | 0.00104    |   8.0     | ALL_VESSEL     | PUMP
+Metals          | 0.0078     |  14.24    | ALL_VESSEL     | PUMP
+Chemicals       | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
+LqdHydrogen     | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
+EnrichedUranium | 0.01097    | 865.0     | NO_FLOW        | NONE
+RareMetals      | 0.0078     | 140.0     | ALL_VESSEL     | PUMP
+ExoticMinerals  | 0.0025     | 160.0     | ALL_VESSEL     | PUMP
+DepletedUranium | 0.01097    |   0.0     | NO_FLOW        | NONE
+Recyclables     | 0.00378    |   7.0     | ALL_VESSEL     | PUMP
+Machinery       | 0.00378    |  15.8     | ALL_VESSEL     | PUMP
+RocketParts     | 0.0025     |   5.0     | ALL_VESSEL     | PUMP
 
 Every resource type has a _density_. A ship that brings a given volume of `MetallicOre` to orbit for processing expecting to return a comparable volume of `Metals` should be prepared to carry 40% more payload mass due to the higher density of `Metals` over `MetallicOre`. 
 
