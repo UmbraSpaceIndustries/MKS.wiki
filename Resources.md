@@ -3,13 +3,20 @@
 _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
 
 * [Overview](#overview)
-* [UKS Resources](#resources)
+* [Resources](#resources)
+    * [USI-LS Resources](#resources-usils)
+    * [UKS Resources](#resources-uks)
 * [Resource Detection and Extraction](#extraction)
-* [MEU-500 Drill](#mks_drill_01)
-* [MEU-750 Drill](#mks_drill_02)
+    * [MEU-500 Drill](#mks_drill_01)
+    * [MEU-750 Drill](#mks_drill_02)
 * [Resource Conversion](#conversion)
+    * [Life Support](#conversion-ls)
+    * [Fuel](#conversion-fuel)
+    * [Refining](#conversion-ref)
+    * [Fabrication](#conversion-fab)
 
-##<a name="overview">Overview
+
+##<a name="overview" />Overview
 KSP includes a number of stock resources that players should be familiar with: `ElectricCharge`, `LiquidFuel`, `Oxidizer`, `Monopropellant`, `XenonGas`. `IntakeAir` is a special type of resource which cannot be stored but must be present for air-breathing engines to operate. Until KSP 1.0, resources could only be acquired in a stock game by building them into a vessel at KSC. KSP 1.0 introduces a new resource `Ore` as well as the ability to extract resources while away from KSC and use them for other purposes, generally called _In Situ Resource Utilization_ (ISRU). KSP stock resource extraction and conversion is not covered here, but is covered on the [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
 
 USI Kolonization Systems (UKS) and [[USI Life Support (USI-LS)|Life-Support]] add a number of additional resources that can be used to simulate everything from life support to permitting construction of vessels off-world. Fully operational colonies will require a number of different vessel modules with operational converters forming significant supply chains to manage. These can be easily built up in stages allowing for a sense of progression within the game. Life support resources are covered in a [[separate life support page|Life-Support]]. Life support is optional, as is the type of life support players wish to use. 
@@ -21,39 +28,39 @@ Two other USI modules add additional resources and accompanying parts:
 
 These will be covered separately, but the principles here apply to them as well.
 
-##<a name="resources">UKS Resources
+##<a name="resources" />UKS Resources
 UKS relies on the Community Resource Pack to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types.
 
-##USI-LS Resources
+##<a name="resources-usils" />USI-LS Resources
 These are provided by USI Life Support
 
-Resource        | Density    | Cost      | Flow Mode      | Transfer
-----------------|------------|-----------|----------------|---------
-Supplies        | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
-Mulch           | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+Resource                                        | Density    | Cost      | Flow Mode      | Transfer
+------------------------------------------------|------------|-----------|----------------|---------
+<a name="res-supplies" />       Supplies        | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
+<a name="res-mulch" />          Mulch           | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
 
-##UKS Resources
+##<a name="resources-uks" />UKS Resources
 These are provided by USI Kolonization Systems
 
-Resource        | Density    | Cost      | Flow Mode      | Transfer
-----------------|------------|-----------|----------------|---------
-_Water_         | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
-_Substrate_     | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
-_MetallicOre_   | 0.0055     |   1.76    | ALL_VESSEL     | PUMP
-_Minerals_      | 0.0027     |   0.80    | ALL_VESSEL     | PUMP
-_Uraninite_     | 0.0075     |   0.7     | ALL_VESSEL     | PUMP
-Organics        | 0.001      |   5.0     | ALL_VESSEL     | PUMP
-Polymers        | 0.00104    |   8.0     | ALL_VESSEL     | PUMP
-Metals          | 0.0078     |  14.24    | ALL_VESSEL     | PUMP
-Chemicals       | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
-LqdHydrogen     | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
-EnrichedUranium | 0.01097    | 865.0     | NO_FLOW        | NONE
-RareMetals      | 0.0078     | 140.0     | ALL_VESSEL     | PUMP
-ExoticMinerals  | 0.0025     | 160.0     | ALL_VESSEL     | PUMP
-DepletedUranium | 0.01097    |   0.0     | NO_FLOW        | NONE
-Recyclables     | 0.00378    |   7.0     | ALL_VESSEL     | PUMP
-Machinery       | 0.00378    |  15.8     | ALL_VESSEL     | PUMP
-RocketParts     | 0.0025     |   5.0     | ALL_VESSEL     | PUMP
+Resource                                        | Density    | Cost      | Flow Mode      | Transfer
+------------------------------------------------|------------|-----------|----------------|---------
+<a name="res-water" />          _Water_         | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
+<a name="res-substrate" />      _Substrate_     | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+<a name="res-metallicore" />    _MetallicOre_   | 0.0055     |   1.76    | ALL_VESSEL     | PUMP
+<a name="res-minerals" />       _Minerals_      | 0.0027     |   0.80    | ALL_VESSEL     | PUMP
+<a name="res-uraninite" />      _Uraninite_     | 0.0075     |   0.7     | ALL_VESSEL     | PUMP
+<a name="res-organics" />       Organics        | 0.001      |   5.0     | ALL_VESSEL     | PUMP
+<a name="res-polymers" />       Polymers        | 0.00104    |   8.0     | ALL_VESSEL     | PUMP
+<a name="res-metals" />         Metals          | 0.0078     |  14.24    | ALL_VESSEL     | PUMP
+<a name="res-chemicals" />      Chemicals       | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
+<a name="res-lqdhyrdogen" />    LqdHydrogen     | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
+<a name="res-enricheduranium" />EnrichedUranium | 0.01097    | 865.0     | NO_FLOW        | NONE
+<a name="res-raremetals" />     RareMetals      | 0.0078     | 140.0     | ALL_VESSEL     | PUMP
+<a name="res-exoticminerals" /> ExoticMinerals  | 0.0025     | 160.0     | ALL_VESSEL     | PUMP
+<a name="res-depleteduranium" />DepletedUranium | 0.01097    |   0.0     | NO_FLOW        | NONE
+<a name="res-recyclables" />    Recyclables     | 0.00378    |   7.0     | ALL_VESSEL     | PUMP
+<a name="res-machinery" />      Machinery       | 0.00378    |  15.8     | ALL_VESSEL     | PUMP
+<a name="res-rocketparts" />    RocketParts     | 0.0025     |   5.0     | ALL_VESSEL     | PUMP
 
 Every resource type has a _density_. A ship that brings a given volume of `MetallicOre` to orbit for processing expecting to return a comparable volume of `Metals` should be prepared to carry 40% more payload mass due to the higher density of `Metals` over `MetallicOre`. 
 
@@ -61,40 +68,46 @@ Every resource also has a _cost_. This is automatically calculated into the cost
 
 _Flow Mode_ determines how resources move about your vessel. STACK_PRIORITY_SEARCH is how `LiquidFuel` and `Oxidizer` flow, though fuel pipes across non-crossfeed parts, and from the farthest to the nearest reachable tanks. ALL_VESSEL resources can be reached from any connected part, pipes not needed. NO_FLOW resources cannot be automatically transferred within the vessel, but can be manually transferred by an Engineer. _Transfer_ indicates how the resources flow, via pump in all cases for resources that can flow internally. 
 
-##<a name="extraction">Resource Detection and Extraction
+##<a name="extraction" />Resource Detection and Extraction
 Certain resources can be extracted from the environment (those in italics in the above table). The stock [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) can locate surface resources and concentrations in the same manner as for `Ore` and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369-1-0-2-SCANsat-v12-1-Real-Scanning-Real-Science-at-Warp-Speed%21-May-30) which offers a more immersive resource scanning experience and more detailed mapping options.
 
 Resources can be found in atmosphere, in water biomes, and in surface biomes. Resources are biome-specific, and some biomes will not contain certain resources. Further, the concentration of resources varies within each biome and will change with each save game. Some locations will have higher concentrations of each resource than other locations. This will affect the rate of resource extraction.
 
 Two drills are provided for the extraction of UKS resources:
 
-###<a name="mks_drill_01">MEU-500 Drill [MetallicOre/Substrate/Uraninite]
+###<a name="mks_drill_01" />MEU-500 Drill [MetallicOre/Substrate/Uraninite]
 * Stock unlock: Tier 7 Advanced Science Technology; CTT unlock: Tier 7 Advanced Science Technology
 
 The MEU-500 pulse drill can be used to excavate `MetallicOre`, `Uraninite`, and `Substrate` from planetary surfaces. The extraction rate is a function of the resource concentration at that location. Extraction will consume `ElectricCharge` and will continue even when the vessel is out of focus and under warp. 
 
-###<a name="mks_drill_02">MEU-750 Drill [Water/Minerals]
+###<a name="mks_drill_02" />MEU-750 Drill [Water/Minerals]
 * Stock unlock: Tier 7 Advanced Science Technology; CTT unlock: Tier 7 Advanced Science Technology
 
 The MEU-750 pulse drill can be used to excavate `Water` and `Minerals` from planetary surfaces. As with the MEU-500, the extraction rate is a function of the resource concentration at that location. Extraction will consume `ElectricCharge` and will continue even when the vessel is out of focus and under warp.
 
 Ensure that there is sufficient storage for extracted resources. 
 
-##<a name="conversion">Resource Conversion
+##<a name="conversion" />Resource Conversion
 Resource conversion is accomplished through a variety of [[UKS Mark-II||UKS Mark II Modules (Life Support)]] and [[UKS Mark-III||UKS Mark III Modules (Manufacturing)]] modules. Details of each module can be found on the respective pages. 
 
 There are two types of efficiency in a UKS system. One is _economic efficiency_. _Economic efficiency_ is the ratio of how one resource gets converted into another resource. There is also a _workload efficiency_ which is what governs the throughput of the conversion. _Workload efficiency_ is covered in detail on the [[Efficiency and Load|Efficiency-and-Load]] page. The diagrams below cover the _economic efficiency_ of UKS. 
 
-###<a name="conversion-ls">Life Support
+###<a name="conversion-ls" />Life Support
 See the [[Life Support page|Life-Support]] for a more detailed explanation of life support. 
+
 ![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg)
-###<a name="conversion-fuel">Fuel
+
+###<a name="conversion-fuel" />Fuel
 The UKS Fuel Refinery handles off-world conversion of `Water` into `LiquidFuel`, `Oxidizer`, and `Monopropellant`. It also handles conversion of `Uraninite` into `EnrichedUranium` and has a breeder reactor for the conversion of `DepletedUranium` into `EnrichedUranium`. `DepletedUranium` is a byproduct of the PDU as is `XenonGas`. The breeder reactor has an economic efficiency of 33%, allowing an initial supply of `EnrichedUranium` to be extended by ⅓.
+
 ![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_fuel_refinery.svg)
-###<a name="conversion-ref">Refining
+
+###<a name="conversion-ref" />Refining
 The UKS Mobile Refinery converts `Substrate` into `Polymers`, `MetallicOre` into `Metals` with a small amount of `RareMetals` as a byproduct, and `Minerals` into `Chemicals` with a small amount of `ExoticMinerals` as a byproduct. `RareMetals` and `ExoticMinerals` currently have no production utility but are of high value and can be quite profitable if recovered at KSC. The refining supply chain primarily exists to support the fabrication chain.
+
 ![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_refinery.svg)
-###<a name="conversion-fab">Fabrication
+
+###<a name="conversion-fab" />Fabrication
 The UKS Fabrication Module converts equal quantities of `Polymers`, `Metals`, and `Chemicals` into `Machinery` which is consumed in small quantities by nearly all UKS converters, or into `RocketParts`. If [Extraplanetary Launchpads] (http://forum.kerbalspaceprogram.com/threads/59545-1-0-x-Extraplanetary-Launchpads-v5-1-94-%28beta%29) mod is installed, `RocketParts` can be used by the UKS Mobile Launch Platform or UKS Orbital Shipyard to construct vessels off-world. 
 
 Additionally, the Recycler can convert `Recyclables`, produced in small quantities by nearly all UKS converters, or by having an engineer scrap parts, back into `Polymers`, `Metals`, and `Chemicals`. The Recycler has a 75% efficiency rate. There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Substrate`, `MetallicOre`, and `Minerals` is required for self-sustaining colonies.
