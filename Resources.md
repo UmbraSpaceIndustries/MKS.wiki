@@ -88,7 +88,7 @@ The MEU-750 pulse drill can be used to excavate `Water` and `Minerals` from plan
 Ensure that there is sufficient storage for extracted resources. 
 
 ##<a name="conversion" />Resource Conversion
-Resource conversion is accomplished through a variety of [[UKS Mark-II||UKS Mark II Modules (Life Support)]] and [[UKS Mark-III||UKS Mark III Modules (Manufacturing)]] modules. Details of each module can be found on the respective pages. 
+Resource conversion is accomplished through a variety of [[UKS Mark-II|UKS Mark II Modules (Life Support)]] and [[UKS Mark-III|UKS Mark III Modules (Manufacturing)]] modules. Details of each module can be found on the respective pages. 
 
 There are two types of efficiency in a UKS system. One is _economic efficiency_. _Economic efficiency_ is the ratio of how one resource gets converted into another resource. There is also a _workload efficiency_ which is what governs the throughput of the conversion. _Workload efficiency_ is covered in detail on the [[Efficiency and Load|Efficiency-and-Load]] page. The diagrams below cover the _economic efficiency_ of UKS. 
 
@@ -98,7 +98,7 @@ See the [[Life Support page|Life-Support]] for a more detailed explanation of li
 ![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg)
 
 ###<a name="conversion-fuel" />Fuel
-The UKS Fuel Refinery handles off-world conversion of `Water` into `LiquidFuel`, `Oxidizer`, and `Monopropellant`. It also handles conversion of `Uraninite` into `EnrichedUranium` and has a breeder reactor for the conversion of `DepletedUranium` into `EnrichedUranium`. `DepletedUranium` is a byproduct of the PDU as is `XenonGas`. The breeder reactor has an economic efficiency of 33%, allowing an initial supply of `EnrichedUranium` to be extended by ⅓.
+The UKS Fuel Refinery handles off-world conversion of `Water` into `LiquidFuel`, `Oxidizer`, and `Monopropellant`. It also handles conversion of `Uraninite` into `EnrichedUranium` and has a breeder reactor for the conversion of `DepletedUranium` into `EnrichedUranium`. `DepletedUranium` is a byproduct of the [[Power Distribution Unit|UKS Mark II Modules (Life Support)#pdu]] as is `XenonGas`. The breeder reactor has an economic efficiency of 33%, allowing an initial supply of `EnrichedUranium` to be extended by ⅓.
 
 ![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_fuel_refinery.svg)
 
