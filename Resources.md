@@ -93,4 +93,4 @@ The UKS Fabrication Module converts equal quantities of `Polymers`, `Metals`, an
 
 Additionally, the Recycler can convert `Recyclables`, produced in small quantities by nearly all UKS converters, or by having an engineer scrap parts, back into `Polymers`, `Metals`, and `Chemicals`. The Recycler has a 75% efficiency rate. There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Substrate`, `MetallicOre`, and `Minerals` is required for self-sustaining colonies.
 
-P/uksWiki/prod_fabrication.svg)
+![Fabrication Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_fabrication.svg)
