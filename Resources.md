@@ -1,35 +1,96 @@
-#### Simple Resources Flowchart
+#Resource Acquisition and Conversion
 
-(Courtesy of NihilRex)
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
 
-![](http://www.gliffy.com/go/publish/image/6858565/L.png)
+* [Overview](#overview)
+* [UKS Resources](#resources)
+* [Resource Detection and Extraction](#extraction)
+* [MEU-500 Drill](#mks_drill_01)
+* [MEU-750 Drill](#mks_drill_02)
+* [Resource Conversion](#conversion)
 
-#### All Resources
+##<a name="overview">Overview
+KSP includes a number of stock resources that players should be familiar with: `ElectricCharge`, `LiquidFuel`, `Oxidizer`, `Monopropellant`, `XenonGas`. `IntakeAir` is a special type of resource which cannot be stored but must be present for air-breathing engines to operate. Until KSP 1.0, resources could only be acquired in a stock game by building them into a vessel at KSC. KSP 1.0 introduces a new resource `Ore` as well as the ability to extract resources while away from KSC and use them for other purposes, generally called _In Situ Resource Utilization_ (ISRU). KSP stock resource extraction and conversion is not covered here, but is covered on the [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
 
-|**Resource** | **Density (t/unit, units/t)** | **Cost (&#x20ad;/unit, &#x20ad;/t)** | **Producers (units/day)** | **Consumers (units/day)** |
-| :------------ | :------------: | :------------: | :------------ | :------------ |
-| <h5>BioMass</h5> | 0.018<br>55.56 | 2.5<br>138.9 | <ul><li><sup>[[Aeroponics Module|Aeroponics Module#greenhouse]] (0.467)</sup></li><li><sup>[[BioLab|BioLab#biomass]] (7.01)</sup></li><ul> | <ul><li><sup>[[Kerbitat(tm)|Kerbitat(tm)#habitat]] (-0.467)</sup></li><li><sup>[[Mobile Refinery|Mobile Refinery#polymers]] (-7.01)</sup></li><ul> |
-| <h5>CarbonDioxide</h5> | 1.951e-06<br>512557.66 | 0.0<br>0 | <ul><li><sup>[[One Kerbal|One Kerbal#life-(can-not-be-switched-off)]] (65.4)</sup></li><li><sup>[[Aeroponics Module|Aeroponics Module#air-filter]] (131.0)</sup></li><li><sup>[[BioLab|BioLab#compost]] (1960.0)</sup></li><sup>...</sup><ul> | <ul><li><sup>[[Aeroponics Module|Aeroponics Module#greenhouse]] (-131.0)</sup></li><ul> |
-| <h5>Chemicals</h5> | 0.0125<br>80.0 | 80.0<br>6400.0 | <ul><li><sup>[[Mobile Refinery|Mobile Refinery#chemicals]] (1100.0)</sup></li><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#recycle]] (1840.0)</sup></li><ul> | <ul><li><sup>[[Fabrication Module|Fabrication Module#electronicparts]] (-367.0)</sup></li><li><sup>[[Machinery Plant|Machinery Plant#basicmachinery]] (-551.0)</sup></li><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#patchkits]] (-1100.0)</sup></li><ul> |
-| <h5>Compost</h5> | 0.018<br>55.56 | 2.5<br>138.9 | <ul><li><sup>[[Kerbitat(tm)|Kerbitat(tm)#composter]] (0.337)</sup></li><li><sup>[[BioLab|BioLab#compost]] (5.06)</sup></li><ul> | <ul><li><sup>[[Aeroponics Module|Aeroponics Module#greenhouse]] (-0.337)</sup></li><ul> |
-| <h5>ElectricCharge</h5> | 0.0<br>0 | 0.0<br>0 | <ul><li><sup>[[Power Distribution Unit|Power Distribution Unit#pdu]] (324000.0)</sup></li><ul> | <ul><li><sup>[[Kerbitat(tm)|Kerbitat(tm)#composter]] (-27000.0)</sup></li><li><sup>[[Fabrication Module|Fabrication Module#electronicparts]] (-27000.0)</sup></li><li><sup>[[Modular Factory|Modular Factory#modularparts]] (-27000.0)</sup></li><sup>...</sup><ul> |
-| <h5>ElectronicParts</h5> | 0.0221<br>45.25 | 100.0<br>4525.0 | <ul><li><sup>[[Fabrication Module|Fabrication Module#electronicparts]] (734.0)</sup></li><ul> | <ul><li><sup>[[Modular Factory|Modular Factory#computers]] (-184.0)</sup></li><li><sup>[[Machinery Plant|Machinery Plant#advmachinery]] (-367.0)</sup></li><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#repairkits]] (-734.0)</sup></li><ul> |
-| <h5>ExoticMinerals</h5> | 0.0125<br>80.0 | 800.0<br>64000.0 | <ul><li><sup>[[Mobile Refinery|Mobile Refinery#chemicals]] (1.1)</sup></li><ul> | <ul><ul> |
-| <h5>Food</h5> | 0.001<br>1000.0 | 0.022<br>22.02 | <ul><li><sup>[[Kerbitat(tm)|Kerbitat(tm)#habitat]] (0.467)</sup></li><ul> | <ul><li><sup>[[One Kerbal|One Kerbal#life-(can-not-be-switched-off)]] (-0.234)</sup></li><ul> |
-| <h5>Karbonite</h5> | 0.0125<br>80.0 | 1.6<br>128.0 | <ul><ul> | <ul><ul> |
-| <h5>Machinery</h5> | 0.0189<br>52.91 | 79.0<br>4179.89 | <ul><li><sup>[[Machinery Plant|Machinery Plant#machinery]] (1100.0)</sup></li><ul> | <ul><ul> |
-| <h5>MechanicalParts</h5> | 0.0258<br>38.76 | 73.0<br>2829.48 | <ul><li><sup>[[Fabrication Module|Fabrication Module#mechanicalparts]] (734.0)</sup></li><ul> | <ul><li><sup>[[Modular Factory|Modular Factory#modularparts]] (-184.0)</sup></li><li><sup>[[Machinery Plant|Machinery Plant#advmachinery]] (-367.0)</sup></li><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#repairkits]] (-734.0)</sup></li><ul> |
-| <h5>Metal</h5> | 0.039<br>25.64 | 70.0<br>1794.8 | <ul><li><sup>[[Mobile Refinery|Mobile Refinery#metals]] (1100.0)</sup></li><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#recycle]] (1840.0)</sup></li><ul> | <ul><li><sup>[[Fabrication Module|Fabrication Module#electronicparts]] (-367.0)</sup></li><li><sup>[[Machinery Plant|Machinery Plant#basicmachinery]] (-551.0)</sup></li><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#patchkits]] (-1100.0)</sup></li><ul> |
-| <h5>Minerals</h5> | 0.0178<br>56.18 | 4.0<br>224.72 | <ul><ul> | <ul><li><sup>[[Mobile Refinery|Mobile Refinery#chemicals]] (-11000.0)</sup></li><ul> |
-| <h5>Ore</h5> | 0.0275<br>36.36 | 3.5<br>127.26 | <ul><ul> | <ul><li><sup>[[Mobile Refinery|Mobile Refinery#metals]] (-11000.0)</sup></li><ul> |
-| <h5>Oxygen</h5> | 1.41e-06<br>709219.86 | 0.0<br>39.6 | <ul><li><sup>[[Aeroponics Module|Aeroponics Module#greenhouse]] (152.0)</sup></li><ul> | <ul><li><sup>[[One Kerbal|One Kerbal#life-(can-not-be-switched-off)]] (-76.1)</sup></li><li><sup>[[Aeroponics Module|Aeroponics Module#air-filter]] (-152.0)</sup></li><ul> |
-| <h5>Polymers</h5> | 0.0052<br>192.31 | 40.0<br>7692.4 | <ul><li><sup>[[Mobile Refinery|Mobile Refinery#polymers]] (1100.0)</sup></li><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#recycle]] (1840.0)</sup></li><ul> | <ul><li><sup>[[Fabrication Module|Fabrication Module#plasticparts]] (-367.0)</sup></li><li><sup>[[Machinery Plant|Machinery Plant#basicmachinery]] (-551.0)</sup></li><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#patchkits]] (-1100.0)</sup></li><ul> |
-| <h5>PunchCards</h5> | 0.005<br>200.0 | 0.0<br>0.02 | <ul><li><sup>[[Colony Control Center (C3)|Colony Control Center (C3)#command]] (459.0)</sup></li><ul> | <ul><li><sup>[[Kerbitat(tm)|Kerbitat(tm)#composter]] (-18.4)</sup></li><li><sup>[[Fabrication Module|Fabrication Module#electronicparts]] (-18.4)</sup></li><li><sup>[[Modular Factory|Modular Factory#modularparts]] (-18.4)</sup></li><sup>...</sup><ul> |
-| <h5>RareMetals</h5> | 0.039<br>25.64 | 700.0<br>17948.0 | <ul><li><sup>[[Mobile Refinery|Mobile Refinery#metals]] (1.1)</sup></li><ul> | <ul><ul> |
-| <h5>Recyclables</h5> | 0.0189<br>52.91 | 35.0<br>1851.85 | <ul><li><sup>[[Kerbitat(tm)|Kerbitat(tm)#composter]] (0.00918)</sup></li><li><sup>[[Fabrication Module|Fabrication Module#electronicparts]] (0.00918)</sup></li><li><sup>[[Modular Factory|Modular Factory#modularparts]] (0.00918)</sup></li><sup>...</sup><ul> | <ul><li><sup>[[Mobile Repair Shop|Mobile Repair Shop#recycle]] (-5510.0)</sup></li><ul> |
-| <h5>SpareParts</h5> | 0.0189<br>52.91 | 63.0<br>3333.33 | <ul><li><sup>[[Mobile Repair Shop|Mobile-Repair-Shop#SpareParts]] (1100.0)</sup></li></ul> | <ul><li>Most MKS/OKS processes (-0.00918)</li></ul> |
-| <h5>StructuralParts</h5> | 0.0221<br>45.25 | 80<br>3620 | <ul><li><sup>[[Fabrication Module|Fabrication Module#structuralparts]] (734.4)</sup></li></ul> | <ul><li><sup>[[Machinery Plant|Machinery Plant#machinery]] (-367.2)</sup></li></ul> |
-| <h5>Substrate</h5> | 0.008<br>125.0 | 1.5<br>187.5 | <ul><ul> | <ul><li><sup>[[BioLab|BioLab#compost]] (-2750.0)</sup></li><li><sup>[[Mobile Refinery|Mobile Refinery#polymers]] (-11000.0)</sup></li><ul> |
-| <h5>Waste</h5> | 0.001<br>1000.0 | 0.0<br>0 | <ul><li><sup>[[One Kerbal|One Kerbal#life-(can-not-be-switched-off)]] (0.169)</sup></li><ul> | <ul><li><sup>[[Kerbitat(tm)|Kerbitat(tm)#composter]] (-0.337)</sup></li><ul> |
-| <h5>WasteWater</h5> | 0.001<br>1000.0 | 0.0<br>0 | <ul><li><sup>[[One Kerbal|One Kerbal#life-(can-not-be-switched-off)]] (0.494)</sup></li><li><sup>[[Aeroponics Module: Greenhouse|Aeroponics Module#greenhouse]] (0.988)</sup></li><li><sup>[[BioLab: Conpost|BioLab#compost]] (14.8)</sup></li><li><sup>[[BioLab: BioMass|BioLab#biomass]] (14.8)</sup></li><ul> | <ul><li><sup>[[Aeroponics Module: Purify|Aeroponics Module#purify]] (-445.0)</sup></li><ul> |
-| <h5>Water</h5> | 0.001<br>1000.0 | 0.0<br>0.1 | <ul><li><sup>[[Aeroponics Module: Purify|Aeroponics Module#purify]] (404.0)</sup></li><ul> | <ul><li><sup>[[One Kerbal|One Kerbal#life-(can-not-be-switched-off)]] (-0.449)</sup></li><li><sup>[[Aeroponics Module: Greenhouse|Aeroponics Module#greenhouse]] (-0.899)</sup></li><li><sup>[[BioLab: Compost|BioLab#compost]] (-13.5)</sup></li><li><sup>[[BioLab: BioMass|BioLab#biomass]] (-13.5)</sup></li><ul> |
+USI Kolonization Systems (UKS) and [[USI Life Support (USI-LS)|Life-Support]] add a number of additional resources that can be used to simulate everything from life support to permitting construction of vessels off-world. Fully operational colonies will require a number of different vessel modules with operational converters forming significant supply chains to manage. These can be easily built up in stages allowing for a sense of progression within the game. Life support resources are covered in a [[separate life support page|Life-Support]]. Life support is optional, as is the type of life support players wish to use. 
+
+Two other USI modules add additional resources and accompanying parts:
+
+* Karbonite
+* KarbonitePlus
+
+These will be covered separately, but the principles here apply to them as well.
+
+##<a name="resources">UKS Resources
+UKS relies on the Community Resource Pack to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types.
+
+Resource        | Density    | Cost      | Flow Mode             | Transfer
+----------------|------------|-----------|-----------------------|---------
+Supplies        | 0.001      |   0.0008  | ALL_VESSEL            | PUMP
+Mulch           | 0.0016     |   0.3     | ALL_VESSEL            | PUMP
+
+Resource        | Density    | Cost      | Flow Mode             | Transfer
+----------------|------------|-----------|-----------------------|---------
+_Water_         | 0.001      |   0.0008  | ALL_VESSEL            | PUMP
+_Substrate_     | 0.0016     |   0.3     | ALL_VESSEL            | PUMP
+_MetallicOre_   | 0.0055     |   1.76    | ALL_VESSEL            | PUMP
+_Minerals_      | 0.0027     |   0.80    | ALL_VESSEL            | PUMP
+_Uraninite_     | 0.0075     |   0.7     | ALL_VESSEL            | PUMP
+Organics        | 0.001      |   5.0     | ALL_VESSEL            | PUMP
+Polymers        | 0.00104    |   8.0     | ALL_VESSEL            | PUMP
+Metals          | 0.0078     |  14.24    | ALL_VESSEL            | PUMP
+Chemicals       | 0.0025     |  16.0     | ALL_VESSEL            | PUMP
+LqdHydrogen     | 0.00007085 |   0.03675 | STACK_PRIORITY_SEARCH | PUMP
+EnrichedUranium | 0.01097    | 865.0     | NO_FLOW               | NONE
+RareMetals      | 0.0078     | 140.0     | ALL_VESSEL            | PUMP
+ExoticMinerals  | 0.0025     | 160.0     | ALL_VESSEL            | PUMP
+DepletedUranium | 0.01097    |   0.0     | NO_FLOW               | NONE
+Recyclables     | 0.00378    |   7.0     | ALL_VESSEL            | PUMP
+Machinery       | 0.00378    |  15.8     | ALL_VESSEL            | PUMP
+RocketParts     | 0.0025     |   5.0     | ALL_VESSEL            | PUMP
+
+Every resource type has a _density_. A ship that brings a given volume of `MetallicOre` to orbit for processing expecting to return a comparable volume of `Metals` should be prepared to carry 40% more payload mass due to the higher density of `Metals` over `MetallicOre`. 
+
+Every resource also has a _cost_. This is automatically calculated into the cost of the part when designing ships at KSC and players should pay close attention to whether the storage containers they intend to fill off-world are coming pre-filled at KSC. Using the tweakable menu to empty the storage container not only saves money but also launch weight. Cost is also calculated into the recovery cost of a vessel being returned to KSC and an appropriate mechanism for earning money in mid- to late-game is to extract and convert valuable resources off-world and return them to KSC.
+
+_Flow Mode_ determines how resources move about your vessel. STACK_PRIORITY_SEARCH is how `LiquidFuel` and `Oxidizer` flow, though fuel pipes across non-crossfeed parts, and from the farthest to the nearest reachable tanks. ALL_VESSEL resources can be reached from any connected part, pipes not needed. NO_FLOW resources cannot be automatically transferred within the vessel, but can be manually transferred by an Engineer. _Transfer_ indicates how the resources flow, via pump in all cases for resources that can flow internally. 
+
+##<a name="extraction">Resource Detection and Extraction
+Certain resources can be extracted from the environment (those in italics in the above table). The stock [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) can locate surface resources and concentrations in the same manner as for `Ore` and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369-1-0-2-SCANsat-v12-1-Real-Scanning-Real-Science-at-Warp-Speed%21-May-30) which offers a more immersive resource scanning experience and more detailed mapping options.
+
+Resources can be found in atmosphere, in water biomes, and in surface biomes. Resources are biome-specific, and some biomes will not contain certain resources. Further, the concentration of resources varies within each biome and will change with each save game. Some locations will have higher concentrations of each resource than other locations. This will affect the rate of resource extraction.
+
+Two drills are provided for the extraction of UKS resources:
+
+###<a name="mks_drill_01">MEU-500 Drill [MetallicOre/Substrate/Uraninite]
+* Stock unlock: Tier 7 Advanced Science Technology; CTT unlock: Tier 7 Advanced Science Technology
+
+The MEU-500 pulse drill can be used to excavate `MetallicOre`, `Uraninite`, and `Substrate` from planetary surfaces. The extraction rate is a function of the resource concentration at that location. Extraction will consume `ElectricCharge` and will continue even when the vessel is out of focus and under warp. 
+
+###<a name="mks_drill_02">MEU-750 Drill [Water/Minerals]
+* Stock unlock: Tier 7 Advanced Science Technology; CTT unlock: Tier 7 Advanced Science Technology
+
+The MEU-750 pulse drill can be used to excavate `Water` and `Minerals` from planetary surfaces. As with the MEU-500, the extraction rate is a function of the resource concentration at that location. Extraction will consume `ElectricCharge` and will continue even when the vessel is out of focus and under warp.
+
+Ensure that there is sufficient storage for extracted resources. 
+
+##<a name="conversion">Resource Conversion
+Resource conversion is accomplished through a variety of [[UKS Mark-II||UKS Mark II Modules (Life Support)]] and [[UKS Mark-III||UKS Mark III Modules (Manufacturing)]] modules. Details of each module can be found on the respective pages. 
+
+There are two types of efficiency in a UKS system. One is _economic efficiency_. _Economic efficiency_ is the ratio of how one resource gets converted into another resource. There is also a _workload efficiency_ which is what governs the throughput of the conversion. _Workload efficiency_ is covered in detail on the [[Efficiency and Load|Efficiency-and-Load]] page. The diagrams below cover the _economic efficiency_ of UKS. 
+
+###<a name="conversion-ls">Life Support
+See the [[Life Support page|Life-Support]] for a more detailed explanation of life support. 
+![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg)
+###<a name="conversion-fuel">Fuel
+The UKS Fuel Refinery handles off-world conversion of `Water` into `LiquidFuel`, `Oxidizer`, and `Monopropellant`. It also handles conversion of `Uraninite` into `EnrichedUranium` and has a breeder reactor for the conversion of `DepletedUranium` into `EnrichedUranium`. `DepletedUranium` is a byproduct of the PDU as is `XenonGas`. The breeder reactor has an economic efficiency of 33%, allowing an initial supply of `EnrichedUranium` to be extended by ⅓.
+![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_fuel_refinery.svg)
+###<a name="conversion-ref">Refining
+The UKS Mobile Refinery converts `Substrate` into `Polymers`, `MetallicOre` into `Metals` with a small amount of `RareMetals` as a byproduct, and `Minerals` into `Chemicals` with a small amount of `ExoticMinerals` as a byproduct. `RareMetals` and `ExoticMinerals` currently have no production utility but are of high value and can be quite profitable if recovered at KSC. The refining supply chain primarily exists to support the fabrication chain.
+![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_refinery.svg)
+###<a name="conversion-fab">Fabrication
+The UKS Fabrication Module converts equal quantities of `Polymers`, `Metals`, and `Chemicals` into `Machinery` which is consumed in small quantities by nearly all UKS converters, or into `RocketParts`. If [Extraplanetary Launchpads] (http://forum.kerbalspaceprogram.com/threads/59545-1-0-x-Extraplanetary-Launchpads-v5-1-94-%28beta%29) mod is installed, `RocketParts` can be used by the UKS Mobile Launch Platform or UKS Orbital Shipyard to construct vessels off-world. 
+
+Additionally, the Recycler can convert `Recyclables`, produced in small quantities by nearly all UKS converters, or by having an engineer scrap parts, back into `Polymers`, `Metals`, and `Chemicals`. The Recycler has a 75% efficiency rate. There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Substrate`, `MetallicOre`, and `Minerals` is required for self-sustaining colonies.
+
+P/uksWiki/prod_fabrication.svg)
