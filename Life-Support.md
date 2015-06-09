@@ -5,6 +5,7 @@ This is based on [USI Life Support Alpha](http://forum.kerbalspaceprogram.com/th
 * [USI Life Support Flowchart](#usi-ls-flow)
 * [TAC Life Support](#tac-ls)
 
+---
 ##<a name="usi-ls">USI Life Support for USI Kolonization System (UKS)
 USI Life Support is a simplified life support system that relies on two resources to keep your kerbals alive:
 * `ElectricCharge`
@@ -53,6 +54,7 @@ A 50% economic efficiency will double the initial supply. 100 units of `Supplies
 
 There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Water` and `Substrate` is required for self-sustaining colonies.
 
+---
 ##<a name="tac-ls">TAC Life Support for OKS/MKS:
 (http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
 
