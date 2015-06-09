@@ -5,7 +5,7 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 * [Overview](#overview)
 * [Workload Efficiency Due to Living Space and Crew Composition](#crewEfficiency)
 * [Workload Efficiency Due to Workspace](#workspaceEfficiency)
-* [Workload Efficiency Example](#workloadEfficiencyEx)
+    * [Workload Efficiency Example](#workloadEfficiencyEx)
 * [Load Due to Machinery](#machineryLoad)
 * [Load Due to Input/Output Resources](#resourceLoad)
 
