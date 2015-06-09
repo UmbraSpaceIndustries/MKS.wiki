@@ -15,6 +15,7 @@ UKS Mark-II modules are the starting point for new orbiting and ground stations.
 
 Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how kerbal life support functions.
 
+---
 ##<a name="pioneer">Pioneer Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 5 Hydroponics
 * Capacity: 2; Workspace 1; Living space: 0
@@ -41,6 +42,7 @@ Organics       | 0           | 500
 Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
+---
 ##<a name="pdu">Power Distribution Unit
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 6 Nuclear Power
 * Capacity: 2; Workspace 1; Living space: 0
@@ -65,6 +67,7 @@ DepletedUranium | 0           | 250
 ElectricCharge  | 120,000     | 120,000
 XenonGas        | 0           | 250
 
+---
 ##<a name="habitation">Inflatable Habitation Module
 Inflatable Habitation Modules are the only way currently to create living space on your vessels which contributes to kerbal happiness, and therefore workload efficiency. Inflatable Habitation Modules vary between MKS and OKS. MKS Habitation Module unlocks later and has living space for fewer kerbals, but it is cheaper and is portable and can be moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed. Further, it provides an efficiency boost to the [Kerbitat Module](#kerbitat). OKS Habitation Module can also be occupied and increases the capacity of the vessel. Modules must be inflated for living space to be recognized for workload efficiency. 
 
@@ -76,6 +79,7 @@ Inflatable Habitation Modules are the only way currently to create living space 
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 0; Workspace 0; Living space: 2
 
+---
 ##<a name="workspace">Workspace Module
 Workspace Modules are designed to create workspace in your vessel faster/cheaper than adding modules that contain converters. This will help boost workload efficiency but modules must be inflated to be recognized. Inflatable Workspace Modules also vary from MKS to OKS. MKS Workspace Module unlocks later and has fewer workspaces, but does have capacity for one kerbal. MKS Workspace Modules are intended to be bolted to the top of a standard Mark-II Module.
 
@@ -87,6 +91,7 @@ Workspace Modules are designed to create workspace in your vessel faster/cheaper
 * Stock unlock: Tier 5 Specialized Construction;  CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 1; Workspace 2; Living space: 0
 
+---
 ##<a name="aeroponics">Aeroponics Module
 * Stock unlock: Tier 5 Specialized Construction;  CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
@@ -124,6 +129,7 @@ ElectricCharge | 10,000      | 10,000
 Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
+---
 ##<a name="kerbitat">Kerbitat Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 5 Hydroponics
 * Capacity: 2; Workspace 1; Living space: 0
@@ -150,6 +156,7 @@ Organics       | 0           | 500
 Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
+---
 ##<a name="agricultural">Inflatable Agricultural Module
 Agricultural Modules are designed to directly boost the workload efficiency of the [Aeroponics Module](#aeroponics) when inflated.  MKS Agricultural Module unlocks later and provides a smaller boost, but it is cheaper and is portable and can be moved in situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed. Both MKS and OKS have the same amount of storage.
 
