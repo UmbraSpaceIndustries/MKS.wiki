@@ -30,6 +30,7 @@ Each module will display a workload efficiency value in the following format:
 
     Efficiency % [crewInModule k/ workspaces s/ converters m/ vesselCrewEff c] 
     
+---
 ##<a name="crewEfficiency">Workload Efficiency Due to Living Space and Crew Composition
 Each kerbal has an experience level from 0 to 5 (number of stars next to them) and a profession which carries a multiplier of 1.5 for engineers, 1.0 for scientists, 0.5 for pilots. Tourists provide no value. Career factor is ½ their level times the value of their profession, with a minimum value of 0.05 given to level 0 pilots. Examples:
 * level 5 engineer would have an career factor of ½ * 5 * 1.5 = 3.75. 
@@ -52,6 +53,7 @@ The first efficiency variable _moduleCrewEff_ (k) expressed above is the sum of 
 
 The last display variable _vesselCrewEff_ (c) expressed above is the sum of kerbal effectiveness modifiers for all kerbals on the vessel. For example, if our three kerbals above were on the base with happiness 0.57, all modules on the vessel would have a _vesselCrewEff_ value of (3.75 + 1.5 + 1.0) * 0.57 = 3.5625. This is again rounded to an integer for display purposes.
 
+---
 ##<a name="workspaceEfficiency">Workload Efficiency Due to Workspace
 Apart from living space, each module has workspace. The habitation modules and structural components (tubes, hubs, etc.) have 0 workspace. Mark-II modules such as the Pioneer Module, Aeroponics Module, and Kerbitat have workspace values of 1. Mark-III modules such as the Training Akademy and Mobile Refinery have workspace values of 5. The MKS Workspace Module has a workspace value of 2. The OKS Inflatable Workspace has a workspace value of 4. The efficiency modifier _workSpace_ (s) above is the sum of workspaces on the vessel. A bonus of 25% of the vessel capacity _vesselCap_ is given. Examples:
 * station with two Mark-II modules and an Inflatable Workspace and a total capacity of 6 would have (2 * 1) + 4 + (6 * 0.25) = 7.5 workspaces
@@ -134,6 +136,7 @@ And the Aeroponics Module would change again because of the increase to _vesselC
     boundedEfficiency: (11.5 / 4 * 2.25 + 11.5 / 4 / 10) / 4 = 1.69 (169%)
     totalEfficiency: 1.69 + 5 = 6.69 (669%)
 
+---
 ##<a name="machineryLoad">Load Due to Machinery
 Your _load_ is the __actual__ rate at which your converters are operating. It's governed by two factors:
 * the amount of machinery stored in the module
@@ -141,6 +144,7 @@ Your _load_ is the __actual__ rate at which your converters are operating. It's 
 
 Many UKS modules require machinery for the converters to operate. Machinery is slowly consumed and recyclables produced. Think of this as wear-and-tear on your equipment. Most modules have storage for 2000 machinery which allows them to realize the _workload efficiency_ above. If, however, the module is lacking machinery and by default modules typically only have 200 machinery stored, then the maximum _load_ for converters in that module would be 200 / 2000 = 10% of the _workload efficiency_ above. If your _workload efficiency_ is 250%, your _load_ with only 200 machinery on board would be limited to 25%. If your _workload efficiency_ is 1250% and you have 1000/2000 machinery, your _load_ would be limited to 1000 / 2000 * 1250% = 625%. Make sure you have a regular supply of machinery, or have set up a production chain to make machinery.
 
+---
 ##<a name="resourceLoad">Load Due to Input/Output Resources
 Your _load_ can fall below the above value if there aren't enough resources to consume. Example: we have a small base with a Pioneer Module with a _workload efficiency_ of 250%. The greenhouse converter can consume 0.0002 mulch/s and produce 0.0001 supplies/s when at a _workload efficiency_ of 100%. With our improved _workload efficiency_ of 250%, it can theoretically consume 0.0005 mulch/s and produce 0.00025 supplies/s. If we have 1000 machinery/2000, our _load_ can go no higher than 1000 / 2000 * 250% = 125% until we bring in more machinery. So we are now limited to consuming 0.00025 mulch/s and producing 0.000125 supplies/s. 
 
