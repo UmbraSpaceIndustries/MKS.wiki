@@ -113,7 +113,7 @@ Living Space enabled and allow kerbals interior passage throughout a colony.
 * <a name="MKS_RigidTube">UKS Kerbitrail(tm) Kolony Tube
 
 ###<a name="mks-resources" />Resources
-Used for locating resources from orbit and extracting resources while on the ground. 
+Used for locating resources from orbit and extracting resources while on the ground. See the [[Resources]] page for more detail.
 
 * <a name="MKS_Antenna">Planetary Survey Camera
 * <a name="MKS_DRILL_01">MEU-500 Drill [MetallicOre/Substrate/Uraninite]
