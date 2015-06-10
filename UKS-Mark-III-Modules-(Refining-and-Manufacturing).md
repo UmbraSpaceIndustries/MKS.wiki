@@ -1,0 +1,96 @@
+# USI Kolonization System (UKS) Mark-III Modules (Refining and Manufacturing)
+_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
+
+* [Overview](#overview)
+* [Training Akademy](#akademy)
+* [Fuel Refinery](#fuel)
+* [Mobile Refinery](#mobile)
+* [Fabrication Module](#fabrication)
+
+##<a name="overview">Overview
+UKS Mark-III modules are the starting point for new orbiting and ground stations. These are 3.75+m parts, same part used for both orbital stations and ground colonies. Mark-III modules are generally focused on resource processing and manufacturing and are typically late-game parts. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com/threads/100385-1-02-Community-Tech-Tree-2-1-last-updated-06-05-15).
+
+Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how kerbal life support functions, and the [[Mark II Module|UKS Mark II Modules (Life Support)]] pages.
+
+---
+##<a name="akademy">Training Akademy
+* Stock unlock: Tier 4 Space Exploration; CTT unlock: Tier 4 Space Exploration
+* Capacity: 12; Workspace 5; Living space: 0
+
+The Training Akademy isn't focused on refining or manufacturing but on training of Kerbals. The most experienced Kerbal will share his/her specific experience (excluding flag planting) with the other Kerbals housed in the Akademy. Experience transfer is class-specific - the most experienced pilot will only train up other pilots, etc. Trainees cannot be trained higher than the level below that of the most senior Kerbal, and can not be trained higher than one star if the Akademy is located on Kerbin, two stars if located in orbit, and three stars if located on the surface of another body. Trainees receive the experience on-site and need not return to Kerbin.
+
+---
+##<a name="akademy">Fuel Refinery
+* Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Offworld Manufacturing
+* Capacity: 4; Workspace 5; Living space: 0
+
+Fuel Refinery has three converters for turning `Water` into both `LiquidFuel` and `Oxidizer`, `Water` into `Monopropellant`, and `Water` into `LqdHydrogen`. In addition, it contains a converter for turning `Uraninite` into `EnrichedUranium`, and a converter for reprocessing `DepletedUranium` into `EnrichedUranium`. A Pioneer Module will be needed for an engineer to be able to transfer the radioactive materials from the Power Distribution Unit to the Fuel Refinery. Some players will build the Fuel Refinery ahead of the Refinery + Fabricator combination in a surface colony to allow for vessels to deliver greater payloads and refuel for a return trip. 
+
+![Fuel Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_fuel_refinery.svg)
+
+**LFO Production** (at 100% workload efficiency):
+
+Resource       | Consumes    | Produces
+---------------|-------------|------------
+ElectricCharge | 18          |
+Water          | 5           |
+LiquidFuel     |             | 0.9
+Oxidizer       |             | 1.1
+Machinery      | 0.000001    |
+Recyclables    |             | 0.000001
+_2000 machinery required for full operation_
+
+**Monoprop Production** (at 100% workload efficiency):
+
+Resource       | Consumes    | Produces
+---------------|-------------|------------
+ElectricCharge | 18          |
+Water          | 5           |
+Monopropellant |             | 2
+Machinery      | 0.000001    |
+Recyclables    |             | 0.000001
+_2000 machinery required for full operation_
+
+**LH2 Production** (at 100% workload efficiency):
+
+Resource       | Consumes    | Produces
+---------------|-------------|------------
+ElectricCharge | 18          |
+Water          | 5           |
+LqdHydrogen    |             | 2
+Machinery      | 0.000001    |
+Recyclables    |             | 0.000001
+_2000 machinery required for full operation_
+
+**Centrifuge** (at 100% workload efficiency):
+
+Resource        | Consumes    | Produces
+----------------|-------------|------------
+ElectricCharge  | 6           |
+Water           | 5           |
+Uraninite       | 0.00085     | 
+EnrichedUranium |             | 0.00085
+Machinery       | 0.000001    |
+Recyclables     |             | 0.000001
+_2000 machinery required for full operation_
+
+**Breeder** (at 100% workload efficiency):
+
+Resource        | Consumes    | Produces
+----------------|-------------|------------
+ElectricCharge  | 18          |
+Water           | 5           |
+DepletedUranium | 0.00085     | 
+EnrichedUranium |             | 0.000425
+Machinery       | 0.000001    |
+Recyclables     |             | 0.000001
+_2000 machinery required for full operation_
+
+**Storage**
+
+Resource        | Default Qty | Max Qty
+----------------|-------------|------------
+ElectricCharge  | 10,000      | 10,000
+DepletedUranium | 0           | 1000
+EnrichedUranium | 0           | 1000
+Machinery       | 200         | 2,000
