@@ -104,7 +104,7 @@ The UKS Fuel Refinery handles off-world conversion of `Water` into `LiquidFuel`,
 ###<a name="conversion-ref" />Refining
 The UKS Mobile Refinery converts `Substrate` into `Polymers`, `MetallicOre` into `Metals` with a small amount of `RareMetals` as a byproduct, and `Minerals` into `Chemicals` with a small amount of `ExoticMinerals` as a byproduct. `RareMetals` and `ExoticMinerals` currently have no production utility but are of high value and can be quite profitable if recovered at KSC. The refining supply chain primarily exists to support the fabrication chain.
 
-![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_refinery.svg)
+![Refinery Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_refinery.svg)
 
 ###<a name="conversion-fab" />Fabrication
 The UKS Fabrication Module converts equal quantities of `Polymers`, `Metals`, and `Chemicals` into `Machinery` which is consumed in small quantities by nearly all UKS converters, or into `RocketParts`. If [Extraplanetary Launchpads] (http://forum.kerbalspaceprogram.com/threads/59545-1-0-x-Extraplanetary-Launchpads-v5-1-94-%28beta%29) mod is installed, `RocketParts` can be used by the UKS Mobile Launch Platform or UKS Orbital Shipyard to construct vessels off-world. 
