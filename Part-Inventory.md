@@ -1,0 +1,163 @@
+#Part Inventory
+
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
+
+* [Overview](#overview)
+* [USI Life Support](#usi-ls)
+* [OKS - Orbital](#oks)
+    * [Mark-II Life Support](#oks-mkII)
+    * [Construction](#oks-construction)
+    * [Logistics](#oks-logistics)
+* [MKS - Ground](#mks)
+    * [Mark-II Life Support](#mks-mkII)
+    * [Construction](#mks-construction)
+    * [Resources](#mks-resources)
+    * [Logistics](#mks-logistics)
+* [Mark-III - Refining and Manufacturing](#mkIII)
+* [Kontainers](#kontainers)
+
+##<a name="overview" />Overview
+Parts are broken down roughly by application: life support, orbital stations, ground colonies, refining and manufacturing for both orbit and surface, and bulk storage. 
+
+---
+##<a name="usi-ls" />USI Life Support
+USI Life Support handles life support for all UKS vessels. See the [[Life Support]] page for details.
+
+* <a name="USILS_Greenhouse">Nom-O-Matic 5000	
+* <a name="LifeSupportMiniPack">Life Support MiniPak
+* <a name="LS_Tank_125">Life Support Tank (1.25)
+* <a name="LS_Tank_250">Life Support Tank (2.5)
+* <a name="LS_Tank_375">Life Support Tank (3.75)
+
+---
+##<a name="oks" />OKS
+OKS parts are designed for orbital stations. All parts with resource converters (active parts) have 
+MKS counterparts but may have different stats for balance. Orbital stations tend to be
+more monolithic, as a single solid vessel, and therefore OKS parts tend to be larger. 
+There are no restrictions against using OKS parts on ground colonies. 
+
+###<a name="oks-mkII" />Mark-II (Life Support)
+Mark-II parts are 2.5m parts that generally provide life support functions and extend the
+utility of USI Life Support. If USI Life Support is not installed, many of these parts
+will have limited utility. Mark-II parts will appear earlier in the tech tree and 
+allow you to boostrap a new orbital station and later expand to support a large
+station as technology and new parts unlock. 
+Orbital stations cannot be self-sufficient in terms of life-support and will always need
+some form of ground supply, though they can operate independently for extended periods. See the [[Mark II Modules (Life Support)]] page for details.
+
+* <a name="OKS_Aeroponics">UKS Aeroponics Module (Orbital)
+* <a name="OKS_AgModule">OKS Agricultural Module
+* <a name="OKS_ColonyHub">UKS Pioneer Module (Orbital)
+* <a name="OKS_HabRing">OKS Habitation Ring
+* <a name="OKS_Kerbitat">UKS Kerbitat(tm) (Orbital)
+* <a name="OKS_PDU">OKS Power Distribution Unit
+* <a name="OKS_Workspace">OKS Inflatable Workspace
+
+###<a name="oks-construction" />Construction
+Construction parts do not contain resource converters (passive parts) and are used to connect OKS 
+modules. They are all Connected Living Space enabled and allow kerbals interior passage
+throughout a station.
+
+* <a name="MKS_375_OCTO">3.75M - Octagonal adapter
+* <a name="OKS_Cap">OKS Module Cap
+* <a name="OKS_Hub">OKS Hub Connector
+* <a name="OKS_LgHub">OKS Hub Connector (Large)
+* <a name="OKS_Tube_Lg">OKS Station Tube (Structural)
+* <a name="OKS_Tube">OKS Station Tube
+* <a name="OKS_Storage_ILM">OKS Inflatable Storage Module (ISM)
+
+###<a name="oks-logistics" />Logistics
+Provide for simplified resource transfer between ground colonies and orbital stations as 
+well as for off-world ship construction.
+
+* <a name="MKS_EL_OrbitalDock">UKS Orbital Shipyard
+
+---
+##<a name="mks" />MKS
+MKS parts are designed for ground colonies. All parts with converters (active parts) have 
+OKS counterparts but may have different stats for balance.  MKS ground colonies tend to
+be more modular with a single lander equipped with a number of small inflatables, with 
+MKS landers being connected together in-situ to form a larger colony. There are no 
+restrictions against using MKS parts on orbital stations. 
+
+###<a name="mks-mkII" />Mark-II (Life Support)
+Mark-II parts are 2.5m parts that generally provide life support functions and extend the
+utility of USI Life Support. If USI Life Support is not installed, many of these parts
+will have limited utility. Mark-II parts will appear earlier in the tech tree and 
+allow you to boostrap a new ground colony and later expand to support a large
+colony as technology and new parts unlock. 
+Ground colonies can be self-sufficient in terms of life-support with access to `Water` and
+`Substrate`, and can supply an OKS orbital colony. See the [[Mark II Modules (Life Support)]] page for details.
+
+* <a name="MKS_Aeroponics">UKS Aeroponics Module (Surface)
+* <a name="MKS_AgModule">UKS Inflatable Agriculture Module
+* <a name="MKS_ColonyHub">UKS Pioneer Module (Surface)
+* <a name="MKS_HabDome">UKS Inflatable Habitation Module
+* <a name="MKS_Kerbitat">UKS Kerbitat(tm) (Surface)
+* <a name="MKS_PDU">UKS Power Distribution Unit
+* <a name="MKS_Workspace">UKS Workspace Module
+
+###<a name="mks-construction" />Construction
+Construction parts do not contain resource converters (passive parts) and are used to either support
+landing of MKS modules or connection of MKS modules in-situ. They are all Connected 
+Living Space enabled and allow kerbals interior passage throughout a colony.
+
+* <a name="USI_MDS">UKS Module Delivery System
+* <a name="MKS_DockingPort">UKS Kerbitrail(tm) Docking Port
+* <a name="MKS_ExpandoTube_Mini">UKS Kerbitrail(tm) ExpandoTube Mini
+* <a name="MKS_ExpandoTube4">UKS Kerbitrail(tm) ExpandoTube
+* <a name="MKS_ExpandoTube_XL">UKS Kerbitrail(tm) ExpandoTube XL
+* <a name="MKS_FlexOTube">UKS Kerbitrail(tm) FlexOTube
+* <a name="MKS_MobileBase">UKS Integrated Mobile Base
+* <a name="MKS_ModuleBase">UKS Integrated Module Base
+* <a name="MKS_RigidTube">UKS Kerbitrail(tm) Kolony Tube
+
+###<a name="mks-resources" />Resources
+Used for locating resources from orbit and extracting resources while on the ground. 
+
+* <a name="MKS_Antenna">Planetary Survey Camera
+* <a name="MKS_DRILL_01">MEU-500 Drill [MetallicOre/Substrate/Uraninite]
+* <a name="MKS_DRILL_02">MEU-750 Drill [Water/Minerals]
+* <a name="MKS_Storage_ILM">UKS Inflatable Logistics Module (ILM)
+
+###<a name="mks-logistics" />Logistics
+Provide for simplified resource transfer between ground colonies and orbital stations as 
+well as for off-world ship construction.
+
+* <a name="MKS_LogisticsHub">UKS Logistics Hub
+* <a name="MKS_EL_LaunchPad">UKS Mobile Launch Platform
+
+---
+##<a name="mkIII" />Mark-III
+MKS parts are used in both ground colonies and orbital stations. All parts provide active
+functionality. The Akademy is used for training kerbonauts and imcreasing their skills to
+make them more efficient at running UKS outposts. Fuel Refinery provides for a variety
+of offworld fuel conversions, and for nuclear material processing. Mobile Refinery and
+Fabrication work together to process raw materials into refined materials and then into
+finished components, including `Machinery` which is required by most UKS resource converters.  See the [[Mark III Modules (Refining and Manufacturing)]] page for details.
+
+* <a name="MK3_Akademy">UKS Training Akademy
+* <a name="MK3_Fabricator">UKS Fabrication Module
+* <a name="MK3_FuelRefinery">UKS Fuel Refinery
+* <a name="MK3_Refinery">UKS Mobile Refinery
+* <a name="MKS_OctoLander">UKS Octagonal Landing Module
+
+---
+##<a name="kontainers" />Kontainers
+Kontainers provide for bulk storage of UKS resources both in ground colonies and orbital
+stations. Each container can be configured to store a different type of resource prior
+to launch, but cannot be reconfigured once deployed. 
+Standard Kontainers can store `MetallicOre`; `Uraninite`; `Substrate`; `Minerals`; `Karbonite`; `ExoticMinerals` and `RareMetals`; `RocketParts`; `Metals`; `EnrichedUranium` and `DepletedUranium`; `Polymers`; `Supplies`; `Ore`
+
+* <a name="C3_Kontainer_01">Kontainer (1.25m)
+* <a name="C3_Kontainer_02">Kontainer (2.5m)
+* <a name="C3_Kontainer_03">Kontainer (3.75m)
+
+Kontainer Tanks can store `LiquidFuel` and `Oxidizer`; `Water`; `Chemicals`; `Organics`; `Mulch`; `LqdHydrogen`
+* <a name="C3_Tank_01">Kontainer Tank (1.25m)
+* <a name="C3_Tank_02">Kontainer Tank (2.5m)
+* <a name="C3_Tank_03">Kontainer Tank (3.75m)
+
+### Expected to be deprecated
+
+* <a name="MKS_RadialTank">Radial Supply Tank
