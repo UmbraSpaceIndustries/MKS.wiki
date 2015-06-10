@@ -1,5 +1,5 @@
 #UKS Mark-III Modules (Refining and Manufacturing)
-_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
 
 * [Overview](#overview)
 * [Training Akademy](#akademy)
