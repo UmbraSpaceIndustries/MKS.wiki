@@ -38,7 +38,7 @@ There are no restrictions against using OKS parts on ground colonies.
 
 ###<a name="oks-mkII" />Mark-II (Life Support)
 Mark-II parts are 2.5m parts that generally provide life support functions and extend the
-utility of USI Life Support. If USI Life Support is not installed, many of these parts
+utility of USI Life Support. If neither USI Life Support nor TAC-LS is installed, many of these parts
 will have limited utility. Mark-II parts will appear earlier in the tech tree and 
 allow you to boostrap a new orbital station and later expand to support a large
 station as technology and new parts unlock. 
