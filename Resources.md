@@ -70,7 +70,30 @@ _Flow Mode_ determines how resources move about your vessel. STACK_PRIORITY_SEAR
 ##<a name="extraction" />Resource Detection and Extraction
 Certain resources can be extracted from the environment (those in italics in the above table). The stock [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) can locate surface resources and concentrations in the same manner as for `Ore` and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369-1-0-2-SCANsat-v12-1-Real-Scanning-Real-Science-at-Warp-Speed%21-May-30) which offers a more immersive resource scanning experience and more detailed mapping options.
 
-Resources can be found in atmosphere, in water biomes, and in surface biomes. Resources are biome-specific, and some biomes will not contain certain resources. Further, the concentration of resources varies within each biome and will change with each save game. Some locations will have higher concentrations of each resource than other locations. This will affect the rate of resource extraction.
+Resources can be found in atmosphere (A), in water (W), in the crust (C), and in space (S). Resources are biome-specific, and some biomes may not contain certain resources. Further, the concentration of resources varies within each biome and will change with each save game. Some locations will have higher concentrations of each resource than other locations. This will affect the rate of resource extraction. 
+
+Resource      | Biome*               | Frequency   | Quantity
+--------------|----------------------|-------------|--------------
+Water         | Kerbin Crust         | 100%        | <50
+Water         | Kerbin Water         | 100%        | 90
+Water         | Kerbin Atmosphere    | 100%        | 1-20
+Water         | Laythe Crust         | 100%        | <50
+Water         | Laythe Water         | 100%        | 10-90
+Water         | Laythe Atmosphere    | 100%        | 1-20
+Water         | Duna Poles           | 100%        | 5-20
+Water         | Global Crust         | 20%         | <10
+Water         | Global Water         | 20%         | <50
+Water         | Global Atmosphere    | 20%         | <50
+Water         | Global Space (0.2km-2km of body) | 20%         | <0.5
+Substrate     | Kerbin Crust         | 100%        | < 10
+Substrate     | Global Crust         | 70%         | < 10
+MetallicOre   | Kerbin Crust         | 100%        | < 10
+MetallicOre   | Global Crust         | 70%         | < 10
+Minerals      | Kerbin Crust         | 100%        | < 10
+Minerals      | Global Crust         | 70%         | < 10
+Uraninite     | Kerbin Crust         | 100%        | < 10
+Uraninite     | Global Crust         | 70%         | < 10
+_There are no resources on Jool. Global also applies to asteroids._
 
 Two drills are provided for the extraction of UKS resources:
 
