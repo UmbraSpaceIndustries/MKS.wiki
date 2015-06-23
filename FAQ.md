@@ -1,4 +1,21 @@
 [WIP]
+## Tutorials are outdated, where do I start? ##
+Some pages are updated up to version 0.30.4, here's a good place to start:
+[Mark II (Life Support)](https://github.com/BobPalmer/MKS/wiki/Mark-II-Modules-(Life-Support))
+[Mark III (Refining)](https://github.com/BobPalmer/MKS/wiki/Mark-III-Modules-(Refining-and-Manufacturing))
+
+C3 and punch cards are no more available, so if you're reading docs that contain them they're probably not up to date.
+
+## What about docs for version 0.31 ? ##
+This version is currently in experimental release, although there's already a new page for the brand new MK-Vs
+
+[Mark V (Exploration)](https://github.com/BobPalmer/MKS/wiki/MK-V-'Ranger'-(Exploration))
+
+The big picture is: start deploying with Mark V. Then add Mark II and Mark III.
+The previous flow was Mark II --> III.
+
+Mark IV are still not available, maybe in a future release.
+
 ## Great mod, but how to do I connect these modules together?!
 
 There are three ways to connect the modules together:
