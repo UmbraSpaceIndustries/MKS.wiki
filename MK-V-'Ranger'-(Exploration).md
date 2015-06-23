@@ -162,7 +162,7 @@ Chemicals        | 0.025       |
 Polymers         | 0.025       |
 SpecializedParts | 0.025       | 
 Machinery        |             | 1
-Machinery        | 0.000001    |
+RocketParts      | 0.000001    |
 Recyclables      |             | 0.000001
 200 machinery required for full operation
 
