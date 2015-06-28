@@ -68,7 +68,7 @@ ElectricCharge  | 400         | 400
 
 Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. Power cannot be throttled. 
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Generator Production__ (at 100% workload efficiency):
 
@@ -92,7 +92,7 @@ Plutonium-238    | 20          | 20
 
 Small airlock designed for Koala Command Hub and MK-II modules. 
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 ---
 ###<a name="MKV_AuxCon">MK-V Auxiliary Control Module
@@ -101,7 +101,7 @@ Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.
 
 Serves as a small attachable command module for components that lack a command modules. Requires 1 kerbal for operation. Can store science experiments. Contains a built-in deployable antenna. 
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Storage__
 
@@ -117,7 +117,7 @@ ElectricCharge   | 500         | 500
 
 Serves as a small attachable low-efficiency science laboratory. Requires 1 kerbal for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly. Later serves as an efficiency part for the MK-III Fuel Refinery module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Storage__
 
@@ -143,7 +143,7 @@ A 4-way hub for MK-V modules.
 
 Structural utility for mounting science experiments and other surface attachable parts. Contains a small battery. 
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Storage__
 
@@ -162,7 +162,7 @@ Attach radially to the colony hub but also serve as efficiency parts for MK-II a
 
 Expandable module that performs both as an early low-efficiency greenhouse and later as an efficiency part for the MKS Aeroponics module. It does not work as an efficiency part for the OKS Aeroponics module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Greenhouse Converter Production__ (at 100% workload efficiency):
 
@@ -203,7 +203,7 @@ Machinery      | 200         | 200
 
 Expandable module that performs both as an early low-efficiency habitat and later as an efficiency part for the MKS Kerbitat module. It does not work as an efficiency part for the OKS Kerbitat module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Habitation Converter Production__ (at 100% workload efficiency):
 
@@ -231,7 +231,7 @@ Machinery      | 200         | 200
 
 Expandable module that performs both as an early low-efficiency `Machinery` and `RocketParts` and later as an efficiency part for the MK-III Fabricator module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Machinery Converter Production__ (at 100% workload efficiency):
 
@@ -280,7 +280,7 @@ Attach radially to the colony hub and provide low-efficiency in-situ resource ex
 
 The MK-V Regolith Sifter pulse drill can be used to excavate `Minerals`, `MetallicOre`, `Substrate`, and `Water` from planetary surfaces. The extraction rate is a function of the resource concentration at that location. Extraction rate is increased on vessels manned by a scientist. Extraction will consume ElectricCharge and will continue even when the vessel is out of focus and under warp. Later serves as an efficiency part for the MK-III Refinery module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 ---
 ###<a name="MKV_Smelter">MK-V Smelt-O-Matic Portable Smelter
@@ -289,7 +289,7 @@ Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.
 
 The MK-V Smelt-O-Matic Portable Smelter can process extracted resources into refined resources. Operates extremely slowly and inefficiently (1% conversion rate) but available very early. Later serves as an efficiency part for the MK-III Refinery module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Metal Production__ (at 100% workload efficiency):
 
@@ -331,7 +331,7 @@ Recyclables      |             | 0.00001
 
 Small attachable storage module that can contain: `LiquidFuel`, `Oxidizer`; `Water`; `Chemicals`; `Organics`; `Mulch`; `LqdHydrogen`; `LiquidFuel`; `MonoPropellant`
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Storage__
 
@@ -361,7 +361,7 @@ MonoPropellant   | 0           | 250
 
 Expandable storage module that can contain: `MetallicOre, Substrate, Minerals, Water`; `Chemicals, Polymers, Metals`; `Machinery, Recyclables, RocketParts`; `LiquidFuel, Oxidizer, Karbonite`; `MonoPropellant, SolidFuel, LqdHydrogen`; `Supplies, Mulch, Organics`
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
+Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Storage__
 
