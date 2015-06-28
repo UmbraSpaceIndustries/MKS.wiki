@@ -1,5 +1,5 @@
 #UKS MK-II Modules (Life Support)
-_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.30.4_
+_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.4_
 
 * [Overview](#overview)
 * [Pioneer Module](#pioneer)
