@@ -1,4 +1,4 @@
-#UKS Mark-III Modules (Refining and Manufacturing)
+#UKS MK-III Modules (Refining and Manufacturing)
 _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
 
 * [Overview](#overview)
@@ -8,16 +8,19 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [Fabrication Module](#fabrication)
 
 ##<a name="overview">Overview
-UKS Mark-III modules are the starting point for new orbiting and ground stations. These are 3.75+m parts, same part used for both orbital stations and ground colonies. Mark-III modules are generally focused on resource processing and manufacturing and are typically late-game parts. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com/threads/100385-1-02-Community-Tech-Tree-2-1-last-updated-06-05-15).
+UKS MK-III modules are the starting point for new orbiting and ground stations. These are 3.75+m parts, same part used for both orbital stations and ground colonies. MK-III modules are generally focused on resource processing and manufacturing and are typically late-game parts. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com/threads/100385-1-02-Community-Tech-Tree-2-1-last-updated-06-05-15).
 
-Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how kerbal life support functions, and the [[Mark II Module|Mark II Modules (Life Support)]] pages.
+Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how kerbal life support functions, and the [[MK II Module|MK II Modules (Life Support)]] pages.
 
 ---
 ##<a name="akademy">Training Akademy
 * Stock unlock: Tier 4 Space Exploration; CTT unlock: Tier 4 Space Exploration
 * Capacity: 12; Workspace 5; Living space: 0
+* Science: 1500; Data 1500; Data/Science Conversion: 5:1
 
 The Training Akademy isn't focused on refining or manufacturing but on training of Kerbals. The most experienced Kerbal will share his/her specific experience (excluding flag planting) with the other Kerbals housed in the Akademy. Experience transfer is class-specific - the most experienced pilot will only train up other pilots, etc. Trainees cannot be trained higher than the level below that of the most senior Kerbal, and can not be trained higher than one star if the Akademy is located on Kerbin, two stars if located in orbit, and three stars if located on the surface of another body. Trainees receive the experience on-site and need not return to Kerbin.
+
+Th Akademy also contains a high capacity science lab. It holds 3x as much data and science as a Mobile Processing Lab but requires two crew and processes at the same rate.
 
 ---
 ##<a name="fuel">Fuel Refinery
