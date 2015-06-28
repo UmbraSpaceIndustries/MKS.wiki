@@ -23,7 +23,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
     * [MK-V Inflatable Logistics Module](#MKV_ILM)
 
 ##<a name="overview">Overview
-UKS Mark-V 'Ranger' modules are the first parts players will encounter and are designed to ease players into colony building with manageable components that can be expanded to accommodate growth. 
+UKS MK-V 'Ranger' modules are the first parts players will encounter and are designed to ease players into colony building with manageable components that can be expanded to accommodate growth. 
 
 * Core components are the _Koala_ colony hub and matching _Scout_ 2-man command pod. The command pod has built in avionics so even a scientist can land it. The _Koala_ is also suitable to be mounted below a one-man lander can
 * An outfitted colony pod (capsule, hub and four modules) will fit in a flared 2.5m fairing such as from KW Rocketry.
@@ -90,7 +90,7 @@ Plutonium-238    | 20          | 20
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 1; Workspace 0; Living space: 0
 
-Small airlock designed for Koala Command Hub and Mark-II modules. 
+Small airlock designed for Koala Command Hub and MK-II modules. 
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
 
@@ -114,7 +114,7 @@ ElectricCharge   | 500         | 500
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 1; Workspace 0; Living space: 0
 
-Serves as a small attachable low-efficiency science laboratory. Requires 1 kerbal for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory. Converts 1 data to 3 science compared to 1 data to 5 science for the Mobile Processing Laboratory. Later serves as an efficiency part for the Mark-III Fuel Refinery module.
+Serves as a small attachable low-efficiency science laboratory. Requires 1 kerbal for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory. Converts 1 data to 3 science compared to 1 data to 5 science for the Mobile Processing Laboratory. Later serves as an efficiency part for the MK-III Fuel Refinery module.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
 
@@ -133,7 +133,7 @@ Includes small ball hub and a radial attachment point for science experiments an
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
-A 4-way hub for Mark-V modules. 
+A 4-way hub for MK-V modules. 
 
 ---
 ###<a name="MKV_MountPoint">MK-V Attachment Point
@@ -228,7 +228,7 @@ Machinery      | 200         | 200
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 4; Workspace 4; Living space: 0
 
-Expandable module that performs both as an early low-efficiency `Machinery` and `RocketParts` and later as an efficiency part for the Mark-III Fabricator module.
+Expandable module that performs both as an early low-efficiency `Machinery` and `RocketParts` and later as an efficiency part for the MK-III Fabricator module.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
 
@@ -286,7 +286,7 @@ Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
-The MK-V Smelt-O-Matic Portable Smelter can process extracted resources into refined resources. Operates extremely slowly and inefficiently (1% conversion rate) but available very early. Later serves as an efficiency part for the Mark-III Refinery module.
+The MK-V Smelt-O-Matic Portable Smelter can process extracted resources into refined resources. Operates extremely slowly and inefficiently (1% conversion rate) but available very early. Later serves as an efficiency part for the MK-III Refinery module.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
 
