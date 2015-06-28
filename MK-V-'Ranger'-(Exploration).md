@@ -113,8 +113,9 @@ ElectricCharge   | 500         | 500
 ###<a name="MKV_CommPak">MK-V Comm-Lab
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 1; Workspace 0; Living space: 0
+* Science: 150; Data 150; Data/Science Conversion: 3:1
 
-Serves as a small attachable low-efficiency science laboratory. Requires 1 kerbal for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory. Converts 1 data to 3 science compared to 1 data to 5 science for the Mobile Processing Laboratory. Later serves as an efficiency part for the MK-III Fuel Refinery module.
+Serves as a small attachable low-efficiency science laboratory. Requires 1 kerbal for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly. Later serves as an efficiency part for the MK-III Fuel Refinery module.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514-1-0-2-Kerbal-Attachment-System-%28KAS%29-0-5-1) is installed.
 
