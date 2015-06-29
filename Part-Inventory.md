@@ -4,16 +4,16 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 * [Overview](#overview)
 * [USI Life Support](#usi-ls)
-* [OKS - Orbital](#oks)
-    * [Mark-II Life Support](#oks-mkII)
+* [MK-II OKS - Orbital](#oks)
+    * [MKM-II Life Support](#oks-mkII)
     * [Construction](#oks-construction)
     * [Logistics](#oks-logistics)
-* [MKS - Ground](#mks)
-    * [Mark-II Life Support](#mks-mkII)
+* [MK-II MKS - Ground](#mks)M
+    * -II Life Support](#mks-mkII)
     * [Construction](#mks-construction)
     * [Resources](#mks-resources)
     * [Logistics](#mks-logistics)
-* [Mark-III - Refining and Manufacturing](#mkIII)
+* [MK-III - Refining and Manufacturing](#mkIII)
 * [Kontainers](#kontainers)
 
 ##<a name="overview" />Overview
