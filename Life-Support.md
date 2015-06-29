@@ -27,8 +27,10 @@ Kerbals can go 15 days without `Supplies` without incident. After 15 days, non-e
 ### Parts in USI Kolonization Install
 USI Kolonization adds two additional resources:
 
-* `Organics`, an intermediary stage in the `Mulch` to `Supplies` process, can also be produced in-situ using `Water` and `Substrate`.  
-* `Fertilizer`, used in some early conversion cycles and for more efficient `Organics` production. Can only be sourced at KSC and cannot be produced in the field. 
+* `Organics`, an intermediary stage in the `Mulch` to `Supplies` process, can also be produced in-situ using `Water` and `Substrate`
+* `Fertilizer`, used in some early conversion cycles and for more efficient `Organics` production. Can only be sourced at KSC and cannot be produced in the field.
+
+And several new converter modules:
 
 * [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Produces `Organics` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
 * [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]]: Produces `Supplies` using `Organics`, `ElectricCharge`, and `Machinery`
