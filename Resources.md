@@ -119,7 +119,7 @@ The MEU-750 pulse drill can be used to excavate `Water` and `Minerals` from plan
 Ensure that there is sufficient storage for extracted resources. 
 
 ##<a name="conversion" />Resource Conversion
-Resource conversion is accomplished through a variety of [[UKS Mark-II|UKS Mark II Modules – Life Support]], [[UKS Mark-III|UKS Mark III Modules – Manufacturing]], and [[UKS Mark-V|UKS Mark V `Ranger` Modules – Exploration]] modules. Details of each module can be found on the respective pages. 
+Resource conversion is accomplished through a variety of [[UKS Mark-II|UKS Mark II Modules – Life Support]], [[UKS Mark-III|UKS Mark III Modules – Manufacturing]], and [[UKS Mark-V|UKS Mark V Modules – Exploration]] modules. Details of each module can be found on the respective pages. 
 
 There are two types of efficiency in a UKS system. One is _economic efficiency_. _Economic efficiency_ is the ratio of how one resource gets converted into another resource. There is also a _workload efficiency_ which is what governs the throughput of the conversion. _Workload efficiency_ is covered in detail on the [[Efficiency and Load|Efficiency-and-Load]] page. The diagrams below cover the _economic efficiency_ of UKS. 
 
