@@ -25,6 +25,7 @@ There are a number of variables:
 * _moduleCrewEff_: Overall effectiveness from the crew in the module
 * _vesselCrewEff_: Aggregate effectiveness modifier for all crew on the vessel
 * _effParts_: Direct modifier from efficiency parts
+* _crewBonus_: Workload bonus from additional crew and workspace on the vessel
 
 Each module will display a workload efficiency value in the following format:
 
