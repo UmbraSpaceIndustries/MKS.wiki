@@ -10,6 +10,7 @@ This is based on [USI Life Support Alpha](http://forum.kerbalspaceprogram.com/th
 USI Life Support is a simplified life support system that relies on two resources to keep your kerbals alive:
 * `ElectricCharge`
 * `Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.) to your kerbals.
+* `Mulch`, a byproduct of `Supplies` consumption which can be recycled back into `Supplies`.
 
 `ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc). Kerbals require 0.01 `ElectricCharge` per minute which is very little. A small battery will keep a kerbal alive for many, many days. 
 `Supplies` are provided by USI Life Support containers. Kerbals consume 1.08 `Supplies` per day (0.00005 per second) and produce 1.08 units of `Mulch` per day (0.00005 per second).
@@ -24,6 +25,11 @@ Kerbals can go 15 days without `Supplies` without incident. After 15 days, non-e
 * Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge`
 
 ### Parts in USI Kolonization Install
+USI Kolonization adds two additional resources:
+
+* `Organics`, an intermediary stage in the `Mulch` to `Supplies` process, can also be produced in-situ using `Water` and `Substrate`.  
+* `Fertilizer`, used in some early conversion cycles and for more efficient `Organics` production. Can only be sourced at KSC and cannot be produced in the field. 
+
 * [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Produces `Organics` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
 * [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]]: Produces `Supplies` using `Organics`, `ElectricCharge`, and `Machinery`
 * [[Pioneer Module (OKS/MKS)|MK II – Life Support#pioneer]]: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Machinery`
