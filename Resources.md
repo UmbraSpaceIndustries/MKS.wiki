@@ -1,6 +1,6 @@
 #Resource Acquisition and Conversion
 
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.30.4_
 
 * [Overview](#overview)
 * [Resources](#resources)
@@ -119,7 +119,7 @@ The MEU-750 pulse drill can be used to excavate `Water` and `Minerals` from plan
 Ensure that there is sufficient storage for extracted resources. 
 
 ##<a name="conversion" />Resource Conversion
-Resource conversion is accomplished through a variety of [[UKS Mark-II|UKS Mark II Modules (Life Support)]], [[UKS Mark-III|UKS Mark III Modules (Manufacturing)]], and [[UKS Mark-V|UKS Mark V 'Ranger' Modules (Exploration)]] modules. Details of each module can be found on the respective pages. 
+Resource conversion is accomplished through a variety of [[UKS Mark-II|UKS Mark II Modules – Life Support]], [[UKS Mark-III|UKS Mark III Modules – Manufacturing]], and [[UKS Mark-V|UKS Mark V 'Ranger' Modules – Exploration]] modules. Details of each module can be found on the respective pages. 
 
 There are two types of efficiency in a UKS system. One is _economic efficiency_. _Economic efficiency_ is the ratio of how one resource gets converted into another resource. There is also a _workload efficiency_ which is what governs the throughput of the conversion. _Workload efficiency_ is covered in detail on the [[Efficiency and Load|Efficiency-and-Load]] page. The diagrams below cover the _economic efficiency_ of UKS. 
 
@@ -139,7 +139,7 @@ The UKS Mobile Refinery converts `Substrate` into `Polymers`, `MetallicOre` into
 ![Refinery Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_refinery.svg)
 
 ###<a name="conversion-fab" />Fabrication
-The UKS Fabrication Module converts equal quantities of `Polymers`, `Metals`, and `Chemicals` into `Machinery` which is consumed in small quantities by nearly all UKS converters, or into `RocketParts`. If [Extraplanetary Launchpads] (http://forum.kerbalspaceprogram.com/threads/59545-1-0-x-Extraplanetary-Launchpads-v5-1-94-%28beta%29) mod is installed, `RocketParts` can be used by the UKS Mobile Launch Platform or UKS Orbital Shipyard to construct vessels off-world. 
+The UKS Fabrication Module converts equal quantities of `Polymers`, `Metals`, and `Chemicals` into `Machinery` which is consumed in small quantities by nearly all UKS converters, or into `RocketParts`. If [Extraplanetary Launchpads] (http://forum.kerbalspaceprogram.com/threads/59545) mod is installed, `RocketParts` can be used by the UKS Mobile Launch Platform or UKS Orbital Shipyard to construct vessels off-world. 
 
 Additionally, the Recycler can convert `Recyclables`, produced in small quantities by nearly all UKS converters, or by having an engineer scrap parts, back into `Polymers`, `Metals`, and `Chemicals`. The Recycler has a 75% efficiency rate. There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Substrate`, `MetallicOre`, and `Minerals` is required for self-sustaining colonies.
 
