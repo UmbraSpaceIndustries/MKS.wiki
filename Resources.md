@@ -7,6 +7,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
     * [USI-LS Resources](#resources-usils)
     * [UKS Resources](#resources-uks)
 * [Resource Detection and Extraction](#extraction)
+    * [MK-V Regolith Sifter](#mkv_sifter)
     * [MEU-500 Drill](#mks_drill_01)
     * [MEU-750 Drill](#mks_drill_02)
 * [Resource Conversion](#conversion)
@@ -99,7 +100,11 @@ Uraninite     | Kerbin Crust         | 100%        | < 10
 Uraninite     | Global Crust         | 70%         | < 10
 _There are no resources on Jool. Global also applies to asteroids._
 
-Two drills are provided for the extraction of UKS resources:
+Three drills are provided for the extraction of UKS resources:
+###<a name="mkv_sifter" />MK-V Regolith Sifter [Minerals/MetallicOre/Substrate/Water]
+* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
+
+The MK-V Regolith Sifter is a low-efficiency excavator for `Minerals`, `MetallicOre`, `Substrate`, and `Water`. It can only be used by a scientist and only works with surface concentrations of 2.5% or higher. The extraction rate is a function of the resource concentration at that location. Extraction will consume `ElectricCharge` and will continue even when the vessel is out of focus and under warp. 
 
 ###<a name="mks_drill_01" />MEU-500 Drill [MetallicOre/Substrate/Uraninite]
 * Stock unlock: Tier 7 Advanced Science Technology; CTT unlock: Tier 7 Advanced Science Technology
@@ -114,7 +119,7 @@ The MEU-750 pulse drill can be used to excavate `Water` and `Minerals` from plan
 Ensure that there is sufficient storage for extracted resources. 
 
 ##<a name="conversion" />Resource Conversion
-Resource conversion is accomplished through a variety of [[UKS Mark-II|UKS Mark II Modules (Life Support)]] and [[UKS Mark-III|UKS Mark III Modules (Manufacturing)]] modules. Details of each module can be found on the respective pages. 
+Resource conversion is accomplished through a variety of [[UKS Mark-II|UKS Mark II Modules (Life Support)]], [[UKS Mark-III|UKS Mark III Modules (Manufacturing)]], and [[UKS Mark-V|UKS Mark V 'Ranger' Modules (Exploration)]] modules. Details of each module can be found on the respective pages. 
 
 There are two types of efficiency in a UKS system. One is _economic efficiency_. _Economic efficiency_ is the ratio of how one resource gets converted into another resource. There is also a _workload efficiency_ which is what governs the throughput of the conversion. _Workload efficiency_ is covered in detail on the [[Efficiency and Load|Efficiency-and-Load]] page. The diagrams below cover the _economic efficiency_ of UKS. 
 
