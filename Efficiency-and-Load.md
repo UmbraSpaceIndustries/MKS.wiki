@@ -1,6 +1,6 @@
 #Workload Efficiency and Load of UKS Modules
 
-_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588-1-0-2-USI-Kolonization-Systems-%28MKS-OKS%29-%280-30-2%29-2015-05-15) version 0.30.4_
+_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.4_
 
 * [Overview](#overview)
 * [Workload Efficiency Due to Living Space and Crew Composition](#crewEfficiency)
@@ -64,17 +64,22 @@ The variable _converters_ (m) is the amount of work being done on the vessel. Mo
 
 There are a number of modules that benefit from having other modules on the vessel. These efficiency parts add directly to the efficiency of the base module. For example, OKS Agricultural Module has a _effParts_ value of 5 for the OKS Aeroponics Module, while MKS Inflatable Agricultural Module has a _effParts_ value of 2 for the MKS Aeroponics Module. The OKS Habitation Ring adds 5 to the efficiency an OKS Kerbitat while the MKS Inflatable Habitation Module adds 2 to the efficiency of an MKS Kerbitat. These only get applied if the efficiency part module is inflated.
 
+A _crewBonus_ is applied for additional crew on the ship. For MK-II and MK-III parts this is 10% (0.10) of the workSpace/vesselCrew ratio for the entire vessel. For MK-V parts it is 50% (0.50) for the entire vessel, on the assumption that MK-V vessels are much smaller. 
+
 With these 5 variables we can begin to calculate the workload efficiency of a given module:
 
     boundedEfficiency = 
-      0.25 <= (workSpace/vesselCrew*moduleCrewEff + workSpace/vesselCrew/10)/converters <= 2.5
+      0.25 <= (workSpace/vesselCrew * moduleCrewEff + workSpace/vesselCrew * crewBonus)/converters <= 2.5
     totalEfficiency = boundedEfficiency + effParts
+
+
 
 ###<a name="workloadEfficiencyEx">Workload Efficiency Example
 Let's assume the following station crew:
 * level 5 engineer with an effectiveness modifier of 3.75
 * level 3 scientist with an effectiveness modifier of 1.5
 * level 4 pilot with an effectiveness modifier of 1.0
+
 _vesselCrew_ = 3
 
 And the following station design (OKS):
@@ -85,6 +90,7 @@ And the following station design (OKS):
 * Habitation Ring (10 capacity, 0 workspace, 10 living space, 0 converters)
 * PDU (2 capacity, 1 workspace, 0 living space, 1 converter: pdu)
 * Pioneer Module (2 capacity, 1 workspace, 0 living space, 1 converter: greenhouse)
+
 _vesselCap_ = 2 + 2 + 10 + 2 + 2 = 18
 _workSpace_ = (1 + 1 + 4 + 1) + (18 * 0.25) = 11.5
 _livingSpace_ = 10
@@ -93,9 +99,11 @@ Happiness modifier is then 10 / 3 = 3.33, limited to 1.5. Our crew would therefo
 * level 5 engineer with an effectiveness modifier of 3.75 * 1.5 = 5.625
 * level 3 scientist with an effectiveness modifier of 1.5 * 1.5 = 2.25
 * level 4 pilot with an effectiveness modifier of 1.0 * 1.5 = 1.5
+
 _vesselCrewEff_ = 5.625 + 2.25 + 1.5 = 9.375
 
-Scenario 1: The scientist is manning the Aeroponics Module and the Inflatable Agricultural Module is __not__ inflated. Only the cultivator in the Aeroponics Module is operating and no other converters are running. 
+Scenario 1: The scientist is manning the Aeroponics Module and the Inflatable Agricultural Module is __not__ inflated. Only the cultivator in the Aeroponics Module is operating and no other converters are running.
+
 _converters_ = 1
 _moduleCrewEff_ = 2.25
 
