@@ -1,5 +1,5 @@
 ##<a name="usi-ls">Life Support in USI Kolonization System (UKS)
-This is based on [USI Life Support Alpha](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27) version 0.1.2. TAC Life Support is covered below and is not current for KSP 1.0.2.
+This is based on [USI Life Support Alpha](http://forum.kerbalspaceprogram.com/threads/116790) version 0.1.2. TAC Life Support is covered below and is not current for KSP 1.0.2.
 
 * [USI Life Support](#usi-ls)
 * [USI Life Support Flowchart](#usi-ls-flow)
@@ -24,39 +24,37 @@ Kerbals can go 15 days without `Supplies` without incident. After 15 days, non-e
 * Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge`
 
 ### Parts in USI Kolonization Install
-* Pioneer Module (OKS/MKS): Produces `Supplies` using `Mulch`, `ElectricCharge` and `Machinery`
-* Aeroponics Module (OKS/MKS): Produces `Organics` using `Mulch`, `ElectricCharge` and `Machinery`
-* Kerbitat Module (OKS/MKS): Produces `Supplies` using `Organics`, `ElectricCharge` and `Machinery`
+* [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Produces `Organics` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
+* [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]]: Produces `Supplies` using `Organics`, `ElectricCharge`, and `Machinery`
+* [[Pioneer Module (OKS/MKS)|MK II – Life Support#pioneer]]: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Machinery`
+* [[Aeroponics Module (OKS/MKS)|MK II – Life Support#aeroponics]]: Produces `Organics` using `Mulch`, `ElectricCharge` and `Machinery`
+* [[Kerbitat Module (OKS/MKS)|MK II – Life Support#kerbitat]]: Produces `Supplies` using `Organics`, `ElectricCharge` and `Machinery`
+
 Kolonization modules must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
 ### Resource Economics
-`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch` -> `Organics` -> `Supplies`
+`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch` -> `Organics` -> `Supplies`. `Fertilizer` is used in some loops for greater `Mulch` -> `Organics` efficiency and for early unlock converters. 
 
 Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` consumed. `Mulch` needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as its produced. `Mulch` can be immediately recycled back to `Supplies` using only `ElectricCharge` in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much `Mulch` as a single kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
 
-Component             | ElectricCharge | Supplies  | Mulch     | Organics  
-----------------------|----------------|-----------|-----------|-----------
-Kerbal                |   0.01         | -0.0005   |  0.0005   |           
-Greenhouse            |   3.0          |  0.00025  | -0.0005   |           
-Pioneer (OKS/MKS)     |   6.0          |  0.0001   | -0.0002   |           
-Aeroponics (OKS/MKS)  |  12.0          |           | -0.00005  |  0.000045 
-Kerbitat (OKS/MKS)    |  12.0          |  0.0001   |           | -0.0001   
+![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg)
 
-###<a name="usi-ls-flow">Resource Flow as of USI-LS 0.1.2 and UKS 0.30.4
-<img src='https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg'>
-
+###<a name="usi-ls-flow">Resource Flow as of USI-LS 0.1.2 and UKS 0.31.4
 In terms of _economic efficiency_, the following recycling economies are possible:
 * 50% _economic efficiency_ at converting `Supplies` to `Supplies`. Requires a modest amount of `ElectricCharge` to power greenhouse. Does not require staffing, 1 Nom-O-Matic will convert 1 kerbal in `Mulch`.
 * 50% _economic efficiency_ at converting `Supplies` to `Supplies`. Requires a twice as much `ElectricCharge` as Nom-O-Matic, can scale to support up to 10 kerbals worth of `Mulch` but _workload efficiencies_ come into play and may be difficult to operate efficiently early on and will require staffing.
 * 90% _economic efficiency_ at converting `Supplies` to `Supplies`. Requires nearly 100x as much `ElectricCharge` as Nom-O-Matic, can scale to support dozens of kerbals worth of `Mulch` but _workload efficiencies_ come into play but can operate with very little staffing later in game. Requires far more R&D and a more complex vessel to achieve.
+* 120% _economic efficiency_ at converting `Supplies` to `Supplies` with consumption of `Fertilizer`. `Fertilizer` can only be sourced from KSC and therefore must be shipped to colonies, but can significantly extend resources as 1 unit of `Fertilizer` can convert 20 units of `Supplies` into 24 units of `Supplies`. Be aware that some excess `Supplies` storage space may be needed or careful planning to prevent dumping of `Mulch`. 
 
 A 50% economic efficiency will double the initial supply. 100 units of `Supplies` will produce 50 units after one recycling generation, another 25 after the 2nd, 12.5 after the 3rd. In the end 200 units of `Supplies` can be consumed. At 90% economic efficiency 100 units of `Supplies` will allow 1000 units to be consumed. 
 
-There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Water` and `Substrate` is required for self-sustaining colonies.
+A 200 unit supply of `Fertilizer` can turn 100 units of `Supplies` into 24,000 units of `Supplies` which can then be extended to 240,000 units of `Supplies` with a 90% economic efficiency process.
+
+There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Water` and `Substrate` is required for self-sustaining colonies. `Fertilizer` can have a dramatic impact on extending even modest resource amounts if used wisely. 
 
 ---
 ##<a name="tac-ls">TAC Life Support for OKS/MKS:
-(http://forum.kerbalspaceprogram.com/threads/40667-0-24-2-TAC-Life-Support-v0-10-29).
+(http://forum.kerbalspaceprogram.com/threads/40667).
 
 ### Short Version
 
