@@ -41,7 +41,7 @@ MK-V parts are designed for early exploration. They include small landers and in
 ###<a name="mkv-ls" />Life Support
 MK-V parts are 2.5m parts that generally provide life support functions and are intended to be the first extended manned landers. MK-V parts appear early in the tech tree and allow you to perform early science work. Parts can be removed/repurposed for more permanent bases. 
 
-* <a name="MKV_Pod">[MK-V 'Scout' Command Pod
+* <a name="MKV_Pod">MK-V 'Scout' Command Pod
 * <a name="MKV_Lander">MK-V 'Koala' Lander/Colony Hub
 * <a name="MKV_PowerPak">MK-V Scout-200 Power Pack
 * <a name="MKV_Airlock">MK-V Airlock
