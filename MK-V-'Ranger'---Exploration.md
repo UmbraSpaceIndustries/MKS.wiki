@@ -1,4 +1,4 @@
-#UKS MK-V Modules (Exploration)
+#UKS MK-V Modules - Exploration
 _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.4_
 
 * [Overview](#overview)
