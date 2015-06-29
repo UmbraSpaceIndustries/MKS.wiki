@@ -33,33 +33,35 @@ UKS relies on the Community Resource Pack to define a set of shared resources wi
 ##<a name="resources-usils" />USI-LS Resources
 These are provided by USI Life Support
 
-Resource                                        | Density    | Cost      | Flow Mode      | Transfer
-------------------------------------------------|------------|-----------|----------------|---------
-<a name="res-supplies" />       Supplies        | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
-<a name="res-mulch" />          Mulch           | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+Resource                                               | Density    | Cost      | Flow Mode      | Transfer
+-------------------------------------------------------|------------|-----------|----------------|---------
+<a name="res-supplies" />       Supplies               | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
+<a name="res-mulch" />          Mulch                  | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+<a name="res-fertilizer" />     __Fertilizer__         | 0.001      |   5.0     | ALL_VESSEL     | PUMP
 
 ##<a name="resources-uks" />UKS Resources
 These are provided by USI Kolonization Systems
 
-Resource                                        | Density    | Cost      | Flow Mode      | Transfer
-------------------------------------------------|------------|-----------|----------------|---------
-<a name="res-water" />          _Water_         | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
-<a name="res-substrate" />      _Substrate_     | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
-<a name="res-metallicore" />    _MetallicOre_   | 0.0055     |   1.76    | ALL_VESSEL     | PUMP
-<a name="res-minerals" />       _Minerals_      | 0.0027     |   0.80    | ALL_VESSEL     | PUMP
-<a name="res-uraninite" />      _Uraninite_     | 0.0075     |   0.7     | ALL_VESSEL     | PUMP
-<a name="res-organics" />       Organics        | 0.001      |   5.0     | ALL_VESSEL     | PUMP
-<a name="res-polymers" />       Polymers        | 0.00104    |   8.0     | ALL_VESSEL     | PUMP
-<a name="res-metals" />         Metals          | 0.0078     |  14.24    | ALL_VESSEL     | PUMP
-<a name="res-chemicals" />      Chemicals       | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
-<a name="res-lqdhyrdogen" />    LqdHydrogen     | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
-<a name="res-enricheduranium" />EnrichedUranium | 0.01097    | 865.0     | NO_FLOW        | NONE
-<a name="res-raremetals" />     RareMetals      | 0.0078     | 140.0     | ALL_VESSEL     | PUMP
-<a name="res-exoticminerals" /> ExoticMinerals  | 0.0025     | 160.0     | ALL_VESSEL     | PUMP
-<a name="res-depleteduranium" />DepletedUranium | 0.01097    |   0.0     | NO_FLOW        | NONE
-<a name="res-recyclables" />    Recyclables     | 0.00378    |   7.0     | ALL_VESSEL     | PUMP
-<a name="res-machinery" />      Machinery       | 0.00378    |  15.8     | ALL_VESSEL     | PUMP
-<a name="res-rocketparts" />    RocketParts     | 0.0025     |   5.0     | ALL_VESSEL     | PUMP
+Resource                                               | Density    | Cost      | Flow Mode      | Transfer
+-------------------------------------------------------|------------|-----------|----------------|---------
+<a name="res-water" />            _Water_              | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
+<a name="res-substrate" />        _Substrate_          | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+<a name="res-metallicore" />      _MetallicOre_        | 0.0055     |   1.76    | ALL_VESSEL     | PUMP
+<a name="res-minerals" />         _Minerals_           | 0.0027     |   0.80    | ALL_VESSEL     | PUMP
+<a name="res-uraninite" />        _Uraninite_          | 0.0075     |   0.7     | ALL_VESSEL     | PUMP
+<a name="res-organics" />         Organics             | 0.001      |   5.0     | ALL_VESSEL     | PUMP
+<a name="res-polymers" />         Polymers             | 0.00104    |   8.0     | ALL_VESSEL     | PUMP
+<a name="res-metals" />           Metals               | 0.0078     |  14.24    | ALL_VESSEL     | PUMP
+<a name="res-chemicals" />        Chemicals            | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
+<a name="res-specializedparts" /> __SpecializedParts__ | 0.001      |   5.0     | ALL_VESSEL     | PUMP
+<a name="res-lqdhyrdogen" />      LqdHydrogen          | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
+<a name="res-enricheduranium" />  EnrichedUranium      | 0.01097    | 865.0     | NO_FLOW        | NONE
+<a name="res-raremetals" />       RareMetals           | 0.0078     | 140.0     | ALL_VESSEL     | PUMP
+<a name="res-exoticminerals" />   ExoticMinerals       | 0.0025     | 160.0     | ALL_VESSEL     | PUMP
+<a name="res-depleteduranium" />  DepletedUranium      | 0.01097    |   0.0     | NO_FLOW        | NONE
+<a name="res-recyclables" />      Recyclables          | 0.00378    |   7.0     | ALL_VESSEL     | PUMP
+<a name="res-machinery" />        Machinery            | 0.00378    |  15.8     | ALL_VESSEL     | PUMP
+<a name="res-rocketparts" />      RocketParts          | 0.0025     |   5.0     | ALL_VESSEL     | PUMP
 
 Every resource type has a _density_. A ship that brings a given volume of `MetallicOre` to orbit for processing expecting to return a comparable volume of `Metals` should be prepared to carry 40% more payload mass due to the higher density of `Metals` over `MetallicOre`. 
 
@@ -68,7 +70,9 @@ Every resource also has a _cost_. This is automatically calculated into the cost
 _Flow Mode_ determines how resources move about your vessel. STACK_PRIORITY_SEARCH is how `LiquidFuel` and `Oxidizer` flow, though fuel pipes across non-crossfeed parts, and from the farthest to the nearest reachable tanks. ALL_VESSEL resources can be reached from any connected part, pipes not needed. NO_FLOW resources cannot be automatically transferred within the vessel, but can be manually transferred by an Engineer. _Transfer_ indicates how the resources flow, via pump in all cases for resources that can flow internally. 
 
 ##<a name="extraction" />Resource Detection and Extraction
-Certain resources can be extracted from the environment (those in italics in the above table). The stock [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) can locate surface resources and concentrations in the same manner as for `Ore` and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369-1-0-2-SCANsat-v12-1-Real-Scanning-Real-Science-at-Warp-Speed%21-May-30) which offers a more immersive resource scanning experience and more detailed mapping options.
+Certain resources can be extracted from the environment (those in italics in the above table). Others can be produced by converting them from other resources. A few can only be produced at KSC and must be transported (those in bold in the table above).
+
+The stock [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) can locate surface resources and concentrations in the same manner as for `Ore` and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369) which offers a more immersive resource scanning experience and more detailed mapping options.
 
 Resources can be found in atmosphere (A), in water (W), in the crust (C), and in space (S). Resources are biome-specific, and some biomes may not contain certain resources. Further, the concentration of resources varies within each biome and will change with each save game. Some locations will have higher concentrations of each resource than other locations. This will affect the rate of resource extraction. 
 
