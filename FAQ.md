@@ -14,8 +14,15 @@ Mark V modules are designed to get you quickly started on new bases. Later they 
 
 Mark IV are still not available, maybe in a future release.
 
-## Great mod, but how to do I connect these modules together?!
+## How does efficiency work on disconnected bases? ##
 
+Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
+
+## What's the best way to get specialized parts from scraping? ##
+If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs and Kontainers to the vessel.
+
+## Great mod, but how to do I connect these modules together?! 
+(obsolete)
 There are three ways to connect the modules together:
 
 1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (retextured KAS pipes).  Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link (range is 30ish meters).  The link created is a *hard* link - so no moving modules etc around after linking.  If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled.  
