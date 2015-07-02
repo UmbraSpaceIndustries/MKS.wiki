@@ -14,6 +14,11 @@ Mark V modules are designed to get you quickly started on new bases. Later they 
 
 Mark IV are still not available, maybe in a future release.
 
+## Do I need Mark V modules in order to have Mark III ? ##
+Short answer: yes.
+
+Long answer: you may end up running an extemely inefficient Mark III module. See more details in [this post](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2053367&viewfull=1#post2053367)
+
 ## How does efficiency work on disconnected bases? ##
 
 Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
