@@ -26,6 +26,9 @@ Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
 ## What's the best way to get specialized parts from scraping? ##
 If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs and Kontainers to the vessel.
 
+##  I can't get the regolith sifter to extract resources, I get a "Mineral Harvester: insufficient..." message, yep the window cuts it off ##
+This [forum post](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2061716&viewfull=1#post2061716) discusses that in the sifters description it requires a deposit of 2.5% or greater
+
 ## Great mod, but how to do I connect these modules together?! 
 (obsolete)
 There are three ways to connect the modules together:
