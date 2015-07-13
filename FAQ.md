@@ -29,6 +29,8 @@ Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
 
 Logistics rovers need a pilot on board and be under 3Tons in order to do its job. 
 
+Design your storages so converters can cover about 5h of production without shuffling resources around (remember to calculate using efficiencies and scale accordingly). This is to make sure everything will run smoothly when time warping.
+
 
 ## What's the best way to get specialized parts from scraping? ##
 If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs and Kontainers to the vessel.
