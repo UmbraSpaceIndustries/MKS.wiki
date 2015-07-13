@@ -26,6 +26,13 @@ Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
 ## What's the best way to get specialized parts from scraping? ##
 If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs and Kontainers to the vessel.
 
+## How do I use EPL? ##
+Install EPL as usual, then remove all parts except the stakes and the mallet, there's no equivalent for them. The Pioneer can replace the survey station, and you have bigger versions dedicated for producing new ships.
+
+EPL efficiencies are still per connected vessel, and EPL converters are not able to pull resources, since they're not MKS (not sure about EC, but I bet they won't get transferred as well). So the simplest approach would be to have a Fabricator directly attached to it, so you benefit from their rocket parts storage as well as their efficiency bonus.
+
+Also there's no equivalent of a recycle bin.
+
 ##  I can't get the regolith sifter to extract resources, I get a "Mineral Harvester: insufficient..." message, yep the window cuts it off ##
 This [forum post](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2061716&viewfull=1#post2061716) discusses that in the sifters description it requires a deposit of 2.5% or greater
 
