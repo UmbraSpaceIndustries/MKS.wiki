@@ -2,7 +2,7 @@
 ## Tutorials are outdated, where do I start? ##
 Some pages are updated up to version 0.31.4, among them:
 [Mark II (Life Support)](https://github.com/BobPalmer/MKS/wiki/Mark-II-Modules-(Life-Support))
-[Mark III (Refining)](https://github.com/BobPalmer/MKS/wiki/Mark-III-Modules-(Refining-and-Manufacturing)) and [Mark V (Exploration)](https://github.com/BobPalmer/MKS/wiki/MK-V-'Ranger'-(Exploration))
+[Mark III (Refining)](https://github.com/BobPalmer/MKS/wiki/Mark-III-Modules-(Refining-and-Manufacturing)) and [Mark V (Exploration)](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration)
 
 Check [this post](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2048964&viewfull=1#post2048964) for more pages.
 
