@@ -229,7 +229,9 @@ Machinery      | 200         | 200
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 4; Workspace 4; Living space: 0
 
-Expandable module that performs both as an early low-efficiency `Machinery` and `RocketParts` and later as an efficiency part for the MK-III Fabricator module.
+Expandable module that performs both as an early low-efficiency `Machinery` and `RocketParts` converter and later as an efficiency part for the MK-III Fabricator module.
+
+It needs specialized parts, which cannot be built but can be obtained by salvaging vessel parts. Remember to add sufficient specializer containers to the specific vessel that is performing the salvaging, or you may lose those precious resources.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
