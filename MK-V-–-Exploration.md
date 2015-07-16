@@ -29,7 +29,7 @@ UKS MK-V 'Ranger' modules are the first parts players will encounter and are des
 * An outfitted colony pod (capsule, hub and four modules) will fit in a flared 2.5m fairing such as from KW Rocketry.
 * Includes a logistics rover that will fit in a 2.5m smooth fairing.
 
-Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how kerbal life support functions.
+Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS. If you chose to install either USI-LS or TAC-LS it is strongly advised to understand how disconnected bases work (if you want your kerbals alive in one of those), and also reading [[Life Support|Life Support]] to understand how kerbal life support functions.
 
 ---
 ##<a name="MKV_LS">Life Support
