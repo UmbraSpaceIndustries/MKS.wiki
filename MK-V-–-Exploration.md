@@ -29,7 +29,7 @@ UKS MK-V 'Ranger' modules are the first parts players will encounter and are des
 * An outfitted colony pod (capsule, hub and four modules) will fit in a flared 2.5m fairing such as from KW Rocketry.
 * Includes a logistics rover that will fit in a 2.5m smooth fairing.
 
-Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS. If you chose to install either USI-LS or TAC-LS it is strongly advised to understand how disconnected bases work (if you want your kerbals alive in one of those), and also reading [[Life Support|Life Support]] to understand how kerbal life support functions.
+Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS. If you chose to install either USI-LS or TAC-LS it is strongly advised to understand how disconnected bases work (if you want your kerbals alive in one of those), and also reading [[Life Support|Life Support]] to understand how kerbal life support functions. 
 
 ---
 ##<a name="MKV_LS">Life Support
@@ -66,7 +66,7 @@ ElectricCharge  | 400         | 400
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
-Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. 
+Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. If an engineer is present can be used to distribute power supply.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
@@ -115,7 +115,7 @@ ElectricCharge   | 500         | 500
 * Capacity: 1; Workspace 0; Living space: 0
 * Science: 150; Data 150; Data/Science Conversion: 3:1
 
-Serves as a small attachable low-efficiency science laboratory. Requires 1 kerbal for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly. Later serves as an efficiency part for the MK-III Fuel Refinery module.
+Serves as a small attachable low-efficiency science laboratory. Requires 1 scientist for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly. Later serves as an efficiency part for the MK-III Fuel Refinery module.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
