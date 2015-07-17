@@ -63,7 +63,7 @@ There is currently no fully closed loop cycle without some form of ongoing resou
 ---
 ##<a name="tac-ls">TAC Life Support for OKS/MKS:
 (http://forum.kerbalspaceprogram.com/threads/40667).
-The information described below is updated up to MKS 0.30, and most things have changed since 0.31. The rough idea is the same for USI-LS, as the same converters will produce the things TAC-LS needs. The biggest difference is in handling disconnected bases, since you'll still need the food and oxygen containers provided by TAC, but they will NOT be automatically transferred among vessels under no circumstances.
+The information described below is updated up to MKS 0.30, and most things have changed since 0.31. The rough idea is the same for USI-LS, as the same converters will use and produce their counterparts in TAC-LS. 
 
 ### Short Version
 
