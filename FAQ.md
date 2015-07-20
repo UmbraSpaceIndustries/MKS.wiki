@@ -46,15 +46,21 @@ A closed loop. The drills collect raw materials which are converted to organics 
 
 ## Proxy Logistics and Logistics Rover ##
 
+You have logistics at different ranges: short range logistics, proxy logistics, orbital logistics. 
+
+1. Short range logistics work with Mk V parts, you need a rover, it will shuffle resources among Kontainers and ILMs in order to keep all Kerbals and all converters supplied. You have no need to connect the vessels via pipes, but you need local storage (ILM or Kontainer) for all needed resources. Technically it doesn't even need wheels, just sit your pilot there and let it do the "driving". Range: 750m around the rover. There's no limit to the amount of resources one rover can transfer.
+2. Proxy logistics works with large ILMs and just keeps resources balanced among them. Range: 2000m
+3. Orbital logistics make use of a Logistic Hub and allow to transfer resources within the SoI (orbit to surface, surface to surface, orbit to orbit etc.)
+
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2074903&viewfull=1#post2074903): Proxy Logistics only works between Mk-II ILMs. To get stuff to a Mk-V you need a logistics rover. 
 
-Logistics rovers need a pilot on board and be under 3Tons in order to do its job. 
+Logistics rovers need a pilot on board and be under 3Tons in order to do its job. They will move  resources that are consumed by any MKS converter, as well as food (USI or TAC). It needs EC, either from solar panels, RTGs and similar devices, or from a nearby disconnected PDU or equivalent (if it's manned by an Engineer).
 
 Design your storages so converters can cover about 5h of production without shuffling resources around (remember to calculate using efficiencies and scale accordingly). This is to make sure everything will run smoothly when time warping.
 
 
 ## What's the best way to get specialized parts from scraping? ##
-If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs and Kontainers to the vessel.
+If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs or Kontainers to the vessel that is doing the scraping.
 
 Remember you can't produce specialized parts, so it may be worth the effort.
 
