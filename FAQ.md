@@ -23,6 +23,27 @@ Long answer: you may end up running an extemely inefficient Mark III module. See
 
 Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
 
+## How do I get a base started? ##
+
+There's enough freedom so you can find your own way.
+
+Here's [Grumman's suggestions](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2089737&viewfull=1#post2089737)
+
+1. Nom-O-Matics (1 mulch -> 0.5 supplies)
+This is a very simple open loop system - it uses no machinery and doesn't need to be staffed, it just converts enough mulch into supplies to double how long you can go without being resupplied. It makes inefficient use of your mulch, but it's worth having as a backup if you need volume of production to keep up with demand for supplies.
+
+2. MK-V Agriculture + MK-V Habitation (1 mulch -> 0.75 organics -> 0.75 supplies)
+This system is still open loop, but is more efficient, letting your supplies last four times longer instead of twice as long. It also allows you to optionally use fertiliser as an input: it costs more, but shipping 1 kilogram of fertiliser is as useful as shipping 9 kilograms of supplies. The downside is that this system requires machinery, which must be shipped from Kerbin along with your fertiliser or "top-up" supplies.
+
+3. MKS Aeroponics + MKS Kerbitat (1 mulch -> 0.9 organics -> 0.9 supplies)
+Still an open loop, but more efficient still. Allows the use of the cultivator to produce organics without mulch by drilling for water and substrate, but still requires machinery shipped from Kerbin. Works faster if you keep your MK-V parts around.
+
+4. MKS Aeroponics + MKS Kerbitat + Fabrication Module
+Now you can start recycling machinery so you require less machinery shipped from Kerbin.
+
+5. MKS Aeroponics + MKS Kerbitat + Mobile Refinery + Fabrication Module
+A closed loop. The drills collect raw materials which are converted to organics by the Aeroponics and polymers, metals and chemicals by the mobile refinery, which are then converted into supplies and machinery by the Kerbitat and Fabrication Module, which are used and then recycled by the Aeroponics and Fabricator into more organics, polymers, metals and chemicals.
+
 ## Proxy Logistics and Logistics Rover ##
 
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2074903&viewfull=1#post2074903): Proxy Logistics only works between Mk-II ILMs. To get stuff to a Mk-V you need a logistics rover. 
