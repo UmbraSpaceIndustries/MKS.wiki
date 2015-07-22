@@ -235,7 +235,7 @@ Expandable module that performs both as an early low-efficiency `Machinery` and 
 
 It needs specialized parts, which cannot be built but can be obtained by salvaging vessel parts. Remember to add sufficient specializer containers to the specific vessel that is performing the salvaging, or you may lose those precious resources. When salvaging you have a 25% return on the equivalent rocket parts of the salvaged part. That means that you could produce and salvage parts repeatedly without ever running out of specialized parts.
 
-See [Fabrication Module](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing#fabrication) for more info on recycling.
+See [Fabrication Module](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing#fabrication) for more info on scrapping and recycling.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
