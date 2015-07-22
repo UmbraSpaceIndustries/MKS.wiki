@@ -68,6 +68,8 @@ ElectricCharge  | 400         | 400
 
 Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. If an engineer is present can be used to distribute power supply to any vessel within range that contains at least one MKS converter.
 
+It cannot be used in unmanned vessels because it'd have 0% productivity, meaning 0 EC produced. 
+
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
 __Generator Production__ (at 100% workload efficiency):
