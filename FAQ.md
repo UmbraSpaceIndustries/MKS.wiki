@@ -23,6 +23,14 @@ Long answer: you may end up running an extemely inefficient Mark III module. See
 
 Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
 
+## How can I replenish machinery and uranite in disconnected bases ##
+
+Over time moving parts will begin to break down and even the PDU will start to run out of fuel. New machinery and enriched uranium can be shipped from Kerbin or can be made on site with the Fabrication module and the Fuel Refinery respectively. If the base is disconnected, the items can't be installed by the pilot manning the logistics rover. An engineer will have to eva to the module in need of maintenance. Right click on the part and choose preform maintenance and machinary (or enriched uranium) will be pulled from storage in range and added to the part. 
+
+Note: I believe depleted uraniummis moved to the Fuel Refinery the same way.
+
+(thanks on HarlyKin for contributing for the answer on [this post](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2094753&viewfull=1#post2094753) )
+
 ## How do I get a base started? ##
 
 There's enough freedom so you can find your own way.
