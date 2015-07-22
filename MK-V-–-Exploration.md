@@ -117,7 +117,7 @@ ElectricCharge   | 500         | 500
 * Capacity: 1; Workspace 0; Living space: 0
 * Science: 150; Data 150; Data/Science Conversion: 3:1
 
-Serves as a small attachable low-efficiency science laboratory. Requires 1 scientist for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly. Later serves as an efficiency part for the MK-III Fuel Refinery module.
+Serves as a small attachable low-efficiency science laboratory. Requires 1 scientist for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory or 1500/1500 for the MKIII Academy. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly. Later serves as an efficiency part for the MK-III Fuel Refinery module.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
