@@ -66,9 +66,9 @@ ElectricCharge  | 400         | 400
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
-Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. If an engineer is present can be used to distribute power supply to any vessel within range that contains at least one MKS converter.
+Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. If an engineer is present it can be used to distribute power supply to any vessel within range that contains at least one MKS converter.
 
-It cannot be used in unmanned vessels because it'd have 0% productivity, meaning 0 EC produced. 
+It cannot be used in unmanned vessels because it'd have 0% productivity, meaning 0 EC produced. However even a 0 star pilot should be able to draw a small amount of EC from it, proportional to the productivity associated with him.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
@@ -233,7 +233,9 @@ Machinery      | 200         | 200
 
 Expandable module that performs both as an early low-efficiency `Machinery` and `RocketParts` converter and later as an efficiency part for the MK-III Fabricator module.
 
-It needs specialized parts, which cannot be built but can be obtained by salvaging vessel parts. Remember to add sufficient specializer containers to the specific vessel that is performing the salvaging, or you may lose those precious resources.
+It needs specialized parts, which cannot be built but can be obtained by salvaging vessel parts. Remember to add sufficient specializer containers to the specific vessel that is performing the salvaging, or you may lose those precious resources. When salvaging you have a 25% return on the equivalent rocket parts of the salvaged part. That means that you could produce and salvage parts repeatedly without ever running out of specialized parts.
+
+See [Fabrication Module](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing#fabrication) for more info on recycling.
 
 Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
 
