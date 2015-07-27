@@ -23,11 +23,11 @@ Long answer: you may end up running an extemely inefficient Mark III module. See
 
 Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
 
-## How can I replenish machinery and uranite in disconnected bases ##
+## How can I replenish machinery and enriched uranium in disconnected bases ##
 
-Over time moving parts will begin to break down and even the PDU will start to run out of fuel. New machinery and enriched uranium can be shipped from Kerbin or can be made on site with the Fabrication module and the Fuel Refinery respectively. If the base is disconnected, the items can't be installed by the pilot manning the logistics rover. An engineer will have to eva to the module in need of maintenance. Right click on the part and choose preform maintenance and machinary (or enriched uranium) will be pulled from storage in range and added to the part. 
+Over time moving parts will begin to break down and even the PDU will start to run out of fuel. New machinery and enriched uranium can be shipped from Kerbin or can be made on site with the Fabrication module and the Fuel Refinery respectively. If the base is disconnected, the items can't be installed by the pilot manning the logistics rover. An engineer will have to eva to the module in need of maintenance. Right click on the part and choose perform maintenance and machinary (or enriched uranium) will be pulled from storage in range and added to the part. 
 
-Note: I believe depleted uraniummis moved to the Fuel Refinery the same way.
+Note: I believe depleted uranium is moved to the Fuel Refinery the same way.
 
 (thanks on HarlyKin for contributing for the answer on [this post](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-4%29-2015-06-26?p=2094753&viewfull=1#post2094753) )
 
@@ -56,7 +56,7 @@ A closed loop. The drills collect raw materials which are converted to organics 
 
 You have logistics at different ranges: short range logistics, proxy logistics, orbital logistics. 
 
-1. Short range logistics work with Mk V parts, you need a rover, it will shuffle resources among Kontainers and ILMs in order to keep all Kerbals and all converters supplied. You have no need to connect the vessels via pipes, but you need local storage (ILM or Kontainer) for all needed resources. Technically it doesn't even need wheels, just sit your pilot there and let it do the "driving". Range: 750m around the rover. There's no limit to the amount of resources one rover can transfer.
+1. Short range logistics work with Mk V parts, you need a rover, it will shuffle resources among Kontainers and ILMs in order to keep all Kerbals and all converters supplied. You have no need to connect the vessels via pipes, but you need local storage (ILM or Kontainer) for all needed resources. Technically it doesn't even need wheels, just sit your pilot there and let it do the "driving". Range: the rover must be <150m from the base, and can pull resources from 750m around the rover. There's no limit to the amount of resources one rover can transfer.
 2. Proxy logistics works with large ILMs and just keeps resources balanced among them. Range: 2000m
 3. Orbital logistics make use of a Logistic Hub and allow to transfer resources within the SoI (orbit to surface, surface to surface, orbit to orbit etc.)
 
@@ -68,7 +68,7 @@ Design your storages so converters can cover about 5h of production without shuf
 
 
 ## What's the best way to get specialized parts from scraping? ##
-If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs or Kontainers to the vessel that is doing the scraping.
+If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs or Kontainers to the base that is doing the scraping. Built-in storage doesn't count.
 
 Remember you can't produce specialized parts, so it may be worth the effort.
 
