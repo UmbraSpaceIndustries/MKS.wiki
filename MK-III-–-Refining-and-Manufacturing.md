@@ -4,7 +4,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [Overview](#overview)
 * [Training Akademy](#akademy)
 * [Fuel Refinery](#fuel)
-* [Mobile Refinery](#mobile)
+* [Mobile Refinery](#refinery)
 * [Fabrication Module](#fabrication)
 
 ##<a name="overview">Overview
@@ -101,7 +101,7 @@ EnrichedUranium | 0           | 1000
 Machinery       | 200         | 2,000
 
 ---
-##<a name="fuel">Mobile Refinery
+##<a name="refinery">Mobile Refinery
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Offworld Manufacturing
 * Capacity: 4; Workspace 5; Living space: 0
 
