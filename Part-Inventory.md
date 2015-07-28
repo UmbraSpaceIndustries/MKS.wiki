@@ -185,21 +185,35 @@ finished components, including `Machinery` which is required by most UKS resourc
 
 ---
 ##<a name="kontainers" />Kontainers
-Kontainers provide for bulk storage of UKS resources both in ground colonies and orbital
-stations. Each container can be configured to store a different type of resource prior
-to launch, but cannot be reconfigured once deployed. 
-Standard Kontainers can store `MetallicOre`; `Uraninite`; `Substrate`; `Minerals`; `Karbonite`; `ExoticMinerals` and `RareMetals`; `RocketParts`; `Metals`; `EnrichedUranium` and `DepletedUranium`; `Polymers`; `Supplies`; `Ore`
+Kontainers provide for bulk storage of UKS resources both in ground colonies and orbital stations. Each container can be configured to store a different type of resource prior to launch, but cannot be reconfigured once deployed. 
 
+Standard Kontainers can store `MetallicOre`; `Uraninite`; `Substrate`; `Minerals`; `Karbonite`; `ExoticMinerals` and `RareMetals`; `RocketParts`; `Metals`; `EnrichedUranium` and `DepletedUranium`; `Polymers`; `Supplies`; `Ore`; `Machinery`; `Recyclables`; `SpecializedParts`; `Fertilizer`
 * <a name="C3_Kontainer_01">Kontainer (1.25m)
 * <a name="C3_Kontainer_02">Kontainer (2.5m)
 * <a name="C3_Kontainer_03">Kontainer (3.75m)
 * <a name="C3_Kontainer_04">Kontainer (5.0m)
 
-Kontainer Tanks can store `LiquidFuel` and `Oxidizer`; `Water`; `Chemicals`; `Organics`; `Mulch`; `LqdHydrogen`
+Kontainer Tanks can store `LiquidFuel` and `Oxidizer`; `Water`; `Chemicals`; `Organics`; `Mulch`; `LqdHydrogen`; `LiquidFuel`; `MonoPropellant`
 * <a name="C3_Tank_01">Kontainer Tank (1.25m)
 * <a name="C3_Tank_02">Kontainer Tank (2.5m)
 * <a name="C3_Tank_03">Kontainer Tank (3.75m)
-* <a name="C3_Tank_03">Kontainer Tank (3.75m)
+* <a name="C3_Tank_04">Kontainer Tank (5.0m)
+
+Round Kontainer Tanks can store `LiquidFuel` and `Oxidizer`; `Water`; `Chemicals`; `Organics`; `Mulch`; `LqdHydrogen`; `LiquidFuel`; `MonoPropellant`
+* <a name="C3_RTank_00">Kontainer Tank - Round (0.313m)
+* <a name="C3_RTank_01">Kontainer Tank - Round (1.8m)
+* <a name="C3_RTank_02">Kontainer Tank - Round (3.75m)
+* <a name="C3_RTank_03">Kontainer Tank - Round (5.6m)
+* <a name="C3_RTank_04">Kontainer Tank - Round (7.5m)
+* <a name="C3_RTank_06">Kontainer Tank - Round (11m)
+* <a name="C3_RTank_08">Kontainer Tank - Round (15m)
+
+KIS Kontainers can store parts in them
+* <a name="C3_Kontainer_KIS_01">Kontainer Tank - Round (1.25m)
+* <a name="C3_Kontainer_KIS_01">Kontainer Tank - Round (2.5m)
+* <a name="C3_Kontainer_KIS_01">Kontainer Tank - Round (3.75m)
+* <a name="C3_Kontainer_KIS_01">Kontainer Tank - Round (5.0m)
+
 ### Expected to be deprecated
 
 * <a name="MKS_RadialTank">Radial Supply Tank
