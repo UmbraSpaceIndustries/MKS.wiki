@@ -1,6 +1,6 @@
 #Part Inventory
 
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.4_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5_
 
 * [Overview](#overview)
 * [USI Life Support](#usi-ls)
@@ -19,6 +19,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
     * [Resources](#mks-resources)
     * [Logistics](#mks-logistics)
 * [MK-III - Refining and Manufacturing](#mkIII)
+* [Scanners](#scanners)
 * [Kontainers](#kontainers)
 
 ##<a name="overview" />Overview
@@ -28,8 +29,11 @@ Parts are broken down roughly by application: life support, orbital stations, gr
 ##<a name="usi-ls" />USI Life Support
 USI Life Support handles life support for all UKS vessels. See the [[Life Support]] page for details.
 
-* <a name="USILS_Greenhouse">Nom-O-Matic 5000	
-* <a name="LifeSupportMiniPack">Life Support MiniPak
+* <a name="USILS_Greenhouse">Nom-O-Matic 5000
+* <a name="USILS_Greenhouse_LG">Nom-O-Matic 25000
+* <a name="LifeSupportMiniPack">Life Support MiniPak (Supplies)
+* <a name="FertilizerMiniPack">Life Support MiniPak (Fertilizer)
+* <a name="MulchMiniPack">Life Support MiniPak (Mulch)
 * <a name="LS_Tank_125">Life Support Tank (1.25)
 * <a name="LS_Tank_250">Life Support Tank (2.5)
 * <a name="LS_Tank_375">Life Support Tank (3.75)
@@ -42,7 +46,7 @@ MK-V parts are designed for early exploration. They include small landers and in
 MK-V parts are 2.5m parts that generally provide life support functions and are intended to be the first extended manned landers. MK-V parts appear early in the tech tree and allow you to perform early science work. Parts can be removed/repurposed for more permanent bases. 
 
 * <a name="MKV_Pod">MK-V 'Scout' Command Pod
-* <a name="MKV_Lander">MK-V 'Koala' Lander/Colony Hub
+* <a name="MKV_Lander">MK-V 'Koala' Colony Hub
 * <a name="MKV_PowerPak">MK-V Scout-200 Power Pack
 * <a name="MKV_Airlock">MK-V Airlock
 * <a name="MKV_AuxCon">MK-V Auxiliary Control Module
@@ -69,6 +73,8 @@ Used for locating resources from orbit and extracting resources while on the gro
 
 ###<a name="mkv-logistics" />Logistics
 Provide for simplified resource transfer between ground colony vessels.
+
+* <a name="USI_MiniRover">MK-V Logistics Rover
 
 ---
 ##<a name="oks" />MK-II OKS
@@ -131,9 +137,7 @@ Ground colonies can be self-sufficient in terms of life-support with access to `
 `Substrate`, and can supply an OKS orbital colony. See the [[MK II – Life Support]] page for details.
 
 * <a name="MKS_Aeroponics">UKS Aeroponics Module (Surface)
-* <a name="MKS_AgModule">UKS Inflatable Agriculture Module
 * <a name="MKS_ColonyHub">UKS Pioneer Module (Surface)
-* <a name="MKS_HabDome">UKS Inflatable Habitation Module
 * <a name="MKS_Kerbitat">UKS Kerbitat(tm) (Surface)
 * <a name="MKS_PDU">UKS Power Distribution Unit
 * <a name="MKS_Workspace">UKS Workspace Module
@@ -184,6 +188,12 @@ finished components, including `Machinery` which is required by most UKS resourc
 * <a name="MKS_OctoLander">UKS Octagonal Landing Module
 
 ---
+##<a name="scanners" />Scanners
+Scanners are used for scanning the planetary surface for resources.
+
+* <a name="MKS_ScanOMatic">ScanOMatic Soil Sample System
+
+---
 ##<a name="kontainers" />Kontainers
 Kontainers provide for bulk storage of UKS resources both in ground colonies and orbital stations. Each container can be configured to store a different type of resource prior to launch, but cannot be reconfigured once deployed. 
 
@@ -209,10 +219,10 @@ Round Kontainer Tanks can store `LiquidFuel` and `Oxidizer`; `Water`; `Chemicals
 * <a name="C3_RTank_08">Kontainer Tank - Round (15m)
 
 KIS Kontainers can store parts in them
-* <a name="C3_Kontainer_KIS_01">Kontainer Tank - Round (1.25m)
-* <a name="C3_Kontainer_KIS_01">Kontainer Tank - Round (2.5m)
-* <a name="C3_Kontainer_KIS_01">Kontainer Tank - Round (3.75m)
-* <a name="C3_Kontainer_KIS_01">Kontainer Tank - Round (5.0m)
+* <a name="C3_Kontainer_KIS_01">KIS Kontainer (1.25m)
+* <a name="C3_Kontainer_KIS_01">KIS Kontainer (2.5m)
+* <a name="C3_Kontainer_KIS_01">KIS Kontainer (3.75m)
+* <a name="C3_Kontainer_KIS_01">KIS Kontainer (5.0m)
 
 ### Expected to be deprecated
 
