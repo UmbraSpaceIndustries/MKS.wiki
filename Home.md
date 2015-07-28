@@ -1,46 +1,50 @@
-###USI Kolonization System (UKS) product lines
+### USI Kolonization System (UKS) product lines
 
 A world leader in corrugated paper products, Umbra Space Industries is now applying their formidable boxing and packaging skills into a product line of both orbital and land-based colonization products for habitation, resource exploitation, and construction.
 
-###USI Kolonization System (UKS) product lines
+### USI Kolonization System (UKS) product lines
 
-**Modular Kolonization System (MKS-II):**
+**Modular Kolonization System (MK-II):**
 
 The original planetside series of colonization modules and connectivity parts designed to help build planetside colonies. These feature a very modular approach, high impact tolerances, and low initial launch weights.
 
 **Orbital Kolonization System (OKS):**
 
-An orbital version of the MKS-II modules, this product line features interconnecting space station components designed to help create self-sustaining space stations, ideal for remote outposts where resupply poses significant difficulties. OKS can be seen as a prologue to MKS, since getting an initial colony set up in orbit is significantly easier than building one on the ground.
+An orbital version of the MK-II modules, this product line features interconnecting space station components designed to help create self-sustaining space stations, ideal for remote outposts where resupply poses significant difficulties. OKS can be seen as a prologue to MKS, since getting an initial colony set up in orbit is significantly easier than building one on the ground.
 
-**Modular Kolonization System (MKS-III)**
+**Modular Kolonization System (MK-III):**
 
-The latest addition to the UKS line of products, these larger modules focus on refining and manufacturing, and can be used for both orbital and ground outposts.
+These larger modules focus on refining and manufacturing, and can be used for both orbital and ground outposts.
 
+**Modular Kolonization System (MK-V):**
+
+The latest addition to the UKS line of products, these are bigger but advanced versions of the MK-II and MK-III modules, and can be used as efficiency parts for MK-II and MK-III.
 
 ### What it does:
-UKS introduces a series of parts specifically designed to build self sustaining colonies and outposts.  While the parts can be used purely for aesthetics, the original design is to provide a richer gameplay experience through the extension of existing mods, or enhancement of career mode.  There are three main ways UKS can enhance gamelay:
+UKS introduces a series of parts specifically designed to build self-sustaining colonies and outposts.  While the parts can be used purely for aesthetics, the original design is to provide a richer gameplay experience through the extension of existing mods, or enhancement of career mode.  There are three main ways UKS can enhance gameplay:
 
 **Self-Sustaining Life Support**
 
-As of 1.0.2, (MKS release 0.30.1) USI-LS is the new default life support system.
+_As of 1.0.2, (MKS release 0.30.1) USI-LS is the new default life support system._
 
-When used in conjunction with USI-LS (or, optionally, TAC-LS), UKS can help provde an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.  Once fully deployed, a planetary UKS colony can provide a closed life support loop for USI-LS/TAC-LS (orbital colonies will always have some degree of lossiness).
+When used in conjunction with USI-LS (or, optionally, TAC-LS), UKS can help provide an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.  Once fully deployed, a planetary UKS colony can provide a closed life support loop for USI-LS/TAC-LS (orbital colonies will always have some degree of lossiness).
 
 **Enhanced Extraplanetary Launchpads production chain**
 
 Another aspect will be for players wishing to perform outpost construction or build other ships off-Kerbin.  Extraplanetary Launchpad integration does two things:
-* * Adds and enhances OKS modules to support EL functionality
+* Adds and enhances OKS modules to support EL functionality
 * Dramatically changes the production chain, requiring multiple resources and intermediary goods
 
 Note that the existing EL parts will still be present.  It is recommended that these be removed by the player, with the exception of the survey stakes and the mallet (if using KIS) to save on RAM.
 
 **Funds generation for career mode**
+
 With the use of refineries and manufacturing, resources can be harvested and processed into a series of increasingly valuable finished goods.
 
 ### Design goals:
 * Provide an option to build 100% self-sufficiency, but provide this at a significant cost in both time and effort in line with the reward.
 * Add the capability of having parts that can be launched as lightweight packages, then 'built out' in-situ.
-* Build a mechanism that forces part dependencies. For example, to get food the player must build a Kerbitat, which requires organics from an aeroponics unit, and both of which require machinery generated by the fabrication module to operate.
+* Build a mechanism that forces part dependencies. For example, to get food the player must build a Kerbitat, which requires organics from an Aeroponics unit, and both of which require machinery generated by the fabrication module to operate.
 * Include resource exploitation through a mechanism that forces the player to choose their colonial sites carefully, and situate them with easy access to resources due to transportation costs.
 * Keep things at a fairly high abstraction level. The sweet spot of MKS is in construction and logistics management over a fairly abstracted system of resources.
 * Leverage existing add-ons where possible, and do this with minimal dependencies. The stock resource system is used to handle all generators and harvesters, and the Community Resource Pack (CRP) handles shared resources.
