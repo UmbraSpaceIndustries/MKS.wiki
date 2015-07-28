@@ -193,12 +193,13 @@ Standard Kontainers can store `MetallicOre`; `Uraninite`; `Substrate`; `Minerals
 * <a name="C3_Kontainer_01">Kontainer (1.25m)
 * <a name="C3_Kontainer_02">Kontainer (2.5m)
 * <a name="C3_Kontainer_03">Kontainer (3.75m)
+* <a name="C3_Kontainer_04">Kontainer (5.0m)
 
 Kontainer Tanks can store `LiquidFuel` and `Oxidizer`; `Water`; `Chemicals`; `Organics`; `Mulch`; `LqdHydrogen`
 * <a name="C3_Tank_01">Kontainer Tank (1.25m)
 * <a name="C3_Tank_02">Kontainer Tank (2.5m)
 * <a name="C3_Tank_03">Kontainer Tank (3.75m)
-
+* <a name="C3_Tank_03">Kontainer Tank (3.75m)
 ### Expected to be deprecated
 
 * <a name="MKS_RadialTank">Radial Supply Tank
