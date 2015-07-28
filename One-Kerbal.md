@@ -1,22 +1,32 @@
-### One Kerbal
-Just a lone Kerbal floating through space. (TAC 0.10)
+## One Kerbal
 
-#### Basic Parameters
-* Mass (dry): 0.032 t
-* Crew capacity: 0
-* Cost (dry): 0 &#x20ad;
-* Category: [[MKS Utility|MKS Utility]]
-* Tech required: Doubleclicking
+* [USI LS](#usi-ls)
+* [TAC LS](#tac-ls)
 
-#### Life (can not be switched off)
-**Resource** | **Units (per Kerbin day)** 
------------- | ------------- 
-[[CarbonDioxide|Resources#carbondioxide]] | **31.971**
-[[Waste|Resources#waste]] | **0.033**
-[[WasteWater|Resources#wastewater]] | **0.308**
-[[Food|Resources#food]] | -0.366
-[[Oxygen|Resources#oxygen]] | -37.012
-[[Water|Resources#water]] | -0.242
+---
+## <a name="usi-ls" />USI Life Support
+This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790) version 0.1.5. for KSP 1.0.4.
 
+The bold values are produced by 1 Kerbal. The negative values are consumed by 1 Kerbal.
 
-#### FAQ
+Resource | Units / Day (6h)
+---------|-----------------
+[[Mulch|Resources]] | **0.00005**
+[[Supplies|Resources]] | -0.00005
+[[ElectricCharge|Resources]] | -0,01
+
+---
+## <a name="tac-ls" />TAC Life Support
+This is based on [TAC Life Support](http://forum.kerbalspaceprogram.com/threads/40667) version 0.11.1.20. for KSP 1.0.2.
+
+The bold values are produced by 1 Kerbal. The negative values are consumed by 1 Kerbal.
+
+Resource | Units / Day (6h)
+---------|-----------------
+[[CarbonDioxide|Resources]] | **31,971**
+[[Waste|Resources]] | **0,033**
+[[WasteWater|Resources]] | **0,308**
+[[Food|Resources]] | -0,366
+[[Oxygen|Resources]] | -37,012
+[[Water|Resources]] | -0,242
+[[ElectricCharge|Resources]] | -306
