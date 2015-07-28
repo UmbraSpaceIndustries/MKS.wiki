@@ -131,7 +131,7 @@ Alternatively, go through the following checklist:
 
 * Are all of my modules connected? (KAS pipes, MKS/OKS tubes, and docking via docking ports are all valid connections)
 * Are the [[necessary inflatables|FAQ#no-habitationagricultural-module]] attached and inflated?
-* Are all the [[required resources|Resources]] for the reaction present?
+* Are all the [[required resources|FAQ#not-enough-insert-a-given-resource-here]] for the reaction present?
 * Is there storage space for the resources required for the module? (e.g. The Kerbitat and Aeroponics use Biomass and Compost but do not have storage for them!)
 * Are you using [[high star engineers and scientists|FAQ#kerbal-experience-and-skills]]?
 
