@@ -25,7 +25,7 @@ USI Life Support is a simplified life support system that relies on four resourc
 * `Mulch`, a byproduct of `Supplies` consumption which can be recycled back into `Supplies`.
 * `Fertilizer`, used in some early conversion cycles and for more an efficient production. Can only be sourced at KSC and cannot be produced in the field.
 
-`ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 `ElectricCharge` per minute which is very little. A small battery will keep a Kerbal alive for many, many days. 
+`ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 `ElectricCharge` per second which is very little. A small battery will keep a Kerbal alive for many, many days. 
 `Supplies` are provided by USI Life Support containers. Kerbals consume 1.08 `Supplies` per day (0.00005 per second) and produce 1.08 units of `Mulch` per day (0.00005 per second).
 
 Kerbals can go 15 days without `Supplies` without incident. After 15 days, non-exceptional Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided `Supplies`, they'll return to work. Orange-suited Kerbals consume `Supplies`, but they'll never quit. Additionally, on Kerbin Kerbals will not strike if below 50km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases and most atmospheric craft on Kerbin. 
