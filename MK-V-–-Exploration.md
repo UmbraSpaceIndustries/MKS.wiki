@@ -5,7 +5,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [MK-V Life Support](#MKV_LS)
     * [MK-V 'Scout' Command Pod](#MKV_Pod)
     * [MK-V 'Koala' Lander/Colony Hub](#MKV_Lander)
-    * [MK-V Scout-200 Power Pack](#MKV_PowerPak)
+    * [MK-V Scout-200 Power Pack](#MKV_PowerPack)
     * [MK-V Airlock](#MKV_Airlock)
     * [MK-V Auxiliary Control Module](#MKV_AuxCon)
     * [MK-V Comm-Lab](#MKV_CommPak)
