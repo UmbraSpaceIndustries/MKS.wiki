@@ -1,10 +1,10 @@
-#UKS MK-V Modules – Exploration
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.4_
+# UKS MK-V Modules – Exploration
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5_
 
 * [Overview](#overview)
 * [MK-V Life Support](#MKV_LS)
     * [MK-V 'Scout' Command Pod](#MKV_Pod)
-    * [MK-V 'Koala' Lander/Colony Hub](#MKV_Lander)
+    * [MK-V 'Koala' Colony Hub](#MKV_Lander)
     * [MK-V Scout-200 Power Pack](#MKV_PowerPack)
     * [MK-V Airlock](#MKV_Airlock)
     * [MK-V Auxiliary Control Module](#MKV_AuxCon)
@@ -19,50 +19,55 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [Resources](#MKV_Resources)
     * [MK-V Regolith Sifter](#MKV_Sifter)
     * [MK-V Smelt-O-Matic Portable Smelter](#MKV_Smelter)
-    * [MK-V Supply Redi-Pak](#MKV_SupPak)
+    * [MK-V Supply Redi-Pak (1)](#MKV_SaddleTank)
+    * [MK-V Supply Redi-Pak (2)](#MKV_SupPak)
     * [MK-V Inflatable Logistics Module](#MKV_ILM)
+* [Logistics](#MKV_Logistics)
+    * [MK-V Logistics Rover](#MiniRover)
 
-##<a name="overview">Overview
+## <a name="overview">Overview
 UKS MK-V 'Ranger' modules are the first parts players will encounter and are designed to ease players into colony building with manageable components that can be expanded to accommodate growth. 
 
-* Core components are the _Koala_ colony hub and matching _Scout_ 2-man command pod. The command pod has built in avionics so even a scientist can land it. The _Koala_ is also suitable to be mounted below a one-man lander can
+* Core components are the _Koala_ colony hub and matching _Scout_ 2-man command pod. The command pod has built in avionics so even a scientist can land it. The _Koala_ is also suitable to be mounted below a one-man lander can.
 * An outfitted colony pod (capsule, hub and four modules) will fit in a flared 2.5m fairing such as from KW Rocketry.
 * Includes a logistics rover that will fit in a 2.5m smooth fairing.
 
 Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS. If you chose to install either USI-LS or TAC-LS it is strongly advised to understand how disconnected bases work (if you want your kerbals alive in one of those), and also reading [[Life Support|Life Support]] to understand how kerbal life support functions. 
 
 ---
-##<a name="MKV_LS">Life Support
+## <a name="MKV_LS">Life Support
 MK-V command pod and colony hub are the core life support components on which all other components are attached. The colony hub has four attachment points for inflatables or radial modules including a decaying RTG for power, airlock, control module, and lab.
 
 ---
-###<a name="MKV_Pod">MK-V 'Scout' Command Pod
+### <a name="MKV_Pod">MK-V 'Scout' Command Pod
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 
 Available at start, seats two and includes a Level 2 SAS so that non-pilots can operate the vessel. 
 
-__Storage__
+**Storage**
 
-Resource       | Default Qty | Max Qty
----------------|-------------|------------
-ElectricCharge | 150         | 150
+Resource         | Default Qty | Max Qty
+-----------------|-------------|----------
+ElectricCharge   | 150         | 150
 
 ---
-###<a name="MKV_Lander">MK-V 'Koala' Colony Hub
+### <a name="MKV_Lander">MK-V 'Koala' Colony Hub
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 1; Living space: 0
 
 The Koala Colony Hub is a small workspace module that provides integrated landing gear and mounting points for inflatable modules. It is intended to be mounted below a Scout Command Pod. 
 
-__Storage__
+Can store parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-Resource        | Default Qty | Max Qty
-----------------|-------------|------------
-ElectricCharge  | 400         | 400
+**Storage**
+
+Resource         | Default Qty | Max Qty
+-----------------|-------------|----------
+ElectricCharge   | 400         | 400
 
 ---
-###<a name="MKV_PowerPack">MK-V Scout-200 Power Pack
+### <a name="MKV_PowerPack">MK-V Scout-200 Power Pack
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
@@ -70,164 +75,164 @@ Early-stage power generator that functions as a steadily decaying RTG with a dur
 
 It cannot be used in unmanned vessels because it'd have 0% productivity, meaning 0 EC produced. However even a 0 star pilot should be able to draw a small amount of EC from it, proportional to the productivity associated with him.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Generator Production__ (at 100% workload efficiency):
+**Generator Production** (at 100% workload efficiency):
 
 Resource         | Consumes    | Produces
------------------|-------------|------------
+-----------------|-------------|----------
 Plutonium-238    | 0.000001    |
 ElectricCharge   |             | 50
 20 `Plutonium-238` required for full operation
 
-__Storage__
+**Storage**
 
 Resource         | Default Qty | Max Qty
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 1000        | 1000
 Plutonium-238    | 20          | 20
 
 ---
-###<a name="MKV_Airlock">MK-V Airlock
+### <a name="MKV_Airlock">MK-V Airlock
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 1; Workspace 0; Living space: 0
 
 Small airlock designed for Koala Command Hub and MK-II modules. 
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
 ---
-###<a name="MKV_AuxCon">MK-V Auxiliary Control Module
+### <a name="MKV_AuxCon">MK-V Auxiliary Control Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 1; Workspace 0; Living space: 0
 
 Serves as a small attachable command module for components that lack a command modules. Requires 1 kerbal for operation. Can store science experiments. Contains a built-in deployable antenna. 
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Storage__
+**Storage**
 
 Resource         | Default Qty | Max Qty
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 500         | 500
 
 ---
-###<a name="MKV_CommPak">MK-V Comm-Lab
+### <a name="MKV_CommPak">MK-V Comm-Lab
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 1; Workspace 0; Living space: 0
 * Science: 150; Data 150; Data/Science Conversion: 3:1
 
 Serves as a small attachable low-efficiency science laboratory. Requires 1 scientist for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory or 1500/1500 for the MKIII Academy. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly. Later serves as an efficiency part for the MK-III Fuel Refinery module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Storage__
+**Storage**
 
 Resource         | Default Qty | Max Qty
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 500         | 500
 
 ---
-##<a name="MKV_Construction">Construction
+## <a name="MKV_Construction">Construction
 Includes small ball hub and a radial attachment point for science experiments and other small components. 
 
 ---
-###<a name="MKV_BallHub">UKS Ball Hub
+### <a name="MKV_BallHub">UKS Ball Hub
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
 A 4-way hub for MK-V modules. 
 
 ---
-###<a name="MKV_MountPoint">MK-V Attachment Point
+### <a name="MKV_MountPoint">MK-V Attachment Point
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
 Structural utility for mounting science experiments and other surface attachable parts. Contains a small battery. 
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Storage__
+**Storage**
 
 Resource         | Default Qty | Max Qty
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 1000        | 1000
 
 ---
-##<a name="MKV_Inflatables">Inflatables
+## <a name="MKV_Inflatables">Inflatables
 Attach radially to the colony hub but also serve as efficiency parts for MK-II and MK-III parts that will be deployed later. 
 
 ---
-###<a name="MKV_AgModule">MK-V Agricultural Module
+### <a name="MKV_AgModule">MK-V Agricultural Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
 Expandable module that performs both as an early low-efficiency greenhouse and later as an efficiency part for the MKS Aeroponics module. It does not work as an efficiency part for the OKS Aeroponics module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Greenhouse Converter Production__ (at 100% workload efficiency):
+**Greenhouse Converter Production** (at 100% workload efficiency):
 
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 3           |
-Mulch          | 0.0001      |
-Organics       |             | 0.000075
-Machinery      | 0.00001     |
-Recyclables    |             | 0.00001
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 3           |
+Mulch            | 0.0001      |
+Organics         |             | 0.000075
+Machinery        | 0.00001     |
+Recyclables      |             | 0.00001
 200 machinery required for full operation
 
-__Agroponics Converter Production__ (at 100% workload efficiency):
+**Agroponics Converter Production** (at 100% workload efficiency):
 
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 3           |
-Mulch          | 0.0001      |
-Fertilizer     | 0.00002     |
-Organics       |             | 0.00012
-Machinery      | 0.00001     |
-Recyclables    |             | 0.00001
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 3           |
+Mulch            | 0.0001      |
+Fertilizer       | 0.00002     |
+Organics         |             | 0.00012
+Machinery        | 0.00001     |
+Recyclables      |             | 0.00001
 200 machinery required for full operation
 
-__Storage__
+**Storage**
 
-Resource       | Default Qty | Max Qty
----------------|-------------|------------
-Mulch          | 0           | 200
-Organics       | 0           | 200
-Fertilizer     | 0           | 200
-Machinery      | 200         | 200
+Resource         | Default Qty | Max Qty
+-----------------|-------------|----------
+Mulch            | 0           | 200
+Organics         | 0           | 200
+Fertilizer       | 0           | 200
+Machinery        | 200         | 200
 
 ---
-###<a name="MKV_HabModule">MK-V Habitation Module
+### <a name="MKV_HabModule">MK-V Habitation Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 4; Workspace 0; Living space: 4
 
 Expandable module that performs both as an early low-efficiency habitat and later as an efficiency part for the MKS Kerbitat module. It does not work as an efficiency part for the OKS Kerbitat module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Habitation Converter Production__ (at 100% workload efficiency):
+**Habitat Converter Production** (at 100% workload efficiency):
 
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 3           |
-Organics       | 0.0001      |
-Supplies       |             | 0.0001
-Machinery      | 0.00001     |
-Recyclables    |             | 0.00001
+Resource         | Default Qty | Max Qty
+-----------------|-------------|----------
+ElectricCharge   | 3           |
+Organics         | 0.0001      |
+Supplies         |             | 0.0001
+Machinery        | 0.00001     |
+Recyclables      |             | 0.00001
 200 machinery required for full operation
 
-__Storage__
+**Storage**
 
-Resource       | Default Qty | Max Qty
----------------|-------------|------------
-Supplies       | 0           | 200
-Mulch          | 0           | 200
-Organics       | 0           | 200
-Machinery      | 200         | 200
+Resource         | Default Qty | Max Qty
+-----------------|-------------|----------
+Supplies         | 0           | 200
+Mulch            | 0           | 200
+Organics         | 0           | 200
+Machinery        | 200         | 200
 
-###<a name="MKV_Workshop">MK-V Inflatable Workshop
+### <a name="MKV_Workshop">MK-V Inflatable Workshop
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 4; Workspace 4; Living space: 0
 
@@ -237,12 +242,12 @@ It needs specialized parts, which cannot be built but can be obtained by salvagi
 
 See [Fabrication Module](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing#fabrication) for more info on scrapping and recycling.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Machinery Converter Production__ (at 100% workload efficiency):
+**Machinery Converter Production** (at 100% workload efficiency):
 
 Resource         | Consumes    | Produces
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 3           |
 Metals           | 0.25        |
 Chemicals        | 0.25        |
@@ -253,10 +258,10 @@ Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 machinery required for full operation
 
-__Rocket Parts Converter Production__ (at 100% workload efficiency):
+**RocketParts Converter Production** (at 100% workload efficiency):
 
 Resource         | Consumes    | Produces
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 3           |
 Metals           | 0.25        |
 Chemicals        | 0.25        |
@@ -267,40 +272,72 @@ Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 machinery required for full operation
 
-__Storage__
+**Storage**
 
 Resource         | Default Qty | Max Qty
------------------|-------------|------------
+-----------------|-------------|----------
 RocketParts      | 0           | 200
 SpecializedParts | 0           | 200
 Machinery        | 200         | 200
 
 ---
-##<a name="MKV_Resources">Resources
+## <a name="MKV_Resources">Resources
 Attach radially to the colony hub and provide low-efficiency in-situ resource extraction and conversion, as well as resource storage. 
 
 ---
-###<a name="MKV_Sifter">MK-V Regolith Sifter
+### <a name="MKV_Sifter">MK-V Regolith Sifter
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
 The MK-V Regolith Sifter pulse drill can be used to excavate `Minerals`, `MetallicOre`, `Substrate`, and `Water` from planetary surfaces. The extraction rate is a function of the resource concentration at that location. Extraction rate is increased on vessels manned by a scientist. Extraction will consume ElectricCharge and will continue even when the vessel is out of focus and under warp. Later serves as an efficiency part for the MK-III Refinery module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
+
+**Substrate Production** (at 100% workload efficiency):
+
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 2           | 
+Substrate        |             | 1
+Scientist required for full operation
+
+**Water Production** (at 100% workload efficiency):
+
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 2           | 
+Water            |             | 1
+Scientist required for full operation
+
+**Minerals Production** (at 100% workload efficiency):
+
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 2           | 
+Minerals         |             | 1
+Scientist required for full operation
+
+**MetallicOre Production** (at 100% workload efficiency):
+
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 2           | 
+MetallicOre      |             | 1
+Scientist required for full operation
 
 ---
-###<a name="MKV_Smelter">MK-V Smelt-O-Matic Portable Smelter
+### <a name="MKV_Smelter">MK-V Smelt-O-Matic Portable Smelter
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
 The MK-V Smelt-O-Matic Portable Smelter can process extracted resources into refined resources. Operates extremely slowly and inefficiently (1% conversion rate) but available very early. Later serves as an efficiency part for the MK-III Refinery module.
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Metal Production__ (at 100% workload efficiency):
+**Metal Production** (at 100% workload efficiency):
 
 Resource         | Consumes    | Produces
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 3           | 
 MetallicOre      | 2.5         |
 Metals           |             | 0.025
@@ -308,10 +345,10 @@ Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 `Machinery` required for full operation
 
-__Chemicals Production__ (at 100% workload efficiency):
+**Chemicals Production** (at 100% workload efficiency):
 
 Resource         | Consumes    | Produces
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 3           | 
 Minerals         | 2.5         |
 Chemicals        |             | 0.025
@@ -319,10 +356,10 @@ Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 `Machinery` required for full operation
 
-__Polymers Production__ (at 100% workload efficiency):
+**Polymers Production** (at 100% workload efficiency):
 
 Resource         | Consumes    | Produces
------------------|-------------|------------
+-----------------|-------------|----------
 ElectricCharge   | 3           | 
 Substrate        | 2.5         |
 Polymers         |             | 0.025
@@ -330,19 +367,25 @@ Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 `Machinery` required for full operation
 
+**Storage**
+
+Resource         | Default Qty | Max Qty
+-----------------|-------------|----------
+Machinery        | 200         | 200
+
 ---
-###<a name="MKV_SupPak">MK-V Supply Redi-Pak
+### <a name="MKV_SaddleTank">MK-V Supply Redi-Pak
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
 Small attachable storage module that can contain: `LiquidFuel`, `Oxidizer`; `Water`; `Chemicals`; `Organics`; `Mulch`; `LqdHydrogen`; `LiquidFuel`; `MonoPropellant`
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Storage__
+**Storage**
 
 Resource         | Default Qty | Max Qty
------------------|-------------|------------
+-----------------|-------------|----------
 LiquidFuel       | 0           | 112.5
 Oxidizer         | 0           | 137.5
                  |             |
@@ -361,39 +404,101 @@ LiquidFuel       | 0           | 250
 MonoPropellant   | 0           | 250
 
 ---
-###<a name="MKV_ILM">MK-V Inflatable Logistics Module
+### <a name="MKV_SupPak">MK-V Supply Redi-Pak
+* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
+* Capacity: 0; Workspace 0; Living space: 0
+
+Small attachable storage module that can contain: `MetallicOre`; `Uraninite`; `Substrate`; `Minerals`; `Karbonite`; `ExoticMinerals` and `RareMetals`; `RocketParts`; `Metals`; `EnrichedUranium` and `DepletedUranium`; `Polymers`; `Supplies`; `Ore`; `Machinery`; `Recyclables`; `SpecializedParts`; `Fertilizer`
+
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
+
+**Storage**
+
+Resource         | Default Qty | Max Qty
+-----------------|-------------|----------
+MetallicOre      | 0           | 1250
+                 |             |
+Uraninite        | 0           | 1250
+                 |             |
+Substrate        | 0           | 1250
+                 |             |
+Minerals         | 0           | 1250
+                 |             |
+Karbonite        | 0           | 1250
+                 |             |
+ExoticMinerals   | 0           | 625
+RareMetals       | 0           | 625
+                 |             |
+RocketParts      | 0           | 250
+                 |             |
+Metals           | 0           | 1250
+                 |             |
+EnrichedUranium  | 0           | 625
+DepletedUranium  | 0           | 625
+                 |             |
+Polymers         | 0           | 1250
+                 |             |
+Supplies         | 0           | 1250
+                 |             |
+Ore              | 0           | 250
+                 |             |
+Machinery        | 0           | 1250
+                 |             |
+Recyclables      | 0           | 1250
+                 |             |
+SpecializedParts | 0           | 1250
+                 |             |
+Fertilizer       | 0           | 1250
+
+---
+### <a name="MKV_ILM">MK-V Inflatable Logistics Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
 Expandable storage module that can contain: `MetallicOre, Substrate, Minerals, Water`; `Chemicals, Polymers, Metals`; `Machinery, Recyclables, RocketParts`; `LiquidFuel, Oxidizer, Karbonite`; `MonoPropellant, SolidFuel, LqdHydrogen`; `Supplies, Mulch, Organics`
 
-Can be installed/moved in-situ if [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514) is installed.
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-__Storage__
+**Storage**
+
+Resource         | Default Qty | Deflated | Inflated
+-----------------|-------------|----------|----------
+MetallicOre      | 0           | 17.5     | 1,750
+Substrate        | 0           | 17.5     | 1,750
+Minerals         | 0           | 17.5     | 1,750
+Water            | 0           | 17.5     | 1,750
+                 |             |          |
+Chemicals        | 0           | 23       | 2,300
+Polymers         | 0           | 23       | 2,300
+Metals           | 0           | 23       | 2,300
+                 |             |          |
+Machinery        | 0           | 23       | 2,300
+Recyclables      | 0           | 23       | 2,300
+RocketParts      | 0           | 4.6      | 460
+                 |             |          |
+LiquidFuel       | 0           | 4.6      | 460
+Oxidizer         | 0           | 4.6      | 460
+Karbonite        | 0           | 23       | 2,300
+                 |             |          |
+MonoPropellant   | 0           | 4.6      | 460
+SolidFuel        | 0           | 4.6      | 460
+LqdHydrogen      | 0           | 23       | 2,300
+                 |             |          |
+Supplies         | 0           | 23       | 2,300
+Mulch            | 0           | 23       | 2,300
+Organics         | 0           | 23       | 2,300
+
+---
+## <a name="MKV_Logistics">Logistics
+Provides simplified resource transfer between ground colony vessels.
+
+---
+### <a name="MiniRover">MK-V Logistics Rover
+* Stock unlock: Tier 4 Advanced Construction
+* Capacity: 1; Workspace 0; Living space: 0
 
 Resource         | Default Qty | Max Qty
------------------|-------------|------------
-MetallicOre      | 0           | 1,750
-Substrate        | 0           | 1,750
-Minerals         | 0           | 1,750
-Water            | 0           | 1,750
-                 |             |
-Chemicals        | 0           | 2,300
-Polymers         | 0           | 2,300
-Metals           | 0           | 2,300
-                 |             |
-Machinery        | 0           | 2,300
-Recyclables      | 0           | 2,300
-RocketParts      | 0           | 460
-                 |             |
-LiquidFuel       | 0           | 460
-Oxidizer         | 0           | 460
-Karbonite        | 0           | 2,300
-                 |             |
-MonoPropellant   | 0           | 460
-SolidFuel        | 0           | 460
-LqdHydrogen      | 0           | 2,300
-                 |             |
-Supplies         | 0           | 2,300
-Mulch            | 0           | 2,300
-Organics         | 0           | 2,300
+-----------------|-------------|----------
+ElectricCharge   | 500         | 500
+Supplies         | 0           | 150
+Mulch            | 0           | 150
