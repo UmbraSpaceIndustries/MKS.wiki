@@ -223,7 +223,3 @@ KIS Kontainers can store parts in them
 * <a name="C3_Kontainer_KIS_01">KIS Kontainer (2.5m)
 * <a name="C3_Kontainer_KIS_01">KIS Kontainer (3.75m)
 * <a name="C3_Kontainer_KIS_01">KIS Kontainer (5.0m)
-
-### Expected to be deprecated
-
-* <a name="MKS_RadialTank">Radial Supply Tank
