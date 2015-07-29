@@ -1,6 +1,6 @@
 [WIP]
 ## Tutorials are outdated, where do I start?
-Some pages are updated up to version 0.31.4, among them:
+Some pages are updated up to version 0.31.5, among them:
 * [[Mark II (Life Support)|MK-II-–-Life-Support]]
 * [[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]
 * [[Mark V (Exploration)|MK-V-–-Exploration]]
