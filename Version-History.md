@@ -1,3 +1,225 @@
+#### Version 0.31.6 - KSP Version: 1.0.4
+* Updated to CRP 0.4.4.
+* Made the MDS visible... again.
+* Adjusted module order on the Akademy (should fix some right click menu issues).
+* All MK-III's have internal access to KIS storage.
+* Drills moved under USI Kolonization Division so they should show up properly now.
+* Fixed round tank names.
+* Fixed fuel quantity in the 5m tank.
+
+#### Version 0.31.5 - KSP Version: 1.0.4
+* Converted Kontainers to use scale vs rescaleFactor.
+* Added 5m Kontainers.
+* Added KIS Kontainers.
+* Reintroduced the MDS with a pair of attachment nodes.
+* Fixed issue where orbital stations needed to be 'landed'.
+* Added seven sizes of round tanks.
+* Added internal KIS access to Mk-II base modules.
+* Moved all MKS and Kontainer parts out of Utility as they now have custom tabs.
+* Added control capability to all MK-III modules.
+* Added KIS storage to the Koala lander.
+* Added biome scanner capability to the ScanOMatic.
+
+#### Version 0.31.4 - KSP Version: 1.0.4
+* Reduced the insane SAS of the Logistics Rover (no more sick flips).
+* Fixed issue with base mass of the supply pack.
+* AntennaRange compatibility for the Comm Lab.
+* Various bulkhead profile and temperature fixes.
+* MKS/OKS Workspaces and the Mk-V Workshop now have EL Productivity of 2.
+* Fixed an NRE bug with the Akademy.
+
+#### Version 0.31.3 - KSP Version: 1.0.4
+* For orbital bases, the OKS Workspace counts as an efficiency part for the MK-III Refinery and Fabricator.
+* Automated Life Support distribution now includes Food, Water, and Oxygen for TAC-LS compatibility.
+* The Akademy now includes a high-capacity research center. Same stats as the MPL but three times the data and science storage, and requires two crew to operate.
+* MKS Aeroponics had cultivator efficiency reduced to only slightly better than OKS cultivation.
+* Fixed TAC-LS Kerbitat food conversion rate.
+* Updated descriptions to include new efficiency parts.
+* Fixed negative costs with 3.75m Kontainers.
+* Corrected some of the TAC-LS converters.
+* Logistics Rovers must be under 3 tons in order to be operational.
+
+#### Version 0.31.2 - KSP Version: 1.0.2
+* Updated CTT to reflect new modules.
+* Created custom categories for Colonization and Freight.
+* Lowered Power Pak fuel usage and fuel capacity by 90%.
+* Fixed TAC-LS configs... again.
+* Defaulted tech node for all Mk-V stuff to Advanced Construction if you're just using the stock tech tree (boo! use CTT!).
+* Reduced capacity of Supply Pak by 50% (no bags of holding!).
+* Tweaked down Ore storage capacities (5L vs 1L).
+* Bumped up the cost of the radial Mk-V modules.
+* CommPak now has RT support.
+* Added liquid tanks in a Mk-V form factor.
+* Fixed collision issue with inflating Hab Module.
+* Corrected invalid animation in AuxCon.
+* Fixed typo preventing Fertilizer from showing up in the supply packs.
+* Fixed incorrect Workshop converter ratios.
+
+#### Version 0.31.1 - KSP Version: 1.0.2
+* Removed LEGACY folders since it turns out 0.31.x is save breaking.
+* Added colored markers to the Hab and Workshop inflatables to aid in identification while deflated.
+* Tweaked the Agroponics converter values.
+* Fixed texture issue with reactors.
+* Updated TAC-LS configs.
+* Added KAS storage to the 'Koala' lander.
+
+#### Version 0.31.0 - KSP Version: 1.0.2
+* Fixed most of the log spam with the colony overview window. 
+* ScanOMatic Soil Sampler shows surface concentrations of all MKS resources.
+* Rebalanced the Greenhouse module:
+    * A USI-LS Greenhouse or Pioneer Module operates at 50% efficiency.
+    * A Mk-V Ag Module operates at 75% efficiency.
+    * An Aeroponics Module operates at 90% efficiency.
+* Mk-V Ag Modules and the Aeroponics Module have a new converter called 'Agroponics'. This adds Fertilizer as an input (25% of the Mulch amount) but in return grants a lossless conversion.
+* Added Fertilizer to various containers.
+* Added Mulch storage to the Pioneer Modules.
+* Added MonoProp and LiquidFuel storage tanks.
+* Fixed mass issue with Water conversion.
+* Fixed various cost issues.
+* Temporarily removed the MDS part as it needs a rework.
+* The HabDome, Agriculture Module, and Radial Tank have been deprecated to 'LEGACY'. The Hab and Ag Modules are replaced by Mk-V equivalents, and the Radial Tank is replaced by Kontainers.
+* The Fuel refinery now requires a Mk-V Mini-Lab as an efficiency part.
+* The Fabricator now requires a Mk-V Workshop as an efficiency part.
+* The Refinery now requires a Mk-V Sifter or Smelter as an efficiency part (either work).
+* Mobile and Module Bases now have attachment nodes.
+* Efficiency Parts can now span disconnected ships.
+* PDUs, when crewed by an engineer, can transmit power.
+* Scrap Parts can now either be scrapped into Recyclables or cannibalized for SpecializedParts.
+* Removed Anchor/Dampener functionality as it is no longer needed with the disconnected base logistics.
+* Added Fertilizer and Mulch to the OKS Ag Module.
+* Added EL Workspace and KerbalStats configs.
+* Added Filter Extension support for the octagonal profile.
+* Added placeholder IVA for Akademy.
+* Added storage for Machinery, Recyclables, SpecializedParts and Fertilizer to Kontainers.
+* Changed tank texture/model.
+
+**New parts:**
+* Mini Rover - when crewed by a pilot enables disconnected resource transfers.
+* Ag Module (replaces the old Ag Module) - can independently create Organics.
+* Airlock - serves as a vessel entry point.
+* Auxiliary Control - adds a radial command pod.
+* BallHub - structural connector.
+* Mini-Lab/Comms - Small low efficiency Science Lab and antenna.
+* Hab Module (replaces the old HabDome) - can convert organics to Supplies.
+* Mini-ILM (small radial ILM).
+* 'Koala' Lander (lighter than the module base, four Mk-V attachment points).
+* Mount-Point - Battery and surface attachment point.
+* 'Scout' pod - 2-man pod with built in avionics.
+* Power Pak - Depletable RTG and power distribution module.
+* Regolith Sifter - allows for basic resource harvesting, also an efficiency part.
+* SmeltOMatic - converts resources to raw materials, also an efficiency part.
+* Supply-Pak - Radial storage container.
+* Workshop - Allows basic fabrication, also an efficiency part.
+
+**Advanced Logistics:**
+* A PDU with an engineer can now transfer EC for the use of converters to disconnected ships within 2KM.
+* If a converter module is within 150m of an MKS workspace module with a pilot, converter inputs will be retrieved from disconnected ships up to 750km away.
+* When using the context menu to perform maintenance, ships within 500m will be considered when looking for resources to store or retrieve.
+
+#### Version 0.30.4 - KSP Version: 1.0.2
+* Rolled back a change that was causing massive log spam.
+* Fixed Kontainer masses.
+* Changed flow mode for the converters on the Refinery.
+
+#### Version 0.30.3 - KSP Version: 1.0.2
+* Added Changelog file.
+* Fixed some log spam.
+* Bundled new Kontainers/Tanks.
+* Removed surface attach from Oct-3.75 adapter.
+* Fixed various cost issues.
+* Fixed missing textures for OKS ILM.
+* Fuel refinery now has Uraninite and DepletedUranium conversion capabilities.
+
+#### Version 0.30.2 - KSP Version: 1.0.2
+* Updated KIS support (thanks Goldenpsp).
+* Removed redundant SCANsat config.
+
+#### Version 0.30.1 - KSP Version: 1.0.2
+* Remove EL overrides.
+* Fixed output of Pioneer Modules for TAC-LS.
+* Adjusted RocketParts quantity in various modules.
+* Added CLS to Orb Dock.
+* Adjusted RocketParts amount.
+* Allow orbital scrapping.
+* CRP/Version Update.
+* Tech Tree/CTT Update.
+* Converted all images to DDS.
+* Fixed cost issue with some MK-III modules.
+* Module/Mobile bases can now receive scrapped parts.
+
+#### Version 0.30.0 - KSP Version: 1.0
+* KSP 1.0 compatibility!
+* PunchCards have been deprecated.
+* SpareParts have been deprecated.
+* TAC-LS is no longer the default life support system - USI-LS is now considered default/recommended.
+* All resources are now in 1L units.
+* The Science Module has been deprecated and its functionality moved to the Pioneer Module.
+* The BioLab module has been deprecated as its functionality is no longer needed.
+* All MKS/OKS modules come with a token amount of Machinery by default.
+* The C3 has been replaced by the Pioneer Module. This is a Mk-II/OKS Module that combines a Science Lab along with a 25% efficiency Greenhouse.
+
+**NOTE:** These should NOT be turned on if you are using a higher efficiency Greenhouse part!
+
+* The Kerbitat now has a single generator - Kerbitat - that converts Organics to Supplies.
+* The Aeroponics Module has two generators: a 75% efficiency Greenhouse, and a new module, the Cultivator. This is only available on the MKS (ground) version, and can convert Water and Substrate into Organics. The best bit is that you can now create surplus Supplies easily.
+* A new 3.75-Octo service module with integrated storage, RCS, and landing gear to go with the Mk-III modules.
+
+#### Version 0.22.9 - KSP Version: 0.90
+* Extreme weight loss edition. Shaves 5MB of texture memory.
+
+#### Version 0.22.8 - KSP Version: 0.90
+* Tank quantity / mass / warehouse fixes.
+* Newest patched FireSpitter.
+* Updated Regolith.
+* Fixed bug with efficiency - before, 100% of efficiency was based on ship Kerbals not module Kerbals. This has been changed to be 100% from module Kerbals with a 10% bonus for ship Kerbals.
+* PDU's can now be maintained.
+* Corrected bug with OKS Aeroponics rate.
+* PDUs now produce XenonGas as a waste product.
+* PDUs now properly push DepletedUranium to Science Labs.
+* OKS Caps now contain an option for RCS storage.
+* Kerbals are no longer trapped in the Workspace Module.
+* Added MobileBase - ModuleBase with no landing struts, and wheel mounting plates.
+* Added KAS storage to Mk-III modules.
+* Module Base and Mobile Base now work as part warehouses.
+* Adjusted amount of DepletedUranium waste from PDUs.
+* Added ability for engineers to scrap parts via right click and turn them into recyclables.
+* Recyclables from scrapping will go into nearby (within 2KM) radial tanks, ILMs, and storage tanks.
+* Updated Akademy to properly reward stars (and not too many).
+
+#### Version 0.22.6 - KSP Version: 0.90
+* Updated Regolith, Module Manager, and SCANSat config.
+
+#### Version 0.22.5 - KSP Version: 0.90
+* Updated Regolith.
+* Fixed issue with generators not showing up.
+* Akademy can now train Kerbals.
+* Removed duplicate asset.
+* ScanOMatic is now KAS attachable.
+* Typos.
+
+#### Version 0.22.4 - KSP Version: 0.90
+* Fixed collider issue with the Mark-III modules.
+* Some nice extended fuel payment logic from Marce for the logistics hub.
+* Fixed bugs in EVA Maintenance.
+* Some radial and storage tank cost tweaks from Ramarren.
+* Added a new module - Training Akademy - allows Kerbals to train other Kerbals.
+* Various generator tweaks.
+* Deprecated science definitions, ScanOMatic now used to unlock biomes for resource data.
+* Included patched Firespitter and updated other dependencies.
+
+#### Version 0.22.3 - KSP Version: 0.90
+* Fixed issue with EVA Kerbals.
+
+#### Version 0.22.2 - KSP Version: 0.90
+* Updated FireSpitter.
+* Updated Regolith.
+* Updated CRP.
+* Added new orbital launchpad part for EL adaption.
+* Added a crew hatch, lights, and ladders to the MK-III MKS module.
+* MKS-II C3 is now also an EL survey station.
+* The refinery will dump excess Metal, Chemicals, Rare Metals, and Exotic Minerals. This way you are not stuck with resources you are not using (either for construction or for profit).
+* Updated costs for Pioneer Packs, Science Labs, and inflatable storage.
+
 #### Version 0.22.1 - KSP Version: 0.90
 * Updated USITools to fix an ILM resource bug.
 * Added an USI Agency.
@@ -12,7 +234,7 @@
 * Fixed RemoteTech config.
 * Updated the colliders for the ILM - This will make attaching tubes and such a lot easier.
 
-**NOTE** that if you have ILMs that clip, you will want to correct this before installing this update!
+**NOTE:** That if you have ILMs that clip, you will want to correct this before installing this update!
 
 * Added Uraninite to the Ore/Substrate drill.
 * Added Uraninite as an option for the radial supply tank.
@@ -22,12 +244,12 @@
 * Added automatic SpareParts distribution to the Repair Shop (if fully manned).
 * Added automatic EnrichedUranium distribution to Science Lab (if fully manned).
 * New model for manufacturing modules (MKS Mark III).
-* Ocagonal to 3.75m adapter.
+* Octagonal to 3.75m adapter.
 * EL integration!
 * Removed all old LEGACY parts - we need the space for more mods...
 * Converted ILMs and storage tanks to use FireSpitter texture switch - Less parts!
 * Added RocketParts to the radial tank.
-* Required Resources (Machinery, etc.) now scale efficiency, so a module half-full of Machinery can operate at 50% of it's usual capacity.
+* Required Resources (Machinery, etc.) now scale efficiency, so a module half-full of Machinery can operate at 50% of its usual capacity.
 * PDU's now trickle charge (as can be seen by the flow) so they use less fuel when not at full capacity, extending their life.
 * Moved over to the stock toolbar (deprecating Toolbar support).
 * New MKS Mark III modules. These can be used for MKS or OKS. They are also a larger form factor.
@@ -82,7 +304,7 @@
 * Converted MKS/OKS PDUs to nuclear reactors.
 * New PDU models.
 * Radial tank for nuclear fuels.
-* Deprecated Air Filter, switched the O2/CO2 portion of the Greenhouse to an Air Circluator generator.
+* Deprecated Air Filter, switched the O2/CO2 portion of the Greenhouse to an Air Circulator generator.
 * USI/ORSX updates.
 * Bundled KERT to aid in resource transfer.
 * The science lab will be able to convert Uraninite into EnrichedUranium. So now a refueling option exists.
@@ -106,7 +328,7 @@
 * Also - You can refuel SRBs through manual maintenance using this same mechanic.
 
 #### Version 0.21.1 - KSP Version: 0.24.2
-* Added option for opaque glass on the ag module.
+* Added option for opaque glass on the Ag module.
 * ORSX/CRP version sync.
 * Added identifying colored bands to the inflatable storage modules.
 * New 2.5m tube.
@@ -125,13 +347,13 @@
 * NEW MODULE: Science Lab. Same functionality as stock science lab in MKS/OKS form factors, with a greater mass combined with a better transmission rate.
 * Moved Survey Camera to science.
 * Fixed missing Water from the ScanOMatic.
-* Gave the ILM for refueling it's own decal.
-* Adjusted LFO ratio in the refueling ILM, added monopropellant. These changes are generally not retroactive, be aware.
+* Gave the ILM for refueling its own decal.
+* Adjusted LFO ratio in the refueling ILM, added MonoPropellant. These changes are generally not retroactive, be aware.
 * Added a new OKS 0.25m hub (essentially a 1.25m with large docking rings added).
 * OKS modules now have flags!
 * New texture and a rotating ring for the HabRing.
 * New texture for the ILM modules.
-* New texture for the OKS ag module.
+* New texture for the OKS Ag module.
 * The Pathfinder Module - An all-in-one module with just the right level of supplies and storage for a fledgling colony.
 * Due to the instability with ORS, I have created a new project based off of ORS (ORSX) and migrated all of my resource mods to it. The ORS folder and DLLs are deprecated, and ORSX will not interfere (or be interfered with by) ORS. CRP will be ORSX based going forward as well.
 
@@ -155,9 +377,9 @@
 * Fixed a bug in the Module Base config.
 
 #### Version 0.20.7 - KSP Version: 0.24.2
-* 40A and 40B drills now have more clear labeling (Ore/Sub/H20/Min vs Karbonite).
+* 40A and 40B drills now have more clear labelling (Ore/Sub/H20/Min vs Karbonite).
 * Fixed resource name issue with the detection array (Aquifer vs Water).
-* Added Anchor Module to the Module Base - Dynamic mass/com adjustments - Less wiggling bases.
+* Added Anchor Module to the Module Base - Dynamic mass/CoM adjustments - Less wiggling bases.
 * Added RemoteTech2 support.
 * Fixed issue where Logistics Hub could cause an overflow.
 * Added the new Station Manager tool by Cyrik - All kinds of MKS status goodness.
@@ -214,40 +436,21 @@
 * Deprecated Harvester.
 * Added an MM config to add Ore, Minerals, Aquifer, and Substrate extraction to the two Karbonite drills.
 * The Karbonite Detection Array will now also scan for Ore, Substrate, Minerals, and Aquifer. This is bundled with Karbonite.
-* Added CLS support to the OKS AgModule.
+* Added CLS support to the OKS Ag Module.
 * Added new 'Deprecated' textures for deprecated modules and moved these to a LEGACY folder. Better to fill modules with space hobos and bees than to break bases.
 * Implemented new USI_Converter module, so there is no longer a dependency on TAC-LS. TAC still works, but life support is not required.
-* Monoprop can now be shipped via the logistics hub, which is now free of bees.
-* Added Toolbar support for Colony Logistics.
-* Updated Active Texture Management and TextureReplacer support.
-* Community Resource Pack Integration.
-* Karbonite now bundled in the download.
-* Removed BahamutoD drills (as these do not work with ORS).
-* The Logistics Hub is now open for business again!
-* Corrected Karbonite values for Minmus (CRP Fix).
-* Added a new radial tank with more discreet resource selection.
-* Updated FireSpitter and TweakScale versions.
-* Governor toggle now persists.
-* Deprecated the EnrichedSoil requirement and resource.
-* Deprecated Terraformer (Purify has been moved to Greenhouse).
-* Deprecated Harvester.
-* Added an MM config to add Ore, Minerals, Aquifer, and Substrate extraction to the two Karbonite drills.
-* The Karbonite Detection Array will now also scan for Ore, Substrate, Minerals, and Aquifer. This is bundled with Karbonite.
-* Added CLS support to the OKS AgModule.
-* Added new 'Deprecated' textures for deprecated modules and moved these to a LEGACY folder. Better to fill modules with space hobos and bees than to break bases.
-* Implemented new USI_Converter module, so there is no longer a dependency on TAC-LS. TAC still works, but life support is not required.
-* Monoprop can now be shipped via the logistics hub, which is now free of bees.
+* MonoProp can now be shipped via the logistics hub, which is now free of bees.
 * Added Toolbar support for Colony Logistics.
 
 **Deprecation Instructions:**
-Deprecated modules have been moved to a LEGACY folder, and will be replaced with subdued textures and have all functions removed. this will prevent saves from breaking, and new users can easily delete the LEGACY folder. This folder will be reset with KSP 0.25.
+Deprecated modules have been moved to a LEGACY folder, and will be replaced with subdued textures and have all functions removed. This will prevent saves from breaking, and new users can easily delete the LEGACY folder. This folder will be reset with KSP 0.25.
 
-#### Pre-Release 0.20.1 - KSP Version: 0.24.2 (Pre-Release)
+#### Version 0.20.1 - KSP Version: 0.24.2
 * Updated to the new Karbonite Pre-Release (0.3.0).
 * Added Karbonite PartPack (new drills).
 * Removed TweakScale as an included library (less breaky stuff).
 
-#### Pre-Release 0.20.0 - KSP Version: 0.24.2
+#### Version 0.20.0 - KSP Version: 0.24.2
 * Updated Active Texture Management and TextureReplacer support.
 * Community Resource Pack Integration.
 * Karbonite now bundled in the download.
@@ -262,10 +465,10 @@ Deprecated modules have been moved to a LEGACY folder, and will be replaced with
 * Deprecated Harvester.
 * Added an MM config to add Ore, Minerals, Aquifer, and Substrate extraction to the two Karbonite drills.
 * The Karbonite Detection Array will now also scan for Ore, Substrate, Minerals, and Aquifer. This is bundled with Karbonite.
-* Added CLS support to the OKS AgModule.
+* Added CLS support to the OKS Ag Module.
 * Added new 'Deprecated' textures for deprecated modules and moved these to a LEGACY folder. Better to fill modules with space hobos and bees than to break bases.
 * Implemented new USI_Converter module, so there is no longer a dependency on TAC-LS. TAC still works, but life support is not required.
-* Monoprop can now be shipped via the logistics hub, which is now free of bees.
+* MonoProp can now be shipped via the logistics hub, which is now free of bees.
 * Added Toolbar support for Colony Logistics.
 
 #### Version 0.19.5 - KSP Version: 0.24.2
@@ -275,7 +478,7 @@ Deprecated modules have been moved to a LEGACY folder, and will be replaced with
 #### Version 0.19.4 - KSP Version: 0.24.2
 * New Module Manager version.
 * CLS Compatibility for the FlexOTube and Workspace.
-* Migration to KSP-I Experimentals ORS.dll pending 24.2 fix from Fractal.
+* Migration to KSP-I Experimental ORS.dll pending 24.2 fix from Fractal.
 * Pricing fix for the Equipment rigid storage tank.
 * Reduced required equipment by 66% (MEP by 75%) to help with costing, launching, and mass.
 
@@ -284,7 +487,7 @@ Deprecated modules have been moved to a LEGACY folder, and will be replaced with
 * Slightly increased consumables rates.
 * New TweakScale bundled.
 * New TextureReplacer config (hope this one works).
-* Merged in WaveFunction's KSPI-Experimentals version of ORS for a 24.2 bugfix.
+* Merged in WaveFunction's KSPI-Experimental version of ORS for a 24.2 bugfix.
 
 #### Version 0.19.2 - KSP Version: 0.24.2
 * Updated costs.
@@ -317,28 +520,28 @@ Deprecated modules have been moved to a LEGACY folder, and will be replaced with
 * Updated Module Manager.dll.
 * Updated FireSpitter.dll.
 * Updated TweakScale.
-* Separated USITools from KoonyTools.
+* Separated USITools from KolonyTools.
 
-#### 0.18.5 - KSP Version 0.24
+#### Version 0.18.5 - KSP Version 0.24
 * Updated the FireSpitter.dll.
 
-#### 0.18.4 - KSP Version 0.24
+#### Version 0.18.4 - KSP Version 0.24
 * Fixed broken 4/8m ExpandoTubes.
 * Added a battery to the Module Base.
 * Increased KAS container range of Module Base.
 
-#### 0.18.3 - KSP Version 0.23.5
+#### Version 0.18.3 - KSP Version 0.23.5
 * Updated SCANsat configs.
 * Added a Texture Replacer config to fix an issue with zero resources.
 * Switched alternate animations to FireSpitter.
 
-#### 0.18.2 - KSP Version 0.23.5
+#### Version 0.18.2 - KSP Version 0.23.5
 * Fixed config typo for recyclables.
 
-#### 0.18.1 - KSP Version 0.23.5
+#### Version 0.18.1 - KSP Version 0.23.5
 * Re-uploaded the new version.
 
-#### 0.18.0 - KSP Version: 0.23.5
+#### Version 0.18.0 - KSP Version: 0.23.5
 **General Changes**
 * New 'Tier' system to slowly graduate to self-sufficiency. All MKS modules moved to 'Utility', and spread across four techs:
 
@@ -411,7 +614,7 @@ Deprecated modules have been moved to a LEGACY folder, and will be replaced with
 * Overhaul of RMB info with required supplies, timeframes in Kerbin days, etc.
 * Proxy Logistics is now fixed to a 2KM range.
 * Massive increase in resource and manufacturing rates (other than LS). Resources went up 100x, manufacturing about 30x.
-* New concept - Efficiency Parts. Cases (like the Greenhouse) where you need more space, not faster construction (you can't make food grow faster). Flat ground increases efficiency (100%) per module, minimum 1. Applies to Kerbitat’s and Aeroponics Modules (formerly Greenhouse).
+* New concept - Efficiency Parts. Cases (like the Greenhouse) where you need more space, not faster construction (you can't make food grow faster). Flat ground increases efficiency (100%) per module, minimum 1. Applies to Kerbitat and Aeroponics Modules (formerly Greenhouse).
 * Inertial dampeners that can be engaged on the new Module Base - Prevents bases from wiggling/jumping.
 * Integration with Connected Living Spaces.
 * All MKS modules can now also work as Extraplanetary Launchpad’s Workshops.
