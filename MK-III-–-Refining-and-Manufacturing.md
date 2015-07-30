@@ -218,7 +218,7 @@ Recyclables     | 0           | 2,000
 ---
 ## <a name="lander">Octagonal Landing Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
-* Capacity: 4; Workspace 5; Living space: 0
+* Capacity: 0; Workspace 0; Living space: 0
 
 The Octagonal Landing Module is designed to be accompanied with the MK-III modules. This module combines a service compartment to store resources, along with a deployable landing gear and a RCS system to help with landing.
 
