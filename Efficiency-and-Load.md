@@ -10,14 +10,14 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 * [Load Due to Input/Output Resources](#resourceLoad)
 
 ## <a name="overview">Overview
-There are two types of _efficiency_ in a UKS system. One is _economic efficiency_. Economic efficiency is the ratio of how one resource gets converted into another resource. The stock ISRU part will convert `Ore` into `MonoPropellant` among other things. It will consume 0.5 `Ore` and 30 `ElectricCharge`, and produce 1.0 `MonoPropellant` and do that every second. The _economic efficiency_ of this conversion could be stated as `1 Ore:2 MonoPropellant`, and we'll ignore `ElectricCharge` here because we'll assume we're working in an environment where solar panels provide us with limitless `ElectricCharge`. The _economic efficiency_ doesn't tell us how quickly we can convert `Ore` to `MonoPropellant`, just that we'll need one unit of the former to produce two units of the latter.
+There are two types of _efficiency_ in a UKS system. One is _economic efficiency_. Economic efficiency is the ratio of how one resource gets converted into another resource. The stock ISRU part will convert `Ore` into `MonoPropellant` among other things. It will consume 0.5 `Ore` and 30 `ElectricCharge`, and produce 1.0 `MonoPropellant` and do that every second. The _economic efficiency_ of this conversion could be stated as `1 Ore: 2 MonoPropellant`, and we'll ignore `ElectricCharge` here because we'll assume we're working in an environment where solar panels provide us with limitless `ElectricCharge`. The _economic efficiency_ doesn't tell us how quickly we can convert `Ore` to `MonoPropellant`, just that we'll need one unit of the former to produce two units of the latter.
 
 There is also a _workload efficiency_ which is what governs the throughput of the conversion. The ISRU part could produce as much as 1.0 `MonoPropellant` per second from 0.5 `Ore` per second, but it can't produce more. That would be the 100% _workload efficient_ state of the IRSU. It could produce less, though. If your drill is only extracting 0.25 `Ore` per second, you could only produce 0.5 `MonoPropellant` per second. You have a 50% _workload efficiency_. If you need more than 1.0 `MonoPropellant` per second, you'll need a 2nd ISRU. Stock component conversions can range from 0% to 100% _workload efficiency_ and are only limited by constraining the supply of input resources (the `Ore` or the `ElectricCharge` in this case) or by having no place to store the output resources in the case of a conversion that doesn't dump excess.
 
-UKS _economic efficiency_ works exactly as stock all the time. However, it has a more complex system for _workload efficiency_. UKS converters cannot operate unmanned, and their _workload efficiency_ varies based on the overall structure of your station and of the Kerbals that operate it. You can have _workload efficiencies_ below 100%, even when you have an abundance of input resources and plenty of space to store your output, and you can have _workload efficiencies_ above 100% by having a well designed vessel and a well selected crew. 
+UKS _economic efficiency_ works exactly as stock all the time. However, it has a more complex system for _workload efficiency_. UKS converters cannot operate unmanned, and their _workload efficiency_ varies based on the overall structure of your station and of the Kerbals that operate it. You can have _workload efficiencies_ below 100%, even when you have an abundance of input resources and plenty of space to store your output, and you can have _workload efficiencies_ above 100% by having a well-designed vessel and a well selected crew. 
 
 There are a number of variables:
-* _vesselCap_ : Total capacity of the vessel
+* _vesselCap_: Total capacity of the vessel
 * _workSpace_: Number of workspaces
 * _livingSpace_: Number of living spaces
 * _vesselCrew_: Number of Kerbals on the vessel
@@ -36,7 +36,7 @@ Each module will display a workload efficiency value in the following format:
 Each Kerbal has an experience level from 0 to 5 (number of stars next to them) and a profession which carries a multiplier of 1.5 for engineers, 1.0 for scientists, 0.5 for pilots. Tourists provide no value. Career factor is ½ their level times the value of their profession, with a minimum value of 0.05 given to level 0 pilots.
 
 Examples:
-* Level 5 engineer would have an career factor of ½ * 5 * 1.5 = 3.75. 
+* Level 5 engineer would have a career factor of ½ * 5 * 1.5 = 3.75. 
 * Level 3 scientist would have a career factor of ½ * 3 * 1.0 = 1.5. 
 * Level 4 pilot would have a career factor of ½ * 4 * 0.5 = 1.0. 
 
@@ -71,9 +71,9 @@ Examples:
 * Base with 3 Mark-II modules, 2 Workspace Modules, and 1 Mark-III module and a total capacity of 16 would have (3 * 1) + (2 * 2) + (1 * 5) + (16 * 0.25) = 16 workspaces 
 * Station with 6 Mark-II modules, 2 Mark-III modules, 3 Inflatable Workspace Modules, and a total capacity of 26 would have (6 * 1) + (2 * 5) + (3 * 4) + (26 * 0.25) = 34.5 workspaces 
 
-The variable _converters_ (m) is the amount of work being done on the vessel. Most modules have one or more converters, such as the greenhouse, agroponics and cultivator on the Aeroponics Module, generator on the PDU, habitat on the Kerbitat. _m_ is simply the number of active converters on the ship, regardless of whether Kerbals are in the module or not. A ship with those five converters running would have a _converters_ of 5. 
+The variable _converters_ (m) is the amount of work being done on the vessel. Most modules have one or more converters, such as the greenhouse, agroponics and cultivator on the Aeroponics Module, generator on the PDU, and habitat on the Kerbitat. _m_ is simply the number of active converters on the ship, regardless of whether Kerbals are in the module or not. A ship with those five converters running would have a _converters_ of 5. 
 
-There are a number of modules that benefit from having other modules on the vessel. These efficiency parts add directly to the efficiency of the base module. For example, an OKS Agricultural Module has an _effParts_ value of 5 for the OKS Aeroponics Module, while the MK-V Inflatable Agricultural Module has a _effParts_ value of 2 for the MKS Aeroponics Module. The OKS Habitation Ring adds 5 to the efficiency of an OKS Kerbitat, while the MK-V Inflatable Habitation Module adds 2 to the efficiency of an MKS Kerbitat. These only get applied if the efficiency part module is inflated.
+There are a number of modules that benefit from having other modules on the vessel. These efficiency parts add directly to the efficiency of the base module. For example, an OKS Agricultural Module has a _effParts_ value of 5 for the OKS Aeroponics Module, while the MK-V Inflatable Agricultural Module has a _effParts_ value of 2 for the MKS Aeroponics Module. The OKS Habitation Ring adds 5 to the efficiency of an OKS Kerbitat, while the MK-V Inflatable Habitation Module adds 2 to the efficiency of an MKS Kerbitat. These only get applied if the efficiency part module is inflated.
 
 A _crewBonus_ is applied for additional crew on the ship. For MK-II and MK-III parts this is 10% (0.10) of the workSpace/vesselCrew ratio for the entire vessel. For MK-V parts it is 50% (0.50) for the entire vessel, on the assumption that MK-V vessels are much smaller. 
 
@@ -92,7 +92,7 @@ _vesselCrew_ = 3
 
 And the following station design (OKS):
 * Kerbitat (2 capacity, 1 workspace, 0 living space, 1 converter: habitat)
-* Aeroponics Module (2 capacity, 1 workspace, 0 living space, 3 converters: greenhouse, agroponics, cultivator)
+* Aeroponics Module (2 capacity, 1 workspace, 0 living space, 3 converters: greenhouse, agroponics, and cultivator)
 * Agricultural Module (0 capacity, 0 workspace, 0 living space, 0 converters)
 * Workspace Module (0 capacity, 4 workspace, 0 living space, 0 converters)
 * Habitation Ring (10 capacity, 0 workspace, 10 living space, 0 converters)
@@ -169,4 +169,4 @@ Your _load_ can fall below the above value if there aren't enough resources to c
 Example:
 We have a small base with a Pioneer Module with a _workload efficiency_ of 250%. The greenhouse converter can consume 0.0002 `Mulch`/s and produce 0.0001 `Supplies`/s when at a _workload efficiency_ of 100%. With our improved _workload efficiency_ of 250%, it can theoretically consume 0.0005 `Mulch`/s and produce 0.00025 `Supplies`/s. If we have 1000 `Machinery`/2000, our _load_ can go no higher than 1000 / 2000 * 250% = 125% until we bring in more `Machinery`. So we are now limited to consuming 0.00025 `Mulch`/s and producing 0.000125 `Supplies`/s. 
 
-The station has 3 Kerbals on board each producing 0.00005 `Mulch`/s or 0.00015 `Mulch`/s combined. If there is `Mulch` in storage, the greenhouse converter will run with a load of 125% consuming 0.00025 `Mulch`/s. If the storage runs out, the converter will only have 0.00015 `Mulch`/s to consume, which is 0.00015 / 0.0002 = 75% efficiency. Though the converter could run as high as 250% workload efficiency, it's limited to 125% due to the lack of `Machinery`, and then to 75% due to the lack of input resources. 
+The station has 3 Kerbals on board each producing 0.00005 `Mulch`/s or 0.00015 `Mulch`/s combined. If there is `Mulch` in storage, the greenhouse converter will run with a load of 125% consuming 0.00025 `Mulch`/s. If the storage runs out, the converter will only have 0.00015 `Mulch`/s to consume, which is 0.00015 / 0.0002 = 75% efficiency. Though the converter could run as high as 250% workload efficiency, it's limited to 125% due to the lack of `Machinery`, and then to 75% due to the lack of input resources.
