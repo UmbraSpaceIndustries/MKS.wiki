@@ -1,5 +1,5 @@
 ## Life Support in USI Kolonization System (UKS)
-This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790) version 0.1.5. TAC Life Support is covered below and is not current for KSP 1.0.2.
+This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790) version 0.1.5. TAC Life Support is covered below and is not current for KSP 1.0.4.
 
 * [USI Life Support](#usi-ls)
     * [LS Parts](#ls-parts)
@@ -9,12 +9,11 @@ This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/
 * [TAC Life Support](#tac-ls)
     * [Short Version](#short)
     * [Long Version](#long)
-    * [Overview](#overview)
     * [Resource Flow](#flow)
-    * [Water](#water)
-    * [Oxygen](#oxygen)
-    * [Food](#food)
-    * [Additional Resources](#add)
+    * [Food, Water and Oxygen](#food)
+        * [The Fast Conversion](#short)
+        * [The Slower Conversion](#long)
+	    * [Using These Organics](#organics)
     * [Efficiency](#eff)
 
 ---
@@ -41,7 +40,7 @@ Kerbals can go 15 days without `Supplies` without incident. After 15 days, non-e
 * Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `Fertilizer` and `ElectricCharge`
 
 ### <a name="usi-parts">Parts in USI Kolonization Install
-USI Kolonization adds only one additional resources:
+USI Kolonization adds only one additional resource:
 * `Organics`, an intermediary stage in the `Mulch` to `Supplies` process, can also be produced in-situ using `Water` and `Substrate`.
 
 And several new converter modules:
@@ -75,76 +74,134 @@ There is currently no fully closed loop cycle without some form of ongoing resou
 
 ---
 ## <a name="tac-ls">TAC Life Support for OKS/MKS:
-[TAC Life Support](http://forum.kerbalspaceprogram.com/threads/40667). The information described below is updated up to MKS 0.30, and most things have changed since 0.31. The rough idea is the same for USI-LS, as the same converters will use and produce their counterparts in TAC-LS. 
+_This is accurate as of [TAC Life Support (TAC-LS)](http://forum.kerbalspaceprogram.com/threads/40667) version 0.11.1.20_
+
+The information described below is updated to MKS 0.31.6. The rough idea is the same for USI-LS, as the same converters will use and produce their counterparts in TAC-LS.
 
 ### <a name="short">Short Version
 Just want to know how to keep your Kerbals alive, read this. If you want more details skip to the sections below.
 
 In order to keep Kerbals alive, you will need:
-* 1 [[Aeroponics Module|MK II – Life Support#aeroponics]] with 350 [[Machinery|Resources#machinery]]
-* 1 [[Kerbitat(tm)|MK II – Life Support#kerbitat]] with 350 [[Machinery|Resources#machinery]]
-* For MKS: 1 [[Inflatable Agriculture Module|MK-II-–-Life-Support#inflatable-agricultural-module]] per 2 Kerbals and 1 [[Inflatable Habitation Module|MK-II-–-Life-Support#habitation]] per 2 Kerbals
-* For OKS: 1 [[OKS Agricultural Module|MK-II-–-Life-Support#inflatable-agricultural-module]] per 5 Kerbals and 1 [[Habitation Ring|MK-II-–-Life-Support#habitation]] per 10 Kerbals
-* An initial amount of [[Food|Resources#food]], [[Oxygen|Resources#oxygen]] and [[Water|Resources#water]]
-* 1 [[Colony Control Center (C3)|MK-II-–-Life-Support#pioneer]] with a stack of [[SpareParts|Resources#spareparts]]
-* A stack of [[SpareParts|Resources#spareparts]]
-* Enough `ElectricCharge` supply to keep the modules running (a rough estimation is 4 `ElectricCharge` per second and Kerbal)
+* 1 [[Aeroponics Module|MK II – Life Support#aeroponics]] with 200 `Machinery`
+* 1 [[Kerbitat(tm)|MK II – Life Support#kerbitat]] with 200 `Machinery`
+* For MKS: 1 [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]] per 2 Kerbals and 1 [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]] per 4 Kerbals
+* For OKS: 1 [[OKS Agricultural Module|MK II – Life-Support#agricultural]] per 5 Kerbals and 1 [[OKS Habitation Ring|MK II – Life-Support#habitation]] per 10 Kerbals
+* An initial amount of `Food`, `Oxygen` and `Water`
+* 1 [[Pioneer Module|MK II – Life-Support#pioneer]] with 200 `Machinery`
+* A stack of `Machinery`
+* Enough `ElectricCharge` to keep the modules running (approximate: 65 `ElectricCharge`/s and 1 `ElectricCharge`/min per Kerbal)
 
 ### <a name="long">Long Version
-### <a name="overview">Overview
 To survive, Kerbals need each (Kerbin-)Day
 * Water (0,242 u)
-* Oxygen (37,01 u)
+* Oxygen (37,012 u)
 * Food (0,366 u)
-* ElectricCharge
+* ElectricCharge (306 u)
 
 and they produce each (Kerbin-)Day:
 * WasteWater (0,308 u)
-* CarbonDioxide (31,97 u)
+* CarbonDioxide (31,971 u)
 * Waste (0,033 u)
 
 USI Kolonization Systems provide Converters to extend Life Support.
+* [[Pioneer Module|MK II – Life-Support#pioneer]]
 * [[Aeroponics Module|MK II – Life Support#aeroponics]]
 * [[Kerbitat(tm)|MK II – Life Support#kerbitat]]
+* [[Agricultural Module|MK V – Exploration#MKV_AgModule]]
+* [[Habitation Module|MK V – Exploration#MKV_HabModule]]
 
 ### <a name="flow">Resources Flows
-There are three recycling circuits for each pair of the needed/produced Resources.
+There are three recycling circuits for each pair of the needed/produced resources. These circuits are self-sustaining. You do not need to add additional resources to keep them going.
 
-These circuits are self-sustaining. You do not need to add additional resources to keep them going.
+**NOTE:** The following conversions are only added when TAC Life Support is installed.
 
-**NOTE:** The following converters are only added when TAC Life Support is installed.
+### <a name="food">Food, Water and Oxygen
+#### <a name="short">The Fast Conversion
+The [[Greenhouse|MK II – Life Support#pioneer]] Converter of the Pioneer Module converts `Waste`, `WasteWater` and `CarbonDioxide` back into `Food`, `Water` and `Oxygen`.
 
-### <a name="water">Water
-The [[Purify|MK II – Life Support#aeroponics]] Converter of the Aeroponics Module can convert WasteWater back to Water.
+**Greenhouse Converter Production** (at 100% workload efficiency):
 
-[![Water Circuit](http://i.imgur.com/Ubs5LQp.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 6              |
+Waste          | 0,000006157408 |
+WasteWater     | 0,00005699074  |
+CarbonDioxide  | 0,005920515596 |
+Food           |                | 0,000033854166
+Water          |                | 0,000022376158
+Oxygen         |                | 0,003427075124
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
 
-### <a name="oxygen">Oxygen
-The [[Greenhouse|MK II – Life Support#aeroponics]] Converter of the Aeroponics Module can convert CarbonDioxide back to Oxygen.
+#### <a name="long">The Slower Conversion
+The [[Greenhouse|MK II – Life Support#aeroponics]] Converter of the Aeroponics Module converts `Waste`, `WasteWater` and `CarbonDioxide` into `Organics`.
 
-[![Oxygen Circuit](http://i.imgur.com/oav811L.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
+**Greenhouse Converter Production** (at 100% workload efficiency):
 
-### <a name="food">Food
-The Food Circuit is a little bit more complex than the other two.
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 12             |
+Waste          | 0,000001539352 |
+WasteWater     | 0,000014247686 |
+CarbonDioxide  | 0,001480128898 |
+Organics       |                | 0,000045
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
 
-It requires both the [[Aeroponics Module|MK II – Life Support#aeroponics]] and [[Kerbitat(tm)|MK II – Life Support#kerbitat]].
+The same process can be achieved with the [[MK-V Agricultural Module|MK-V – Exploration#MKV_AgModule]] but with higher consumption/production.
 
-The values of this chart are taken from TAC LS v0.9.x, but the used modules are the same.
+**Greenhouse Converter Production** (at 100% workload efficiency):
 
-[![Food Circuit](http://i.imgur.com/wlB2048.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/tree/master/LifeSupport)
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 12             |
+Waste          | 0,000003078704 |
+WasteWater     | 0,00002849537  |
+CarbonDioxide  | 0,002960257798 |
+Organics       |                | 0,000075
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
 
-### <a name="add">Additional Resources
-While the essential Life-Support-Resources are in a closed circuit, the processing will need additional Resources to function.
+Using `Fertilizer` produces more `Organics` with the same amount as you would use with the Greenhouse Converter of the Aeroponics Module.
 
-* [[Fertilizer|Resources#fertilizer]]
-* [[Organics|Resources#organics]]
-* [[ElectricCharge|Resources#electriccharge]]
+**Agroponics Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 12             |
+Waste          | 0,000001539352 |
+WasteWater     | 0,000014247686 |
+CarbonDioxide  | 0,001480128898 |
+Fertilizer     | 0,0000025      |
+Organics       |                | 0,0000525
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
+
+#### <a name="organics">Using These Organics
+The [[Habitat|MK II – Life Support#kerbitat]] Converter of the Kerbitat(tm) converts `Organics` into `Food`, `Water` and `Oxygen`.
+
+The same process can be achieved with the [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]].
+
+**Habitat Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 6              |
+Organics       | 0,0001         |
+Food           |                | 0,000033854166
+Water          |                | 0,000022376158
+Oxygen         |                | 0,003427075124
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
 
 ### <a name="eff">Efficiency
-[[Aeroponics Module|MK II – Life Support#aeroponics]] and [[Kerbitat(tm)|MK II – Life Support#kerbitat]] can support an unlimited number of Kerbals based on the number of available:
-* [[Inflatable Agriculture Modules|MK-II-–-Life-Support#inflatable-agricultural-module]] and [[Inflatable Habitation Modules|MK-II-–-Life-Support#habitation]] for MKS
-* [[OKS Agricultural Modules|MK-II-–-Life-Support#inflatable-agricultural-module]] and [[Habitation Rings|MK-II-–-Life-Support#habitation]] for OKS
+The [[Aeroponics Module|MK II – Life Support#aeroponics]] and [[Kerbitat(tm)|MK II – Life Support#kerbitat]] can support an unlimited number of Kerbals based on the number of available:
+* [[MK-V Agricultural Modules|MK-V – Exploration#MKV_AgModule]] and [[MK-V Habitation Modules|MK-V – Exploration#MKV_HabModule]] for MKS
+* [[OKS Agricultural Modules|MK-II-–-Life-Support#agricultural]] and [[OKS Habitation Rings|MK-II – Life-Support#habitation]] for OKS
 
-A rough estimation is that for MKS, a single Inflatable Agriculture Module with a single Inflatable Habitation Module can support 2 Kerbals. For OKS, two Agricultural Modules and a Habitation Ring will support 10 Kerbals.
-
-For MKS you can easily calculate how many Kerbals can be supported. Look at the efficiency of the Kerbitat(tm) and Aeroponics Module (in %), take which one is smaller, divide it by 100% and multiply it by 2. So for each 50%, one Kerbal can be sustained.
+A rough estimation is that for MKS, two MK-V Agriculture Modules with a single MK-V Habitation Module can support 2 Kerbals. For OKS, two Agricultural Modules and a Habitation Ring will support 10 Kerbals.
