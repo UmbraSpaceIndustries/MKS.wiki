@@ -55,7 +55,7 @@ The Power Distribution Unit (PDU) is typically the 2nd module players will unloc
 
 Resource        | Consumes    | Produces
 ----------------|-------------|------------
-ElectricCharge  |             | 1500
+ElectricCharge  |             | 1,500
 EnrichedUranium | 0.0000075   |
 DepletedUranium |             | 0.0000050
 XenonGas        |             | 0.000025
@@ -189,8 +189,8 @@ Agricultural Modules are designed to directly boost the workload efficiency of t
 
 Resource        | Default Qty | Max Qty
 ----------------|-------------|------------
-Organics        | 0           | 1000
-Water           | 0           | 1000
-Substrate       | 0           | 1000
-Fertilizer      | 0           | 1000
-Mulch           | 0           | 1000
+Organics        | 0           | 1,000
+Water           | 0           | 1,000
+Substrate       | 0           | 1,000
+Fertilizer      | 0           | 1,000
+Mulch           | 0           | 1,000
