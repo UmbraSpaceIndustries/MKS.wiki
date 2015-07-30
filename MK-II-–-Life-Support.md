@@ -84,6 +84,8 @@ Workspace Modules are designed to create workspace in your vessel faster/cheaper
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 0; Workspace 4; Living space: 0
 
+OKS Inflatable Workspaces are designed to directly boost the workload efficiency of the [[MK-III Fabricator|MK III – Refining and Manufacturing#fabrication]] and [[MK-III Refinery|MK III – Refining and Manufacturing#refinery]].  Module must be inflated for workspace to be recognized for workload efficiency.
+
 ### MKS Workspace Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 1; Workspace 2; Living space: 0
