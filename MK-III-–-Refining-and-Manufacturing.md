@@ -25,7 +25,7 @@ The Akademy also contains a high capacity science lab. It holds 3x as much data 
 
 ---
 ##<a name="fuel">Fuel Refinery
-* Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 9 Offworld Manufacturing
+* Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Off-World Robotics
 * Capacity: 4; Workspace 5; Living space: 0
 
 The Fuel Refinery has three converters for turning `Water` into both `LiquidFuel` and `Oxidizer`, `Water` into `MonoPropellant`, and `Water` into `LqdHydrogen`. In addition, it contains a converter for turning `Uraninite` into `EnrichedUranium`, and a converter for reprocessing `DepletedUranium` into `EnrichedUranium`. A Pioneer Module will be needed for an engineer to be able to transfer the radioactive materials from the Power Distribution Unit to the Fuel Refinery. Some players will build the Fuel Refinery ahead of the Refinery + Fabricator combination in a surface colony to allow for vessels to deliver greater payloads and refuel for a return trip. 
@@ -103,7 +103,7 @@ DepletedUranium | 0           | 1,000
 
 ---
 ## <a name="refinery">Mobile Refinery
-* Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 9 Offworld Manufacturing
+* Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Off-World Robotics
 * Capacity: 4; Workspace 5; Living space: 0
 
 The Mobile Refinery has converters from `Substrate` to `Polymers`; from `MetallicOre` to `Metals` with some `RareMetals` as byproducts; and from `Minerals` to `Chemicals` with some `ExoticMinerals` as byproducts. `RareMetals` and `ExoticMinerals` currently have no productive use, but are quite valuable and can be sold by recovering their container at KSC. `Polymers`, `Metals`, and `Chemicals` are currently only used by the [Fabrication Module](#fabrication). Alone they are of moderate value and can be sold profitably at KSC with an efficient off-world fuel refining operation. 
@@ -159,7 +159,7 @@ Recyclables     | 0           | 2,000
 
 ---
 ## <a name="fabrication">Fabrication Module
-* Stock unlock: Tier 6 Advanced MetalWorks; CTT unlock: Tier 8 Orbital Assembly
+* Stock unlock: Tier 6 Advanced MetalWorks; CTT unlock: Tier 9 Orbital Assembly
 * Capacity: 4; Workspace 5; Living space: 0
 
 The Fabrication Module has three key converters. The most important converts equal quantities of `Polymers`, `Metals`, and `Chemicals` into `Machinery` which are consumed by most UKS converters. Without the ability to produce `Machinery `, colonies are dependent on periodic shipments from KSC. The second also converts equal quantities of `Polymers`, `Metals`, and `Chemicals` but into `RocketParts`. `RocketParts` are used by the Orbital Shipyard and Mobile Launch Platform to build vessels off-world. The third converts `Recyclables` into equal quantities of `Polymers`, `Metals`, and `Chemicals`. Combined with the engineer's ability to scrap vessel components and turn them into `Recyclables` or `SpecializedParts`, this provides a means to recycle approximately ⅔ of produced materials. 
