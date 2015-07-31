@@ -25,7 +25,7 @@ UKS introduces a series of parts specifically designed to build self-sustaining 
 
 **Self-Sustaining Life Support**
 
-_As of 1.0.2, (MKS release 0.30.1) USI-LS is the new default life support system._
+_As of KSP 1.0, (MKS release 0.30.0) USI-LS is the new default life support system._
 
 When used in conjunction with USI-LS (or, optionally, TAC-LS), UKS can help provide an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.  Once fully deployed, a planetary UKS colony can provide a closed life support loop for USI-LS/TAC-LS (orbital colonies will always have some degree of lossiness).
 
