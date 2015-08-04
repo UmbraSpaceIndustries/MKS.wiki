@@ -5,6 +5,8 @@ Some pages are updated up to version 0.31.5, among them:
 * [[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]
 * [[Mark V (Exploration)|MK-V-–-Exploration]]
 
+Or get started with the suggestions below in "How do I get a base started?" and "How can I get a space station started?"
+
 Check [this post](http://forum.kerbalspaceprogram.com/threads/79588?p=2048964#post2048964) for more pages.
 
 C3 and punch cards are no more available, so if you're reading docs that contain them they're probably not up to date.
@@ -38,6 +40,8 @@ There's enough freedom so you can find your own way.
 
 See link for [Admac's suggestions](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2111475&viewfull=1#post2111475)
 
+OakTree42 created a [twitch](http://www.twitch.tv/oaktree42/c/6984079) for that.
+
 Here's [Grumman's suggestions](http://forum.kerbalspaceprogram.com/threads/79588?p=2089737#post2089737)
 
 1. Nom-O-Matics (1 mulch -> 0.5 supplies)
@@ -54,6 +58,12 @@ Now you can start recycling machinery so you require less machinery shipped from
 
 5. MKS Aeroponics + MKS Kerbitat + Mobile Refinery + Fabrication Module
 A closed loop. The drills collect raw materials which are converted to organics by the Aeroponics and polymers, metals and chemicals by the mobile refinery, which are then converted into supplies and machinery by the Kerbitat and Fabrication Module, which are used and then recycled by the Aeroponics and Fabricator into more organics, polymers, metals and chemicals.
+
+## How can I get a space station started? 
+[Grumman suggests:] (http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2119024&viewfull=1#post2119024)
+Send up an Aeroponics, a Kerbitat, solar arrays, and storage space for Supplies, Mulch and Organics.
+
+This is an open loop system that requires input of Machinery and either Fertiliser or Organics.
 
 ## Proxy Logistics and Logistics Rover
 
