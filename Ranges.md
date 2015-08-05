@@ -13,7 +13,7 @@ For the calculation how happy Kerbals are, it is tested, how many Kerbals there 
 
 ## Depot Range
 
-Wireless Logistics for Resources (with the exception of Electricity) is only applied, if there is a vessel within the Depot Range (150m) that has a _ModuleResourceDistributor_ Part (notably the Logistics Rover and the [UKS Pioneer Module (Surface)](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#pioneer)).
+Wireless Logistics for Resources (with the exception of Electricity) is only applied, if there is a vessel within the Depot Range (150m) that has a _ModuleResourceDistributor_ Part (notably the Logistics Rover).
 
 ## Logistics Range
 
@@ -31,4 +31,4 @@ The efficiency of converters depends on Efficiency Parts. All efficiency parts o
 
 ## Proxy Logistics Range
 
-Parts that have the _ProxyLogistics_ Module (notably the UKS Inflatable Logistics Module (ILM)) engage in Proxy Logistics with other other _ProxyLogistics_ parts within the Proxy Logistics Range (500m).
+Parts that have the _ProxyLogistics_ Module (notably the UKS Inflatable Logistics Module (ILM)) engage in Proxy Logistics with other _ProxyLogistics_ parts within the Proxy Logistics Range (500m).
