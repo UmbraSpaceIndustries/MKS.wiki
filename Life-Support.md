@@ -15,6 +15,7 @@ This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/
         * [The Slower Conversion](#long)
 	    * [Using These Organics](#organics)
     * [Efficiency](#eff)
+* [Guidelines](#guidelines)
 
 ---
 ## <a name="usi-ls">USI Life Support for USI Kolonization System (UKS)
@@ -205,3 +206,11 @@ The [[Aeroponics Module|MK II – Life Support#aeroponics]] and [[Kerbitat(tm)|M
 * [[OKS Agricultural Modules|MK-II-–-Life-Support#agricultural]] and [[OKS Habitation Rings|MK-II – Life-Support#habitation]] for OKS
 
 A rough estimation is that for MKS, two MK-V Agriculture Modules with a single MK-V Habitation Module can support 2 Kerbals. For OKS, two Agricultural Modules and a Habitation Ring will support 10 Kerbals.
+
+# <a name="guidelines"> Guidelines
+[Roverdude](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2120950&viewfull=1#post2120950):
+On land bases, with water and substrate drills, Cultivator is best (free organics from renewable harvestables).
+
+For extending supplies on an orbital station, Agroponics is best. Always. It's mass neutral. (1 ton of waste/fertilizer stuff becomes 1 ton of organics). If the fertilizer runs out, you can use the greenhouse in a pinch.
+
+Greenhouse + Cultivator is fine because there is no input overlap. Greenhouse + Agroponics is bad because the greenhouse is lossy wrt waste. 
