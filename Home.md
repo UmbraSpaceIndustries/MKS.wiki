@@ -1,3 +1,5 @@
+A community maintained documentation of USI Kolonization Systems - if you find inconsistencies, please correct them.
+
 ### USI Kolonization System (UKS) product lines
 
 A world leader in corrugated paper products, Umbra Space Industries is now applying their formidable boxing and packaging skills into a product line of both orbital and land-based colonization products for habitation, resource exploitation, and construction.
@@ -57,9 +59,4 @@ One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each
 The very best place to start is the [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-00---Jan-15). This will take you through a series of missions where each one introduces a new aspect of the different colonization systems without overwhelming you with too much detail at once.
 
 ### License:
-MKS/OKS is licensed under a Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International license, which in layman's terms means:
-* You are permitted to use, copy and redistribute my work as-is.
-* You may remix your own derivatives (new models, alternative textures, etc.) and release them under your own name.
-* You may not use the material for any commercial purposes.
-* You must use the same license as the original work.
-* When publishing your derivatives, You must credit the original author (RoverDude)  in the download and forum posts.
+As stated here: https://github.com/BobPalmer/MKS#license
