@@ -70,7 +70,7 @@ This is an open loop system that requires input of Machinery and either Fertilis
 You have logistics at different ranges: short range logistics, proxy logistics, orbital logistics. 
 
 1. Short range logistics work with MK V parts, you need a rover, it will shuffle resources among Kontainers and ILMs in order to keep all Kerbals and all converters supplied. You have no need to connect the vessels via pipes, but you need local storage (ILM or Kontainer) for all needed resources. Technically it doesn't even need wheels, just sit your pilot there and let it do the "driving". Range: the rover must be <150m from the base, and can pull resources from 750m around the rover. There's no limit to the amount of resources one rover can transfer.
-2. Proxy logistics works with large ILMs and just keeps resources balanced among them. Range: 2000m
+2. Proxy logistics works with large ILMs and just keeps resources balanced among them. Range: 500m
 3. Orbital logistics make use of a Logistic Hub and allow to transfer resources within the SOI (orbit to surface, surface to surface, orbit to orbit etc.)
 
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2074903#post2074903): Proxy Logistics only works between MK-II ILMs. To get stuff to a Mk-V you need a logistics rover. 
