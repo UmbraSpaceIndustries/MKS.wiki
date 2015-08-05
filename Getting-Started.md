@@ -13,6 +13,8 @@ This page serves as an index of sorts for starting out with various versions of 
 
 [[Ranges for various things such as logistics|Ranges]]  
 [[Efficiency and load|Efficiency-and-Load]]  
+
+### Partially updated to 0.31.6
 [[Resources overview|Resources]]  
 [[Life suppport|Life-Support]] (TAC-LS not up to date)  
 
