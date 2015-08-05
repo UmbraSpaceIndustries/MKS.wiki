@@ -133,7 +133,7 @@ There are two types of efficiency in a UKS system. One is _economic efficiency_.
 ### <a name="conversion-ls" />Life Support
 See the [[Life Support page|Life-Support]] for a more detailed explanation of life support. 
 
-![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_life_support.svg)
+![Life Support Production](https://www.dropbox.com/s/es0zlr3q0y1stnx/life-support-graph.svg?dl=1)
 
 ###<a name="conversion-fuel" />Fuel
 The UKS Fuel Refinery handles off-world conversion of `Water` into `LiquidFuel`, `Oxidizer`, and `Monopropellant`. It also handles conversion of `Uraninite` into `EnrichedUranium` and has a breeder reactor for the conversion of `DepletedUranium` into `EnrichedUranium`. `DepletedUranium` is a byproduct of the [[Power Distribution Unit|MK II – Life Support#pdu]] as is `XenonGas`. The breeder reactor has an economic efficiency of 33%, allowing an initial supply of `EnrichedUranium` to be extended by ⅓.
