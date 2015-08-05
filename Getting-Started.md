@@ -3,7 +3,7 @@
 This page serves as an index of sorts for starting out with various versions of MKS/OKS. 
 
 ### General
-[[FAQ]]
+[[FAQ]]  
 [Forum](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29)
 
 ### Version 0.31.6
