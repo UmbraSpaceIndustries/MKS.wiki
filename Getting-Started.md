@@ -11,6 +11,7 @@ This page serves as an index of sorts for starting out with various versions of 
 [[Mark II (Life Support)|MK-II-–-Life-Support]]  
 [[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]  
 [[Mark V (Exploration)|MK-V-–-Exploration]]  
+[[Life Support production/consumption per Kerbal|One-Kerbal]]
 
 [[Ranges for various things such as logistics|Ranges]]  
 
