@@ -12,11 +12,16 @@ This page serves as an index of sorts for starting out with various versions of 
 [[Mark V (Exploration)|MK-V-–-Exploration]]  
 
 [[Ranges for various things such as logistics|Ranges]]  
-[[Efficiency and load|Efficiency-and-Load]]  
+
+### Version 0.31.5
+[[Part inventory|Part-Inventory]]
 
 ### Partially updated to 0.31.6
 [[Resources overview|Resources]]  
 [[Life suppport|Life-Support]] (TAC-LS not up to date)  
+
+### Version 0.31.4
+[[Efficiency and load|Efficiency-and-Load]] 
 
 ### Version 0.22.9
 
