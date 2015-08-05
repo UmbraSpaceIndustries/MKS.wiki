@@ -9,11 +9,11 @@ This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/
 
 The bold values are produced by 1 Kerbal. The negative values are consumed by 1 Kerbal.
 
-Resource | Units / Day (6h)
----------|-----------------
-[[Mulch|Resources]] | **0.00005**
-[[Supplies|Resources]] | -0.00005
-[[ElectricCharge|Resources]] | -0,01
+Resource | Units / Second | Units / Day (6h)
+---------|-----------------|-----------------
+[[Mulch|Resources]] | **0.00005** | **1.08**
+[[Supplies|Resources]] | -0.00005 | -1.08
+[[ElectricCharge|Resources]] | -0,01 | -216
 
 ---
 ## <a name="tac-ls" />TAC Life Support
