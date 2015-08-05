@@ -7,9 +7,9 @@ This page serves as an index of sorts for starting out with various versions of 
 
 ### Version 0.31.6
 
-[[Mark II (Life Support)|MK-II-–-Life-Support]]
-[[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]
-[[Mark V (Exploration)|MK-V-–-Exploration]]
+[[Mark II (Life Support)|MK-II-–-Life-Support]]  
+[[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]  
+[[Mark V (Exploration)|MK-V-–-Exploration]]  
 
 
 ### Version 0.22.9
