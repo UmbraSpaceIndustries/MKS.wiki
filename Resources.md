@@ -1,6 +1,6 @@
-#Resource Acquisition and Conversion
+# Resource Acquisition and Conversion
 
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.30.4_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
 * [Overview](#overview)
 * [Resources](#resources)
@@ -20,7 +20,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 ## <a name="overview" />Overview
 KSP includes a number of stock resources that players should be familiar with: `ElectricCharge`, `LiquidFuel`, `Oxidizer`, `Monopropellant`, `XenonGas`. `IntakeAir` is a special type of resource which cannot be stored but must be present for air-breathing engines to operate. Until KSP 1.0, resources could only be acquired in a stock game by building them into a vessel at KSC. KSP 1.0 introduces a new resource `Ore` as well as the ability to extract resources while away from KSC and use them for other purposes, generally called _In Situ Resource Utilization_ (ISRU). KSP stock resource extraction and conversion is not covered here, but is covered on the [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
 
-USI Kolonization Systems (UKS) and [[USI Life Support (USI-LS)|Life-Support]] add a number of additional resources that can be used to simulate everything from life support to permitting construction of vessels off-world. Fully operational colonies will require a number of different vessel modules with operational converters forming significant supply chains to manage. These can be easily built up in stages allowing for a sense of progression within the game. Life support resources are covered in a [[separate life support page|Life-Support]]. Life support is optional, as is the type of life support players wish to use. 
+USI Kolonization Systems (UKS) and [USI Life Support (USI-LS)](http://forum.kerbalspaceprogram.com/threads/116790) add a number of additional resources that can be used to simulate everything from life support to permitting construction of vessels off-world. Fully operational colonies will require a number of different vessel modules with operational converters forming significant supply chains to manage. These can be easily built up in stages allowing for a sense of progression within the game. Life support resources are covered in a [[separate life support page|Life-Support]]. Life support is optional, as is the type of life support players wish to use. 
 
 Two other USI modules add additional resources and accompanying parts:
 * Karbonite (Adds Karbonite)
@@ -38,11 +38,11 @@ These are provided by USI Life Support (version 0.1.5)
 
 Resource                                               | Density    | Cost      | Flow Mode      | Transfer
 -------------------------------------------------------|------------|-----------|----------------|---------
-<a name="res-supplies" />       Supplies               | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
-<a name="res-mulch" />          Mulch                  | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+<a name="res-supplies" />       Supplies               | 0.001      |  15.0     | ALL_VESSEL     | PUMP
+<a name="res-mulch" />          Mulch                  | 0.001      |   2.5     | ALL_VESSEL     | PUMP
 <a name="res-fertilizer" />     **Fertilizer**         | 0.001      |   5.0     | ALL_VESSEL     | PUMP
 
-##<a name="resources-uks" />UKS Resources
+## <a name="resources-uks" />UKS Resources
 These are provided by USI Kolonization Systems (version 0.30.4)
 
 Resource                                               | Density    | Cost      | Flow Mode      | Transfer
@@ -50,13 +50,13 @@ Resource                                               | Density    | Cost      
 <a name="res-water" />            _Water_              | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
 <a name="res-substrate" />        _Substrate_          | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
 <a name="res-metallicore" />      _MetallicOre_        | 0.0055     |   1.76    | ALL_VESSEL     | PUMP
-<a name="res-minerals" />         _Minerals_           | 0.0027     |   0.80    | ALL_VESSEL     | PUMP
+<a name="res-minerals" />         _Minerals_           | 0.0027     |   0.8     | ALL_VESSEL     | PUMP
 <a name="res-uraninite" />        _Uraninite_          | 0.0075     |   0.7     | ALL_VESSEL     | PUMP
-<a name="res-organics" />         Organics             | 0.001      |   5.0     | ALL_VESSEL     | PUMP
+<a name="res-organics" />         Organics             | 0.001      |   0.5     | ALL_VESSEL     | PUMP
 <a name="res-polymers" />         Polymers             | 0.00104    |   8.0     | ALL_VESSEL     | PUMP
 <a name="res-metals" />           Metals               | 0.0078     |  14.24    | ALL_VESSEL     | PUMP
 <a name="res-chemicals" />        Chemicals            | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
-<a name="res-specializedparts" /> **SpecializedParts** | 0.001      |   5.0     | ALL_VESSEL     | PUMP
+<a name="res-specializedparts" /> **SpecializedParts** | 0.00378    |  32.0     | ALL_VESSEL     | PUMP
 <a name="res-lqdhyrdogen" />      LqdHydrogen          | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
 <a name="res-enricheduranium" />  EnrichedUranium      | 0.01097    | 865.0     | NO_FLOW        | NONE
 <a name="res-raremetals" />       RareMetals           | 0.0078     | 140.0     | ALL_VESSEL     | PUMP
@@ -64,7 +64,7 @@ Resource                                               | Density    | Cost      
 <a name="res-depleteduranium" />  DepletedUranium      | 0.01097    |   0.0     | NO_FLOW        | NONE
 <a name="res-recyclables" />      Recyclables          | 0.00378    |   7.0     | ALL_VESSEL     | PUMP
 <a name="res-machinery" />        Machinery            | 0.00378    |  15.8     | ALL_VESSEL     | PUMP
-<a name="res-rocketparts" />      RocketParts          | 0.0025     |   5.0     | ALL_VESSEL     | PUMP
+<a name="res-rocketparts" />      RocketParts          | 0.0025     |   1.5     | ALL_VESSEL     | PUMP
 
 Every resource type has a _density_. A ship that brings a given volume of `MetallicOre` to orbit for processing expecting to return a comparable volume of `Metals` should be prepared to carry 40% more payload mass due to the higher density of `Metals` over `MetallicOre`. 
 
@@ -135,7 +135,7 @@ See the [[Life Support page|Life-Support]] for a more detailed explanation of li
 
 ![Life Support Production](https://www.dropbox.com/s/es0zlr3q0y1stnx/life-support-graph.svg?dl=1)
 
-###<a name="conversion-fuel" />Fuel
+### <a name="conversion-fuel" />Fuel
 The UKS Fuel Refinery handles off-world conversion of `Water` into `LiquidFuel`, `Oxidizer`, and `Monopropellant`. It also handles conversion of `Uraninite` into `EnrichedUranium` and has a breeder reactor for the conversion of `DepletedUranium` into `EnrichedUranium`. `DepletedUranium` is a byproduct of the [[Power Distribution Unit|MK II – Life Support#pdu]] as is `XenonGas`. The breeder reactor has an economic efficiency of 33%, allowing an initial supply of `EnrichedUranium` to be extended by ⅓.
 
 ![Life Support Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_fuel_refinery.svg)
