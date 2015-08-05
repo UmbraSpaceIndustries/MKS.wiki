@@ -11,6 +11,10 @@ This page serves as an index of sorts for starting out with various versions of 
 [[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]  
 [[Mark V (Exploration)|MK-V-–-Exploration]]  
 
+[[Ranges for various things such as logistics|Ranges]]
+[[Efficiency and load|Efficiency-and-Load]]
+[[Resources overview|Resources]]
+[[Life suppport|Life-Support]] (TAC-LS not up to date)
 
 ### Version 0.22.9
 
