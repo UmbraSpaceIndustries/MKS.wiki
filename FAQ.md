@@ -1,13 +1,8 @@
-[WIP]
 ## Tutorials are outdated, where do I start?
-Some pages are updated up to version 0.31.5, among them:
-* [[Mark II (Life Support)|MK-II-–-Life-Support]]
-* [[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]
-* [[Mark V (Exploration)|MK-V-–-Exploration]]
+
+There are no up-to-date tutorials yet, but you can check out the [[Getting Started|Getting-Started]] page that lists the various reference documentation around, like an index.
 
 Or get started with the suggestions below in "How do I get a base started?" and "How can I get a space station started?"
-
-Check [this post](http://forum.kerbalspaceprogram.com/threads/79588?p=2048964#post2048964) for more pages.
 
 C3 and punch cards are no more available, so if you're reading docs that contain them they're probably not up to date.
 
@@ -92,6 +87,8 @@ Remember you can't produce specialized parts, so it may be worth the effort.
 Install EPL as usual, then remove all parts except the stakes and the mallet, there's no equivalent for them. 
 
 The Pioneer can replace the survey station, and you have bigger versions dedicated for producing new ships: the mobile launchpad or orbital shipyard. Although they're made available from MKS mod, you'll still need to install EPL in order to access the building menu.
+
+The mobile launchpad and orbital shipyard can be built but will only start working after you install EPL. Until then you won't be able to see the needed actions from the right click menu.
 
 EPL efficiencies are still per connected vessel, and EPL converters are not able to pull resources using the Rover since they're not MKS (not sure about EC, but I bet they won't get transferred as well). So the simplest approach would be to have a Fabricator directly attached to it, so you benefit from their rocket parts storage as well as their efficiency bonus.
 
