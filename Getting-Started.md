@@ -4,7 +4,8 @@ This page serves as an index of sorts for starting out with various versions of 
 
 ### General
 [[FAQ]]  
-[Forum](http://forum.kerbalspaceprogram.com/threads/79588)
+[Forum](http://forum.kerbalspaceprogram.com/threads/79588)  
+[RoverDude explaining the basics](https://docs.google.com/document/d/1vHIc5zvvkjuEILrF46pcRono2ztzUhAkDAQldvzoatk)
 
 ### Version 0.31.6
 [[Mark II (Life Support)|MK-II-–-Life-Support]]  
