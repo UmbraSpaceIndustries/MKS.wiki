@@ -33,6 +33,8 @@ Over time moving parts will begin to break down and even the PDU will start to r
 
 There's enough freedom so you can find your own way.
 
+An absolute basic ground base is this. Power generation, a MK V Koala hub along with a MK V ag module, and a MK V hab module. That's a basic base with lifesupport recycling, it wont last long at all. (thanks [Hevak](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2122976&viewfull=1#post2122976)
+
 See link for [Admac's suggestions](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2111475&viewfull=1#post2111475)
 
 OakTree42 created a [twitch](http://www.twitch.tv/oaktree42/c/6984079) for that.
