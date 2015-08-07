@@ -31,4 +31,4 @@ The efficiency of converters depends on Efficiency Parts. All efficiency parts o
 
 ## Proxy Logistics Range
 
-Parts that have the _ProxyLogistics_ Module (notably the UKS Inflatable Logistics Module (ILM) and the [MK-V Inflatable Logistics Module](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#mk-v-inflatable-logistics-module)) engage in Proxy Logistics with other _ProxyLogistics_ parts within the Proxy Logistics Range (500m).
+Parts that have the _ProxyLogistics_ Module (notably the UKS Inflatable Logistics Module (ILM)) engage in Proxy Logistics with other _ProxyLogistics_ parts within the Proxy Logistics Range (500m).
