@@ -1,6 +1,5 @@
-## Getting started with USI Kolonization Systems (MKS/OKS)
-
-This page serves as an index of sorts for starting out with various versions of MKS/OKS. 
+## Index page of the wiki
+This page serves as an index to document which wiki pages are updated to which version.
 
 ### General
 [[FAQ]]  
