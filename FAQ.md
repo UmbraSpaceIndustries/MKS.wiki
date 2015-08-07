@@ -1,6 +1,6 @@
 ## Tutorials are outdated, where do I start?
 
-There are no up-to-date tutorials yet, but you can check out the [[Getting Started|Getting-Started]] page that lists the various reference documentation around, like an index.
+There are no up-to-date tutorials yet, but you can check out the [[Index|Index]] page that lists the various reference documentation in a more organized fashion.
 
 Or get started with the suggestions below in "How do I get a base started?" and "How can I get a space station started?"
 
@@ -11,6 +11,10 @@ C3 and punch cards are no more available, so if you're reading docs that contain
 Mark V modules are designed to get you quickly started on new bases. Later they act as efficiency parts for other modules, so they're still worth the effort in the long run.
 
 Mark IV are still not available, maybe in a future release.
+
+## What will be Mark IV modules?
+
+The Mk-IV components are the largest MKS/OKS parts, with both ground and orbital configurations. They consolidate a lot of the functionality normally spread across several of the MK-II/III components and generally have greater efficiencies at the cost of a very large form factor. These are 5m components, fit in flaired 5m fairings, and will definitely require either Extraplanetary Launchpads or a 5m launcher parts pack to move into position.
 
 ## Do I need Mark V modules in order to have Mark III ?
 Short answer: yes.
