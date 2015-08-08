@@ -56,7 +56,7 @@ Players will plan and launch a series of modules, and interconnect these to form
 
 One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each starts as a fairly light shell (less than two tons), but will need to be outfitted with different types of machinery to begin operation (up to a mass of around 20 tons). Players can choose to add this via the VAB (recommended for new players), ship the machinery in separately, or, in the end, build up enough infrastructure to manufacture their own machinery (advanced players).
 
-The very best place to start is the [[Getting Started|Getting-Started]] page
+The very best place to start is the [[Index|Index]] page
 
 ### License:
 As stated here: https://github.com/BobPalmer/MKS#license
