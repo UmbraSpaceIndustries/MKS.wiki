@@ -19,7 +19,7 @@ Note: With version 1.0 KSP has introduced a basic resource and conversion system
 
 For more on the process of resource conversion for all aspects of UKS view the [Flowcharts](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts) page.
 
-For detailed information on the conversion of Life Support resources visit the Life Support page.
+For detailed information on the conversion of Life Support resources visit the [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support) page.
 
 For detailed information on all resources involved in UKS as well as conversion rates, visit the Resources Page. 
 
