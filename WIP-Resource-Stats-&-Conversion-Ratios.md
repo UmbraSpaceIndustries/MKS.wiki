@@ -6,8 +6,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [Resource Stats](#stats)
     * [USI-LS Resources](#resources-usils)
     * [UKS Resources](#resources-uks)
-    * [Fabrication](#conversion-fab)
-
+    
 ---
 ## <a name="overview" />Overview
 KSP includes a number of stock resources that players should be familiar with: `ElectricCharge`, `LiquidFuel`, `Oxidizer`, `Monopropellant`, `XenonGas`. `IntakeAir` is a special type of resource which cannot be stored but must be present for air-breathing engines to operate. Until KSP 1.0, resources could only be acquired in a stock game by building them into a vessel at KSC. KSP 1.0 introduces a new resource `Ore` as well as the ability to extract resources while away from KSC and use them for other purposes, generally called _In Situ Resource Utilization_ (ISRU). KSP stock resource extraction and conversion is not covered here, but is covered on the [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
