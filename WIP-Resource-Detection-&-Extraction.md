@@ -1,18 +1,23 @@
 _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
-* [Resource Detection and Extraction](#extraction)
+* [UKS Extractable Resources](#resources)
+* [Resource Detection](#detection)
+* [Resource Extraction](#extraction)
     * [MK-V Regolith Sifter](#mkv_sifter)
     * [MEU-500 Drill](#mks_drill_01)
     * [MEU-750 Drill](#mks_drill_02)
 
 ---
 
-## <a name="extraction" />Resource Detection and Extraction
-Certain resources can be extracted from the environment, others can be produced by converting them from other resources. A few can only be produced at KSC and must be transported.
+## <a name="extraction" />Resource Detection & Extraction
 
-The stock [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) can locate surface resources and concentrations in the same manner as for `Ore` and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369) which offers a more immersive resource scanning experience and more detailed mapping options.
+---
 
-Resources can be found in atmosphere (A), in water (W), in the crust (C), and in space (S). Resources are biome-specific, and some biomes may not contain certain resources. Further, the concentration of resources varies within each biome and will change with each save game. Some locations will have higher concentrations of each resource than other locations. This will affect the rate of resource extraction. 
+## <a name="resources" /> UKS Extractable Resources
+
+Certain resources can be extracted from the environment in KSP, these resources can be found in the atmosphere (A), in the water (W), in the crust (C), and in space (S). Resources are biome-specific, and some biomes may not contain certain resources. Further, the concentration of resources varies within each biome and will change with each save game. Some locations will have higher concentrations of each resource than other locations. This will affect the rate of resource extraction.
+
+Note: All of these resources can be shipped in from the KSC as well.
 
 This is accurate as of Community Resource Pack (version 0.4.3)
 
@@ -38,6 +43,12 @@ Minerals      | Global Crust         | 70%         | < 10
 Uraninite     | Kerbin Crust         | 100%        | < 10
 Uraninite     | Global Crust         | 70%         | < 10
 _There are no resources on Jool. Global also applies to asteroids._
+
+## <a name="detection" />Resource Detection
+
+The stock [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) can locate surface resources and concentrations in the same manner as for `Ore` and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369) which offers a more immersive resource scanning experience and more detailed mapping options.
+
+## <a name="extraction" />Resource Extraction
 
 Three drills are provided for the extraction of UKS resources:
 
