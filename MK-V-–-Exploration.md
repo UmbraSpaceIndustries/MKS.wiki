@@ -229,9 +229,9 @@ Resource         | Consumes    | Produces
 -----------------|-------------|----------
 ElectricCharge   | 3           |
 Organics         | 2.16/day    |
-Food             |             | 0.73/day
-Supplies         |             | 0.48/day
-Supplies         |             | 12.34/hour
+Food             |             | 0.73/day (approx. equivalent for 2 kerbals)
+Water            |             | 0.48/day (approx. equivalent for 2 kerbals)
+Oxygen           |             | 12.34/hour (roughly equivalent for 2 kerbals)
 Machinery        | 0.02/day    |
 Recyclables      |             | 0.02/day
 200 machinery required for full operation
