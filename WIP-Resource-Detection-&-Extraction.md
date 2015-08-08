@@ -11,7 +11,16 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 ## <a name="rde" />Resource Detection & Extraction
 
-Players using UKS will eventually get into a position where their bases will need to be supported by extra resources. The easiest, best, and most cost effective way to supply your UKS bases will be to find and extract resources from the planet you build your ground base on. This is also an effective way to support an Oribtal base in the same SOI the farther away from Kerbin you venture. Below is some information on where resources can be find in the environment, as well as how to detect and find these resources, and lasty how to extract these resources with UKS parts.
+Players using UKS will eventually get into a position where their bases will need to be supported by extra resources. Players will use these resources to keep their bases supplied with little or no shipments from KSC. The easiest, best, and most cost effective way to supply your UKS bases will be to find and extract resources from the planet you build your ground base on. This is also an effective way to support an Oribtal base in the same SOI the farther away from Kerbin you venture. Below is some information on where resources can be find in the environment, as well as how to detect and find these resources, and lasty how to extract these resources with UKS parts.
+
+Note: With version 1.0 KSP has introduced a basic resource and conversion system. UKS works in a similar but more advanced way than the stock system.  KSP stock resource extraction and conversion is not covered here, but is covered on the [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
+
+For more on the process of resource conversion for all aspects of UKS view these flowcharts here.
+
+For detailed information on the conversion of Life Support resources visit the Life Support page.
+
+For detailed information on all resources involved in UKS as well as conversion rates, visit the Resources Page. 
+
 
 ---
 
