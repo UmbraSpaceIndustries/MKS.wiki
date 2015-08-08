@@ -1,3 +1,11 @@
+* [Resource Conversion Flowcharts](#conversion)
+    * [Life Support](#conversion-ls)
+    * [Fuel](#conversion-fuel)
+    * [Refining](#conversion-ref)
+    * [Fabrication](#conversion-fab)
+
+---
+
 ## <a name="conversion" />Resource Conversion Flowcharts
 Resource conversion is accomplished through a variety of [[UKS MK-II|MK II – Life Support]], [[UKS MK-III|MK-III – Refining-and-Manufacturing]], and [[UKS MK-V|MK V – Exploration]] modules. Details of each module can be found on the respective pages. 
 
