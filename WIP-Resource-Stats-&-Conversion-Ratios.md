@@ -1,0 +1,65 @@
+# Resource Stats & Conversion Ratios
+
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
+
+* [Overview](#overview)
+* [Resources](#resources)
+    * [USI-LS Resources](#resources-usils)
+    * [UKS Resources](#resources-uks)
+    * [Fabrication](#conversion-fab)
+
+---
+## <a name="overview" />Overview
+KSP includes a number of stock resources that players should be familiar with: `ElectricCharge`, `LiquidFuel`, `Oxidizer`, `Monopropellant`, `XenonGas`. `IntakeAir` is a special type of resource which cannot be stored but must be present for air-breathing engines to operate. Until KSP 1.0, resources could only be acquired in a stock game by building them into a vessel at KSC. KSP 1.0 introduces a new resource `Ore` as well as the ability to extract resources while away from KSC and use them for other purposes, generally called _In Situ Resource Utilization_ (ISRU). KSP stock resource extraction and conversion is not covered here, but is covered on the [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
+
+USI Kolonization Systems (UKS) and [USI Life Support (USI-LS)](http://forum.kerbalspaceprogram.com/threads/116790) add a number of additional resources that can be used to simulate everything from life support to permitting construction of vessels off-world. Fully operational colonies will require a number of different vessel modules with operational converters forming significant supply chains to manage. These can be easily built up in stages allowing for a sense of progression within the game. Life support resources are covered in a [[separate life support page|Life-Support]]. Life support is optional, as is the type of life support players wish to use. 
+
+Two other USI modules add additional resources and accompanying parts:
+* Karbonite (Adds Karbonite)
+* KarbonitePlus (Adds Karborundum)
+
+These will be covered separately, but the principles here apply to them as well.
+
+---
+## <a name="resources" />UKS Resources
+UKS relies on the Community Resource Pack to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types.
+
+---
+## <a name="resources-usils" />USI-LS Resources
+These are provided by USI Life Support (version 0.1.5)
+
+Resource                                               | Density    | Cost      | Flow Mode      | Transfer
+-------------------------------------------------------|------------|-----------|----------------|---------
+<a name="res-supplies" />       Supplies               | 0.001      |  15.0     | ALL_VESSEL     | PUMP
+<a name="res-mulch" />          Mulch                  | 0.001      |   2.5     | ALL_VESSEL     | PUMP
+<a name="res-fertilizer" />     **Fertilizer**         | 0.001      |   5.0     | ALL_VESSEL     | PUMP
+
+## <a name="resources-uks" />UKS Resources
+These are provided by USI Kolonization Systems (version 0.30.4)
+
+Resource                                               | Density    | Cost      | Flow Mode      | Transfer
+-------------------------------------------------------|------------|-----------|----------------|---------
+<a name="res-water" />            _Water_              | 0.001      |   0.0008  | ALL_VESSEL     | PUMP
+<a name="res-substrate" />        _Substrate_          | 0.0016     |   0.3     | ALL_VESSEL     | PUMP
+<a name="res-metallicore" />      _MetallicOre_        | 0.0055     |   1.76    | ALL_VESSEL     | PUMP
+<a name="res-minerals" />         _Minerals_           | 0.0027     |   0.8     | ALL_VESSEL     | PUMP
+<a name="res-uraninite" />        _Uraninite_          | 0.0075     |   0.7     | ALL_VESSEL     | PUMP
+<a name="res-organics" />         Organics             | 0.001      |   0.5     | ALL_VESSEL     | PUMP
+<a name="res-polymers" />         Polymers             | 0.00104    |   8.0     | ALL_VESSEL     | PUMP
+<a name="res-metals" />           Metals               | 0.0078     |  14.24    | ALL_VESSEL     | PUMP
+<a name="res-chemicals" />        Chemicals            | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
+<a name="res-specializedparts" /> **SpecializedParts** | 0.00378    |  32.0     | ALL_VESSEL     | PUMP
+<a name="res-lqdhyrdogen" />      LqdHydrogen          | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
+<a name="res-enricheduranium" />  EnrichedUranium      | 0.01097    | 865.0     | NO_FLOW        | NONE
+<a name="res-raremetals" />       RareMetals           | 0.0078     | 140.0     | ALL_VESSEL     | PUMP
+<a name="res-exoticminerals" />   ExoticMinerals       | 0.0025     | 160.0     | ALL_VESSEL     | PUMP
+<a name="res-depleteduranium" />  DepletedUranium      | 0.01097    |   0.0     | NO_FLOW        | NONE
+<a name="res-recyclables" />      Recyclables          | 0.00378    |   7.0     | ALL_VESSEL     | PUMP
+<a name="res-machinery" />        Machinery            | 0.00378    |  15.8     | ALL_VESSEL     | PUMP
+<a name="res-rocketparts" />      RocketParts          | 0.0025     |   1.5     | ALL_VESSEL     | PUMP
+
+Every resource type has a _density_. A ship that brings a given volume of `MetallicOre` to orbit for processing expecting to return a comparable volume of `Metals` should be prepared to carry 40% more payload mass due to the higher density of `Metals` over `MetallicOre`. 
+
+Every resource also has a _cost_. This is automatically calculated into the cost of the part when designing ships at KSC and players should pay close attention to whether the storage containers they intend to fill off-world are coming pre-filled at KSC. Using the tweakable menu to empty the storage container not only saves money but also launch weight. Cost is also calculated into the recovery cost of a vessel being returned to KSC and an appropriate mechanism for earning money in mid- to late-game is to extract and convert valuable resources off-world and return them to KSC.
+
+_Flow Mode_ determines how resources move about your vessel. STACK_PRIORITY_SEARCH is how `LiquidFuel` and `Oxidizer` flow, though fuel pipes across non-crossfeed parts, and from the farthest to the nearest reachable tanks. ALL_VESSEL resources can be reached from any connected part, pipes not needed. NO_FLOW resources cannot be automatically transferred within the vessel, but can be manually transferred by an Engineer. _Transfer_ indicates how the resources flow, via pump in all cases for resources that can flow internally. 
