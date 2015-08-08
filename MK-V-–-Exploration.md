@@ -212,15 +212,28 @@ Expandable module that performs both as an early low-efficiency habitat and late
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-**Habitat Converter Production** (at 100% workload efficiency):
+**Habitat Converter Production for USI-LS** (at 100% workload efficiency):
 
-Resource         | Default Qty | Max Qty
+Resource         | Consumes    | Produces
 -----------------|-------------|----------
 ElectricCharge   | 3           |
 Organics         | 0.0001      |
 Supplies         |             | 0.0001
 Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
+200 machinery required for full operation
+
+**Habitat Converter Production for TAC-LS** (at 100% workload efficiency):
+
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 3           |
+Organics         | 2.16/day    |
+Food             |             | 0.73/day
+Supplies         |             | 0.48/day
+Supplies         |             | 12.34/hour
+Machinery        | 0.02/day    |
+Recyclables      |             | 0.02/day
 200 machinery required for full operation
 
 **Storage**
