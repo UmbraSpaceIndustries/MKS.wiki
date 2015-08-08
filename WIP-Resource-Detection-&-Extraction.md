@@ -9,7 +9,9 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 ---
 
-## <a name="extraction" />Resource Detection & Extraction
+## <a name="rde" />Resource Detection & Extraction
+
+Players using UKS will eventually get into a position where their bases will need to be supported by extra resources. The easiest, best, and most cost effective way to supply your UKS bases will be to find and extract resources from the planet you build your ground base on. This is also an effective way to support an Oribtal base in the same SOI the farther away from Kerbin you venture. Below is some information on where resources can be find in the environment, as well as how to detect and find these resources, and lasty how to extract these resources with UKS parts.
 
 ---
 
@@ -17,7 +19,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 Certain resources can be extracted from the environment in KSP, these resources can be found in the atmosphere (A), in the water (W), in the crust (C), and in space (S). Resources are biome-specific, and some biomes may not contain certain resources. Further, the concentration of resources varies within each biome and will change with each save game. Some locations will have higher concentrations of each resource than other locations. This will affect the rate of resource extraction.
 
-Note: All of these resources can be shipped in from the KSC as well.
+_Note: All of these resources can be shipped in from the KSC as well. Though eventually you will want to be extracting these resources at your base's location._
 
 This is accurate as of Community Resource Pack (version 0.4.3)
 
