@@ -13,17 +13,17 @@ For the calculation how happy Kerbals are, it is tested, how many Kerbals there 
 
 ## Depot Range
 
-Wireless Logistics for Resources (with the exception of Electricity) is only applied, if there is a vessel within the Depot Range (150m) that has a _ModuleResourceDistributor_ Part (notably the Logistics Rover).
+Rover Logistics for Resources (with the exception of Electricity) is only applied, if there is a vessel within the Depot Range (150m) that has a _ModuleResourceDistributor_ Part (notably the Logistics Rover).
 
 ## Logistics Range
 
-The Logistics Range (750m) is the maximal distance to other vessels from wich resources (with the exception of electricity) is drawn by Wireless Logistics.
+The Logistics Range (750m) is the maximal distance to other vessels from wich resources (with the exception of electricity) is drawn by Rover Logistics.
 
 ## Power Range
 
-Wireless Logistics for Electricity is only applied, if there is a vessel within the Power Range (2km) that has a _ModulePowerDistributor_ Part (notably the [UKS Power Distribution Unit](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#pdu) and the [MK-V Scout-200 Power Pack](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack))
+Rover Logistics for Electricity is only applied, if there is a vessel within the Power Range (2km) that has a _ModulePowerDistributor_ Part (notably the [UKS Power Distribution Unit](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#pdu) and the [MK-V Scout-200 Power Pack](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack))
 
-The Power Range (2km) is also the maximal distance to other vessels from which Electricity is drawn by Wireless Logistics.
+The Power Range (2km) is also the maximal distance to other vessels from which Electricity is drawn by Rover Logistics.
 
 ## Efficiency Part Range
 
