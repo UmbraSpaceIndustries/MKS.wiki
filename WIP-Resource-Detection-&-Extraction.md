@@ -21,7 +21,7 @@ For more on the process of resource conversion for all aspects of UKS view the [
 
 For detailed information on the conversion of Life Support resources visit the [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support) page.
 
-For detailed information on all resources involved in UKS as well as conversion rates, visit the Resource Info Page. 
+For detailed information on all resources involved in UKS as well as conversion ratios, visit the Resource Info Page. 
 
 
 ---
