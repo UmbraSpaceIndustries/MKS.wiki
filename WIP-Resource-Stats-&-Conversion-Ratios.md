@@ -3,7 +3,7 @@
 _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
 * [Overview](#overview)
-* [Resources](#resources)
+* [Resource Stats](#stats)
     * [USI-LS Resources](#resources-usils)
     * [UKS Resources](#resources-uks)
     * [Fabrication](#conversion-fab)
@@ -21,8 +21,8 @@ Two other USI modules add additional resources and accompanying parts:
 These will be covered separately, but the principles here apply to them as well.
 
 ---
-## <a name="resources" />UKS Resources
-UKS relies on the Community Resource Pack to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types.
+## <a name="stats" />Resource Stats
+UKS relies on the Community Resource Pack to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types. Below you will find tables listing the Density, Cost, and Flow mode stats for resources used within UKS. There is also a short explanation of why each of these stats can be useful to players.
 
 ---
 ## <a name="resources-usils" />USI-LS Resources
