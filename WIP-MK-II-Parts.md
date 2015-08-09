@@ -22,8 +22,7 @@ This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com
 ---
 ## <a name="pioneer">Pioneer Module
 * OKS version - UKS Pioneer Module(orbital)
-* MKS version - UKS Pioneer Module(surface)
-* Parts list location - Kolonization  
+* MKS version - UKS Pioneer Module(surface)  
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 * Data 500; Science 500; Data/Science Conversion: 5:1
@@ -32,6 +31,8 @@ The Pioneer Module is the first that players will generally unlock. It's designe
 
 ---
 ## <a name="pdu">Power Distribution Unit (aka PDU)
+* OKS version - OKS Power Distribution Unit
+* MKS version - UKS Power Distribution Unit
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 6 Nuclear Power
 * Capacity: 2; Workspace 1; Living space: 0
 
