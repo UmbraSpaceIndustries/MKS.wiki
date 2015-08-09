@@ -4,13 +4,13 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 
 * [Overview](#ps-overview)
 * [UKS MK-II](#MKII)
-   * [Pioneer Module](#pioneer)
-   * [Power Distribution Unit](#pdu)
-   * [Habitation Ring](#habitation)
-   * [Workspace Modules](#workspace)
-   * [Aeroponics Module](#aeroponics)
-   * [Kerbitat](#kerbitat)
-   * [Agricultural Module](#agricultural)
+   * [Pioneer Module](#ps-pioneer)
+   * [Power Distribution Unit](#ps-pdu)
+   * [Habitation Ring](#ps-habitation)
+   * [Workspace Modules](#ps-workspace)
+   * [Aeroponics Module](#ps-aeroponics)
+   * [Kerbitat](#ps-kerbitat)
+   * [Agricultural Module](#ps-agricultural)
 
 ## <a name="ps-overview">Overview
 This page list the stats for all UKS Part modules, including mass, storage capacity, conversion ratios for any converters on the parts. 
@@ -29,7 +29,7 @@ UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an 
 
 ---
 
-## <a name="pioneer">Pioneer Module
+## <a name="ps-pioneer">Pioneer Module
 * Capacity: 2; Workspace 1; Living space: 0
 * Data 500; Science 500; Data/Science Conversion: 5:1
 
@@ -57,7 +57,7 @@ Organics       | 0           | 500
 Mulch          | 0           | 500
 
 ---
-## <a name="pdu">Power Distribution Unit
+## <a name="ps-pdu">Power Distribution Unit
 * Capacity: 2; Workspace 1; Living space: 0
 
 MKS and OKS versions are functionally identical.
@@ -81,7 +81,7 @@ DepletedUranium | 0           | 250
 XenonGas        | 0           | 250
 
 ---
-## <a name="habitation">OKS Habitation Ring
+## <a name="ps-habitation">OKS Habitation Ring
 * Capacity: 10; Workspace 0; Living space: 10
 
 ---
@@ -96,7 +96,7 @@ Inflatable Workspace Modules vary from MKS to OKS.
 * Capacity: 1; Workspace 2; Living space: 0
 
 ---
-## <a name="aeroponics">Aeroponics Module
+## <a name="ps-aeroponics">Aeroponics Module
 * Capacity: 2; Workspace 1; Living space: 0
 
 MKS and OKS versions are functionally identical. Except for the Cultivator converters as noted below. 
@@ -157,7 +157,7 @@ Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
 ---
-## <a name="kerbitat">Kerbitat Module
+## <a name="ps-kerbitat">Kerbitat Module
 * Capacity: 2; Workspace 1; Living space: 0
 
 MKS and OKS versions are functionally identical.
@@ -182,7 +182,7 @@ Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
 ---
-## <a name="agricultural">OKS Agricultural Module
+## <a name="ps-agricultural">OKS Agricultural Module
 * Capacity: 0; Workspace 0; Living space: 0
 
 **Storage**
