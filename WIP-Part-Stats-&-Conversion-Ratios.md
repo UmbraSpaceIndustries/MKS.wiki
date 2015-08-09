@@ -24,7 +24,7 @@ UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an 
 
 For a description of these parts please see the Mk-II parts page.
 
-
+---
 
 #<a name="ps-pioneer">Pioneer Module
 * Capacity: 2; Workspace 1; Living space: 0
