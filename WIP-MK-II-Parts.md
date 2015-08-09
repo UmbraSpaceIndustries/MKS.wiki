@@ -21,9 +21,9 @@ This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com
 
 ---
 ## <a name="pioneer">Pioneer Module
-*OKS version - UKS Pioneer Module(orbital)
-*MKS version - UKS Pioneer Module(surface)
-*Parts list location - Kolonization  
+* OKS version - UKS Pioneer Module(orbital)
+* MKS version - UKS Pioneer Module(surface)
+* Parts list location - Kolonization  
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 * Data 500; Science 500; Data/Science Conversion: 5:1
