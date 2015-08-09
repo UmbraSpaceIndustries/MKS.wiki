@@ -190,7 +190,9 @@ Substrate       | 0           | 1,000
 Fertilizer      | 0           | 1,000
 Mulch           | 0           | 1,000
 
-### <a name="tac">MK-II converter TAC-LS Conversion rates
+---
+
+## <a name="tac">MK-II converter TAC-LS Conversion rates
 
 **NOTE:** The following conversions are only added when TAC Life Support is installed.
 
