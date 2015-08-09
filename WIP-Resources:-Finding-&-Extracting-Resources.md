@@ -23,7 +23,7 @@ _Note: With version 1.0 KSP has introduced a basic resource and conversion syste
 
 **For detailed information on using Life Support resources visit the [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support) page.**
 
-**For detailed information on the stats of all UKS Resources visit the Resource Stats Page. **
+**For detailed information on the stats of all UKS Resources visit the Resource Stats Page.**
 
 ---
 
