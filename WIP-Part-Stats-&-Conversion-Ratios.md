@@ -85,7 +85,7 @@ XenonGas        | 0           | 250
 * Capacity: 10; Workspace 0; Living space: 10
 
 ---
-## <a name="workspace">Workspace Modules
+## <a name="ps-workspace">Workspace Modules
 
 Inflatable Workspace Modules vary from MKS to OKS.
 
