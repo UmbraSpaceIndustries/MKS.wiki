@@ -15,8 +15,6 @@ Players using UKS will eventually get into a position where their bases will nee
 
 _Note: With version 1.0 KSP has introduced a basic resource and conversion system. UKS works in a similar but more advanced way than the stock system.  KSP stock resource extraction and conversion is not covered here, but is covered on the_ [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
 
-[MKS Home](https://github.com/BobPalmer/MKS/wiki)
-
 For a visual guide for all resource conversion processing available in UKS view the [Flowcharts](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts) page.
 
 For detailed information on using Life Support resources visit the [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support) page.
