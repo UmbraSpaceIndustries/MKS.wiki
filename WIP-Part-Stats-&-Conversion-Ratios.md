@@ -8,7 +8,7 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
    
 
 ## <a name="ps-overview">Overview
-This page list the stats for all UKS Part modules, including mass, storage capacity, conversion ratios for any converters on the parts. 
+This page list the stats for all UKS Part modules, including mass, storage capacity, as well as conversion ratios for any converters on the parts. 
 
 For a Description of the parts and their usage, please see the appropriate part page for MK-II, MK-III, or MK-V parts.
 
