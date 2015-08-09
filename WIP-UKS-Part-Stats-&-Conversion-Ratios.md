@@ -29,7 +29,8 @@ For a description of these parts please see the Mk-II parts page.
 #<a name="ps-pioneer">Pioneer Module
 * Capacity: 2; Workspace 1; Living space: 0
 * Data 500; Science 500; Data/Science Conversion: 5:1
-* Mass: Default=4.507t *Empty=3.751t *Full Machinery=11.311t *Full Machinery & Organics=11.811t
+* Mass: Default=4.507t *Empty=3.751t *Full Machinery=11.311t
+  *Full Machinery & Organics=11.811t
 * Cost: Default=6,060 *Empty=2,900 *Full Machinery=34,500 *Full Machinery & Organics=34,750
 
 MKS and OKS versions are functionally identical.
