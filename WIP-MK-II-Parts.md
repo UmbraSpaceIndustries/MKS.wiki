@@ -11,7 +11,12 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 * [Agricultural Module](#agricultural)
 
 ## <a name="overview">Overview
-UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). MK-II modules are focused on general life support and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. 
+
+This page will give you a brief description and usage of each individual MK-II modules. UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS), and it is always best and recommended to use the proper version of MK-II parts for their environment.  MK-II parts will appear earlier in the tech tree and allow you to bootstrap a new station and later expand to support a large station as technology and new parts unlock. All MK-II modules are focused on general life support for your Kerbals and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing.  Remember all Orbital (OKS) stations cannot be self-sufficient in terms of life-support although they can operate independently for extended periods, but they will always need some form of periodic resupplying either from Kerbin directly or from a nearby MKS ground base. If neither [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790-1-0-USI-Life-Support-ALPHA-0-1-0-2015-04-27) nor [TAC-LS](http://forum.kerbalspaceprogram.com/threads/40667-1-0-2-TAC-Life-Support-v0-11-1-20-5Apr) is installed, most of the MK-II parts will have limited utility beyond being some extra cosmetic parts for bases. All UKS parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component.
+
+--- 
+
+_For more help on starting and building your bases see the page here._
 
 _For information on resource production, please view this visual guide for all resource conversion processes available in UKS in the [Flowcharts page.](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts)_
 
@@ -33,6 +38,8 @@ This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com
 
 The Pioneer Module is the first that players will generally unlock. It's designed to be a bootstrap module, providing the very basics in base/station survivability. The Pioneer Module contains the same functionality as the stock science laboratory, and includes a greenhouse converter with a 50% economic conversion rate from `Mulch` to `Supplies` (internalizing the `Organics` step) allowing it to double the duration of any provided `Supplies`. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
 
+**Usage:** This part is generally used as a very first part to a base along with some form of power generation to provide basic life support recycling. The Pioneer module has the least effective life support recycling efficiency and as such it is usually best to quickly add an Aeroponics module and a Kerbitat module to stations, as these modules can provide a much more efficient means to recycle life support resources making them last longer. Once the life support recycling functions of the Pioneer module have be taken over by better modules, this part serves as replacement for a stock science lab and is the most common usage of this part.
+
 ---
 ## <a name="pdu">Power Distribution Unit (aka PDU)
 * OKS version - OKS Power Distribution Unit
@@ -41,6 +48,8 @@ The Pioneer Module is the first that players will generally unlock. It's designe
 * Capacity: 2; Workspace 1; Living space: 0
 
 The Power Distribution Unit (PDU) is typically the 2nd module players will unlock. It's an efficient nuclear reactor that must be staffed for higher power generation rates. The PDU includes a PDU converter with a 66% economic conversion rate from `EnrichedUranium` to `DepletedUranium`. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
+
+**Usage:** The PDU is one of the most important MKS parts on any base. PDU's are the best way to power any UKS base as they have a large built battery to store EC and can produce massive amounts of EC generation. Once UKS bases start to grow beyond a few modules solar panels and other options will have a tough time keeping up with the power draw of parts, making the PDU essential.
 
 ---
 
