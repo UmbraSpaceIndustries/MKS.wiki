@@ -19,7 +19,7 @@ Below is some information on where resources can be found in the environment, as
 
 _Note: With version 1.0 KSP has introduced a basic resource and conversion system. UKS works in a similar but more advanced way than the stock system.  KSP stock resource extraction and conversion is not covered here, but is covered on the_ [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
 
-For a visual guide for all resource conversion processing available in UKS view the [Flowcharts](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts) page.
+For information on resource production, please view this visual guide for all resource conversion processes available in UKS view the [Flowcharts](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts) page.
 
 For detailed information on using Life Support resources visit the [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support) page.
 
