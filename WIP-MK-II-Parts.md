@@ -13,7 +13,7 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 ## <a name="overview">Overview
 UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). MK-II modules are focused on general life support and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. 
 
-as well as [[Life Support|Life Support]] to understand how Kerbal life support functions.
+For a detailed description of Life Support functions please see the  [[Life Support|Life Support]] to understand how Kerbal life support works within UKS.
 
 Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS. 
 
@@ -31,7 +31,7 @@ This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com
 The Pioneer Module is the first that players will generally unlock. It's designed to be a bootstrap module, providing the very basics in base/station survivability. The Pioneer Module contains the same functionality as the stock science laboratory, and includes a greenhouse converter with a 50% economic conversion rate from `Mulch` to `Supplies` (internalizing the `Organics` step) allowing it to double the duration of any provided `Supplies`. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
 
 ---
-## <a name="pdu">Power Distribution Unit
+## <a name="pdu">Power Distribution Unit or PDU
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 6 Nuclear Power
 * Capacity: 2; Workspace 1; Living space: 0
 
