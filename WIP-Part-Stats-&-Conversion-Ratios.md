@@ -32,7 +32,7 @@ For a description of these parts please see the Mk-II parts page.
 
 MKS and OKS versions are functionally identical.
 
-Greenhouse Converter Production (at 100% workload efficiency):
+**Greenhouse Converter Production **(at 100% workload efficiency):
 
 Resource       | Consumes    | Produces
 ---------------|-------------|------------
