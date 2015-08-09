@@ -20,7 +20,7 @@ Players should also review [[Workload Efficiency and Load of UKS Modules|Efficie
 
 ## <a name="MKII">UKS MK-II Parts
 
-UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). All stats for the MK-II parts are the same for OKS & MKS versions unless specified otherwise. 
+UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). All stats and conversion ratios for the MK-II parts are the same for OKS & MKS versions unless specified otherwise. 
 
 For a description of these parts please see the Mk-II parts page.
 
@@ -58,6 +58,8 @@ Mulch          | 0           | 500
 ---
 # <a name="ps-pdu">Power Distribution Unit
 * Capacity: 2; Workspace 1; Living space: 0
+* Mass:=8.244t
+* Cost:=215,250
 
 MKS and OKS versions are functionally identical.
 
@@ -82,14 +84,18 @@ XenonGas        | 0           | 250
 ---
 # <a name="ps-habitation">OKS Habitation Ring
 * Capacity: 10; Workspace 0; Living space: 10
+* Mass:=1.251t
+* Cost:=4,000
 
 ---
 # <a name="ps-workspace">Workspace Modules
 
 Inflatable Workspace Modules vary from MKS to OKS.
 
-# OKS Workspace Module
+# OKS Inflatable Workspace Module
 * Capacity: 0; Workspace 4; Living space: 0
+* Mass:=1.251t
+* Cost:=4,000
 
 # MKS Workspace Module
 * Capacity: 1; Workspace 2; Living space: 0
@@ -97,6 +103,8 @@ Inflatable Workspace Modules vary from MKS to OKS.
 ---
 # <a name="ps-aeroponics">Aeroponics Module
 * Capacity: 2; Workspace 1; Living space: 0
+* Mass: Default=2.007t *Empty=1.251t *Full Machinery=8.811t
+* Cost: Default=12,500 *Empty=9,400 *Full Machinery=41,750
 
 MKS and OKS versions are functionally identical. Except for the Cultivator converters as noted below. 
 
@@ -158,6 +166,8 @@ Recyclables    | 0           | 2,000
 ---
 # <a name="ps-kerbitat">Kerbitat Module
 * Capacity: 2; Workspace 1; Living space: 0
+* Mass: Default=2.007t *Empty=1.251t *Full Machinery=8.811t
+* Cost: Default=12,500 *Empty=9,400 *Full Machinery=41,000
 
 MKS and OKS versions are functionally identical.
 
@@ -183,6 +193,8 @@ Recyclables    | 0           | 2,000
 ---
 # <a name="ps-agricultural">OKS Agricultural Module
 * Capacity: 0; Workspace 0; Living space: 0
+* Mass:=1.251t
+* Cost:=16,699
 
 **Storage**
 
