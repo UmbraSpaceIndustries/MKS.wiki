@@ -62,3 +62,6 @@ Every resource type has a _density_. A ship that brings a given volume of `Metal
 Every resource also has a _cost_. This is automatically calculated into the cost of the part when designing ships at KSC and players should pay close attention to whether the storage containers they intend to fill off-world are coming pre-filled at KSC. Using the tweakable menu to empty the storage container not only saves money but also launch weight. Cost is also calculated into the recovery cost of a vessel being returned to KSC and an appropriate mechanism for earning money in mid- to late-game is to extract and convert valuable resources off-world and return them to KSC.
 
 _Flow Mode_ determines how resources move about your vessel. STACK_PRIORITY_SEARCH is how `LiquidFuel` and `Oxidizer` flow, though fuel pipes across non-crossfeed parts, and from the farthest to the nearest reachable tanks. ALL_VESSEL resources can be reached from any connected part, pipes not needed. NO_FLOW resources cannot be automatically transferred within the vessel, but can be manually transferred by an Engineer. _Transfer_ indicates how the resources flow, via pump in all cases for resources that can flow internally. 
+
+---
+
