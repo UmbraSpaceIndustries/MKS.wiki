@@ -1,4 +1,5 @@
-# UKS MK-II Modules 
+**UKS Part Stats & Conversion Ratios**
+
 _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
 * [Overview](#overview)
@@ -11,7 +12,13 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 * [Agricultural Module](#agricultural)
 
 ## <a name="overview">Overview
-Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how Kerbal life support functions.
+This page list the stats for all UKS Part modules, including mass, storage capacity, conversion ratios for any converters on the parts. 
+
+For a Description of the parts and their usage, please see the appropriate part page for MK-II, MK-III, or MK-V parts.
+
+For a detailed description of Life Support functions please see the  [[Life Support|Life Support]] to understand how Kerbal life support works within UKS.
+
+Players should also review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS.
 
 ---
 
