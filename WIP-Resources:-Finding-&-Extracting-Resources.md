@@ -11,7 +11,9 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 ## <a name="rde" />Resource Detection & Extraction
 
-Players using UKS will eventually get into a position where their bases will need to be supported by extra resources. The easiest, best, and most cost effective way to supply your UKS bases will be to find and extract resources from the planet you build your ground base on. Players will use these extracted resources to keep their bases supplied with little or no extra shipments from KSC. This is also an effective way to support an Oribtal base in the same SOI the farther away they venture from Kerbin, reducing the need to send and wait for shipments from Kerbin. 
+Players using UKS will eventually get into a position where their bases will need to be supported by extra resources. The easiest, best, and most cost effective way to supply your UKS bases will be to find and extract resources from the planetary body you build your ground base on. 
+
+Players will use these extracted resources to keep their bases supplied with little or no extra shipments from KSC. This is also an effective way to support an Oribtal base in the same SOI the farther away they venture from Kerbin, reducing the need to send and wait for shipments from Kerbin. 
 
 Below is some information on where resources can be found in the environment, as well as how to detect and find these resources, and how to extract these resources with UKS parts.
 
