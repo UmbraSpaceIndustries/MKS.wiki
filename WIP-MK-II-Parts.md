@@ -13,11 +13,11 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 ## <a name="overview">Overview
 UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). MK-II modules are focused on general life support and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. 
 
-**For information on resource production, please view this visual guide for all resource conversion processes available in UKS in the [Flowcharts page.](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts)**
+_For information on resource production, please view this visual guide for all resource conversion processes available in UKS in the [Flowcharts page.](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts)_
 
-**For a detailed description of Life Support functions please see the  [[Life Support page|Life Support]] to understand how Kerbal life support works within UKS.**
+_For a detailed description of Life Support functions please see the  [[Life Support page|Life Support]] to understand how Kerbal life support works within UKS._
 
-**Players should review [[Workload Efficiency and Load of UKS Modules page|Efficiency and Load]] to understand how converters operate in UKS.** 
+_Please review [[Workload Efficiency and Load of UKS Modules page|Efficiency and Load]] to understand how converters operate in UKS._ 
 
 This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com/threads/100385).
 
