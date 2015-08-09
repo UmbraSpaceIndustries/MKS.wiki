@@ -83,6 +83,6 @@ Minerals      | Kerbin Crust         | 100%        | < 10
 Minerals      | Global Crust         | 70%         | < 10
 Uraninite     | Kerbin Crust         | 100%        | < 10
 Uraninite     | Global Crust         | 70%         | < 10
-_There are no resources on Jool. Global also applies to asteroids._
+_NOTE: There are no resources on Jool. Global also applies to asteroids._
 
 
