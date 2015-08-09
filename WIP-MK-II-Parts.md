@@ -17,7 +17,7 @@ _For information on resource production, please view this visual guide for all r
 
 _For a detailed description of Life Support functions please see the  [[Life Support page|Life Support]] to understand how Kerbal life support works within UKS._
 
-_Please review [[Workload Efficiency and Load of UKS Modules page|Efficiency and Load]] to understand how converters operate in UKS._ 
+_Please review [[Workload Efficiency and Load of UKS Modules page|Efficiency and Load]] to understand how converter efficiencies operate in UKS._ 
 
 This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com/threads/100385).
 
