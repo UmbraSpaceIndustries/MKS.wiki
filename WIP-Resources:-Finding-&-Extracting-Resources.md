@@ -9,7 +9,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 ---
 
-## <a name="rde" />Resource Detection & Extraction
+## <a name="over" />Overview
 
 Players using UKS will eventually get into a position where their bases will need to be supported by extra resources. The easiest, best, and most cost effective way to supply your UKS bases will be to find and extract resources from the planetary body you build your ground base on. 
 
