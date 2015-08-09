@@ -24,13 +24,13 @@ UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an 
 
 ---
 
-<a name="ps-pioneer">Pioneer Module
+**<a name="ps-pioneer">Pioneer Module**
 * Capacity: 2; Workspace 1; Living space: 0
 * Data 500; Science 500; Data/Science Conversion: 5:1
 
 MKS and OKS versions are functionally identical.
 
-**Greenhouse Converter Production** (at 100% workload efficiency):
+Greenhouse Converter Production (at 100% workload efficiency):
 
 Resource       | Consumes    | Produces
 ---------------|-------------|------------
