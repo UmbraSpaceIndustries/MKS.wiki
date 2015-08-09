@@ -1,4 +1,4 @@
-# Resource Stats & Part Conversion Ratios.
+# Resource Stats
 
 _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
