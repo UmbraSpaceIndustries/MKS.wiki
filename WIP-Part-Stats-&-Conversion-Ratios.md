@@ -3,14 +3,9 @@
 _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
 * [Overview](#ps-overview)
-* [UKS MK-II](#MKII)
-   * [Pioneer Module](#ps-pioneer)
-   * [Power Distribution Unit](#ps-pdu)
-   * [Habitation Ring](#ps-habitation)
-   * [Workspace Modules](#ps-workspace)
-   * [Aeroponics Module](#ps-aeroponics)
-   * [Kerbitat](#ps-kerbitat)
-   * [Agricultural Module](#ps-agricultural)
+* [UKS MK-II](#MKII)                                                            
+* [UKS MK-II with TAC-LS](#tac)
+   
 
 ## <a name="ps-overview">Overview
 This page list the stats for all UKS Part modules, including mass, storage capacity, conversion ratios for any converters on the parts. 
@@ -194,3 +189,90 @@ Water           | 0           | 1,000
 Substrate       | 0           | 1,000
 Fertilizer      | 0           | 1,000
 Mulch           | 0           | 1,000
+
+### <a name="tac">MK-II converter TAC-LS Conversion rates
+
+**NOTE:** The following conversions are only added when TAC Life Support is installed.
+
+## <a name="tac-pioneer">Pioneer Module with TAC-LS
+
+**Greenhouse Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 6              |
+Waste          | 0.000006157408 |
+WasteWater     | 0.00005699074  |
+CarbonDioxide  | 0.005920515596 |
+Food           |                | 0.000033854166
+Water          |                | 0.000022376158
+Oxygen         |                | 0.003427075124
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
+
+## <a name="tac-aeroponics">Aeroponics Module with TAC-LS
+
+**Greenhouse Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 12             |
+Waste          | 0.000001539352 |
+WasteWater     | 0.000014247686 |
+CarbonDioxide  | 0.001480128898 |
+Organics       |                | 0.000045
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
+
+**Agroponics Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 12             |
+Waste          | 0.000001539352 |
+WasteWater     | 0.000014247686 |
+CarbonDioxide  | 0.001480128898 |
+Fertilizer     | 0.0000025      |
+Organics       |                | 0.0000525
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
+
+## <a name="tac-kerbitat">Kerbitat Module
+
+**Habitat Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 6              |
+Organics       | 0.0001         |
+Food           |                | 0.000033854166
+Water          |                | 0.000022376158
+Oxygen         |                | 0.003427075124
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
+
+
+
+
+The same process can be achieved with the [[MK-V Agricultural Module|MK-V – Exploration#MKV_AgModule]] but with higher consumption/production.
+
+**Greenhouse Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes       | Produces
+---------------|----------------|----------
+ElectricCharge | 12             |
+Waste          | 0,000003078704 |
+WasteWater     | 0,00002849537  |
+CarbonDioxide  | 0,002960257798 |
+Organics       |                | 0,000075
+Machinery      | 0.000001       |
+Recyclables    |                | 0.000001
+2000 `Machinery` required for full operation
+
+
+
+
