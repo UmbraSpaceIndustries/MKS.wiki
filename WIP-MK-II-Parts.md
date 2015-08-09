@@ -64,6 +64,8 @@ OKS Inflatable Workspaces are designed to directly boost the workload efficiency
 
 ---
 ## <a name="aeroponics">Aeroponics Module
+* OKS version - UKS Aeroponics Module(orbital)
+* MKS version - UKS Aeroponics Module(surface)
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 
@@ -74,6 +76,8 @@ If you have USI Life Support installed the Aeroponics Modules can get another bo
 ---
 
 ## <a name="kerbitat">Kerbitat Module
+* OKS version - UKS Kerbitat(tm)(orbital)
+* MKS version - UKS Kerbitat(tm)(surface)
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 
