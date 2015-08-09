@@ -2,7 +2,7 @@
 
 _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
-* [Overview](#overview)
+* [Overview](#ps-overview)
 * [UKS MK-II](#MKII)
    * [Pioneer Module](#pioneer)
    * [Power Distribution Unit](#pdu)
@@ -12,7 +12,7 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
    * [Kerbitat](#kerbitat)
    * [Agricultural Module](#agricultural)
 
-## <a name="overview">Overview
+## <a name="ps-overview">Overview
 This page list the stats for all UKS Part modules, including mass, storage capacity, conversion ratios for any converters on the parts. 
 
 For a Description of the parts and their usage, please see the appropriate part page for MK-II, MK-III, or MK-V parts.
@@ -25,8 +25,8 @@ Players should also review [[Workload Efficiency and Load of UKS Modules|Efficie
 
 ## <a name="MKII">UKS MK-II Parts
 
-UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). 
-For a description of the parts and their usage see the Mk-II page here.
+UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). For a description of these parts please see the Mk-II parts page.
+
 ---
 
 ## <a name="pioneer">Pioneer Module
