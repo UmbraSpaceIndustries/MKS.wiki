@@ -52,7 +52,7 @@ The Habitation Ring is the only way currently to create living space on your orb
 ## <a name="workspace">Workspace Modules
 Workspace Modules are designed to create workspace in your vessel faster/cheaper than adding modules that contain converters. This will help boost workload efficiency but modules must be inflated to be recognized. Inflatable Workspace Modules also vary from MKS to OKS. MKS Workspace Module has fewer workspaces, but does have capacity for one Kerbal. MKS Workspace Modules are intended to be bolted to the top of a standard MK-II Module.
 
-### OKS Workspace Module
+### OKS Inflatable Workspace Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 0; Workspace 4; Living space: 0
 
