@@ -24,7 +24,7 @@ UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an 
 
 ---
 
-## <a name="ps-pioneer">Pioneer Module
+# <a name="ps-pioneer">Pioneer Module
 * Capacity: 2; Workspace 1; Living space: 0
 * Data 500; Science 500; Data/Science Conversion: 5:1
 
@@ -52,7 +52,7 @@ Organics       | 0           | 500
 Mulch          | 0           | 500
 
 ---
-## <a name="ps-pdu">Power Distribution Unit
+# <a name="ps-pdu">Power Distribution Unit
 * Capacity: 2; Workspace 1; Living space: 0
 
 MKS and OKS versions are functionally identical.
@@ -76,22 +76,22 @@ DepletedUranium | 0           | 250
 XenonGas        | 0           | 250
 
 ---
-## <a name="ps-habitation">OKS Habitation Ring
+# <a name="ps-habitation">OKS Habitation Ring
 * Capacity: 10; Workspace 0; Living space: 10
 
 ---
-## <a name="ps-workspace">Workspace Modules
+# <a name="ps-workspace">Workspace Modules
 
 Inflatable Workspace Modules vary from MKS to OKS.
 
-### OKS Workspace Module
+# OKS Workspace Module
 * Capacity: 0; Workspace 4; Living space: 0
 
-### MKS Workspace Module
+# MKS Workspace Module
 * Capacity: 1; Workspace 2; Living space: 0
 
 ---
-## <a name="ps-aeroponics">Aeroponics Module
+# <a name="ps-aeroponics">Aeroponics Module
 * Capacity: 2; Workspace 1; Living space: 0
 
 MKS and OKS versions are functionally identical. Except for the Cultivator converters as noted below. 
@@ -152,7 +152,7 @@ Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
 ---
-## <a name="ps-kerbitat">Kerbitat Module
+# <a name="ps-kerbitat">Kerbitat Module
 * Capacity: 2; Workspace 1; Living space: 0
 
 MKS and OKS versions are functionally identical.
@@ -177,7 +177,7 @@ Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
 ---
-## <a name="ps-agricultural">OKS Agricultural Module
+# <a name="ps-agricultural">OKS Agricultural Module
 * Capacity: 0; Workspace 0; Living space: 0
 
 **Storage**
@@ -196,7 +196,7 @@ Mulch           | 0           | 1,000
 
 **NOTE:** The following conversions are only added when TAC Life Support is installed.
 
-## <a name="tac-pioneer">Pioneer Module with TAC-LS
+# <a name="tac-pioneer">Pioneer Module with TAC-LS
 
 **Greenhouse Converter Production** (at 100% workload efficiency):
 
@@ -213,7 +213,7 @@ Machinery      | 0.000001       |
 Recyclables    |                | 0.000001
 2000 `Machinery` required for full operation
 
-## <a name="tac-aeroponics">Aeroponics Module with TAC-LS
+# <a name="tac-aeroponics">Aeroponics Module with TAC-LS
 
 **Greenhouse Converter Production** (at 100% workload efficiency):
 
@@ -242,7 +242,7 @@ Machinery      | 0.000001       |
 Recyclables    |                | 0.000001
 2000 `Machinery` required for full operation
 
-## <a name="tac-kerbitat">Kerbitat Module
+# <a name="tac-kerbitat">Kerbitat Module
 
 **Habitat Converter Production** (at 100% workload efficiency):
 
