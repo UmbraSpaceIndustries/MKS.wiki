@@ -10,7 +10,7 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 ## <a name="ps-overview">Overview
 This page list the stats for all UKS Part modules, including mass, storage capacity, as well as conversion ratios for any converters on the parts. 
 
-For a Description of the parts and their usage, please see the appropriate part page for MK-II, MK-III, or MK-V parts.
+For a Description of the parts and their usage, please see the appropriate part page for [MK-II](https://github.com/BobPalmer/MKS/wiki/WIP-MK-II-Parts), MK-III, or MK-V parts.
 
 For a detailed description of Life Support functions please see the  [[Life Support|Life Support]] to understand how Kerbal life support works within UKS.
 
@@ -20,7 +20,7 @@ Players should also review [[Workload Efficiency and Load of UKS Modules|Efficie
 
 ## <a name="MKII">UKS MK-II Parts
 
-UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). 
+UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). All stats for the MK-II parts are the same for OKS & MKS versions unless specified otherwise. 
 
 For a description of these parts please see the Mk-II parts page.
 
@@ -29,6 +29,8 @@ For a description of these parts please see the Mk-II parts page.
 #<a name="ps-pioneer">Pioneer Module
 * Capacity: 2; Workspace 1; Living space: 0
 * Data 500; Science 500; Data/Science Conversion: 5:1
+* Mass: Default=4.507t *Empty=3.751t *Full Machinery=11.311t *Full Machinery & Organics=11.811t
+* Cost: Default=6,060 *Empty=2,900 *Full Machinery=34,500 *Full Machinery & Organics=34,750
 
 MKS and OKS versions are functionally identical.
 
