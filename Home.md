@@ -1,4 +1,12 @@
-A community maintained documentation of USI Kolonization Systems - if you find inconsistencies, please correct them.
+A community maintained documentation of USI Kolonization Systems.
+
+***
+
+**Restructuring in progress ... Before editing this wiki, we kindly ask you, to have a look at this forumpost:**
+
+**http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2127319&viewfull=1#post2127319**
+
+***
 
 ### USI Kolonization System (UKS) product lines
 
