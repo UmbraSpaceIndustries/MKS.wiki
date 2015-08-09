@@ -31,7 +31,7 @@ This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com
 The Pioneer Module is the first that players will generally unlock. It's designed to be a bootstrap module, providing the very basics in base/station survivability. The Pioneer Module contains the same functionality as the stock science laboratory, and includes a greenhouse converter with a 50% economic conversion rate from `Mulch` to `Supplies` (internalizing the `Organics` step) allowing it to double the duration of any provided `Supplies`. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
 
 ---
-## <a name="pdu">Power Distribution Unit aka PDU
+## <a name="pdu">Power Distribution Unit (aka PDU)
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 6 Nuclear Power
 * Capacity: 2; Workspace 1; Living space: 0
 
