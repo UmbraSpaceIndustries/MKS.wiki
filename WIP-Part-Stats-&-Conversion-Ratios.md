@@ -20,7 +20,9 @@ Players should also review [[Workload Efficiency and Load of UKS Modules|Efficie
 
 ## <a name="MKII">UKS MK-II Parts
 
-UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). For a description of these parts please see the Mk-II parts page.
+UKS MK-II are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). 
+
+For a description of these parts please see the Mk-II parts page.
 
 ---
 
