@@ -106,7 +106,7 @@ A Kerbitat Module combined with an [Agricultural Module](#agricultural) make up 
 
 **Usage:** The Kerbitat is the final part in the MK-II Life Support loop. This part refines Organics into new life support resources for both USI LS and TAC LS. This module will complete the recycling of Life Support resources that is started by the Aeroponics Module, and when coupled with one they are the most efficient way to extend your life support without raw materials to make more. 
 
-The Kerbitat also completes the process of making new life support resources from raw materials that begins with the Aeroponics unit. The Cultivator of the Kerbitat will function without an Aeroponics unit present if you were to constantly send more and more `Organics` from kerbin, but your life support waste will no longer be recycled. A Kerbitat should always be used in conjuction with an Aeroponics Module, otherwise you no longer have a life support recycling loop.
+The Kerbitat also completes the process of making new life support resources from raw materials that begins with the Aeroponics unit. The Cultivator of the Kerbitat will function without an Aeroponics unit present if you were to constantly send more and more `Organics` from kerbin, but your life support waste will no longer be recycled. **A Kerbitat should always be used in conjuction with an Aeroponics Module, otherwise you no longer have a life support recycling loop.**
 
 ---
 ## <a name="agricultural">OKS Agricultural Module
