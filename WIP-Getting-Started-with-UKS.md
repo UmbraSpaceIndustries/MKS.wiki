@@ -80,7 +80,7 @@ These parts are explained in a little more detail along with a short description
 
 ---
 
-## <a name="funds">Generating Fund in Career Mode
+## <a name="funds">Generating Funds in Career Mode
 
 Building large or multiple UKS bases can become very expensive very quickly in a KSP career mode. As a result of this many players utilize the  use of refineries and manufacturing with various UKS parts. All of the raw resources can be harvested and processed into a series of increasingly valuable finished goods. Many of these goods vary in how valuable they are including a couple that are considered rare resources. Any resource produced by any one of the many UKS parts can be loaded on a Spacecraft and shipped back to Kerbin where the Spacecraft and the resources onboard can be recovered for extra funds. This can be a helpful way to fund the building of large bases, or even multiple bases in the Kerbin system.
 
