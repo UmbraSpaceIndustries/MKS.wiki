@@ -14,7 +14,7 @@ For a Description of the parts and their usage, please see the appropriate part 
 
 For a detailed description of Life Support functions please see the  [[Life Support|Life Support]] to understand how Kerbal life support works within UKS.
 
-Players should also review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS.
+Players should also review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand more on how converters operate in UKS.
 
 ---
 
