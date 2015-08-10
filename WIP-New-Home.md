@@ -8,7 +8,7 @@
 
 ---
 
-This page is just a quick overview of what UKS and some of the features.
+This page is just a quick overview of what UKS is about and some of the features.
 
 This is a community maintained documentation of USI Kolonization Systems. 
 
