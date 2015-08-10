@@ -75,23 +75,6 @@ The variable _converters_ (m) is the amount of work being done on the vessel. Mo
 
 There are a number of modules that benefit from having other modules on the vessel. These efficiency parts add directly to the efficiency of the base module. For example, an OKS Agricultural Module has a _effParts_ value of 5 for the OKS Aeroponics Module, while the MK-V Inflatable Agricultural Module has a _effParts_ value of 2 for the MKS Aeroponics Module. The OKS Habitation Ring adds 5 to the efficiency of an OKS Kerbitat, while the MK-V Inflatable Habitation Module adds 2 to the efficiency of an MKS Kerbitat. These only get applied if the efficiency part module is inflated.
 
-Here is an overview of the boni for all efficiency parts
-
-Module           | [MK3 Fabrication Module](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing#fabrication-module) | [MK3 Fuel Refinery](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing#fuel) | [MK3 Refinery](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing#refinery) | [MKS Aeroponics](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics) | [MKS Kerbitat](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#kerbitat-module) | [OKS Aeroponics](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module) | [OKS Kerbitat](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#kerbitat-module)
------------------|----------------|-------------------|--------------|----------------|--------------|----------------|--------------
-Efficiency Part  |                |                   |              |                |              |                |
-[MKV Workshop](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#mk-v-inflatable-workshop)     |              1 |                   |              |                |              |                |
-[MKV CommLab](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#mk-v-comm-lab)      |                |                 1 |              |                |              |                |
-[MKV Smelter](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_Smelter)      |                |                   |            1 |                |              |                |
-[MKV Sifter](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_Sifter)       |                |                   |            1 |                |              |                |
-[MKV AgModule](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_AgModule)     |                |                   |              |              2 |              |                |
-[MKV HabModule](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_HabModule)    |                |                   |              |                |            2 |                |
-[OKS AgModule](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#oks-agricultural-module)    |                |                   |              |                |              |              5 |
-[OKS HabRing](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#oks-habitation-ring)      |                |                   |              |                |              |                | 5
-[OKS Workspace](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#oks-workspace-module)    |   1            |                   |            1 |                |              |                |
-[USILS Nom-O-Matic 25000](https://github.com/BobPalmer/USI-LS) |                |                   |              |              4 |              | 4              |
-   
-
 A _crewBonus_ is applied for additional crew on the ship. For MK-II and MK-III parts this is 10% (0.10) of the workSpace/vesselCrew ratio for the entire vessel. For MK-V parts it is 50% (0.50) for the entire vessel, on the assumption that MK-V vessels are much smaller. 
 
 With these 5 variables we can begin to calculate the workload efficiency of a given module:
