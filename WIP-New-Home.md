@@ -12,7 +12,6 @@ This page is just a quick overview of what UKS and some of the features.
 
 This is a community maintained documentation of USI Kolonization Systems. 
 
-While anyone is free to add to or edit the wiki at anytime, its kindly asked that if you want to help contribute to the wiki, and before making any major additions or changes to the wiki you post in the UKS thread to see if anyone else may be working on similar things. This is just done in an effort to keep the wiki well organized. If there are any small errors that need to be fixed feel free to update those to the correct info if you have it or ask in the UKS thread for an update. If you feel anything is missing or there is something that you would like to see added to the wiki you can ask in the UKS thread as well and we will do our best to get it in.
 
 [The UKS thread is located here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29)
 
