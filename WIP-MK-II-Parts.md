@@ -59,7 +59,9 @@ The Power Distribution Unit (PDU) is typically the 2nd module players will unloc
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 10; Workspace 0; Living space: 10
 
-The Habitation Ring is the only way currently to create living space on your orbital bases which contributes to Kerbal happiness, and therefore workload efficiency. Further, it provides an efficiency boost to the [OKS Kerbitat Module](#kerbitat). The OKS Habitation Ring can also be occupied and increases the capacity of the vessel. Modules must be inflated for living space to be recognized for workload efficiency. 
+The Habitation Ring is the only way currently to create living space on your orbital bases which contributes to Kerbal happiness, and therefore workload efficiency. Further, it provides an efficiency boost to the [OKS Kerbitat Module](#kerbitat). The OKS Habitation Ring can also be occupied and increases the capacity of the vessel, but this is not recommended at all. Any Kerbals stationed inside the Hab Ring will no longer provide a benefit to the any Modules. Kerbals inside Hab rings basically just use resources without helping to produce more. Modules must be inflated for living space to be recognized for workload efficiency.
+
+**Usage:** The OKS Hab Ring really only used as a part to boost the efficiency of the Kerbitat module so that it can keep up with the Life Support production required by more than 2 Kerbals on an orbital base. Each Hab Ring provides support for 10 kerbals, but at some point the population of Kerbals on an OKS station can reach a point of diminishing returns.
 
 ---
 ## <a name="workspace">Workspace Modules
@@ -70,6 +72,8 @@ Workspace Modules are designed to create workspace in your vessel faster/cheaper
 * Capacity: 0; Workspace 4; Living space: 0
 
 OKS Inflatable Workspaces are designed to directly boost the workload efficiency of the [[MK-III Fabricator|MK III – Refining and Manufacturing#fabrication]] and [[MK-III Refinery|MK III – Refining and Manufacturing#refinery]].  Module must be inflated for workspace to be recognized for workload efficiency.
+
+**Usage:** Similar to the OKS Hab Ring, the workspace module helps to boost production, except it only applies to MK-III modules. This will allow the MK-III's to work and produce materials at a faster rate, but be aware they will consume resources at a faster rate as well.
 
 ### MKS Workspace Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
@@ -82,9 +86,13 @@ OKS Inflatable Workspaces are designed to directly boost the workload efficiency
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 
-An Aeroponics Module combined with a [Kerbitat](#kerbitat) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. The module includes a greenhouse converter with a 90% economic conversion rate from `Mulch` to `Organics`. It also includes a cultivator which can convert `Water` and `Substrate` into `Organics`, providing means for a closed-loop life support system using in-situ resource extraction. It offers some basic storage including a large capacity battery. MKS and OKS versions are functionally identical. Aeroponics Modules get a direct workload efficiency boost from Inflatable Agricultural Modules. The MKS Aeroponics Module gets a boost of 200% from the [[MK-V Inflatable Agricultural Module|MK-V – Exploration#MKV_AgModule]] and the OKS Aeroponics Module gets a boost of 500% from the [OKS Agricultural Module](#agricultural). This boost allows the unit to function efficiently even when unstaffed.
+An Aeroponics Module combined with a [Kerbitat](#kerbitat) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. The module includes a greenhouse converter with a 90% economic conversion rate from `Mulch` to `Organics`. It also includes a cultivator which can convert `Water` and `Substrate` into `Organics`, providing means for a self sustaing life support system using in-situ resource extraction. It offers some basic storage including a large capacity battery. MKS and OKS versions are functionally identical. Aeroponics Modules get a direct workload efficiency boost from Inflatable Agricultural Modules. The MKS Aeroponics Module gets a boost of 200% from the [[MK-V Inflatable Agricultural Module|MK-V – Exploration#MKV_AgModule]] and the OKS Aeroponics Module gets a boost of 500% from the [OKS Agricultural Module](#agricultural). This boost allows the unit to function efficiently even when unstaffed.
 
 If you have USI Life Support installed the Aeroponics Modules can get another boost of 400% from the Nom-O-Matic 25000.
+
+**Usage:** The Aeroponics Module is used to produce `Organics` and intermediate resource in the life support chain. This part is used to replace of the Pioneer module in the life support recycling chain when coupled with the Kerbitat. When used with a Kerbitat it has much better return on recycling life support resources allowing your supplies to last much longer than they would with just a Pioneer Module. 
+
+The Aeroponics is also the first step in producing new life support resources from raw materials. While the Aeroponics Module's converters will work without a Kerbitat module present, the processes will never complete themselves without a Kerbitat. For this part to provide any benefit a Kerbitat Module is also **required** to process the `Organics` the Aeroponics makes. Once you have an Aeroponics unit present it is recommended to no longer use the Pioneer Module's Greenhouse converter anymore.
 
 ---
 
@@ -96,10 +104,17 @@ If you have USI Life Support installed the Aeroponics Modules can get another bo
 
 A Kerbitat Module combined with an [Agricultural Module](#agricultural) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. The module includes a habitat converter with a 100% economic conversion rate from `Organics` to `Supplies`, providing a 90% economic conversion rate from `Mulch` to `Supplies`. It offers some basic storage including a large capacity battery. MKS and OKS versions are functionally identical. Kerbitat Modules get a direct workload efficiency boost from Inflatable Habitation Modules. The MKS Kerbitat Module gets a boost of 200% from the [[MK-V Inflatable Habitation Module|MK-V – Exploration#MKV_HabModule]] and the OKS Kerbitat Module gets a boost of 500% from the [OKS Habitation Ring](#habitation). This boost allows the unit to function efficiently even when unstaffed.
 
+**Usage:** The Kerbitat is the final part in the MK-II Life Support loop. This part refines Organics into new life support resources for both USI LS and TAC LS. This module will complete the recycling of Life Support resources that is started by the Aeroponics Module, and when coupled with one they are the most efficient way to extend your life support without raw materials to make more. 
+
+The Kerbitat also completes the process of making new life support resources from raw materials that begins with the Aeroponics unit. The Cultivator of the Kerbitat will function without an Aeroponics unit present if you were to constantly send more and more `Organics` from kerbin, but your life support waste will no longer be recycled. A Kerbitat should always be used in conjuction with an Aeroponics Module, otherwise you no longer have a life support recycling loop.
+
 ---
 ## <a name="agricultural">OKS Agricultural Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
 Agricultural Modules are designed to directly boost the workload efficiency of the [OKS Aeroponics Module](#aeroponics) when inflated.
+
+**Usage:**  The OKS Ag Module is  used as a part to boost the efficiency of the Aeroponics module so that it can keep up with the Life Support production required by more than 2 Kerbals on an orbital base. Each Ag Module provides support for 5 Kerbals, but at some point the population of Kerbals on an OKS station can reach a point of diminishing returns.
+
 
