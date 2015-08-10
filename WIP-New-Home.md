@@ -29,7 +29,7 @@ This is a community maintained documentation of USI Kolonization Systems.
 
 A world leader in corrugated paper products, Umbra Space Industries is now applying their formidable boxing and packaging skills into a product line of both orbital and land-based colonization products for habitation, resource exploitation, and construction.
 
-UKS introduces a series of parts specifically designed to build self-sustaining colonies and outposts.  While the parts can be used purely for aesthetics, the original design is to provide a richer gameplay experience through the extension of existing mods, or enhancement of career mode.  There are three main ways UKS can enhance gameplay:
+UKS introduces a series of parts specifically designed to build self-sustaining colonies and outposts.  While the parts can be used purely for aesthetics, the original design is to provide a richer gameplay experience through the extension of existing mods, or enhancement of career mode.  There are few main ways UKS can enhance gameplay:
 
 ---
 
@@ -47,7 +47,7 @@ UKS introduces a series of parts specifically designed to build self-sustaining 
 
 Players will plan and launch a series of modules, and interconnect these to form their colony. These can consist of both rigid modules and inflatables, each with a specific purpose. Because initial setup and the wide array of parts available in UKS can be daunting, a series of walkthroughs are being provided to get players started.
 
-One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each starts as a fairly light shell (less than two tons), but will need to be outfitted with machinery to begin and continue operation (up to a mass of around 20 tons). Players can choose to add more via the VAB (recommended for new players), ship the machinery in separately, or, in the end, build up enough infrastructure to manufacture their own machinery (advanced players).
+One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each starts as a fairly light shell (less than two tons), but will need to be outfitted with machinery to begin and continue operation (up to a mass of around 20 tons). Players can choose to add more via the VAB (recommended for new players), ship the machinery in separately, or, in the end build up enough infrastructure to manufacture their own machinery (advanced players).
 
 ---
 
