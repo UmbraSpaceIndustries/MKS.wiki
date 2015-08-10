@@ -17,7 +17,7 @@ This page serves as an index to document which wiki pages are updated to which v
 [[Life suppport|Life-Support]] (TAC-LS updated to latest version)  
 [[Efficiency and load|Efficiency-and-Load]]
 
-[[Ranges for various things such as logistics|Ranges]]
+[[Ranges for logistics|Logistic Ranges]]
 
 ### Version 0.22.9
 [[Tutorial-00---Jan-15]]  
