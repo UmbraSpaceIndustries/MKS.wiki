@@ -47,7 +47,9 @@ UKS introduces a series of parts specifically designed to build self-sustaining 
 
 Players will plan and launch a series of modules, and interconnect these to form their colony. These can consist of both rigid modules and inflatables, each with a specific purpose. Because initial setup and the wide array of parts available in UKS can be daunting, a series of walkthroughs are being provided to get players started.
 
-One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each starts as a fairly light shell (less than two tons), but will need to be outfitted with machinery to begin and continue operation (up to a mass of around 20 tons). Players can choose to add more via the VAB (recommended for new players), ship the machinery in separately, or, in the end build up enough infrastructure to manufacture their own machinery (advanced players). A fully developed UKS base will provide the  life support resources for Kerbals to live, and will produce other resources that could be used to maintain the base, supply visiting craft, and to send back to Kerbin for recovery and more funds.
+One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each starts as a fairly light shell (less than two tons), but will need to be outfitted with machinery to begin and continue operation (up to a mass of around 20 tons). Players can choose to add more via the VAB (recommended for new players), ship the machinery in separately, or, in the end build up enough infrastructure to manufacture their own machinery (advanced players). 
+
+A fully developed UKS base will provide the  life support resources for Kerbals to live, and will produce other resources that could be used to maintain the base, supply visiting craft, and to send back to Kerbin for recovery and more funds.
 
 ---
 
