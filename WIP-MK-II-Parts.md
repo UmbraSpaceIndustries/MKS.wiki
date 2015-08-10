@@ -92,7 +92,7 @@ If you have USI Life Support installed the Aeroponics Modules can get another bo
 
 **Usage:** The Aeroponics Module is used to produce `Organics` and intermediate resource in the life support chain. This part is used to replace of the Pioneer module in the life support recycling chain when coupled with the Kerbitat. When used with a Kerbitat it has much better return on recycling life support resources allowing your supplies to last much longer than they would with just a Pioneer Module. 
 
-The Aeroponics is also the first step in producing new life support resources from raw materials. While the Aeroponics Module's converters will work without a Kerbitat module present, the processes will never complete themselves without a Kerbitat. For this part to provide any benefit a Kerbitat Module is also **required** to process the `Organics` the Aeroponics makes. Once you have an Aeroponics unit present it is recommended to no longer use the Pioneer Module's Greenhouse converter anymore.
+The Aeroponics is also the first step in producing new life support resources from raw materials. While the Aeroponics Module's converters will work without a Kerbitat module present, the processes will never complete themselves without a Kerbitat. **For this part to provide any benefit a Kerbitat Module is also required to process the `Organics` the Aeroponics makes. Once you have an Aeroponics unit present it is recommended to no longer use the Pioneer Module's Greenhouse converter anymore.**
 
 ---
 
