@@ -1,4 +1,4 @@
-(WIP - note: avoid editing this page or you may lose your changes. Until I review this page I'm going to edit in a separate editor and dump the contents in here)
+(WIP - Note1: avoid editing this page or you may lose your changes. Until I review this page AND get my own launch I'm going make massive edits in a separate editor and dump the contents in here. Note2: @Hevak please do move this page if you feel like it, and later we can get in touch and make it work)
 
 # Goals
 Get a TAC-LS base that is self sufficient and can be used to produce new ships. 
@@ -20,15 +20,15 @@ That's why it's important to know how many rocket parts I need to send so I can 
 * 1 Engineer and 1 Scientist (at least 1 star each)
 * Knowing how to launch, enter another SOI and land things with a sky crane/chutes or equivalent design.
 * An already identified landing spot that contains at least 2.5% water for the initial landing (only applies for TAC-LS)
-  1. Be patient and try not to go over long trips on the first try, I'm sure it's complex enough that you or I will skip something important. 
+* Be patient and try not to go over long trips on the first try, I'm sure it's complex enough that you or I will skip something important. 
   1. Hey, why not strap some wheels and try this on KSC countryside?
 
 This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as well.
 
 ### Suggested mods:
 * USI-LS or another Life Support mod. You'll probably want to skip any life support mods if you're not already used to them. There's plenty of information to absorb in here.
-
 * Smart Parts has a fuel valve that can be used to dump excess resources, it can be handy if your converters stop getting you food because there's no more room for water/oxygen. Don't worry you won't need it soon.
+* ObiVanDamme workshop. It's like EPL for single parts, for those parts you forgot in the last minute. Don't worry, you can eventually build a single part vessel with EPL.
 
 # VAB
 ## Ship 1 a.k.a. The Founder a.k.a. Base Node Pioneer - Parts list:
@@ -40,11 +40,11 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
   1. Power pack
   1. sifter
   1. and soil sampler
-* KAS/KIS (added to the base inventory)
+* KAS/KIS (added to the MKII base module inventory)
   1. 6 CC2 connector ports
   1. 2 screwdrivers
   1. and some explosives (you never know when they come in handy)
-  1. bring in a GhettoBlaster for some fun :)
+  1. bring in a GhettoBlaster for some extra fun :) Those kerbals earned it!
 * EPL
   1. 2 mallets
   1. 10 survey stakes 
@@ -53,8 +53,6 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
   1. a water splitter,
   1. and an exclusive food container enough for an extra Kerbin year on top of the previous supplies
   1. the smallest hex can of waste you can find
-* Remote Tech: any antenna capable of communicating with Kerbin. I'm not sure if I need this but anyway, 
-Control: probodobodyne Okto 2.
 
 ### Now the why's (a.k.a. the specs): 
 
