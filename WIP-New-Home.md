@@ -52,7 +52,7 @@ One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each
 
 ## <a name="ls">About Life Support
 
-_As of KSP 1.0, (UKS release 0.30.0) USI-LS is the new default life support system. But TAC-LS is fully supported by UKS and any relevant parts automatically detect if TAC-LS is present and adjust accordingly. TAC-LS users will need to provide their own storage for TAC-LS resources though._
+**_As of KSP 1.0, (UKS release 0.30.0) USI-LS is the new default life support system. But TAC-LS is fully supported by UKS and any relevant parts automatically detect if TAC-LS is present and adjust accordingly. TAC-LS users will need to provide their own storage for TAC-LS resources though._**
 
 UKS users have an option to use USI-LS or TAC-LS with UKS. Using a life support mod with UKS can help provide an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.  Once fully developed, a planetary UKS colony can provide for a self sustaining support loop for USI-LS/TAC-LS. Due to the way UKS is designed orbital colonies will always have some degree of lossiness and need to be supported with periodic supplies from Kerbin or a nearby ground base.
 
