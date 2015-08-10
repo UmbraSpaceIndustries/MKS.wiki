@@ -4,7 +4,7 @@
 * [Terminology](#terms)
 * [Where to Start](#start)
 * [Part Classes](#parts)
-
+* [Generating Funds in Career Mode](#funds)
 
 ---
 
@@ -80,6 +80,11 @@ These parts are explained in a little more detail along with a short description
 
 ---
 
+## <a name="funds">Generating Fund in Career Mode
+
+Building large or multiple UKS bases can become very expensive very quickly in a KSP career mode. As a result of this many players utilize the  use of refineries and manufacturing with various UKS parts. All of the raw resources can be harvested and processed into a series of increasingly valuable finished goods. Many of these goods vary in how valuable they are including a couple that are considered rare resources. Any resource produced by any one of the many UKS parts can be loaded on a Spacecraft and shipped back to Kerbin where the Spacecraft and the resources onboard can be recovered for extra funds. This can be a helpful way to fund the building of large bases, or even multiple bases in the Kerbin system.
+
+---
 ## <a name="learn">Learning To Build Bases With UKS
 
 Hopefully you have looked over the above information and various parts pages, at least the MK-II pages and have a slight familiarity with the parts you will soon encounter in UKS. As noted above its recommended you start in a separate sandbox mode game to learn with your first couple of bases before doing this in an established career. Now I'm sure you're just itching to dive in and get building so please see the Your First Base page. GOOD LUCK!
