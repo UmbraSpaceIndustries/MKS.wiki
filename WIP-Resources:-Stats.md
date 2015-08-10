@@ -24,6 +24,8 @@ These will be covered separately, but the principles here apply to them as well.
 ## <a name="stats" />Resource Stats
 UKS relies on the Community Resource Pack to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types. Below you will find tables listing the Density, Cost, and Flow mode stats for resources used within UKS. There is also a short explanation of why each of these stats can be useful to players.
 
+_Cursive written_ resources can be harvested with drills. **Bold written** resources can only be delivered from the spaceport on Kerbin.
+
 ---
 ## <a name="resources-usils" />USI-LS Resources
 These are provided by USI Life Support (version 0.1.5)
@@ -50,6 +52,7 @@ Resource                                               | Density    | Cost      
 <a name="res-chemicals" />        Chemicals            | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
 <a name="res-specializedparts" /> **SpecializedParts** | 0.00378    |  32.0     | ALL_VESSEL     | PUMP
 <a name="res-lqdhyrdogen" />      LqdHydrogen          | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
+<a name="res-plutonium238" />     **Plutonium-238**    | 0.011724   | 173.0     | NO_FLOW        | NONE
 <a name="res-enricheduranium" />  EnrichedUranium      | 0.01097    | 865.0     | NO_FLOW        | NONE
 <a name="res-raremetals" />       RareMetals           | 0.0078     | 140.0     | ALL_VESSEL     | PUMP
 <a name="res-exoticminerals" />   ExoticMinerals       | 0.0025     | 160.0     | ALL_VESSEL     | PUMP
