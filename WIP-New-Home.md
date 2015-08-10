@@ -4,7 +4,7 @@
 * [About Life Support](#ls)
 * [Extraplanetary Launchpads](#epl)
 * [Getting Started](#started)
-* [A Bit of UKS History](#History)
+* [A Bit of UKS History](#history)
 
 ---
 
