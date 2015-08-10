@@ -18,15 +18,11 @@ All MK-II modules are focused on general life support for your Kerbals and are n
 
 --- 
 
-_For more help on starting and building your bases see the page here._
-
 _For information on resource production, please view this visual guide for all resource conversion processes available in UKS in the [Flowcharts page.](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts)_
 
-_For a detailed description of Life Support functions please see the  [[Life Support page|Life Support]] to understand how Kerbal life support works within UKS._
+_For a detailed description of how Life Support functions please see the  [[Life Support page|Life Support]] to understand how Kerbal life support works within UKS._
 
-_For more detailed information on parts stats including mass, cost, conversion ratios of converters and more please see the [UKS Part Stats page](https://github.com/BobPalmer/MKS/wiki/WIP-UKS-Part-Stats-&-Conversion-Ratios)_
-
-_Please review [[Workload Efficiency and Load of UKS Modules page|Efficiency and Load]] to understand how converter efficiencies operate in UKS._ 
+_For more detailed information on part stats including mass, cost, conversion ratios of converters and more please see the [UKS Part Stats page](https://github.com/BobPalmer/MKS/wiki/WIP-UKS-Part-Stats-&-Conversion-Ratios)_
 
 This guide assumes [Community Tech Tree 2.1](http://forum.kerbalspaceprogram.com/threads/100385).
 
