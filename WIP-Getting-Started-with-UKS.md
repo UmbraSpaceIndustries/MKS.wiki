@@ -10,9 +10,9 @@
 
 ## <a name="rec">Recommendation
 
-Its recommended new players read this whole page before progressing to building bases. It offers some suggestions on how to learn UKS as well as some initial information on various aspects of the different things you will be introduced to so much of what you may see and read will make a little more sense.
+Its recommended new players read this whole page before progressing to building bases. It offers some suggestions on how to learn UKS as well as some initial information on various aspects of the different things you will be introduced to, so that much of what you may see and read will make a little more sense.
 
-Although it is recommend to read this page if you would rather just jump into building a base with UKS you can check out the Your First Base page.
+Although it is recommend to read this page if you would rather just jump into building a base with UKS you can check out the Building Your First Base page.
 
 ---
 
