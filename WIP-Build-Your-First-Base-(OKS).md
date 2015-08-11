@@ -5,6 +5,7 @@
 * [Parts Used](#part)
 * [Your First Base](#first)
    * [Option 1](#opt1)
+   * [Pre-Launch & Launch](#pre1)
 
 ---
 
@@ -93,8 +94,12 @@ The Section you built for Option one should look similar to this. (TAC-LS users 
 * Cost of this section will be between either 26,037 or 54,460 funds depending how much machinery you load (see below)
 * The Mass of this section will be around either 6.471 tons or 13.271 tons, again depending on machinery present.
 
-## <a name="pre1">Pre-Launch
-Before launching your new OKS base section you will need to decide how much machinery you want to start with. This is and important consideration for two reasons. First it will greatly increase the mass of the section you will need to lift into orbit, cost is somewhat irrelevant because you will eventually fill the part with machinery anyways. The Pioneer module will have its efficiency determined by how much machinery is present. The maximum amount is 2000. The Pioneer comes with a default of 200 meaning it will work at 10% of what it is capable of. _(Note: Kerbal experience or stars, and profression type will also affect overall efficiency possible as noted in the [Important Things](#important) above.)_
+## <a name="pre1">Pre-Launch & Launch
+
+**PRE-LAUNCH**
+Before launching your new OKS base section you will need to decide how much machinery you want to start with. This is an important consideration for two reasons. First it will greatly increase the mass of the section you will need to lift into orbit, cost is somewhat irrelevant because you will eventually fill the part with machinery anyways. The Pioneer module will have its efficiency determined by how much machinery is present. The maximum amount is 2000, but the Pioneer comes with a default of 200 meaning it will work at 10% of what it is capable of. _(Note: Kerbal experience or stars, and profression type will also affect overall efficiency possible as noted in the [Important Things](#important) above.)_
+
+So decide how much machinery you want to start with (2000 is recommended) then choose your crew for the Launch, as noted 3 star Kerbals are best and Engineers are the best type. Chose a pilot who will fly your launch craft and return to Kerbin, and pick two others who will stay behind in the station once in orbit.
 
 
 
