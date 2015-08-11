@@ -35,7 +35,7 @@ Before venturing into UKS there are some terms new players should familiarize th
 
 **UKS** - This is the commonly used acronym for this mod now. It stands for USI Kolonization systems. The mod used to be referred to as MKS and still is sometimes but UKS is the better way to refer to it because of the next term.
 
-**MKS** - This is now the more commonly used term to refer to and ground base built with UKS. And many of the UKS parts designated for ground use will have an MKS or (surface) tag on them, as orbital and ground bases have some slight differences between the way they work.
+**MKS** - This is now the more commonly used term to refer to any ground base built with UKS. And many of the UKS parts designated for ground use will have an MKS or (surface) tag on them, as orbital and ground bases have some slight differences between the way they work.
 
 **OKS** - This is the more commonly used term to refer to orbital bases built with UKS. Many of the the orbital versions of parts will have and OKS or (orbital) tag on them to help distinguish them from those used on the ground.
 
