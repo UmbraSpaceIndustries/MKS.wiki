@@ -2,7 +2,7 @@
 * [Basic Description](#basic)
 * [Recommended Mods](#mods)
 * [Parts Used](#part)
-* [Generating Funds in Career Mode](#funds)
+* [Your First Base](#first)
 
 ---
 
@@ -40,13 +40,14 @@ OR
 OR
 * [Mechjeb]( http://forum.kerbalspaceprogram.com/threads/124336-PART-1-0-4-Anatid-Robotics-MuMech-MechJeb-Autopilot-v2-5-3-(July-6th)) (can also be used to automate things such as rendezvous and docking if desired.)
 
-* [Navy Fish Docking Alignment](http://forum.kerbalspaceprogram.com/threads/43901-1-0-x-Docking-Port-Alignment-Indicator-(Version-6-2-Updated-05-04-2015)) Very hand tool to help with docking ships manually.
+* [Navy Fish Docking Alignment](http://forum.kerbalspaceprogram.com/threads/43901-1-0-x-Docking-Port-Alignment-Indicator-(Version-6-2-Updated-05-04-2015)) Very handy tool to help with docking ships manually.
+* Kerbal Joint Reinforcement Stiffens joints on your spacecraft to help avoid them acting like floppy noodles, especially with heavy cargo loads attached
 
 ---
 
 ## <a name="part">Parts Used
 
-All parts used in this guide may not be required, any parts not required will be noted as such. Some parts could be substituted for similar parts with the same purpose, though it's recommended players use the parts that are used in the tutorial to make it easier to follow. All parts listed come from the UKS mod, USI_LS, or stock KSP. No other mods are needed for these parts. If a player is using TAC-LS with this tutorial then they will need to substitute in similar TAC-LS storage parts when noted.
+All parts used in this guide may not be required, any parts not required will be noted as such. Some parts could be substituted for similar parts with the same purpose, though it's recommended players use the parts that are used in the tutorial to make it easier to follow. All parts listed come from the UKS mod, USI_LS, or stock KSP. No other mods are needed for these parts. If you are using TAC-LS with this tutorial then you will need to substitute in similar TAC-LS storage parts when noted.
 
 ---
 
@@ -56,9 +57,13 @@ Now on to building your very firs OKS base with UKS. Below is a listing of the p
 
 **OPTION 1 - parts used**
 
-* UKS Pioneer Module (orbital)
-* Kerbitrail Docking ports. (UKS style docking ports, any docking ports can be used)
-* Gigantor XL Solar Array
-* Z-400 Battery
-* Life Support MiniPak (supplies)
-* Life Support Minipak (Fertilizer) 
+* 1x UKS Pioneer Module (orbital)
+* 2x Kerbitrail Docking ports. (UKS style docking ports, any docking ports can be used)
+* 4x Gigantor XL Solar Array (stock part, any solar panels can be used, more generation is better though)
+* 4x Z-400 Battery (stock part)
+* 2x Life Support MiniPak (supplies) from USI-LS, Filled to 100% (TAC users sub LS storage)
+* 2x Life Support Minipak (Fertilizer) from USI-LS, Filled to 100% (TAC users sub LS waste storage)
+* 1x Advanced Inline Stabalizer (stock part)
+
+-
+**Building option 1**
