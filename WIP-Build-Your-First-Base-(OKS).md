@@ -2,9 +2,10 @@
 * [Important Things](#important)
 * [Basic Description](#basic)
 * [Recommended Mods](#mods)
-* [Parts Used](#part)
+* [About Parts](#part)
 * [Your First Base](#first)
-   * [Option 1](#opt1)
+   * [The Parts Used](#parts)
+   * [Building Option 1 & 2](#build)
    * [Pre-Launch & Launch](#pre1)
 
 ---
@@ -57,7 +58,7 @@ OR
 
 ---
 
-## <a name="part">Parts Used
+## <a name="part">About Parts
 
 All parts used in this guide may not be required, any parts not required will be noted as such. Some parts could be substituted for similar parts with the same purpose, though it's recommended players use the parts that are used in the tutorial to make it easier to follow. All parts listed come from the UKS mod, USI-LS, or stock KSP. No other mods are needed for these parts. If you are using TAC-LS with this tutorial then you will need to substitute in similar TAC-LS storage parts when noted.
 
@@ -65,9 +66,9 @@ All parts used in this guide may not be required, any parts not required will be
 
 ## <a name="first">Your First Base
 
-Now on to building your very first OKS base with UKS. Below is a listing of the parts you will use for this step. Note there are two options to building your first base. Option 1 can be used by any player if desired, but is presented here for CTT users that may not have unlocked all parts, specifically the PDU. Option 2 can be used by any player, even CTT users but only if they have also unlocked the PDU.
+Now on to building your very first OKS base with UKS. Below is a listing of the parts you will use for this step. Note there are two options to building your first base. Option 1 can be used by any player if desired, but is presented here for CTT users that may not have unlocked all parts, specifically the PDU. Option 2 can be used by any player, even CTT users but only if they have also unlocked the PDU. Option 2 is the better way to go if you can. Even if you will be going with option 2 you want to start at the beginning of this section and start building option 1 until you see a link to skip.
 
-## <a name="opt1">Option 1
+## <a name="parts">The Parts Used
 
 **OPTION 1 - parts used**
 
@@ -79,21 +80,41 @@ Now on to building your very first OKS base with UKS. Below is a listing of the 
 * 2x Life Support Minipak (Fertilizer) from USI-LS, Filled to 100% (TAC users will not have these. discussed later)
 * 1x Advanced Inline Stabalizer (stock part)
 
--
-**Building option 1**
+**OPTION 2 - Parts used**
 
-To build the first section you will place a UKS Pioneer Module (orbital) in the VAB. Then take an Adv. Inline Stabilizer and place it on the bottom of the Pioneer module, then place any docking port underneath the stabilizer part. Now place another docking port on top of the Pioneer Module. _( be aware of the orientation of the docking ports. any docking ports will work, I use the UKS Kerbitrail docking ports though)_
+* 1x UKS Pioneer Module (orbital)
+* 2x Kerbitrail Docking ports (UKS style docking ports, any docking ports can be used)
+* 1x OKS Power Distribution Unit: this is the OKS variant of the PDU.
+* 2x Life Support MiniPak (supplies) from USI-LS, Filled to 100% (TAC users sub for LS resource and waste storage)
+* 2x Life Support MiniPak (fertilizer) from USI-LS, Filled to 100% (TAC users will not have these. discussed later)
+* 1x Advanced inline Stabalizer
+
+-
+## <a name="build">Building Option 1 & 2
+
+To build the first section you will place a UKS Pioneer Module (orbital) in the VAB. Then take an Adv. Inline Stabilizer and place it on the bottom of the Pioneer module, then place any docking port underneath the stabilizer part. Now place another docking port on top of the Pioneer Module. _( be aware of the orientation of the docking ports. any docking ports will work, I use the UKS Kerbitrail docking ports though)_ 
+
+**(OPTION 2 ONLY. If you are going with Option 2 and using a PDU then you want to put the OKS PDU on top of the Pioneer Module instead of the docking port, then place the docking port on top of the PDU. The PDU will come filled with 250 Uranium it is best to leave it full.)**
+
+Next, find what I call the nameplates of the Pioneer module where it either has your mission flag, or it says "colony command center" in between these name plates there will be 3 panels that look like they have some ridges on them. Attach 2 Life Support MiniPaks (supplies) and 2 Life Support MiniPaks (fertilizer) on one of these panels using the symmetry function. If you are doing option 1 continue reading below.
+
+If you are doing option 2 with a PDU then make sure your section looks like the one in the picture and continue reading from [this point.](#opt2)
 
 Now find the nameplates on the Pioneer Module that has either your mission flag on it, or where it says "colony command center", and place 4 Gigantor XL solar panels near the bottom of this nameplate using the symmetry function. Now just above the solar panels place 4 Z-400 batteries using the symmetry function as well, these can be omitted if you feel like it as they are just some extra EC storage just in case. The Pioneer Module has 10k EC storage but the converter uses a lot of EC, depending on your orbit you may need a bit extra EC storage. _(note on solar panels: any panels can be used, just be sure you have enough EC generation to refill your EC when on the day side of Kerbin)_
 
-Next, in between where the batteries are there will be 3 panels that look like they have some ridges on them. Attach 2 Life Support MiniPaks (supplies) and 2 Life Support MiniPaks (fertilizer) on one of these panels using the symmetry function.
+---
 
-The Section you built for Option one should look similar to this. (TAC-LS users get as close as possible.)
+**Option 1**
+-
+The Section you built for Option 1 should look similar to the picture below. (TAC-LS users get as close as possible.)
+
+* Cost of this section will be between either 26,037 or 54,460 funds depending how much machinery you load (discussed in the pre-launch section)
+* The Mass of this section will be around either 6.471 tons or 13.271 tons, again depending on machinery present.
 
 <a href="http://tinypic.com?ref=1zedr4g" target="_blank"><img src="http://i62.tinypic.com/1zedr4g.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
-* Cost of this section will be between either 26,037 or 54,460 funds depending how much machinery you load (see below)
-* The Mass of this section will be around either 6.471 tons or 13.271 tons, again depending on machinery present.
+## <a name="opt2">Option 2
+
 
 ## <a name="pre1">Pre-Launch & Launch
 
@@ -115,10 +136,13 @@ Now choose your crew for the Launch, as noted 3 star Kerbals are best and Engine
 
 After launch when you get into either space or complete your orbital insertion,  extend your solar panels. Once you have achieved a stable orbit where you plan to park your station transfer over the two brave Kerbals you chose to live on this station. _(Unless you didn't like your Kerbals very much and launched with them already in the Pioneer)._ This is achieved by either right clicking the Hatch on your launch vehicle and selecting transfer next to the Kerbal you want, then clicking on the Pioneer Module. Or for more fun you could even EVA your Kerbals and space walk over, just watch out for those solar panels.
 
-Once you have the Kerbals in the Pioneer Module you want to click on the button where it says Start Greenhouse. This will turn on the greenhouse converter that will begin to recycle your mulch (wastes for TAC users) at roughly a 50% return, extending how long your initial supplies will last. This converter will drain around 6-7k EC when on the dark side of its orbit in a 125km orbit, its very power hungry.
- _(Note: I don't believe either USI-LS or TAC-LS accounts for recycling when reporting how long life support resources will actually last. They only report how long the current amount life support resource will last.)_
+Once you have the Kerbals in the Pioneer Module detach the base section from your launch craft. Now you can go ahead and de-orbit your launch vehicle and recover it, your kerbals should be fine for now. Once you have recovered your launch vehicle go to the tracking station and switch to your new station, and once the station loads click on the button next to where it says "Start Greenhouse". 
 
+This will turn on the greenhouse converter that will begin to recycle your mulch (wastes for TAC users) the Kerbals generate after using the supplies. This conversion operates at roughly a 50% return, extending how long your initial supplies will last. This converter will drain around 6-7k EC when on the dark side of its orbit in a 125km orbit, its very power hungry, but XL solar panels should fully refill your EC storage every time you are on the day side of your orbit.
 
+ _(Note: I don't believe either USI-LS or TAC-LS accounts for recycling when reporting how long life support resources will actually end up lasting. They only report how long the current amount life support resources present will last.)_
 
+**CONGRATULATIONS YOU JUST BUILT YOUR FIRST OKS BASE WITH UKS. EASY RIGHT?**
 
-## <a name="opt2">Option 2
+If you use Option 1 to start your base your next step should really be to unlock the OKS Power Distribution Unit if you use CTT before moving on to expanding your base. The reason for this is the extra converters you will end up running will eventually draw so much power that solar panels alone will have trouble keeping up with it. But you can always try moving on to the next section and using more solar panels and batteries instead.
+
