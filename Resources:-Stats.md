@@ -24,7 +24,7 @@ These will be covered separately, but the principles here apply to them as well.
 ## <a name="stats" />Resource Stats
 UKS relies on the Community Resource Pack to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types. Below you will find tables listing the Density, Cost, and Flow mode stats for resources used within UKS. There is also a short explanation of why each of these stats can be useful to players.
 
-_Cursive written_ resources can be harvested with drills. **Bold written** resources can only be delivered from the spaceport on Kerbin.
+Resources _in Italics_ can be harvested with drills. **Bold written** resources can only be delivered from the spaceport on Kerbin.
 
 ---
 ## <a name="resources-usils" />USI-LS Resources
