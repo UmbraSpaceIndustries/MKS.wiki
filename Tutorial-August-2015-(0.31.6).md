@@ -83,10 +83,10 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
 * USI-LS
   1. (insert expert advice here)
 
-## Now the why's (a.k.a. the specs). Skip to [[Launch|From launch to beyond Kerbin]] section to get started:
+## Now the why's (a.k.a. the specs). Skip to [Launch](#launch) section to get started:
 
 ### Spot:
-* If you're lucky enough as [BrutalRIP](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2041511&viewfull=1#post2041511) to find all resources in one place just go there and be happy. Now if you're more like a normal kerbal, aim now for a decent amount of water AND substrate while trying to maximizing other resources (specially MetalOre, Minerals).
+* If you're lucky enough as [BrutalRIP](http://forum.kerbalspaceprogram.com/threads/79588?p=2041511#post2041511) to find all resources in one place just go there and be happy. Now if you're more like a normal kerbal, aim now for a decent amount of water AND substrate while trying to maximizing other resources (specially MetalOre, Minerals).
 * If it's not possible to get both, I'd choose water.
  1. TAC-LS: you definitely need water in your first spot, or you may fail miserably faster than you think. The only option here is  packing 1 year worth of water and oxygen.
 * Refer to Stock Scanning/Scan Sat docs if you want to know how to find a nice spot.
@@ -127,7 +127,7 @@ Feel free to replace parts if you're confident you can find something equivalent
 
 ---- Get a separate page here
 
-# From launch to the first settlement
+# <a name="launch" />From launch to the first settlement
 
 ## On the launchpad
 * Right click the pioneer module, and make sure the "Vessel productivity" is greater than 0 (any number above 0.5 should be fine). If not, pick some less stupid kerbals, because these guys won't be able to build any single ship.
