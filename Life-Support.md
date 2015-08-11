@@ -58,7 +58,7 @@ Kolonization modules must be staffed and efficiency bonuses govern total through
 
 Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` consumed. `Mulch` needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as it's produced. `Mulch` can be immediately recycled back to `Supplies` using only `ElectricCharge` in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much `Mulch` as a single Kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
 
-![Life Support Production](https://www.dropbox.com/s/es0zlr3q0y1stnx/life-support-graph.svg?dl=1)
+![Life Support](https://www.dropbox.com/s/ld3ktezzsh7bjrg/Prod_LifeSupport.png?dl=1)
 
 ### <a name="usi-ls-flow">Resource Flow as of USI-LS 0.1.2 and UKS 0.31.4
 In terms of _economic efficiency_, the following recycling economies are possible:
