@@ -1,5 +1,5 @@
 * [Overview](#over)
-* [Overview](#over)
+* [Important Things](#important)
 * [Basic Description](#basic)
 * [Recommended Mods](#mods)
 * [Parts Used](#part)
