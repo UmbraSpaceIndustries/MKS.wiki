@@ -82,7 +82,7 @@ Design your storages so converters can cover about 5h of production without shuf
 
 [Quoting HarlyKin:](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2112633&viewfull=1#post2112633) If you have a rover under 3 tons with a pilot within range supplies will be moved in a just in time fashion until you build up your amount. You can check this is working by looking at the life support monitor (button is in the stock toolbar on the right). You will see the modules without supplies will stay at 0 to -5 sec of supplies then pulse back up. This is fine and normal. 
 
-See this page for [a visual representation of ranges](https://github.com/BobPalmer/MKS/wiki/Ranges)
+See this page for [a visual representation of ranges](https://github.com/BobPalmer/MKS/wiki/Logistic-Ranges)
 
 ## What's the best way to get specialized parts from scraping?
 If you're trying to scrap things to be reused on an inflatable workshop and get a message saying you ran out of space, try adding ILMs or Kontainers to the base that is doing the scraping. Built-in storage doesn't count.
