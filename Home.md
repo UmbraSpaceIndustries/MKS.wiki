@@ -79,7 +79,7 @@ For more information on the basics of how to build things with EPL and to downlo
 
 To get started it is recommended players read over the [Getting Started With UKS](https://github.com/BobPalmer/MKS/wiki/WIP-Getting-Started-with-UKS) page before starting to build bases. This page has some introductory information that will prove useful to new players, as well as some suggestions on how to learn various aspects. Of course this is just a recommendation and  you can start building bases on your own at anytime, or even by checking out the [Build Your First Base(OKS)](https://github.com/BobPalmer/MKS/wiki/WIP-Build-Your-First-Base-(OKS)) page if you want.
 
-Or for a slightly more advanced tutorial in building a MKS ground base, see this [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-August-2015-(0.31.6)) Please note this is currently a WIP but it has some great info already.
+Or for a slightly more advanced tutorial in building a MKS ground base with EPL, see this [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-August-2015-(0.31.6)) Please note this is currently a WIP but it has some great info already.
 
 GOOD LUCK DURING YOUR ADVENTURES WITH UKS!
 
