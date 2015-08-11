@@ -114,6 +114,13 @@ The Section you built for Option 1 should look similar to the picture below. (TA
 <a href="http://tinypic.com?ref=1zedr4g" target="_blank"><img src="http://i62.tinypic.com/1zedr4g.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 ## <a name="opt2">Option 2
+-
+The Section you built for Option 2 should like similar to the picture below. (TAC-LS users get as close as possible.)
+
+* Cost of this section will be between either 227,087 or 255,510 funds depending how much machinery you load (discussed in the pre-launch section)
+* The Mass of this section will be around either 13.434 tons or 20.233 tons, again depending on machinery present.
+
+<a href="http://tinypic.com?ref=123tta1" target="_blank"><img src="http://i59.tinypic.com/123tta1.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
 ## <a name="pre1">Pre-Launch & Launch
