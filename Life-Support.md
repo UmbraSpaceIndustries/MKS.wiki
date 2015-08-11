@@ -38,7 +38,7 @@ Kerbals can go 15 days without `Supplies` without incident. After 15 days, non-e
 * Life Support Tank (2.5): 4,500 `Supplies` (4,166 Kerbal-days), inline mount
 * Life Support Tank (3.75): 15,000 `Supplies` (13,888 Kerbal-days), inline mount
 * Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch` and `ElectricCharge`
-* Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `Fertilizer` and `ElectricCharge`
+* Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge` and optionally `Fertilizer`
 
 ### <a name="usi-parts">Parts in USI Kolonization Install
 USI Kolonization adds only one additional resource:
