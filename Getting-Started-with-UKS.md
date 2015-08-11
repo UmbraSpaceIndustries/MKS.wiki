@@ -58,7 +58,7 @@ Since most players will be using UKS with some form of life support like USI LS 
 It also tends to be very helpful to look at and even print out the [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)
 These give a visual representation of how production is accomplished between different UKS parts, and also helps as a handy reference to the "recipes" of different resources as well.
 
-Or you could just jump to [here](#learn) and try to learn how to build a base if you wanted. Some of it may be little clearer if you continued with the above suggestions thought.
+Or you could just jump to [here](#learn) and try to learn how to build a base if you wanted. Some of it may be not be as clear without looking over some of the suggested information first.
 
 ---
 
