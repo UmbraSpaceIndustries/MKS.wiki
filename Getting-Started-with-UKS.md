@@ -99,4 +99,4 @@ Hopefully you have looked over the above information and various parts pages, at
 
 See this tutorial to learn to build your first [orbital base](https://github.com/BobPalmer/MKS/wiki/WIP-Build-Your-First-Base-(OKS))
 
-For a slightly more advanced tutorial on building a ground base using EPL see this [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-August-2015-(0.31.6))
+For a slightly more advanced tutorial on building a ground base using EPL see this [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-August-2015-(0.31.6)) Please note this is a work in progress still, but it has some good info already.
