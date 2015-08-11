@@ -113,6 +113,8 @@ The Section you built for Option 1 should look similar to the picture below. (TA
 
 <a href="http://tinypic.com?ref=1zedr4g" target="_blank"><img src="http://i62.tinypic.com/1zedr4g.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
+-
+
 ## <a name="opt2">Option 2
 -
 The Section you built for Option 2 should like similar to the picture below. (TAC-LS users get as close as possible.)
