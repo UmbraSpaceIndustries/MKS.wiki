@@ -18,7 +18,7 @@ All MK-II modules are focused on general life support for your Kerbals and are n
 
 --- 
 
-_For information on resource production, please view this visual guide for all resource conversion processes available in UKS in the [Flowcharts page.](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts)_
+_For information on resource production, please view this visual guide for all resource conversion processes available in UKS in the [Flowcharts page.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)_
 
 _For a detailed description of how Life Support functions please see the  [[Life Support page|Life Support]] to understand how Kerbal life support works within UKS._
 
