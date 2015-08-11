@@ -100,7 +100,20 @@ The Section you built for Option one should look similar to this. (TAC-LS users 
 
 Before launching your new OKS base section you will need to decide how much machinery you want to start with. This is an important consideration for two reasons. First it will greatly increase the mass of the section you will need to lift into orbit, cost is somewhat irrelevant because you will eventually fill the part with machinery anyways. The Pioneer module will have its efficiency determined by how much machinery is present. The maximum amount is 2000, but the Pioneer comes with a default of 200 meaning it will work at 10% of what it is capable of. _(Note: Kerbal experience or stars, and profression type will also affect overall efficiency possible as noted in the [Important Things](#important) above.)_
 
-So decide how much machinery you want to start with (2000 is recommended) then choose your crew for the Launch, as noted 3 star Kerbals are best and Engineers are the best type. Chose a pilot who will fly your launch craft and return to Kerbin, and pick two others who will stay behind in the station once in orbit.
+So decide how much machinery you want to start with (2000 is recommended), then build a craft to launch this section into orbit. While building you need to decide what your final orbit will be so that you have enough delta-V to achieve this. I usually put my stations into an equatorial orbit of at least 125-150km or higher, as this usually helps for planning rendezvous when you launch the next sections, but the orbit choice is yours. 
+
+Since you have docking ports on the station section you have a choice of attaching it to your launch craft via another docking port, or a stack separator. _(Note: You may find having some RCS thrusters on your launch vehicle handy when you separate your craft from the station section.)_
+
+
+
+Now choose your crew for the Launch, as noted 3 star Kerbals are best and Engineers are the best type. Choose a pilot who will fly your launch craft and return to Kerbin, and pick two others who will stay behind in the station once in orbit
+
+**NOW LAUNCH !!!**
+
+After launch when you get into either space or complete your orbital insertion,  extend your solar panels. Once you have achieved a stable orbit where you plan to park your station transfer over the two brave Kerbals you chose to live on this station. _(Unless you didn't like your Kerbals very much and launched with them already in the Pioneer)._ This is achieved by either right clicking the Hatch on your launch vehicle and selecting transfer next to the Kerbal you want, then clicking on the Pioneer Module. Or for more fun you could even EVA your Kerbals and space walk over, just watch out for those solar panels.
+
+Once you have the Kerbals in the Pioneer Module you want to click on the button where it says Start Greenhouse.
+
 
 
 
