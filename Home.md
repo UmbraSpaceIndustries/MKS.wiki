@@ -1,4 +1,19 @@
-A community maintained documentation of USI Kolonization Systems.
+* [What is UKS?](#what)
+* [Design Goals of UKS](#goals)
+* [How it Works](#how)
+* [About Life Support](#ls)
+* [Extraplanetary Launchpads](#epl)
+* [Getting Started](#started)
+* [A Bit of UKS History](#history)
+
+---
+
+This page is just a quick overview of what UKS is about and some of the features.
+
+This is a community maintained documentation of USI Kolonization Systems. 
+
+
+[The UKS thread is located here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29)
 
 ***
 
@@ -8,63 +23,68 @@ A community maintained documentation of USI Kolonization Systems.
 
 ***
 
-### USI Kolonization System (UKS) product lines
+### <a name="what">What is UKS?
+
+**USI Kolonization System (UKS) product lines**
 
 A world leader in corrugated paper products, Umbra Space Industries is now applying their formidable boxing and packaging skills into a product line of both orbital and land-based colonization products for habitation, resource exploitation, and construction.
 
-### USI Kolonization System (UKS) product lines
+UKS introduces a series of parts specifically designed to build self-sustaining colonies and outposts.  While the parts can be used purely for aesthetics, the original design is to provide a richer gameplay experience through the extension of existing mods, or enhancement of career mode.  There are few main ways UKS can enhance gameplay:
 
-**Modular Kolonization System (MK-II):**
+---
 
-The original planetside series of colonization modules and connectivity parts designed to help build planetside colonies. These feature a very modular approach, high impact tolerances, and low initial launch weights.
+## <a name="goals">Design Goals of UKS:
 
-**Orbital Kolonization System (OKS):**
-
-An orbital version of the MK-II modules, this product line features interconnecting space station components designed to help create self-sustaining space stations, ideal for remote outposts where resupply poses significant difficulties. OKS can be seen as a prologue to MKS, since getting an initial colony set up in orbit is significantly easier than building one on the ground.
-
-**Modular Kolonization System (MK-III):**
-
-These larger modules focus on refining and manufacturing, and can be used for both orbital and ground outposts.
-
-**Modular Kolonization System (MK-V):**
-
-The latest addition to the UKS line of products, these are bigger but advanced versions of the MK-II and MK-III modules, and can be used as efficiency parts for MK-II and MK-III.
-
-### What it does:
-UKS introduces a series of parts specifically designed to build self-sustaining colonies and outposts.  While the parts can be used purely for aesthetics, the original design is to provide a richer gameplay experience through the extension of existing mods, or enhancement of career mode.  There are three main ways UKS can enhance gameplay:
-
-**Self-Sustaining Life Support**
-
-_As of KSP 1.0, (MKS release 0.30.0) USI-LS is the new default life support system._
-
-When used in conjunction with USI-LS (or, optionally, TAC-LS), UKS can help provide an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.  Once fully deployed, a planetary UKS colony can provide a closed life support loop for USI-LS/TAC-LS (orbital colonies will always have some degree of lossiness).
-
-**Enhanced Extraplanetary Launchpads production chain**
-
-Another aspect will be for players wishing to perform outpost construction or build other ships off-Kerbin.  Extraplanetary Launchpad integration does two things:
-* Adds and enhances OKS modules to support EL functionality
-* Dramatically changes the production chain, requiring multiple resources and intermediary goods
-
-Note that the existing EL parts will still be present.  It is recommended that these be removed by the player, with the exception of the survey stakes and the mallet (if using KIS) to save on RAM.
-
-**Funds generation for career mode**
-
-With the use of refineries and manufacturing, resources can be harvested and processed into a series of increasingly valuable finished goods.
-
-### Design goals:
 * Provide an option to build 100% self-sufficiency, but provide this at a significant cost in both time and effort in line with the reward.
 * Add the capability of having parts that can be launched as lightweight packages, then 'built out' in-situ.
 * Build a mechanism that forces part dependencies. For example, to get food the player must build a Kerbitat, which requires organics from an Aeroponics unit, and both of which require machinery generated by the fabrication module to operate.
-* Include resource exploitation through a mechanism that forces the player to choose their colonial sites carefully, and situate them with easy access to resources due to transportation costs.
+* Include resource exploitation through a mechanism that forces the player to choose their colonization sites carefully, and situate them with easy access to resources due to transportation costs.
 * Keep things at a fairly high abstraction level. The sweet spot of MKS is in construction and logistics management over a fairly abstracted system of resources.
 * Leverage existing add-ons where possible, and do this with minimal dependencies. The stock resource system is used to handle all generators and harvesters, and the Community Resource Pack (CRP) handles shared resources.
 
-### How it works:
+---
+## <a name="how">How it Works
+
 Players will plan and launch a series of modules, and interconnect these to form their colony. These can consist of both rigid modules and inflatables, each with a specific purpose. Because initial setup and the wide array of parts available in UKS can be daunting, a series of walkthroughs are being provided to get players started.
 
-One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each starts as a fairly light shell (less than two tons), but will need to be outfitted with different types of machinery to begin operation (up to a mass of around 20 tons). Players can choose to add this via the VAB (recommended for new players), ship the machinery in separately, or, in the end, build up enough infrastructure to manufacture their own machinery (advanced players).
+One of the centerpieces of MKS/OKS is the concept of 'kitting out' modules. Each starts as a fairly light shell (less than two tons), but will need to be outfitted with machinery to begin and continue operation (up to a mass of around 20 tons). Players can choose to add more via the VAB (recommended for new players), ship the machinery in separately, or, in the end build up enough infrastructure to manufacture their own machinery (advanced players). 
 
-The very best place to start is the [[Index|Index]] page
+A fully developed UKS base will provide the  life support resources for Kerbals to live, and will produce other resources that could be used to maintain the base, supply visiting craft, and to send back to Kerbin for recovery and more funds.
+
+---
+
+## <a name="ls">About Life Support
+
+**_As of KSP 1.0, (UKS release 0.30.0) USI-LS is the new default life support system for UKS. But TAC-LS is fully supported by UKS and any relevant parts automatically detect if TAC-LS is present and adjust accordingly. TAC-LS users will need to provide their own storage for TAC-LS resources though._**
+
+UKS users have an option to use USI-LS or TAC-LS with UKS. Using a life support mod with UKS can help provide an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried life support supplies, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.  Once fully developed, a planetary UKS colony can provide for a self sustaining support loop for USI-LS/TAC-LS. Due to the way UKS is designed orbital colonies will always have some degree of lossiness and need to be supported with periodic supplies from Kerbin or a nearby ground base.
+
+---
+
+## <a name="epl">Extraplanetary Launchpads
+
+Roverdude has built some UKS specific parts that are designed to match the UKS look and integrate the functions of the [Extraplanetary Launchpads mod](http://forum.kerbalspaceprogram.com/threads/59545-1-0-4-Extraplanetary-Launchpads-v5-2-2) (aka EPL) that is maintained by Taniwha.
+
+The UKS parts for EPL introduce an enhanced Extraplanetary Launchpads production chain. This changes the requirements to make rocket parts to be different from stock EPL. This aspect provides for players wishing to perform outpost construction or build other ships off-Kerbin.  The UKS version Extraplanetary Launchpad integration does two things:
+* Adds and enhances OKS modules to support EL functionality
+* Dramatically changes the production chain, requiring multiple resources and intermediary goods
+
+Using EPL with UKS requires players to download and install the EPL mod separately as UKS just makes parts to work with the mod. Please Note: that the existing EL parts will still be present once the mod is downloaded and installed. Most of these parts are duplicated by the UKS specific EPL parts. It is recommended that these parts be removed by the player, with the exception of the survey stakes and the mallet (if using KIS) to save on RAM. If you need help with this please ask in the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29)
+
+For more information on the basics of how to build things with EPL and to download EPL players should see the [EPL thread here.](http://forum.kerbalspaceprogram.com/threads/59545-1-0-4-Extraplanetary-Launchpads-v5-2-2) As a result of the changes made by UKS to the resource chain its asked that players using the UKS specific parts with EPL limit the question they ask strictly to How to build crafts and using the UI. Any questions about the UKS specific resource chain should be directed to the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29)
+
+---
+
+## <a name="started">Getting Started
+
+To get started it is recommended players read over the [Getting Started With UKS](https://github.com/BobPalmer/MKS/wiki/WIP-Getting-Started-with-UKS) page before starting to build bases. This page has some introductory information that will prove useful to new players, as well as some suggestions on how to learn various aspects. Of course this is just a recommendation and  you can start building bases on your own at anytime, or even by checking out the Your First Base page if you want. GOOD LUCK DURING YOUR ADVENTURES WITH UKS!
+
+---
+
+## <a name="history">A Bit of UKS History
+
+If any of you are interested in seeing a bit of the UKS history from previous versions feel free to check out some of the old tutorials here. It can be a bit interesting to see a few of the older parts and resources and see how things used to be in earlier versions of the mod. Most of the information here is very much out of date and is kept only for historical purposes.
+
 
 ### License:
 As stated here: https://github.com/BobPalmer/MKS#license
