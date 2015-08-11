@@ -37,7 +37,7 @@ Before venturing into UKS there are some terms new players should familiarize th
 
 **MKS** - This is now the more commonly used term to refer to any ground base built with UKS. And many of the UKS parts designated for ground use will have an MKS or (surface) tag on them, as orbital and ground bases have some slight differences between the way they work.
 
-**OKS** - This is the more commonly used term to refer to orbital bases built with UKS. Many of the the orbital versions of parts will have and OKS or (orbital) tag on them to help distinguish them from those used on the ground.
+**OKS** - This is the more commonly used term to refer to orbital bases built with UKS. Many of the the orbital versions of parts will have an OKS or (orbital) tag on them to help distinguish them from those used on the ground.
 
 **MK** - This is an abbreviation of the word MARK that you will see often in reference of parts classes in UKS. Such as MK-II or MK-III and others. This just refers to the purpose and form factor or look of parts and the class they are in. These were designated in the order they began to be created by Roverdude. Just because a part has a higher MK designation does not necessarily mean its a better part.
 
@@ -47,7 +47,7 @@ Before venturing into UKS there are some terms new players should familiarize th
 
 ## <a name="start">Where to Start
 
-It is highly recommended that you build your first base or two in a sandbox career. It helps a bit to build your first ground base near KSC to see how parts work together. Then players should build an orbital base in Kerbin orbit to get and understanding of how to work with life support in UKS before venturing further out in the solar system , as most life support mods don't require the Kerbals to use resources on Kerbin. 
+It is highly recommended that you build your first base or two in a sandbox career. It helps a bit to build your first ground base near KSC to see how parts work together. Then players should build an orbital base in Kerbin orbit to get an understanding of how to work with life support in UKS before venturing further out in the solar system , as most life support mods don't require the Kerbals to use resources on Kerbin. 
 
 Sandbox mode is recommended because of the penalties of Kerbals possibly dying, and due to the cost of building bases, as well as the science required to unlock parts. Career or Science mode saves tend to take many hours of play to progress and you don't want to ruin a game by trying to learn it in a current saved game. The choice is of course yours though.
 
@@ -57,6 +57,8 @@ Since most players will be using UKS with some form of life support like USI LS 
 
 It also tends to be very helpful to look at and even print out the [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)
 These give a visual representation of how production is accomplished between different UKS parts, and also helps as a handy reference to the "recipes" of different resources as well.
+
+Or you could just jump to [here](#learn) and try to learn how to build a base if you wanted. Some of it may be little clearer if you continued with the above suggestions thought.
 
 ---
 
