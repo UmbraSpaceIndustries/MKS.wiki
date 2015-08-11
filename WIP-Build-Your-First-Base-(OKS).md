@@ -179,6 +179,6 @@ Before proceeding further your base in Kerbin orbit should look similar to this 
  <a href="http://tinypic.com?ref=wlc183" target="_blank"><img src="http://i58.tinypic.com/wlc183.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 
-**COMING SOON !**
+**MORE COMING SOON !**
 
 
