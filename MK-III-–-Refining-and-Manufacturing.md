@@ -34,7 +34,7 @@ Fuel Refinery's get a direct workload efficiency boost from Comm-Labs. The MK-II
 
 Can store parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-![Fuel Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_fuel_refinery.svg)
+![Fuel Refining](https://www.dropbox.com/s/ihqsd9oi4saeuf5/Prod_FuelRefinery.png?dl=1)
 
 **LFO Converter Production** (at 100% workload efficiency):
 
@@ -112,7 +112,7 @@ Refinery's get a direct workload efficiency boost from Smelters, Sifters and Inf
 
 Can store parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-![Refinery Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_refinery.svg)
+![Refining](https://www.dropbox.com/s/qjafvpwqeysxk0s/Prod_Refinery.png?dl=1)
 
 **Metals Converter Production** (at 100% workload efficiency):
 
@@ -168,7 +168,7 @@ Fabricators get a direct workload efficiency boost from Inflatable Workspaces an
 
 Can store parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-![Fabrication Production](https://dl.dropboxusercontent.com/u/18795087/KSP/uksWiki/prod_fabrication.svg)
+![Fabrication](https://www.dropbox.com/s/2f2amhlem6pbp6h/Prod_Fabrication.png?dl=1)
 
 **RocketParts Converter Production** (at 100% workload efficiency):
 
