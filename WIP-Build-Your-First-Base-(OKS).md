@@ -31,29 +31,33 @@ None of the mods listed here are required by any means to build the OKS base des
 **Recommended Mods:**
 * [USI-LS](http://forum.kerbalspaceprogram.com/threads/116790) For adding life support requirements to kerbals
 * [TAC-LS](http://forum.kerbalspaceprogram.com/threads/40667-1-0-2-TAC-Life-Support-v0-11-1-20-5Apr) another option for adding life support requirements. _(Fully supported, except players must use their own TAC-LS storage for the TAC-LS resources.)_
+* [Navy Fish Docking Alignment](http://forum.kerbalspaceprogram.com/threads/43901-1-0-x-Docking-Port-Alignment-Indicator-(Version-6-2-Updated-05-04-2015)) Very handy tool to help with docking ships manually.
+* Kerbal Joint Reinforcement Stiffens joints on your spacecraft to help avoid them acting like floppy noodles, especially with heavy cargo loads attached
 
-* One of the following mods to help with stats like delta-v and TWR when building craft,
-  as well as detailed orbital information.
+One of the following mods to help with stats like delta-v and TWR when building craft, as well as detailed 
+orbital information.
+
 * [Kerbal Engineer](http://forum.kerbalspaceprogram.com/threads/18230-1-0-4-Kerbal-Engineer-Redux-v1-0-18-0)
+
 OR
 * [Void](http://forum.kerbalspaceprogram.com/threads/54533-1-0-VOID-0-18-3-Vessel-Orbital-Informational-Display)
+
 OR
 * [Mechjeb]( http://forum.kerbalspaceprogram.com/threads/124336-PART-1-0-4-Anatid-Robotics-MuMech-MechJeb-Autopilot-v2-5-3-(July-6th)) (can also be used to automate things such as rendezvous and docking if desired.)
 
-* [Navy Fish Docking Alignment](http://forum.kerbalspaceprogram.com/threads/43901-1-0-x-Docking-Port-Alignment-Indicator-(Version-6-2-Updated-05-04-2015)) Very handy tool to help with docking ships manually.
-* Kerbal Joint Reinforcement Stiffens joints on your spacecraft to help avoid them acting like floppy noodles, especially with heavy cargo loads attached
+
 
 ---
 
 ## <a name="part">Parts Used
 
-All parts used in this guide may not be required, any parts not required will be noted as such. Some parts could be substituted for similar parts with the same purpose, though it's recommended players use the parts that are used in the tutorial to make it easier to follow. All parts listed come from the UKS mod, USI_LS, or stock KSP. No other mods are needed for these parts. If you are using TAC-LS with this tutorial then you will need to substitute in similar TAC-LS storage parts when noted.
+All parts used in this guide may not be required, any parts not required will be noted as such. Some parts could be substituted for similar parts with the same purpose, though it's recommended players use the parts that are used in the tutorial to make it easier to follow. All parts listed come from the UKS mod, USI-LS, or stock KSP. No other mods are needed for these parts. If you are using TAC-LS with this tutorial then you will need to substitute in similar TAC-LS storage parts when noted.
 
 ---
 
 ## <a name="first">Your First Base
 
-Now on to building your very firs OKS base with UKS. Below is a listing of the parts you will use for this step. Not there are two options to building your first base. Option 1 can be used by any player if desired, but is presented here for CTT users that may not have unlocked all parts, specifically the PDU.
+Now on to building your very first OKS base with UKS. Below is a listing of the parts you will use for this step. Note there are two options to building your first base. Option 1 can be used by any player if desired, but is presented here for CTT users that may not have unlocked all parts, specifically the PDU. Option 2 can be used by any player, even CTT users but only if they have also unlocked the PDU.
 
 **OPTION 1 - parts used**
 
