@@ -21,11 +21,11 @@ _Note: With version 1.0 KSP has introduced stock `Ore` resource and a basic reso
 
 ---
 
-For information on resource production, please view this visual guide for all resource conversion processes available in UKS in the [Flowcharts](https://github.com/BobPalmer/MKS/wiki/WIP-Resource-Flowcharts) page.
+For information on resource production, please view this visual guide for all resource conversion processes available in UKS in the [Flowcharts](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts) page.
 
 For detailed information on dealing with Life Support with UKS visit the [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support) page.
 
-For detailed information on the stats of all UKS Resources visit the [Resource Stats Page.](https://github.com/BobPalmer/MKS/wiki/WIP-Resources:-Stats)
+For detailed information on the stats of all UKS Resources visit the [Resource Stats Page.](https://github.com/BobPalmer/MKS/wiki/Resources:-Stats)
 
 ---
 
