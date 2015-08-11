@@ -81,6 +81,7 @@ Now on to building your very first OKS base with UKS. Below is a listing of the 
 
 -
 **Building option 1**
+
 To build the first section you will place a UKS Pioneer Module (orbital) in the VAB. Then take an Adv. Inline Stabilizer and place it on the bottom of the Pioneer module, then place any docking port underneath the stabilizer part. Now place another docking port on top of the Pioneer Module. _( be aware of the orientation of the docking ports. any docking ports will work, I use the UKS Kerbitrail docking ports though)_
 
 Now find the nameplates on the Pioneer Module that has either your mission flag on it, or where it says "colony command center", and place 4 Gigantor XL solar panels near the bottom of this nameplate using the symmetry function. Now just above the solar panels place 4 Z-400 batteries using the symmetry function as well, these can be omitted if you feel like it as they are just some extra EC storage just in case. The Pioneer Module has 10k EC storage but the converter uses a lot of EC, depending on your orbit you may need a bit extra EC storage. _(note on solar panels: any panels can be used, just be sure you have enough EC generation to refill your EC when on the day side of Kerbin)_
@@ -114,7 +115,8 @@ Now choose your crew for the Launch, as noted 3 star Kerbals are best and Engine
 
 After launch when you get into either space or complete your orbital insertion,  extend your solar panels. Once you have achieved a stable orbit where you plan to park your station transfer over the two brave Kerbals you chose to live on this station. _(Unless you didn't like your Kerbals very much and launched with them already in the Pioneer)._ This is achieved by either right clicking the Hatch on your launch vehicle and selecting transfer next to the Kerbal you want, then clicking on the Pioneer Module. Or for more fun you could even EVA your Kerbals and space walk over, just watch out for those solar panels.
 
-Once you have the Kerbals in the Pioneer Module you want to click on the button where it says Start Greenhouse.
+Once you have the Kerbals in the Pioneer Module you want to click on the button where it says Start Greenhouse. This will turn on the greenhouse converter that will begin to recycle your mulch (wastes for TAC users) at roughly a 50% return, extending how long your initial supplies will last. This converter will drain around 6-7k EC when on the dark side of its orbit in a 125km orbit, its very power hungry.
+ _(Note: I don't believe either USI-LS or TAC-LS accounts for recycling when reporting how long life support resources will actually last. They only report how long the current amount life support resource will last.)_
 
 
 
