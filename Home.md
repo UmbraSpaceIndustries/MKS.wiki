@@ -13,13 +13,13 @@ This page is just a quick overview of what UKS is about and some of the features
 This is a community maintained documentation of USI Kolonization Systems. 
 
 
-[The UKS thread is located here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29)
+[The UKS thread is located here.](http://forum.kerbalspaceprogram.com/threads/79588)
 
 ***
 
 **Restructuring in progress ... Before editing this wiki, we kindly ask you, to have a look at this forumpost:**
 
-**http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2127319&viewfull=1#post2127319**
+**http://forum.kerbalspaceprogram.com/threads/79588?p=2127319#post2127319**
 
 ***
 
@@ -63,25 +63,25 @@ UKS users have an option to use USI-LS or TAC-LS with UKS. Using a life support 
 
 ## <a name="epl">Extraplanetary Launchpads
 
-Roverdude has built some UKS specific parts that are designed to match the UKS look and integrate the functions of the [Extraplanetary Launchpads mod](http://forum.kerbalspaceprogram.com/threads/59545-1-0-4-Extraplanetary-Launchpads-v5-2-2) (aka EPL) that is maintained by Taniwha.
+Roverdude has built some UKS specific parts that are designed to match the UKS look and integrate the functions of the [Extraplanetary Launchpads mod](http://forum.kerbalspaceprogram.com/threads/59545) (aka EPL) that is maintained by Taniwha.
 
 The UKS parts for EPL introduce an enhanced Extraplanetary Launchpads production chain. This changes the requirements to make rocket parts to be different from stock EPL. This aspect provides for players wishing to perform outpost construction or build other ships off-Kerbin.  The UKS version Extraplanetary Launchpad integration does two things:
 * Adds and enhances OKS modules to support EL functionality
 * Dramatically changes the production chain, requiring multiple resources and intermediary goods
 
-Using EPL with UKS requires players to download and install the EPL mod separately as UKS just makes parts to work with the mod. Please Note: that the existing EL parts will still be present once the mod is downloaded and installed. Most of these parts are duplicated by the UKS specific EPL parts. It is recommended that these parts be removed by the player, with the exception of the survey stakes and the mallet (if using KIS) to save on RAM. If you need help with this please ask in the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29)
+Using EPL with UKS requires players to download and install the EPL mod separately as UKS just makes parts to work with the mod. Please Note: that the existing EL parts will still be present once the mod is downloaded and installed. Most of these parts are duplicated by the UKS specific EPL parts. It is recommended that these parts be removed by the player, with the exception of the survey stakes and the mallet (if using KIS) to save on RAM. If you need help with this please ask in the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588)
 
-For more information on the basics of how to build things with EPL and to download EPL players should see the [EPL thread here.](http://forum.kerbalspaceprogram.com/threads/59545-1-0-4-Extraplanetary-Launchpads-v5-2-2) As a result of the changes made by UKS to the resource chain its asked that players using the UKS specific parts with EPL limit the question they ask strictly to How to build crafts and using the UI. Any questions about the UKS specific resource chain should be directed to the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29)
+For more information on the basics of how to build things with EPL and to download EPL players should see the [EPL thread here.](http://forum.kerbalspaceprogram.com/threads/59545) As a result of the changes made by UKS to the resource chain its asked that players using the UKS specific parts with EPL limit the question they ask strictly to How to build crafts and using the UI. Any questions about the UKS specific resource chain should be directed to the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588)
 
 ---
 
 ## <a name="started">Getting Started
 
-To get started it is recommended players read over the [Getting Started With UKS](https://github.com/BobPalmer/MKS/wiki/Getting-Started-with-UKS) page before starting to build bases. This page has some introductory information that will prove useful to new players, as well as some suggestions on how to learn various aspects. Of course this is just a recommendation and  you can start building bases on your own at anytime, or even by checking out the some of the tutorials below.
+To get started it is recommended players read over the [[Getting Started with UKS]] page before starting to build bases. This page has some introductory information that will prove useful to new players, as well as some suggestions on how to learn various aspects. Of course this is just a recommendation and  you can start building bases on your own at anytime, or even by checking out the some of the tutorials below.
 
-For a tutorial on building an orbital base see the [Build Your First Base(OKS) page.](https://github.com/BobPalmer/MKS/wiki/WIP-Build-Your-First-Base-(OKS))
+For a tutorial on building an orbital base see the [[Build Your First Base (OKS)|WIP Build Your First Base (OKS)]] page.
 
-Or for a slightly more advanced tutorial in building a MKS ground base with EPL, see this [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-August-2015-(0.31.6)) Please note this is currently a WIP but it has some great info already.
+Or for a slightly more advanced tutorial in building a MKS ground base with EPL, see this [[Tutorial|Tutorial-August-2015-(0.31.6)]]. Please note this is currently a WIP but it has some great info already.
 
 GOOD LUCK DURING YOUR ADVENTURES WITH UKS!
 
