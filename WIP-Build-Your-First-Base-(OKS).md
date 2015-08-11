@@ -1,8 +1,10 @@
 * [Overview](#over)
+* [Overview](#over)
 * [Basic Description](#basic)
 * [Recommended Mods](#mods)
 * [Parts Used](#part)
 * [Your First Base](#first)
+   * [Option 1](#opt1)
 
 ---
 
@@ -10,7 +12,12 @@
 
 This tutorial will present players with a guide to building their first orbital base with UKS. This guide will focus only on the UKS parts needed to construct an OKS base from the very early stages to a completed OKS style base. The construction of OKS bases vary slightly from a ground (MKS) base, and also uses significantly less parts. Also be aware that there are many different ways to go about building and designing any type of base in UKS. This just presents a basic version that will satisfy the needs of the Kerbals in orbit. Please remember that OKS bases will never become permanently self sustaining, and will always end up needing periodic resupply from Kerbin or a nearby MKS base.
 
+---
+## <a name="important">Important Things
+
 Its a good idea for players to have some understanding of how life support is handled within UKS by looking over the [Life Support page.](https://github.com/BobPalmer/MKS/wiki/Life-Support)
+
+Also several factors determine the overall efficiency of the UKS modules you will be using here. Among them are the amount of machinery, the experience level or stars of Kerbals, and what profession type the Kerbals are. It is best to have all Kerbals that are 3 star Engineers except where noted. At the very least its best to have 3 star Kerbals of any profession. Engineers are the best profession, followed by scientists, then pilots. For more about this see the [[Efficiency and Load|Efficiency-and-Load]] page.
 
 Also it may help to have a copy of the [Resource Conversion Flowcharts](https://github.com/BobPalmer/MKS/wiki/WIP-Resources:-Conversion-Flowcharts) handy as well, as a visual guide to how the resources are produced within any base.
 
@@ -59,6 +66,8 @@ All parts used in this guide may not be required, any parts not required will be
 
 Now on to building your very first OKS base with UKS. Below is a listing of the parts you will use for this step. Note there are two options to building your first base. Option 1 can be used by any player if desired, but is presented here for CTT users that may not have unlocked all parts, specifically the PDU. Option 2 can be used by any player, even CTT users but only if they have also unlocked the PDU.
 
+## <a name="opt1">Option 1
+
 **OPTION 1 - parts used**
 
 * 1x UKS Pioneer Module (orbital) _(make sure you use the orbital variant)_
@@ -71,12 +80,22 @@ Now on to building your very first OKS base with UKS. Below is a listing of the 
 
 -
 **Building option 1**
-To build the first section you will place a UKS Pioneer Module (orbital) in the VAB. Then take an Adv. Inline Stabilizer and place it on the bottom of the Pioneer module, then place any docking port underneath the stabilizer part. Now place another docking port on top of the Pioneer Module. _(any docking ports will work, I use the UKS Kerbitrail docking ports though)_
+To build the first section you will place a UKS Pioneer Module (orbital) in the VAB. Then take an Adv. Inline Stabilizer and place it on the bottom of the Pioneer module, then place any docking port underneath the stabilizer part. Now place another docking port on top of the Pioneer Module. _( be aware of the orientation of the docking ports. any docking ports will work, I use the UKS Kerbitrail docking ports though)_
 
 Now find the nameplates on the Pioneer Module that has either your mission flag on it, or where it says "colony command center", and place 4 Gigantor XL solar panels near the bottom of this nameplate using the symmetry function. Now just above the solar panels place 4 Z-400 batteries using the symmetry function as well, these can be omitted if you feel like it as they are just some extra EC storage just in case. The Pioneer Module has 10k EC storage but the converter uses a lot of EC, depending on your orbit you may need a bit extra EC storage. _(note on solar panels: any panels can be used, just be sure you have enough EC generation to refill your EC when on the day side of Kerbin)_
 
 Next, in between where the batteries are there will be 3 panels that look like they have some ridges on them. Attach 2 Life Support MiniPaks (supplies) and 2 Life Support MiniPaks (fertilizer) on one of these panels using the symmetry function.
 
-Your part for Option one should look similar to this. (TAC-LS users get as close as possible.)
+The Section you built for Option one should look similar to this. (TAC-LS users get as close as possible.)
 
 <a href="http://tinypic.com?ref=1zedr4g" target="_blank"><img src="http://i62.tinypic.com/1zedr4g.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+* Cost of this section will be between either 26,037 or 54,460 funds depending how much machinery you load (see below)
+* The Mass of this section will be around either 6.471 tons or 13.271 tons, again depending on machinery present.
+
+## <a name="pre1">Pre-Launch
+Before launching your new OKS base section you will need to decide how much machinery you want to start with. This is and important consideration for two reasons. First it will greatly increase the mass of the section you will need to lift into orbit, cost is somewhat irrelevant because you will eventually fill the part with machinery anyways. The Pioneer module will have its efficiency determined by how much machinery is present. The maximum amount is 2000. The Pioneer comes with a default of 200 meaning it will work at 10% of what it is capable of. _(Note: Kerbal experience or stars, and profression type will also affect overall efficiency possible as noted in the [Important Things](#important) above.)_
+
+
+
+## <a name="opt2">Option 2
