@@ -57,28 +57,27 @@ These give a visual representation of how production is accomplished between dif
 
 All UKS parts have been given a class designation based mostly on their purpose and form factor, or look. Most of the more advanced base will have a mixture of all MK class of parts in them as they tend to work together. The best place to start is by learning what parts each class consists of by reading the short description of each class below and visiting their respective pages listed. Its good to read the short descriptions of every class below, and then if you like you can just read the MK-II parts page as they will be the initial UKS parts you encounter. Then you can come back and learn about the various other classes of parts as you progress through learning to build.
 
-**Modular Kolonization System (MK-II MKS):**
+**MK-II Parts:** 
 
-The original planetside series of colonization modules and connectivity parts designed to help build planetside colonies. These feature a very modular approach, high impact tolerances, and low initial launch weights. MK-II parts are focused on life-support and keeping your Kerbals alive.
+These are the first class of parts players should become familiar with as they will often be the first parts they use. These parts are focused on Life Support functions and come in two varieties designated for either ground (MKS) or Orbital (OKS) situations. 
 
-**Orbital Kolonization System (MK-II OKS):**
+The MKS versions of the MK-II parts are the original planetside series of colonization modules and connectivity parts designed to help build planetside colonies. These feature a very modular approach, high impact tolerances, and low initial launch weights. MKS bases are capable of mining raw resources and therefore are ideal for remote outposts where resupply poses significant difficulties, as well as supplying nearby orbital bases.
 
-An orbital version of the MK-II modules, this product line features interconnecting space station components designed to help create self-sustaining space stations, ideal for remote outposts where resupply poses significant difficulties. OKS can be seen as a prologue to MKS, since getting an initial colony set up in orbit is significantly easier than building one on the ground. OKS MK-II parts are also focused on life-support and keeping your Kerbals alive.
+The OKS versions of the MK-II parts are orbital versions of the MK-II modules, this product line features interconnecting space station components designed to help create semi reliant space stations. OKS can be seen as a prologue to MKS, since getting an initial colony set up in orbit is significantly easier than building one on the ground. All OKS space stations will need periodic resupply from either Kerbin or a nearby MKS base as they are not capable of being completely self sustaining.
 
+All these parts are explained in a little more detail along with a short description of why they are useful in the [MK-II-Life Support page.](https://github.com/BobPalmer/MKS/wiki/WIP-MK-II-Parts)
 
-These parts are explained in a little more detail along with a short description of why they are useful in the [MK-II-Life Support page.](https://github.com/BobPalmer/MKS/wiki/WIP-MK-II-Parts)
+**MK-III Parts:**
 
-**Modular Kolonization System (MK-III):**
+These are larger modules than the MK-II and can be used for both orbital and ground outposts, but are much more suited to ground bases as they require constant supplies of raw materials to function. The MK-III parts are focused on refining and manufacturing secondary resources beyond life support to create things to keep your base functioning as well as fuels and other products. These are usually used on most MKS bases and some OKS bases, depending on what reasons you build your base for. 
 
-These larger modules than the MK-II and can be used for both orbital and ground outposts. The MK-III parts are focused on refining and manufacturing secondary resources beyond life support to create things to keep your base functioning as well as fuels and other things. There are usually used on most bases depending on what reasons you build your base for. 
+These parts are explained in a little more detail along with a short description of why they are useful in the [MK-III-Refining and Manufacturing page.](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing)
 
-These parts are explained in a little more detail along with a short description of why they are useful in the MK-III page.
+**MK-V Parts:**
 
-**Modular Kolonization System (MK-V):**
+These are the latest addition to the UKS line of products, the MK-V parts are meant to be a small set of parts geared towards the initial building of ground bases. These parts combine many aspects of the MK-II and MK-III parts into a single yet usually less efficient part. They are very versatile to use for early ground base construction as the offer many functions in less parts to start with, and eventually become parts that increase the production of the MK-II and MK-III MKS parts on the ground.
 
-The latest addition to the UKS line of products, the MK-V parts are meant to be a small set of parts geared towards the initial building of ground bases. These parts combine many aspects of the MK-II and MK-III parts into a single yet usually less efficient part. They are very versatile to use for early ground base construction and eventually become parts that increase the production of the MK-II and MK-III MKS parts on the ground.
-
-These parts are explained in a little more detail along with a short description of why they are useful in the MK-V page.
+These parts are explained in a little more detail along with a short description of why they are useful in the [MK-V-Exploration page.](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration)
 
 ---
 
