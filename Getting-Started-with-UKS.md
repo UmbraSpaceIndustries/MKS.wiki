@@ -39,7 +39,7 @@ Before venturing into UKS there are some terms new players should familiarize th
 
 **OKS** - This is the more commonly used term to refer to orbital bases built with UKS. Many of the the orbital versions of parts will have and OKS or (orbital) tag on them to help distinguish them from those used on the ground.
 
-**MK** - This is an abbreviation of the word MARK that you will see often in reference of parts classes in UKS. Such as MK-II or MK-III and others. This just refers to the purpose and form factor or look of parts and the class they are in and were designated in the order they began to be created by Roverdude. Just because a part has a higher MK designation does not necessarily mean its a better part.
+**MK** - This is an abbreviation of the word MARK that you will see often in reference of parts classes in UKS. Such as MK-II or MK-III and others. This just refers to the purpose and form factor or look of parts and the class they are in. These were designated in the order they began to be created by Roverdude. Just because a part has a higher MK designation does not necessarily mean its a better part.
 
 **Converter** - This refers to functions of any UKS part that can transform some resource into another resource which are used for various forms of production with UKS bases.
 
