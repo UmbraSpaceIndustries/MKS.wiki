@@ -49,13 +49,13 @@ Before venturing into UKS there are some terms new players should familiarize th
 
 It is highly recommended that you build your first base or two in a sandbox career. It helps a bit to build your first ground base near KSC to see how parts work together. Then players should build an orbital base in Kerbin orbit to get and understanding of how to work with life support in UKS before venturing further out in the solar system , as most life support mods don't require the Kerbals to use resources on Kerbin. 
 
-Sandbox mode is recommended because of the penalties of Kerbals possibly dying, and due to the cost of building bases, as well as the science required to unlock parts. Career or Science mode saves tend to take many hours of play to progress and you don't want to run a game by trying to learn it in a current saved game. The choice is of course yours though.
+Sandbox mode is recommended because of the penalties of Kerbals possibly dying, and due to the cost of building bases, as well as the science required to unlock parts. Career or Science mode saves tend to take many hours of play to progress and you don't want to ruin a game by trying to learn it in a current saved game. The choice is of course yours though.
 
-It's also recommended that players familiarize themselves with the different parts and their functions. The next section below has a basic description of the different class or MK of parts in UKS along with a link to their pages that would be beneficial to look over before going too far, but this is just a recommendation before jumping straight into UKS.
+It's also recommended that players familiarize themselves with the different parts and their functions. The next section below has a basic description of the different class, or MK, of parts in UKS along with a link to their pages that would be beneficial to look over before going too far. Again this is just a recommendation before jumping straight into UKS.
 
-Since most players will be using UKS with some form of life support like USI LS or TAC-LS it is also a good idea to read over the life support page to get some understanding of how life support is handled within UKS, if you will be using one of these life support mod.
+Since most players will be using UKS with some form of life support like USI LS or TAC-LS it is also a good idea to read over the [life support page](https://github.com/BobPalmer/MKS/wiki/Life-Support) to get some understanding of how life support is handled within UKS, if you will be using one of these life support mods.
 
-It also tends to be very helpful to look at and even print out the [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/WIP-Resources:-Conversion-Flowcharts)
+It also tends to be very helpful to look at and even print out the [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)
 These give a visual representation of how production is accomplished between different UKS parts, and also helps as a handy reference to the "recipes" of different resources as well.
 
 ---
