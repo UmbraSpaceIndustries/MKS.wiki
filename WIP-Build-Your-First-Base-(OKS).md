@@ -20,7 +20,7 @@ Hopefully players will also have a decent familiarity with all of the parts and 
 
 ## <a name="basic">Basic Description
 
-The OKS station you will build with this base will be a straightforward cigar shaped base. It will be a long, narrow, cylindrically shaped base with all modules stacked end to end. It is not the most aesthetically pleasing base, nor the only way to design an OKS base. It will simply explain the basics of what is required to build a base from the very first module to adding more efficient modules. This is also not the only way one can go about building an OKS base, and depending on the skill level of the player, some steps can be combined depending of launch craft construction. This tutorial will focus only on building the base itself, not on any type of craft to launch the modules. Launch craft design is left up to the players, as this is part of what KSP is about, making your own spacecraft. If you feel you need help with launch designs feel free to ask in the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29) 
+The OKS station you will build with this guide will be located in Kerbin orbit and  will be a straightforward cigar shaped base. It will be a long, narrow, cylindrically shaped base with all modules stacked end to end. It is not the most aesthetically pleasing base, nor the only way to design an OKS base. It will simply explain the basics of what is required to build a base from the very first module to adding more efficient modules. This is also not the only way one can go about building an OKS base, and depending on the skill level of the player some steps can be combined depending of launch craft construction. This tutorial will focus only on building the base itself, not on any type of craft to launch the modules. Launch craft design is left up to the players as this is part of what KSP is about, making your own spacecraft. If you feel you need help with launch designs feel free to ask in the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29) 
 
 ---
 
@@ -57,13 +57,22 @@ Now on to building your very firs OKS base with UKS. Below is a listing of the p
 
 **OPTION 1 - parts used**
 
-* 1x UKS Pioneer Module (orbital)
+* 1x UKS Pioneer Module (orbital) _(make sure you use the orbital variant)_
 * 2x Kerbitrail Docking ports. (UKS style docking ports, any docking ports can be used)
 * 4x Gigantor XL Solar Array (stock part, any solar panels can be used, more generation is better though)
-* 4x Z-400 Battery (stock part)
+* 4x Z-400 Battery (stock part, not absolutely required)
 * 2x Life Support MiniPak (supplies) from USI-LS, Filled to 100% (TAC users sub LS storage)
 * 2x Life Support Minipak (Fertilizer) from USI-LS, Filled to 100% (TAC users sub LS waste storage)
 * 1x Advanced Inline Stabalizer (stock part)
 
 -
 **Building option 1**
+To build the first section you will place a UKS Pioneer Module (orbital) in the VAB. Then take an Adv. Inline Stabilizer and place it on the bottom of the Pioneer module, then place any docking port underneath the stabilizer part. Now place another docking port on top of the Pioneer Module. _(any docking ports will work, I use the UKS Kerbitrail docking ports though)_
+
+Now find the nameplates on the Pioneer Module that has either your mission flag on it, or where it says "colony command center", and place 4 Gigantor XL solar panels near the bottom of this nameplate using the symmetry function. Now just above the solar panels place 4 Z-400 batteries using the symmetry function as well, these can be omitted if you feel like it as they are just some extra EC storage just in case. The Pioneer Module has 10k EC storage but the converter uses a lot of EC, depending on your orbit you may need a bit extra EC storage. _(note on solar panels: any panels can be used, just be sure you have enough EC generation to refill your EC when on the day side of Kerbin)_
+
+Next, in between where the batteries are there will be 3 panels that look like they have some ridges on them. Attach 2 Life Support MiniPaks (supplies) and 2 Life Support MiniPaks (fertilizer) on one of these panels using the symmetry function.
+
+Your part for Option one should look similar to this. (TAC-LS users get as close as possible.)
+
+<a href="http://tinypic.com?ref=1zedr4g" target="_blank"><img src="http://i62.tinypic.com/1zedr4g.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
