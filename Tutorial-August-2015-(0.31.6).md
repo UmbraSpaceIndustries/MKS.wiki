@@ -40,6 +40,7 @@ You can still have fun reading and discover all the specific MKS functionalities
  1. It can really be critical to install Smart Parts if you choose to use TAC-LS. It has a fuel valve that can be used to dump excess resources, it can be handy if your converters stop getting you food because there's no more room for converting water/oxygen. Don't worry you won't need it from the start.
 * ObiVanDamme workshop. It's like EPL for single parts (up to 2000L). Handy for printing whatever you asked Jeb to pack but he wasn't listening.
  1. Don't worry, you can eventually build a single part vessel with EPL.
+* If you don't like stock fuel refining you can try Karbonite or Biomass.
 
 This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as well.
 
@@ -126,14 +127,13 @@ Feel free to replace parts if you're confident you can find something equivalent
 
 ---- Get a separate page here
 
-# From launch to beyond Kerbin
-## Phase 1
+# From launch to the first settlement
 
-### On the launchpad
+## On the launchpad
 * Right click the pioneer module, and make sure the "Vessel productivity" is greater than 0 (any number above 0.5 should be fine). If not, pick some less stupid kerbals, because these guys won't be able to build any single ship.
  1. Ignore this info if you didn't install EPL and will send new vessels whenever you want to expand your base, instead of building them on site.
 
-### In orbit and later
+## In orbit and later
 * Power Pack facts:
  1. Right click on your Power Pack and turn it on!
  1. It needs at least 1 crew on the same vessel for it to work. And when that's an engineer you get wireless transmission for nearby MKS converters (I wonder if they contain Tesla Coils?)
@@ -148,7 +148,7 @@ Feel free to replace parts if you're confident you can find something equivalent
 
 Effectiveness will impact how fast your greenhouse will work. If you get 200% it means you'll produce enough for feeding 4 kerbals. On the other hand, if you don't have enough machinery it will work proportionally slower. Refer to the (insert link to Effectiveness) for a thorough information on it.
 
-### After Landing:
+## After Landing:
 Land on your chosen spot, and start having fun
 * MKS facts: you can EVA an engineer and whenever you get close to a particular part (about 5m?), right click on it.
  1. You should see a button for scraping, that will allow you to turn that part into recyclables at a 75% loss ratio. You can also ??? and convert them into specialized parts, which is a special resource that can't be produced outside KSC. More detail on those later.
@@ -160,6 +160,7 @@ Land on your chosen spot, and start having fun
  1. This is the simplest way of mining on another body: it's a shovel!
  1. It can get you water, substrate, minerals and metallic ore to get your base started! Just be careful to get a spot with at least 2.5% concentration, and make sure to have enough storage for it
  1. You need a scientist to operate a sifter.
+ 1. (expert advice on flow: I know I don't need to put containers side by side with the sifter, can someone offer a nicer explanation here?)
 * TAC-LS important info:
  1. turn on the water sifter. If you can't get water out of it go choose another spot immediately. Turn on the Soil Sample System and check the map, maybe you can find a slightly better spot close to you.
  1. TAC-LS only: after you have a steady income of water, turn on the water splitter. Check that you can produce more water than you spend it, or else you're gonna have thirsty/breathing problems.
@@ -167,6 +168,7 @@ Land on your chosen spot, and start having fun
 
 Congratulations! Your base is set, and ready to get bigger!
 
+---- cut page here ?
 ## Phase 2
 Congratulations! As soon as the first rocket parts shipment arrives you can produce your first module. You can get through this phase for aprox. 3000 Rocket parts if you're savy enough.
 
