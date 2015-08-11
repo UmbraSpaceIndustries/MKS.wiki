@@ -75,8 +75,8 @@ Now on to building your very first OKS base with UKS. Below is a listing of the 
 * 2x Kerbitrail Docking ports. (UKS style docking ports, any docking ports can be used)
 * 4x Gigantor XL Solar Array (stock part, any solar panels can be used, more generation is better though)
 * 4x Z-400 Battery (stock part, not absolutely required)
-* 2x Life Support MiniPak (supplies) from USI-LS, Filled to 100% (TAC users sub LS storage)
-* 2x Life Support Minipak (Fertilizer) from USI-LS, Filled to 100% (TAC users sub LS waste storage)
+* 2x Life Support MiniPak (supplies) from USI-LS, Filled to 100% (TAC users sub for LS resource and waste storage)
+* 2x Life Support Minipak (Fertilizer) from USI-LS, Filled to 100% (TAC users will not have these. discussed later)
 * 1x Advanced Inline Stabalizer (stock part)
 
 -
@@ -104,7 +104,9 @@ So decide how much machinery you want to start with (2000 is recommended), then 
 
 Since you have docking ports on the station section you have a choice of attaching it to your launch craft via another docking port, or a stack separator. _(Note: You may find having some RCS thrusters on your launch vehicle handy when you separate your craft from the station section.)_
 
+Also the LifeSupport MiniPaks for supplies and fertilizers come full with 100 units of their specific resources, you want to leave them full. This will last USI-LS users for roughly 92 days without recycling and up to 138 possibly once recycled with the Pioneer Module. The Fertilizer wont be used right away but you will see what that is for later on. 
 
+TAC users will need to decide on their own how much life support resources you want to start with based on what containers you used while building. Whatever supplies you bring will last roughly 50% longer when recycled with the Pioneer, though this could vary slightly, so plan ahead.
 
 Now choose your crew for the Launch, as noted 3 star Kerbals are best and Engineers are the best type. Choose a pilot who will fly your launch craft and return to Kerbin, and pick two others who will stay behind in the station once in orbit
 
