@@ -1,7 +1,7 @@
 * [Overview](#over)
 * [Basic Description](#basic)
 * [Recommended Mods](#mods)
-* [Part Classes](#parts)
+* [Parts Used](#part)
 * [Generating Funds in Career Mode](#funds)
 
 ---
@@ -26,14 +26,39 @@ The OKS station you will build with this base will be a straightforward cigar sh
 
 ## <a name="mods">Recommended Mods
 
-None of the mods listed here are required by any means to build the OKS described here, or any base for that matter. But it is highly recommend you at least have one of the supported life support mods of [USI-LS](http://forum.kerbalspaceprogram.com/threads/116790) or [TAC-LS](http://forum.kerbalspaceprogram.com/threads/40667-1-0-2-TAC-Life-Support-v0-11-1-20-5Apr) installed as OKS bases are mostly focused on life support.
+None of the mods listed here are required by any means to build the OKS base described here, or any base for that matter. But it is highly recommend you at least have one of the supported life support mods of [USI-LS](http://forum.kerbalspaceprogram.com/threads/116790) or [TAC-LS](http://forum.kerbalspaceprogram.com/threads/40667-1-0-2-TAC-Life-Support-v0-11-1-20-5Apr) installed as OKS bases are mostly focused on life support.
 
 **Recommended Mods:**
-* USI-LS 
-* TAC-LS
-* One of the following mods to help with stats when building craft,
+* [USI-LS](http://forum.kerbalspaceprogram.com/threads/116790) For adding life support requirements to kerbals
+* [TAC-LS](http://forum.kerbalspaceprogram.com/threads/40667-1-0-2-TAC-Life-Support-v0-11-1-20-5Apr) another option for adding life support requirements. _(Fully supported, except players must use their own TAC-LS storage for the TAC-LS resources.)_
+
+* One of the following mods to help with stats like delta-v and TWR when building craft,
   as well as detailed orbital information.
 * [Kerbal Engineer](http://forum.kerbalspaceprogram.com/threads/18230-1-0-4-Kerbal-Engineer-Redux-v1-0-18-0)
+OR
 * [Void](http://forum.kerbalspaceprogram.com/threads/54533-1-0-VOID-0-18-3-Vessel-Orbital-Informational-Display)
+OR
 * [Mechjeb]( http://forum.kerbalspaceprogram.com/threads/124336-PART-1-0-4-Anatid-Robotics-MuMech-MechJeb-Autopilot-v2-5-3-(July-6th)) (can also be used to automate things such as rendezvous and docking if desired.)
+
 * [Navy Fish Docking Alignment](http://forum.kerbalspaceprogram.com/threads/43901-1-0-x-Docking-Port-Alignment-Indicator-(Version-6-2-Updated-05-04-2015)) Very hand tool to help with docking ships manually.
+
+---
+
+## <a name="part">Parts Used
+
+All parts used in this guide may not be required, any parts not required will be noted as such. Some parts could be substituted for similar parts with the same purpose, though it's recommended players use the parts that are used in the tutorial to make it easier to follow. All parts listed come from the UKS mod, USI_LS, or stock KSP. No other mods are needed for these parts. If a player is using TAC-LS with this tutorial then they will need to substitute in similar TAC-LS storage parts when noted.
+
+---
+
+## <a name="first">Your First Base
+
+Now on to building your very firs OKS base with UKS. Below is a listing of the parts you will use for this step. Not there are two options to building your first base. Option 1 can be used by any player if desired, but is presented here for CTT users that may not have unlocked all parts, specifically the PDU.
+
+**OPTION 1 - parts used**
+
+* UKS Pioneer Module (orbital)
+* Kerbitrail Docking ports. (UKS style docking ports, any docking ports can be used)
+* Gigantor XL Solar Array
+* Z-400 Battery
+* Life Support MiniPak (supplies)
+* Life Support Minipak (Fertilizer) 
