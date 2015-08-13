@@ -184,12 +184,15 @@ Before proceeding further your base in Kerbin orbit should look similar to this 
 ---
 This next section is going to add a few more modules and a couple of efficiency parts to help your station get better returns on recycling, and also allow it to support more than two Kerbals. For this section its going to require a bit more from players. You will need to be able to plan a couple rendezvous and be able to dock to ships together to complete the station. This is where some of the recommended mods can help quite a bit.
 
-This is the section we will be adding on to the base you currently have orbiting, in two different sections. Its shown horizontally to save space, but when I build each section we launch it will be discussed and built vertically.
+**This is the extension we will be adding on to the base you currently have orbiting, I will be splitting it in two different sections.** <a 
+href="http://tinypic.com?ref=2uqzjq1" target="_blank"><img src="http://i62.tinypic.com/2uqzjq1.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
-<a href="http://tinypic.com?ref=2uqzjq1" target="_blank"><img src="http://i62.tinypic.com/2uqzjq1.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+Its shown horizontally to save space, but when I build each section we launch it will be discussed and built vertically. This will take two launches, though some may be able to do it in one. I will be doing it in two because its a bit easier to launch that way.
 
 ---
 ## <a name="ext1">Extension 1
+
+The first extension is pretty easy and slightly shorter in length than the second one. To build this first piece
 
 
 
