@@ -103,7 +103,7 @@ Now on to building your very first OKS base with UKS. Below is a listing of the 
 
 To build the first section you will place a UKS Pioneer Module (orbital) in the VAB. Then take an Adv. Inline Stabilizer and place it on the bottom of the Pioneer module, then place any docking port underneath the stabilizer part. Now place another docking port on top of the Pioneer Module. _( be aware of the orientation of the docking ports. any docking ports will work, I use the UKS Kerbitrail docking ports though)_ 
 
-**(OPTION 2 ONLY! - If you are going with Option 2 and using a PDU then you want to put the OKS PDU on top of the Pioneer Module instead of the docking port, then place the docking port on top of the PDU. The PDU will come filled with 250 Uranium it is best to leave it full.)**
+**(OPTION 2 ONLY!) - If you are going with Option 2 and using a PDU then you want to put the OKS PDU on top of the Pioneer Module instead of the docking port, then place the docking port on top of the PDU. The PDU will come filled with 250 Uranium it is best to leave it full.**
 
 Next, find what I call the nameplates of the Pioneer module where it either has your mission flag, or it says "colony command center" in between these name plates there will be 3 panels that look like they have some ridges on them. Attach 2 Life Support MiniPaks (supplies) and 2 Life Support MiniPaks (fertilizer) on one of these panels using the symmetry function. If you are doing option 1 continue reading below.
 
@@ -153,17 +153,18 @@ Now choose your crew for the Launch, as noted 3 star Kerbals are best and Engine
 
 After launch when you get into either space or complete your orbital insertion,  extend your solar panels. Once you have achieved a stable orbit where you plan to park your station transfer over the two brave Kerbals you chose to live on this station. _(Unless you didn't like your Kerbals very much and launched with them already in the Pioneer)._ This is achieved by either right clicking the Hatch on your launch vehicle and selecting transfer next to the Kerbal you want, then clicking on the Pioneer Module. Or for more fun you could even EVA your Kerbals and space walk over, just watch out for those solar panels.
 
-**If you are using option 2 with the PDU on your station then put one Kerbal in the Pioneer and the other in the PDU for now. Then push the button that says "start pdu"**
+**If you are using option 2 with the PDU on your station then put one Kerbal in the Pioneer and the other in the PDU for now. Then right click on the PDU and push the button that says "start pdu"** This will turn the PDU on and make it start to produce power for your base, one of this should power a complete OKS without any issues for many Kerbal years. 
 
-Once you have the Kerbals in the Pioneer Module detach the base section from your launch craft. Now you can go ahead and de-orbit your launch vehicle and recover it, your kerbals should be fine for now. **_(this is where RCS thrusters can help move you launch craft away from the station, if you don't have RCS just turn your craft so its pointing up or down instead of prograde and do a slight burn to change your Orbital inclination a bit.)_**
+Now go right click on the Pioneer module and click the button that says "start greenhouse."
+This will turn on the greenhouse converter that will begin to recycle your mulch (wastes for TAC users) that the Kerbals generate after using the supplies. This conversion operates at roughly a 50% return, extending how long your initial supplies will last by up to twice as long, though this could vary. This converter will drain around 6-7k EC when on the dark side of its orbit in a 125km orbit, its very power hungry, but XL solar panels should fully refill your EC storage every time you are on the day side of your orbit. If you have the PDU present on your station, you should have no issues with EC at all.
 
-Once you have recovered your launch vehicle go to the tracking station and switch to your new station, and once the station loads click on the button next to where it says "Start Greenhouse". 
-
-This will turn on the greenhouse converter that will begin to recycle your mulch (wastes for TAC users) the Kerbals generate after using the supplies. This conversion operates at roughly a 50% return, extending how long your initial supplies will last. This converter will drain around 6-7k EC when on the dark side of its orbit in a 125km orbit, its very power hungry, but XL solar panels should fully refill your EC storage every time you are on the day side of your orbit. If you have the PDU present on your station, you should have no issues with EC at all.
+Once you have the Kerbals in the Pioneer Module detach the base section from your launch craft. Now you can go ahead and de-orbit your launch vehicle and recover it, your kerbals should be fine for now. **_(If you used docking ports on your launch craft, this is where RCS thrusters can help move you launch craft away from the station. If you don't have RCS just turn your craft so its pointing up or down instead of prograde and do a slight burn to change your Orbital inclination a bit.)_**
 
  _(Note: I don't believe either USI-LS or TAC-LS accounts for recycling when reporting how long life support resources will actually end up lasting. They only report how long the current amount life support resources present will last.)_
 
-**CONGRATULATIONS YOU JUST BUILT YOUR FIRST OKS BASE WITH UKS. EASY RIGHT?**
+This Station should be comfortably supporting two Kerbals, and even though there is room for more its probably all that it could handle without efficiency dropping too much. 
+
+**CONGRATULATIONS YOU JUST BUILT YOUR FIRST OKS BASE WITH UKS. EASY RIGHT?** Continue on to learn about extending your base and increasing your life support recycling efficiency to allow for more Kerbals.
 
 If you use Option 1 to start your base your next step should really be to unlock the OKS Power Distribution Unit if you use CTT, before moving on to expanding your base. Just fly up a PDU that has a docking port on the top and bottom of it and dock it with your current station. 
 
@@ -177,6 +178,13 @@ Before proceeding further your base in Kerbin orbit should look similar to this 
 **Your current orbiting base should look similar to this**
 
  <a href="http://tinypic.com?ref=wlc183" target="_blank"><img src="http://i58.tinypic.com/wlc183.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+---
+This next section is going to add a few more modules and a couple of efficiency parts to help your station get better returns on recycling, and also allow it to support more than two Kerbals. For this section its going to require a bit more from players. You will need to be able to plan a couple rendezvous and be able to dock to ships together to complete the station. This is where some of the recommended mods can help quite a bit.
+
+This is the section we will be adding on to the base you currently have orbiting, in two different sections. Its shown horizontally to save space, but when I build each section we launch it will be discussed and built vertically.
+
+
 
 
 **MORE COMING SOON !**
