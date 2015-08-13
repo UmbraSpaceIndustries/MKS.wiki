@@ -266,7 +266,7 @@ Build a refinery! Did you know that the smelter throws away aprox. 90% of the re
 
 It may be a nice time to build more machinery, you should still be counting on the initial amount of 2000 that you shipped from Kerbin.
 
-The only thing possibly missing on your base is a source of enriched uranium. You already know how to replenish those, right? Here's how to produce it: drill for uranite, use the centrifugue in the fuel refinery and get yourself a (space beer)[http://forum.kerbalspaceprogram.com/threads/99013-Pro-Props-Wearable-items-for-your-kerbals-Updated-to-KIS!] to celebrate.
+The only thing possibly missing on your base is a source of enriched uranium. You already know how to replenish those, right? Here's how to produce it: drill for uranite, use the centrifugue in the fuel refinery and get yourself a [space beer](http://forum.kerbalspaceprogram.com/threads/99013) to celebrate.
 
 ## 2.5 Disconnected logistics
 
