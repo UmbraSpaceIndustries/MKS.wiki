@@ -198,7 +198,7 @@ Its shown horizontally to save space, but when I build each section we launch it
 * 1x OKS Inflatable Storage Module (ISM) - set to Supplies.
 * 2x Cummunotron 88 Antennae - _(Not required but needed if Science transmission is planned at all. And may be needed for new feature hinted at in next KSP update.)_
 
-The first extension is pretty easy and slightly shorter in length than the second one. To build this first piece start with a UKS Aeroponics Module (orbital) and then add a docking port on the top of it as it sits vertically in the VAB. Then take an OKS Inflatable Storage Module and place it underneath the Aeroponics Module, and then add another docking port to the bottom of the ISM. Now right click on the ISM and hit the next texture button until you get the ISM set to Supplies. This will change the what it stores to Supplies, Mulch, and Oraganics.
+The first extension is pretty easy and slightly shorter in length than the second one. To build this first piece start with a UKS Aeroponics Module (orbital) and then add a docking port on the top of it as it sits vertically in the VAB. Then take an OKS Inflatable Storage Module and place it underneath the Aeroponics Module, and then add another docking port to the bottom of the ISM. Now right click on the ISM and hit the next texture button until you get the ISM set to Supplies. This will change the what the ISM stores to Supplies, Mulch, and Oraganics.
 
 **(NOTE to TAC_LS users.)**You will only use the ISM to store Organics, as they are still used in the recycling process for TAC resources. The mulch and supplies storage will never have anything stored in them, but that is the only way the part is configured.
 
@@ -206,7 +206,7 @@ Now I've also added to two Cummonotron 88 antennas using the symmetry function a
 
 **(Note for bases without PDU:)** If you built option 1 above and still don't have a PDU unlocked and on your base, you may want to add a few batteries to the Aeroponics. The bigger the better as you may need a bit extra EC storage after you're done with both extensions. 4-8 or more of the Z-400 Batteries attached radially would work.
 
-**Your section should look similar to this.**
+**Your section should look similar to this.** _(antenna are extended just to show placement)_
 * Cost of this section will be between 20,005 or 48,445 funds depending how much machinery is loaded.
 * The Mass of this section will be between 3.407 tons and 10.211 tons, again depending on machinery present.
 
@@ -217,17 +217,17 @@ Now I've also added to two Cummonotron 88 antennas using the symmetry function a
 
 **PRE-LAUNCH**
 
-Before launching this section you will again need to decide how much machinery to start with in the Aeroponics, just like option 1.(2000 is recommended) Since this section is fairly small and light anyways there isn't much of a drawback to filling it up. Again its up to you. And I did launched my section with the Aeroponics Module being the part that will dock with the station, attaching the ISM side to my launch craft. It's not too important which way you do it.
+Before launching this section you will again need to decide how much machinery to start with in the Aeroponics, just like option 1.(2000 is recommended) Since this section is fairly small and light anyways there isn't much of a drawback to filling it up. Again it's up to you. And I launched my section with the Aeroponics Module being the part that will dock with the station, attaching the ISM side to my launch craft. It's not too important which way you do it.
 
 While designing your launch craft don't forget some RCS fuel and thrusters for docking. Using the RCS Build Aid mentioned in the recommended mods section, as well as careful planning of your last stage can help you set these up so there is little to no rotation or attitude change during translation. I had to stack some z-4k batteries on my stage to move the center of mass lower on my craft, so some clever building may be needed.
 
-We will also be adding 2 more Kerbal to our base when we dock this time. So again choose a pilot to take care of your Launch craft and then 2 more 3 star Kerbals, preferably Engineers if you have them. If not use 2 star Kerbals or use Scientists instead. 
+We will also be adding 2 more Kerbals to our base when we dock this time. So again choose a pilot to take care of your Launch craft and then 2 more 3 star Kerbals, preferably Engineers if you have them. If not use 2 star Kerbals or use Scientists instead. 
 
 Although by adding more Kerbals will be overcrowding our station a bit, and reducing how long the life support supplies will last, Your base should have plenty of supples still and your Kerbals should be fine. We will soon enough have the infrastructure to support all these Kerbals, so as long as you plan to finish extension two soon after this one, there is nothing to worry about. 
 
 **(NOTE to TAC-LS users)** Depending on your starting resource level, you may want to bring some extra life support resources to top up your base if needed.
 
-_If you have the PDU on your base, we will be docking this section to the other side and mating it with ports connected to the Pioneer module. Now this is not extremely important, but I sort of tried to design this base so that once its all completed with all possible storage and modules, the CoM of the station should stay within your Pioneer and PDU section. If you ever plan to reorient the station it will make it a bit easier to control is all. Really you could dock this section to either side if you like, its up to you._
+_If you have the PDU on your base, we will be docking this section to the other side and mating it with the port connected to the Pioneer module. Now this is not extremely important, but I sort of tried to design this base so that once its all completed with all possible storage and modules, the CoM of the station should stay within your Pioneer and PDU section. If you ever plan to reorient the station it will make it a bit easier to control is all. Really you could dock this section to either side if you like, its up to you._
 
 **Once you are ready LAUNCH !!!**
 
