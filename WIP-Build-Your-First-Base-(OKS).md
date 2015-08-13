@@ -240,8 +240,7 @@ You may notice when you move more Kerbals to your station that some efficiencies
 De-Orbit your Launch vehicle and recover it, and then get ready to build and send up extension 2.
 
 **Your base should now be looking similar to this here.**
-
-
+<a href="http://tinypic.com?ref=2w4irv9" target="_blank"><img src="http://i58.tinypic.com/2w4irv9.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **MORE COMING SOON !**
 
