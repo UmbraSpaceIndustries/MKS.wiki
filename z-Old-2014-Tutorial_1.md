@@ -340,25 +340,9 @@ Once on site, assemble your base based on the connectivity parts and techniques 
 
 [![Base preview upon completion](http://i.imgur.com/GbF8iXf.png?1)](http://i.imgur.com/0X4IIya.png)
 
-
-
-
-
 **Intermediate Tutorials**
 
 In these tutorials, we're going to introduce a few new modules, turn our Kerbals into space farmers (so we can build up life support reserves), as well as go over all of the logistics systems available in MKS/OKS.
 
 1. [Mission 4:  Resupply and Proxy Logistics](https://github.com/BobPalmer/MKS/wiki/Tutorial_05)
-2. [Mission 5:  Farmers in the sky](https://github.com/BobPalmer/MKS/wiki/Tutorial_06)
-3. [Mission 6:  Orbital Logistics](https://github.com/BobPalmer/MKS/wiki/Tutorial_07)
-
-**Advanced Tutorials**
-
-Once you have a handle on the basics, you can expand your base with the missions below.  Note that these assume you have already completed all of the basic and intermediate tutorials and have a pretty solid understanding of the concepts covered in them.  In these, we move from just establishing an outpost, through resource exploitation, in-situ manufacturing, and (eventually) a self-sufficient closed system for our colony.
-
-1. [Mission 7:  Resource Harvesting](https://github.com/BobPalmer/MKS/wiki/Tutorial_08)
-2. [Mission 8:  Refining and Commodities](https://github.com/BobPalmer/MKS/wiki/Tutorial_09)
-3. [Mission 9:  Fabrication](https://github.com/BobPalmer/MKS/wiki/Tutorial_10)
-4. [Mission 10:  Manufacturing and Self Sufficiency](https://github.com/BobPalmer/MKS/wiki/Tutorial_11)
-
 
