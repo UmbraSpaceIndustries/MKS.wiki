@@ -37,7 +37,7 @@ The M700 is used to give a general idea of what resources are present, while the
 
 Each resource is tied to a biome and once you find data on any biome those resources will be present in the same concentrations in that same type of biome across the planetary body. Any biome could possibly contain, one or more resources, or even if unlucky no resources. This is generated randomly for each new game and varies for every one. 
 
-UKS also works with SCANsat which offers a more immersive resource scanning experience and more detailed mapping options. Its a slightly more complex method than stock and has a few different options on how it can function. This is not discussed here but you can find info in the [SCANsat thread] (http://forum.kerbalspaceprogram.com/threads/80369) or the [SCANsat wiki]
+UKS also works with SCANsat which offers a more immersive resource scanning experience and more detailed mapping options. Its a slightly more complex method than stock and has a few different options on how it can function. This is not discussed here but you can find info in the [SCANsat thread] (http://forum.kerbalspaceprogram.com/threads/80369) or the [SCANsat github here.](https://github.com/S-C-A-N/SCANsat)
 
 Below is a nice step by step approach thanks to a post in the MKS thread from Admac. This outlines an approach to finding a nice area for resource extraction and base construction, as well as a few tips on what to look for in a site.
 
