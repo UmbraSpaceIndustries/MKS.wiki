@@ -89,7 +89,9 @@ GOOD LUCK DURING YOUR ADVENTURES WITH UKS!
 
 ## <a name="history">A Bit of UKS History
 
-If any of you are interested in seeing a bit of the UKS history from previous versions feel free to check out some of the old tutorials here. It can be a bit interesting to see a few of the older parts and resources and see how things used to be in earlier versions of the mod. Most of the information here is very much out of date and is kept only for historical purposes.
+If any of you are interested in seeing a bit of the UKS history from previous versions feel free to check out some of the old tutorials below. It can be a bit interesting to see a few of the older parts and resources and see how things used to be in earlier versions of the mod. Most of the information here is very much out of date and is kept only for historical purposes.
+
+[Old 2014 Tutorial.](https://github.com/BobPalmer/MKS/wiki/z-Old-2014-Tutorial)
 
 
 ### License:
