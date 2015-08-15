@@ -31,7 +31,31 @@ For detailed information on the stats of all UKS Resources visit the [Resource S
 
 ## <a name="detection" />Resource Detection
 
-The stock [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) can locate surface resources and concentrations in the same manner as for `Ore` and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369) which offers a more immersive resource scanning experience and more detailed mapping options.
+The resource detection generally used is the same stock resource detection method in KSP, and used in the same manner as same manner as for stock `Ore`, except we will be looking for different resources. The stock system uses 3 parts to accomplish a full analysis of resources present on any planetary body in the Kerbol System. The [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) are stock parts that can locate surface resources and concentrations and display them as an overlay on the map. Select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. UKS also supports [SCANsat] (http://forum.kerbalspaceprogram.com/threads/80369) which offers a more immersive resource scanning experience and more detailed mapping options.
+
+
+Below is a nice step by step approach thanks to a post in the MKS thread from Admac. This outlines an approach to finding a nice area for resource extraction and base construction, as well as a few tips on what to look for in a site.
+
+The scanning is a bit tricky
+ 
+* Build a small satellite to put the M700 Survey Scanner into a polar orbit of the body you're looking for resources on. Be sure to include some decent EC storage and solar panels, plus an antenna so the data it gets can be transmitted if you want the data to be viewable from the KSC tracking station.
+* Once established in an acceptable orbit, deploy the scanner and perform a scan. This will give you a basic idea of what resources are present, and where higher and lower concentrations are, though its not highly detailed. 
+* Turn on the overlays in map mode, and find a spot that is bright in things you care about to choose an area for further exploration.
+* Land a rover/hopper with the narrow band scanner in the spot you chose. 
+* Take a surface reading. (Doesn't matter with what, there are three science parts that'll do it)
+* Look at narrow band scanner UI, find a spot with better concentrations of things you care about, drive/hop there
+* Repeat until you are feeling good and have found a suitable spot for your mining.
+* Land your base as close as you can to your rover.
+
+
+Things to look for in a site
+* Either Ore or Karbonite is 100% essential, since you'll need a supply of LFO for new launches and Loghub transfers.
+* MetalicOre and Substrate and Minerals, in roughly equal quantities. All that matters is the lowest of the three, since that'll govern your production.
+* Water Uranite and a second fuel resource don't really matter at all, and can be ignored in your initial base.
+* Landing near (within 100 meters of) a biome border allows you to use proxy logistics to mine from 2 different biomes in one base. making a finding a high yield site easier/possible.
+* Finding MetalOre/Substrate in the same biome is preferable, to maximize drill efficiency. 
+
+
 
 ## <a name="extraction" />Resource Extraction
 
