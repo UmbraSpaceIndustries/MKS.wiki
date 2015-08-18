@@ -7,18 +7,25 @@ This page serves as an index to document which wiki pages are updated to which v
 [RoverDude explaining the basics](https://docs.google.com/document/d/1vHIc5zvvkjuEILrF46pcRono2ztzUhAkDAQldvzoatk)
 
 ### Version 0.31.6
+**New layout**  
+[[Tutorial (0.31.6)|Tutorial-August-2015-(0.31.6)]]
+
+[[Resources: Conversion Flowcharts|Resources:-Conversion-Flowcharts]]  
+[[Resources: Finding & Extracting Resources|Resources:-Finding-&-Extracting-Resources]]  
+[[Resources: Stats|Resources:-Stats]]
+
+**Old layout**  
 [[Mark II (Life Support)|MK-II-–-Life-Support]]  
 [[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]  
 [[Mark V (Exploration)|MK-V-–-Exploration]]  
 [[Part inventory|Part-Inventory]]
 
 [[Life Support production/consumption per Kerbal|One-Kerbal]]  
-[[Resources overview|Resources]]  
 [[Life suppport|Life-Support]] (TAC-LS updated to latest version)  
 [[Efficiency and load|Efficiency-and-Load]]
 
 [[Ranges for logistics|Logistic Ranges]]
 
 ### Version 0.22.9
-[[Tutorial-00---Jan-15]]  
-[[Tutorial_00]]
+[[Tutorial 00 - Jan 15|Tutorial-00---Jan-15]]  
+[[Tutorial 00|z-Old-2014-Tutorial]]
