@@ -11,7 +11,8 @@
      * [Extension 1](#ext1)
         * [Pre-Launch & Launch](#pre2)
      * [Extension 2](#ext2)
-
+        * [Pre-Launch & Launch](#pre3)
+* [Extending Your Life Support](#extls)
 ---
 
 This page is a work in progress I will be updating it with the next part soon.
@@ -220,17 +221,17 @@ Now I've also added to two Cummonotron 88 antennas using the symmetry function a
 
 **PRE-LAUNCH**
 
-Before launching this section you will again need to decide how much machinery to start with in the Aeroponics, just like option 1.(2000 is recommended) Since this section is fairly small and light anyways there isn't much of a drawback to filling it up. Again it's up to you. And I launched my section with the Aeroponics Module being the part that will dock with the station, attaching the ISM side to my launch craft. It's not too important which way you do it.
+Before launching this section you will again need to decide how much machinery to start with in the Aeroponics, just like option 1.(2000 is recommended) Since this section is fairly small and light anyways there isn't much of a drawback to filling it up. Again it's up to you. And I launched my section with the Aeroponics Module being the part that will dock with the station, attaching the ISM side to my launch craft. Its best to follow along as I have it setup, as the other side will be used for a second tutorial, but it's not too important which way you do it in reality.
 
 While designing your launch craft don't forget some RCS fuel and thrusters for docking. Using the RCS Build Aid mentioned in the recommended mods section, as well as careful planning of your last stage can help you set these up so there is little to no rotation or attitude change during translation. I had to stack some z-4k batteries on my stage to move the center of mass lower on my craft, so some clever building may be needed.
 
 We will also be adding 2 more Kerbals to our base when we dock this time. So again choose a pilot to take care of your Launch craft and then 2 more 3 star Kerbals, preferably Engineers if you have them. If not use 2 star Kerbals or use Scientists instead. 
 
-Although by adding more Kerbals will be overcrowding our station a bit, and reducing how long the life support supplies will last, Your base should have plenty of supples still and your Kerbals should be fine. We will soon enough have the infrastructure to support all these Kerbals, so as long as you plan to finish extension two soon after this one, there is nothing to worry about. 
+Although by adding more Kerbals will be overcrowding our station a bit, and reducing how long the life support supplies will last, Your base should have plenty of supples still and your Kerbals should be fine. We will soon enough have the infrastructure to support all these Kerbals, so as long as you plan to finish extension 2 soon after this one, there is nothing to worry about. 
 
 **(NOTE to TAC-LS users)** Depending on your starting resource level, you may want to bring some extra life support resources to top up your base if needed.
 
-_If you have the PDU on your base, we will be docking this section to the other side and mating it with the port connected to the Pioneer module. Now this is not extremely important, but I sort of tried to design this base so that once its all completed with all possible storage and modules, the CoM of the station should stay within your Pioneer and PDU section. If you ever plan to reorient the station it will make it a bit easier to control is all. Really you could dock this section to either side if you like, its up to you._
+_If you have the PDU on your base, we will be docking this section to the other side and mating it with the port connected to the Pioneer module. Now this is not extremely important, but I sort of tried to design this base so that once its all completed with the second guide and all possible storage and modules, that the CoM of the station should stay within your Pioneer and PDU section. If you ever plan to reorient the station it will make it a bit easier to control is all. Really you could dock this section to either side if you like, its up to you._
 
 **Once you are ready LAUNCH !!!**
 
@@ -259,10 +260,40 @@ This second extension is a bit more than we have launched at one time so far, an
 
 To build extension 2 place a UKS Kerbitat (orbital) in the VAB and on the top of this, as it sits in the VAB, add a docking port. On the bottom of the Kerbitat add the OKS Agricultural Module, then the OKS Hab Ring, followed by the Cupola.
 
-**(Note for bases without a PDU:)** If you still do not have a PDU on your base at this point, you may want to add 4 more Gigantor XL solar arrays, or the best you have to your base, along with some more batteries. Attach these to the upper portion of the Kerbitat as it sits in the VAB window. When docking with your base in orbit try to position this part so the solar panels on it stick up in between the current panels of the base, so that they are not directly behind them if possible. Also depending on orientation of the base the inflated Agricultural Module and Hab rings could block the panels from the sun.
+**(Note for bases without a PDU:)** If you still do not have a PDU on your base at this point, you may want to add 4 more Gigantor XL solar arrays, or the best you have to your base, along with some more batteries. Attach these to the upper portion of the Kerbitat as it sits in the VAB window. When docking with your base in orbit try to position this part so the solar panels on it stick up in between the current panels of the base, so that they are not directly behind them if possible. Also depending on orientation of the base the inflated Agricultural Module and Hab rings could block the panels from the sun, so be aware of this.
 
 **The section you just built should look similar to this one below.**
 <a href="http://tinypic.com?ref=122ge11" target="_blank"><img src="http://i57.tinypic.com/122ge11.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+---
+## <a name="pre3">Pre-Launch & Launch
+
+**PRE-LAUNCH**
+
+Again as with the previous launches the first decision you must make is how much machinery to launch the Kerbitat module with, as always 2000 is recommended. Next you will again be adding two more Kerbals to your base, so like the earlier launches you will need a pilot to control and land your craft, then you pick your best two Kerbals available to be left on the station with the same considerations as before.
+
+Be sure to include some RCS fuel and thrusters on your final orbital stage to allow for docking, also this section will be attached with the Kerbitat mating with the ISM currently on the station. You can attach this section to your launch craft with a separator this time, though I recommend reducing the force it separates at in the VAB before launch. I set mine at around 10-20 so that it doesn't push the base too much when activated.
+
+**When ready, LAUNCH !!!**
+
+After launch follow the same procedures as before by launching into an appropriate orbit to set up for a rendezvous maneuver to get to your station again. Set up the rendezvous and dock this section, again I do this to the side of the station that has the previous section and mate it with the ISM that is now inflated.
+
+Once you have your station docked, you will move the two Kerbals you have chosen to the Kerbitat module. If you take a look at the right click menu of any module on your base, you will notice that you have pretty low efficiency numbers now, and your base is actually overcrowded. This is solved with the two other parts we brought along. 
+
+Go ahead and inflate the OKS Agricultural module, as well as the OKS Hab Ring. Shortly after you inflate these to parts, if you were to look at an right click menu of one of the modules other than the PDU, you will see your efficiencies have jumped up considerably. This is what the Habitat and Ag module do, they are efficiency parts. The Ag module works to boost the Aeroponics unit, and the Hab ring boosts the Kerbitat. This allows them to keep up with the number of kerbals you have on the base. If you did not have these two parts, your lifesupport recycling would not work as well and supplies would not last as long as they could.
+
+You have now completed building a UKS Orbital Base as far as the life support aspects are concerned. Go ahead now and detach the launch craft from the base, de-orbit and recover it, then return to the Orbital Base to learn about the new modules and extending your Life Support.
+
+---
+
+## <a name="extls">Extending your Life Support
+
+Now that you have completed building your base, you want to make sure that you have 2 Kerbals in the Kerbitat, and then depending on what options you took building the base, make sure you have 2 Kerbals in the PDU and the Aeroponics now. If your Aeroponics Module is empty of Kerbals, move the 2 Kerbals from the Pioneer over to the Aeroponics.
+
+Then next step usually taken is to hit the button on the Pioneer Modules menu to "stop greenhouse." This will cease all life support recycling on your station, and prevent the Pioneer module from using mulch from this point forward. We are doing this because the Pioneer module is the Least efficient part for Life Support recycling.
+
+Now you want to right click the Aeroponics Module, and select the button on that module that says "start greenhouse" This serves the same function as the Pioneer module did, except this time instead of recycling your mulch (or TAC-LS wastes) directly into more supplies, it produces an intermediate resource of **Organics** instead, at about a 90% return. So to get more supplies from recycling, the Aeroponics Module must be used together with a Kerbitat. So go ahead and right click on the Kerbitat and hit the button next to "start habitat". This will make the Kerbitat Module start to turn any organics back into supplies, which it does at a 1:1 ratio. This whole recycling chain could potentially make your initial supplies last up to 10x longer then they would, depending on what kind of kerbals you have and their experience levels.
+
 
 **MORE COMING SOON !**
 
