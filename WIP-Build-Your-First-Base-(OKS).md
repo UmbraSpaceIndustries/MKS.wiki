@@ -22,15 +22,17 @@ This tutorial will present players with a guide to building their first orbital 
 ---
 ## <a name="important">Important Things
 
-Its a good idea for players to have some understanding of how life support is handled within UKS by looking over the [Life Support page.](https://github.com/BobPalmer/MKS/wiki/Life-Support)
+This guide works on the basis that players will have the ability to build launch craft capable of getting a moderate amount of tonnage in cargo into orbit. It also relies on the ability to plan and execute rendezvous maneuvers as well as docking of craft in orbit. These aspects will not be covered here, only the progression of building of an orbital base with UKS and things to do and consider while doing so.
+
+Its also a good idea for players to have a bit of understanding of how life support is handled within UKS by looking over the [Life Support page.](https://github.com/BobPalmer/MKS/wiki/Life-Support). Though this will be covered in some basic detail here.
 
 Also several factors determine the overall efficiency of the UKS modules you will be using here. Among them are the amount of machinery, the experience level or stars of Kerbals, and what profession type the Kerbals are. It is best to have all Kerbals that are 3 star Engineers except where noted. At the very least its best to have 3 star Kerbals of any profession. Engineers are the best profession, followed by scientists, then pilots. For more about this see the [[Efficiency and Load|Efficiency-and-Load]] page.
 
-Also it may help to have a copy of the [Resource Conversion Flowcharts](https://github.com/BobPalmer/MKS/wiki/WIP-Resources:-Conversion-Flowcharts) handy as well, as a visual guide to how the resources are produced within any base.
+It may be helpful to have a copy of the [Resource Conversion Flowcharts](https://github.com/BobPalmer/MKS/wiki/WIP-Resources:-Conversion-Flowcharts) handy as well, as a visual guide to how the resources are produced within any base.
 
 Hopefully players will also have a decent familiarity with all of the parts and their uses listed in the [MK-II page](https://github.com/BobPalmer/MKS/wiki/WIP-MK-II-Parts) as these will be the parts used in this tutorial
 
-This tutorial can be used with TAC-LS too, as building bases is the same. Since I USI-LS I don't give any numbers on TAC-LS resources. All converters should function with roughly the same recycling % returns even with TAC. I highly recommend that TAC users following this tutorial plan with extra supplies. And consider bringing extra supplies to top of the base when return to the initial station to add on the parts to extend your base.
+This tutorial can be used with TAC-LS too, as building bases is the same. Since I use USI-LS though, I don't give any numbers on TAC-LS resources. All converters should function with roughly the same recycling % returns even with TAC. I highly recommend that TAC users following this tutorial plan with extra supplies. And consider bringing extra supplies to top of the base when return to the initial station to add on the parts to extend your base.
 
 ---
 
