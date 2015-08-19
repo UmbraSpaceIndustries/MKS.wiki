@@ -13,6 +13,11 @@
      * [Extension 2](#ext2)
         * [Pre-Launch & Launch](#pre3)
 * [Extending Your Life Support](#extls)
+* [The Fertilizer Method](#fert)
+* [Producing Extra Supplies](#prod)
+* [Production Option 1](#opt1)
+
+
 ---
 
 This page is a work in progress I will be updating it with the next part soon.
@@ -296,7 +301,47 @@ Now that you have completed building your base, you want to make sure that you h
 
 Then next step usually taken is to hit the button on the Pioneer Modules menu to "stop greenhouse." This will cease all life support recycling on your station, and prevent the Pioneer module from using mulch from this point forward. We are doing this because the Pioneer module is the Least efficient part for Life Support recycling.
 
-Now you want to right click the Aeroponics Module, and select the button on that module that says "start greenhouse" This serves the same function as the Pioneer module did, except this time instead of recycling your mulch (or TAC-LS wastes) directly into more supplies, it produces an intermediate resource of **Organics** instead, at about a 90% return. So to get more supplies from recycling, the Aeroponics Module must be used together with a Kerbitat. So go ahead and right click on the Kerbitat and hit the button next to "start habitat". This will make the Kerbitat Module start to turn any organics back into supplies, which it does at a 1:1 ratio. This whole recycling chain could potentially make your initial supplies last up to 10x longer then they would, depending on what kind of kerbals you have and their experience levels.
+Now you want to right click the Aeroponics Module, and select the button on that module that says "start greenhouse" This serves the same function as the Pioneer module did, except this time instead of recycling your mulch (or TAC-LS wastes) directly into more supplies, it produces an intermediate resource of **Organics** instead, at about a 90% return. So to get more supplies from recycling, the Aeroponics Module must be used together with a Kerbitat.
+
+ So go ahead and right click on the Kerbitat and hit the button next to "start habitat". This will make the Kerbitat Module start to turn any organics back into supplies, which it does at a 1:1 ratio. This whole recycling chain could potentially make your initial supplies last up to 10x longer then they would, depending on what kind of kerbals you have and their experience levels. This is the best and preferred method of straight Life Support recycling, though there is another special method below that can be used to produce extra supplies from recycling your waste.
+
+---
+## <a name="fert">The Fertilizer Method
+
+Now you remember way back when we started building I had the USI-LS users add on those two fertilizer minipaks, this is where those come into play. We can use this fertilizer to actually create a small amount of extra supples through recycling for a short period of time. (Note: TAC-LS Users wont have the fertilizer on their base, but you can either follow along here for future reference. Or you could also get any of the UKS Kontainers available and attach one to the base via the docking port on the PDU. Either way the process is the same for TAC-LS wastes as it is for USI-LS)
+
+To use the fertilizer to create a small surplus of supplies to further extend how long they will last, you will need to do two things with the Aeroponics module. The first thing you need to do is in the right click menu, you want to hit the button that now says "stop greenhouse". Now in that same menu you want to hit the button that says "start agroponics" This will now take all mulch (or TAC wastes) and recycle them using a small amount of fertilizer as well and turn them into organics. This will actually give you a 120% return on recycling, and creates a bit of extra supplies for your Kerbals. This process also requires the Kerbitat that is already running to turn those organics into supplies.
+
+The fertilizer method is one that is used only after you have used up a small amount of your initial supplies, as this process actually creates a slight excess of new supplies. Therefore you want to be sure you have some empty storage for supplies before using this method. Also while using this method you want to be sure to periodically check your supply and mulch storages to make sure neither one is full. Once a storage is full you want to switch back to the Aeroponics greenhouse converter method of recycling.
+
+Now while both the Aeroponics "greenhouse converter" recycling and the fertilizer method with the "Agroponics converter" could be run at the same time, I generally don't recommend this. As both converters will be competing for the mulch waste, and you cant guarantee which one will get them first. Therefore I personally recommend that you choose one or the other, and rotate between the two processes when needed. As long as you have some empty storage for supplies and mulch you want to use the fertilizer method. Once either storage is full, you want to stop using the "Agroponics converter" and switch back to the Aeroponics "greenhouse converter" until you have available storage space again.
+
+Also remember that fertilizer can only be shipped in from the KSC and cannot be produced in any way. This is simply a mechanic to extend your time between resupply as much as possible.
+
+---
+
+## <a name="prod">Producing Extra Supplies
+
+Now with the base you just built it is possible to actually produce extra supplies, though this is usually only done when you have a ground base nearby or when close inside the Kerbin SOI. Generally most people probably produce extra supplies or organics on the ground and ship it up to the base either manually or with the Logistics Hub. But I will cover how you could produce these on an orbital base when you supply it with raw materials.
+
+## <a name="opt1">Production Option 1
+
+_**(Note to TAC-LS users: This option is not really recommend to do because you will have a converter competing for water, which your Kerbals also need. Chances are the converter will use water faster, and could potentially cause you issues in an orbital setting. See Option 2 below instead)**_
+
+This first option starts at the beginning of the process and requires the player to supply the base with the raw materials of water and substrate to produce some surplus supplies, only until the raw materials run out. You will also need to add an OKS ISM Agricultural storage for the water and substrate as well, since there is not storage space for these on the base just built yet.
+
+Basically to produce supplies with option 1 the player will simply send in periodic shipments of water and substrate to their orbital base. Once you have the raw materials on the base, just right click on the aeroponics module and hit the button where it says "start cultivator". This converter will then proceed to turn the water and substrate into organics, so be sure you have some open storage otherwise you will be wasting the materials. Once the organics are made your Kerbitat module that is already running will turn these into new supplies and begin to fill your supplies storage up. Be sure you have space for these as well. If you end up filling your supplies storage up, just turn of this converter for a bit if you still have raw materials left. 
+
+This option can and usually should be used in conjuction with the Aeropnics -> Kerbitat recycling loop you started before as they don't compete with each other. Though it is probably best to not use the Fertilizer method at the same time, since you are making extra supplies this way. It would be better to keep the fertilizer for use later on to extend supplies longer once production has ceased.
+
+---
+## <a name="opt1">Production Option 2
+
+
+
+
+
+
 
 
 **MORE COMING SOON !**
