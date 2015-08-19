@@ -15,8 +15,9 @@
 * [Extending Your Life Support](#extls)
 * [The Fertilizer Method](#fert)
 * [Producing Extra Supplies](#prod)
-* [Production Option 1](#opt1)
-
+    * [Production Option 1](#opt1)
+    * [Production Option ](#opt2)
+* [Some Final Notes](#notes)
 
 ---
 
@@ -335,15 +336,42 @@ Basically to produce supplies with option 1 the player will simply send in perio
 This option can and usually should be used in conjuction with the Aeropnics -> Kerbitat recycling loop you started before as they don't compete with each other. Though it is probably best to not use the Fertilizer method at the same time, since you are making extra supplies this way. It would be better to keep the fertilizer for use later on to extend supplies longer once production has ceased.
 
 ---
-## <a name="opt1">Production Option 2
+## <a name="opt2">Production Option 2
 
+The second way a player could produce extra supplies skips the intial stage of making organics out of raw materials, and is probably the path most people choose because its usually a bit easier. This is also the best way for TAC-LS users to produce some extra supplies in an orbital setting.
 
+This process simply requires the player to ship in some extra Organics from either the KSC or a nearby ground base. This option does not require the Aeroponics module's "cultivator converter" to be turned on. It will simply feed extra organics to your Kerbitat that is already running. While using this option be sure you always have some room for supplies to be stored, otherwise stop this converter until you do. Also you need to make sure you have some room for Organics storage as well. If your Organics storage ever happens to become full, you want to stop your recycling with the Aeroponics unit so you don't waste your mulch or waste.
 
+This option can be used with the recycling loop running otherwise, though as you did with option 1 it's probably best not to use the fertilizer method while using this option to make more supplies. Again save those until production is done, and use them to stretch your supplies longer until such time as you can resupply your base again. 
 
+This is about it for your life support options in an OKS base. Hopefully this gets you on your way with using UKS and gives you a little bit of understanding about how Life Support is done using UKS. Most of these ideas will transfer over into MKS ground bases with UKS, although the parts used and the building of bases if quite a bit different.
 
+## <a name="notes">Some Final Notes
 
+This is only one way to build a base, and I will actually be continuing on with adding manufacturing capabilities to an OKS station as well in the second part of this tutorial, though this is not usually done that often, but I will explain it anyways. But there are a few things players will need to do with their OKS station either way.
 
+* As you can see the Pioneer module quickly becomes unused once you add an Aeroponics and Kerbitat to your base. Once it does, the only use it has really is as a replacement for the stock science lab in KSP. And this is generally what a pioneer is used for.
 
-**MORE COMING SOON !**
+* If desired you can actually skip straight to building with an Aeroponics and Kerbitat and not even put a Pioneer module on your base if you don't care about having the science lab capabilities at all. Many players will do this depending on the purpose of their OKS station.
+
+* As the converters on your modules run over time, they will begin to slowly deplete their storage of machinery. As was noted earlier, the amount of machinery will begin to affect the efficiency of their module. It is always best to have them as close to full as possible at all times. I will cover the ways to maintain your base in a different section soon. There are a couple of ways to do this, although for now in most cases, new machinery will need to be sent from KSC or a nearby ground base.
+
+* Also as the PDU runs over time, it will begin to deplete the Uranium it contains and eventually need to be refilled. The MK III fuel refinery part from UKS can actually recycle the depleted uranium into fresh uranium for the PDU, but this will be covered in the next guide. Otherwise you will need to ship in new Uranium from the KSC and then EVA a kerbal over to the PDU, then right click on it and hit the button where it says "maintain PDU" to add Uranium to it. It is not able to be pumped over via the stock KSP mechanics of resource transfer, and was a design choice made by Roverdude.
+
+* Eventually you will need to send more supplies to your base in one form or another. Depending on the costs and mass, it may be more beneficial to send in Organics and produce the supplies instead of shipping in new supplies. It is also probably a good idea to send in more fertilizer when you make this trip as well.
+
+* The base I built here will currently have 6 Kerbals on board if you followed the guide. This is actually 1 more Kerbal than the base is technically desgined to hold. The OKS Hab Ring increases efficiency to keep up with 10 kerbals, while the OKS Agricultural Module only increases efficieny to keep up with 5 Kerbals. Though the station should function fine with the 6 on board, if you were to add any more you would want to also add another OKS Ag module to keep efficiency up so that recycling keeps pace. Any more than 10 Kerbals would require another Hab ring as well as two extra Ag modules more than the one you started with.
+
+* It is not recommended to put any Kerbals in the Hab ring ever. Even though the Hab ring can hold 10 kerbals, any Kerbals in there wont really be adding much in the way of production, and will really be overcrowding your base and causing your supplies to run out faster. 
+
+* At some point due to the nature of OKS stations you will reach a tipping point in how many Kerbals you can easily support. While the modules should technically be able to keep up with any number of kerbals as long as you have enough efficiency parts like the Hab ring and Ag module in relation to the number of Kerbals. Though at some point you make begin to stress the production too much and encounter problems. Its always best to slowly add Kerbals to OKS stations until you feel you have gone over the cliff, then reduce the number by 1 or 2 Kerbals.
+
+* For the most part OKS stations are generally used as either docking hubs, or refueling stations for passing craft. It can be useful to build one around a planetary body and attach a Lander to it if you plan to do a lot of ground based science. You can then keep some fuel on board the station to refuel the lander, and then just send Kerbals to the station from Kerbin and moving them to the lander. This saves the trouble of having to launch a craft and lander every time you go to that planet or moon. 
+
+* Also with EPL you could make an orbital shipyard to produce your craft in orbit, removing the need to launch your expeditions from Kerbin. Then all you would need to do is send in craft with the new crew for this vessel and then start your interplanetary trip from wherever your orbital base is. This can also be done on the ground with an MKS base. This will require lots of materials, part of which will be covered in the second OKS tutorial below. And hopefully soon in an EPL with UKS tutorial, until then you can ask in the UKS thread how to accomplish this.
+
+---
+
+If you want to learn how to add manufacturing capabilities to your OKS station, though its not common to do, see the second part of the tutorial here. **(COMING SOON!)**
 
 
