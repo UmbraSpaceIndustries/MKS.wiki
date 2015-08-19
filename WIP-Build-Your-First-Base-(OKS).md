@@ -9,7 +9,8 @@
      * [Pre-Launch & Launch](#pre1)
 * [Extending Your Base](#extend)
      * [Extension 1](#ext1)
-     * [Pre-Launch & Launch](#pre2)
+        * [Pre-Launch & Launch](#pre2)
+     * [Extension 2](#ext2)
 
 ---
 
@@ -145,7 +146,7 @@ Before launching your new OKS base section you will need to decide how much mach
 
 So decide how much machinery you want to start with (2000 is recommended), then build a craft to launch this section into orbit. While building you need to decide what your final orbit will be so that you have enough delta-V to achieve this. I usually put my stations into an equatorial orbit of at least 125-150km or higher, as this usually helps for planning rendezvous when you launch the next sections to extend your base, but the orbit choice is yours. _(NOTE: If you don't fill the Pioneer with 2000 machinery now, you will eventually want to send a supply ship to fill it up later, the sooner the better.)_
 
-Since you have docking ports on the station section you have a choice of attaching it to your launch craft via another docking port, or a stack separator. **_(Note: I recommend having some RCS thrusters on your launch vehicle to help move it away from the station after you separate your launch vehicle from the station section.)_**
+Since you have docking ports on the station section you have a choice of attaching it to your launch craft via another docking port, or a stack separator. **_(Note: If you use docking ports to attach to your launch craft, I recommend having some RCS thrusters on your launch vehicle to help move it away from the station after you separate your launch vehicle from the station section.)_**
 
 Also the LifeSupport MiniPaks for supplies and fertilizers come full with 100 units of their specific resources, you want to leave them full. This will last USI-LS users for roughly 92 days without recycling and up to 138 possibly once recycled with the Pioneer Module. The Fertilizer wont be used right away but you will see what that is for later on. 
 
@@ -243,6 +244,24 @@ De-Orbit your Launch vehicle and recover it, and then get ready to build and sen
 
 **Your base should now be looking similar to this here.**
 <a href="http://tinypic.com?ref=2w4irv9" target="_blank"><img src="http://i58.tinypic.com/2w4irv9.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+---
+## <a name="ext2">Extension 2
+
+**Parts for Extension 2**
+* 1x UKS Kerbitat Module (orbital) _make sure you use the orbital variant_
+* 1x Kerbitrail Docking Port (or whatever docking port you've been using.)
+* 1x OKS Agricultural Module (the inflatable part that looks like an inflatable greenhouse, be sure to use the OKS version)
+* 1x OKS Habitation Ring (an inflatable part that looks like a spoked wheel once inflated,)
+* 1x PPD-12 Cupola (stock part, not required. I use it as a capstone piece, and its a nice piece for taking screenshots from inside the station if desired. Can be replaced left off, or replaced with another docking port for future expansion if wanted.)
+
+This second extension is a bit more than we have launched at one time so far, and it can be a bit of an unwieldy section to launch and control for some. If so you can split it up into 2 launches if needed, just be sure to add docking ports to allow connection.
+
+To build extension 2 place a UKS Kerbitat (orbital) in the VAB and on the top of this, as it sits in the VAB, add a docking port. On the bottom of the Kerbitat add the OKS Agricultural Module, then the OKS Hab Ring, followed by the Cupola.
+
+**(Note for bases without a PDU:)** If you still do not have a PDU on your base at this point, you may want to add 4 more Gigantor XL solar arrays, or the best you have to your base, along with some more batteries. Attach these to the upper portion of the Kerbitat as it sits in the VAB window. When docking with your base in orbit try to position this part so the solar panels on it stick up in between the current panels of the base, so that they are not directly behind them if possible. Also depending on orientation of the base the inflated Agricultural Module and Hab rings could block the panels from the sun.
+
+**The section you just built should look similar to this one below.**
 
 **MORE COMING SOON !**
 
