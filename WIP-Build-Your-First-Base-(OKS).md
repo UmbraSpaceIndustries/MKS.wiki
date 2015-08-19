@@ -284,6 +284,10 @@ Go ahead and inflate the OKS Agricultural module, as well as the OKS Hab Ring. S
 
 You have now completed building a UKS Orbital Base as far as the life support aspects are concerned. Go ahead now and detach the launch craft from the base, de-orbit and recover it, then return to the Orbital Base to learn about the new modules and extending your Life Support.
 
+**Your completed base should look similar to this.**
+<a href="http://tinypic.com?ref=15qt08p" target="_blank"><img src="http://i62.tinypic.com/15qt08p.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
+
+
 ---
 
 ## <a name="extls">Extending your Life Support
