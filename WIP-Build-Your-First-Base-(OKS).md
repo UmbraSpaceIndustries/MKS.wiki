@@ -262,6 +262,7 @@ To build extension 2 place a UKS Kerbitat (orbital) in the VAB and on the top of
 **(Note for bases without a PDU:)** If you still do not have a PDU on your base at this point, you may want to add 4 more Gigantor XL solar arrays, or the best you have to your base, along with some more batteries. Attach these to the upper portion of the Kerbitat as it sits in the VAB window. When docking with your base in orbit try to position this part so the solar panels on it stick up in between the current panels of the base, so that they are not directly behind them if possible. Also depending on orientation of the base the inflated Agricultural Module and Hab rings could block the panels from the sun.
 
 **The section you just built should look similar to this one below.**
+<a href="http://tinypic.com?ref=122ge11" target="_blank"><img src="http://i57.tinypic.com/122ge11.jpg" border="0" alt="Image and video hosting by TinyPic"></a>
 
 **MORE COMING SOON !**
 
