@@ -59,6 +59,8 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
  1. USI-LS: (insert recommendations here)
  * I'll assume that you already have ample access to fuel on the chosen SOI, either by ISRU or by shipping them in. It'd be noted if/when it's needed. As a guideline, it's nice to have an extra ship that can mine for local fuel availability.
 
+![Tutorial Roadmap](http://i.imgur.com/6L3QTCj.png)
+
 # Building
 
 ## In the VAB: Parts list
