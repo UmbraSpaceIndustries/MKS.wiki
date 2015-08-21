@@ -40,11 +40,11 @@ You can still have fun reading and discovering all the specific MKS functionalit
 * ScanSat: if you find stock scanning too easy/OP you can try it. However I advise against installing it for this tutorial if you're not already used to having it. Focus focus focus.
  1. another advantage of ScanSat is using those big maps for finding a nicer spot. But that's really up to you.
 * USI-LS or another Life Support mod. You'll probably want to skip any life support mods if you're not already used to them. There's plenty of information to absorb in here.
- 1. It can really be critical to install (Smart Parts)[http://forum.kerbalspaceprogram.com/threads/64227] if you choose to use TAC-LS. It has a fuel valve that can be used to dump excess resources, it can be handy if your converters stop getting you food because there's no more room for converting water/oxygen. Don't worry you won't need it from the start.
-* (ObiVanDamme workshop)[http://forum.kerbalspaceprogram.com/threads/108234]. It's like EPL for single parts (up to 2000 liters). Handy for printing whatever you asked Jeb to pack but he wasn't listening.
+ 1. It can really be critical to install [Smart Parts](http://forum.kerbalspaceprogram.com/threads/64227) if you choose to use TAC-LS. It has a fuel valve that can be used to dump excess resources, it can be handy if your converters stop getting you food because there's no more room for converting water/oxygen. Don't worry you won't need it from the start.
+* [ObiVanDamme workshop](http://forum.kerbalspaceprogram.com/threads/108234). It's like EPL for single parts (up to 2000 liters). Handy for printing whatever you asked Jeb to pack but he wasn't listening.
  1. Don't worry, you can eventually build a single part vessel with EPL.
 * If you don't like stock fuel refining you can try Karbonite or Biomass.
-* Try (DeepFreeze)[http://forum.kerbalspaceprogram.com/threads/124720-1-0-2-DeepFreeze-Continued-%28v0-15-0-5%29-8th-June-2015] to put your kerbonauts to sleep and save tons on supplies. Pack extra batteries!
+* Try [DeepFreeze](http://forum.kerbalspaceprogram.com/threads/124720-1-0-2-DeepFreeze-Continued-%28v0-15-0-5%29-8th-June-2015) to put your kerbonauts to sleep and save tons on supplies. Pack extra batteries!
 
 
 This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as well.
@@ -105,7 +105,7 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
 * The sifter and water splitter: as soon as you land you're going to mine for water and get oxygen by doing electrolysis.
 * Food: however the food will need to last you until you get a full blown base, because that's the last thing I'll care about.
 * Waste hex can: I picked the smallest waste can so you can benefit from the pioneer recycling. Not that I'm counting on it but it may come in handy. I'll use them only in case some contingency plan arises. BTW I like the idea to max out the waste, waste water, CO2 so I have plenty of for recycling, just in case.
-* Power pack: because my kerbals will die without electricity. Make sure you have an adequate continuous power source if you're going into a far away place, because those things run out of fuel eventually. And no, you cannot refuel them. More info on (here)[https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack]
+* Power pack: because my kerbals will die without electricity. Make sure you have an adequate continuous power source if you're going into a far away place, because those things run out of fuel eventually. And no, you cannot refuel them. More info on [here](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack)
 
 ### Non-TAC-LS Life Support:
 * Bring enough supplies/snacks/whatever you need so that you can last for the trip AND at least 1/2 year after landing. I'll let the planning for you. It's also a good idea to have plenty to wait for a rescue mission to launch and arrive in case something unexpected happens.
