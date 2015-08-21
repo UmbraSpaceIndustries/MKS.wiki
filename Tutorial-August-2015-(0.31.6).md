@@ -1,3 +1,5 @@
+(This page is a work in progress)
+
 Pinky Hacking Shack, a subsidiary of Brain Industries, selected the best engineers and scientists for this mission. Lizliana and Samlin Kerbin, a young kerbonaut couple, will be manning the inaugural flight. Don't let them down, and help their marriage prosper!
 
 # Mission Planning
@@ -13,7 +15,9 @@ It's easy to find out necessary things for such a campaign, but it can be very t
 
 The first launch has a container with 4000 rocket parts. Let's see how far we can go with that alone! You're free to use less or more according to your own goals and style.
 
-Below you will find technical details. If you get bored by that jump to the mission start (here)[]
+Any spare parts like spent fuel tanks and rocket engines will be very helpfull in the long run, so plan to land all your garbage next to your base.
+
+Below you will find technical details. If you get bored by that jump to the [mission start](#launch)
 ## Requirements:
 * MKS mod 0.31.6
 * EPL mod 5.2.2. Refer to the [Home](https://github.com/BobPalmer/MKS/wiki#epl) for the MKS way of installing EPL
@@ -71,7 +75,7 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
   1. Supply Redi Pak for Enriched Uranium (be careful to avoid displacing too much your center of mass. A small 100U may be more than enough)
 * KAS/KIS (added to the MKII base module inventory)
   1. (optional) 6 CC2 connector ports
-  1. 2+ screwdrivers. They're always missing when you most need them.
+  1. at least 2 screwdrivers. They're always missing when you most need them.
   1. (optional) and some explosives (you never know when they come in handy)
   1. (optional) bring in a GhettoBlaster for some extra fun :) Those kerbals earned it!
 * EPL
@@ -84,6 +88,9 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
   1. the smallest hex can of waste you can find
 * USI-LS
   1. (insert expert advice here)
+* Stock
+  1. a ladder to get in/out of your module (an alternative is a MKV Airlock placed close to the ground)
+
 
 ## Now the why's (a.k.a. the specs). Skip to [Phase 1](#launch) section to get started:
 
@@ -100,7 +107,7 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
 * Waste hex can: I picked the smallest waste can so you can benefit from the pioneer recycling. Not that I'm counting on it but it may come in handy. I'll use them only in case some contingency plan arises. BTW I like the idea to max out the waste, waste water, CO2 so I have plenty of for recycling, just in case.
 * Power pack: because my kerbals will die without electricity. Make sure you have an adequate continuous power source if you're going into a far away place, because those things run out of fuel eventually. And no, you cannot refuel them. More info on (here)[https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack]
 
-### Non-TAC-LS:
+### Non-TAC-LS Life Support:
 * Bring enough supplies/snacks/whatever you need so that you can last for the trip AND at least 1/2 year after landing. I'll let the planning for you. It's also a good idea to have plenty to wait for a rescue mission to launch and arrive in case something unexpected happens.
 * I suggest a MKV power pack, but in some cases solar panels+batteries may be adequate as well. (expert advice please review!)
 
@@ -110,12 +117,12 @@ This guide will use TAC-LS 0.11.1.20, but other users may find it usefull as wel
   1. You can replace the modular base for stock legs if you want, just remember to include the screwdriver, mallet etc somewhere else.
   1. Including flexotubes may make it easier when you need to connect newer modules.
 * Enriched Uranium
-  1. A small amount can feed a reactor for a long time, until you're well settled.
+  1. A small amount like 200U can feed a reactor for a long time, until you're well settled.
 * EPL:
   1. If you don't install it you can't build new modules in place, which is the idea going on here. However you can always get those new modules by launching them from Kerbin, if that's more of your style.
   1. Mallets and stakes are needed for choosing the location of newly produced modules (you can review EPL docs for more info later on, don't worry about it now).
 * KAS/KIS:
-  1. although MKS allows for disconnected bases, the first modules will probably need to be connected for your convenience. Anyway you'll need that for placing the EPL stakes in the ground. And god, it's so usefull!
+  1. although MKS allows for disconnected bases, the first modules will probably need to be connected for your convenience. Anyway you'll need that for placing the EPL stakes in the ground.
   1. there will probably arise some case where you need to transfer resources from an incoming/to outcoming ship, use CC2 connectors for that
 
 Feel free to replace parts if you're confident you can find something equivalent.
@@ -131,10 +138,11 @@ a.k.a location location location
 You can always land in a boundary between 2 biomes, that may enhance your chances to get nearby everything you're going to need. See the [[resource finding|Resources:-Finding-&-Extracting-Resources]] page for more info.
 
 # <a name="launch" /> Phase 1: first settlement
-Looking outward to the blackness of space, sprinkled with the glory of a universe of lights, I
+> Looking outward to the blackness of space, sprinkled with the glory of a universe of lights, I
 saw majesty - but no welcome. Below was a welcoming planet. There, contained in the thin,
 moving, incredibly fragile shell of the biosphere is everything that is dear to you, all the
 human drama and comedy. That's where life is; that's were all the good stuff is.
+
 - Loren Acton, Astronaut
 
 ## On the launchpad
@@ -144,15 +152,15 @@ human drama and comedy. That's where life is; that's were all the good stuff is.
 * Power Pack facts:
  1. Right click on your Power Pack and turn it on!
  1. It needs at least 1 crew on the same vessel for it to work
- 1. And when that's an engineer you get wireless transmission for an unlimited amount of nearby MKS converters in a 2000m radius (I wonder if they contain Tesla Coils? But that's probably a state secret).
+ 1. And when that's an engineer you get wireless transmission for an unlimited amount of nearby MKS converters in a 2000m radius (I wonder if they contain Tesla Koils? But that's probably a state secret).
  1. its plutonium has a half life of (???) and cannot be neither refueled nor turned off. At least there's no good in it, you won't save any plutonium by doing that, same as on any RL RTG.
  1. it has an exponential decay as happens with any radioactive source.
 * Pioneer facts:
- 1. Greenhouse (Life support only): See your supplies level falling for a couple of days, then try turning on the Greenhouse. You should notice how those levels fall slower, or if you're --lucky-- efficient enough, start rising again.
- 1. A single greenhouse at 100% can provide enough resources for 2 kerbals, provided they have enough of the input resources and the maximum amount of machinery(2000) on the module.
- 1. Embedded Science Lab: it also contains a science station akin to the MPL lab, capable of holding up to 500? data and 500? science. Run any experiments that you have on board, like the Crew Report. Even if you already did that experiment, you should be presented with the option of processing it on your vessel using your scientist. Now, right click the pioneer module and hit 'start research'
- 2. this is actually a stock function included in the Pioneer module, refer to stock docs for more info (MPL thread link here?)
- 2. it can draw quite some amount of EC, so turn it off for now in any case you can't keep up to it
+ 1. Greenhouse (Life support only): See your supplies level falling for a couple of days, then try turning on the Greenhouse. You should notice how those levels fall slower, or if you're --lucky-- efficient enough, start rising again. Don't worry if it doesn't produce much, because you still don't have any MKV agroponics to boost its speed.
+ 1. A single greenhouse at 100% can provide enough resources for 2 kerbals. Or 4 when running at 200%.
+ 1. Embedded Science Lab: it also contains a science station akin to the MPL lab, capable of holding up to 500 data and 500 science. Run any experiments that you have on board, like the Crew Report. Even if you already did that experiment, you should be presented with the option of processing it on your vessel using your scientist. Now, right click the pioneer module and hit 'start research'
+ 2. this is actually a stock function included in the Pioneer module, refer to stock docs for more info
+ 2. it can draw quite some amount of EC, so turn it off in case it drains your batteries
 
 Efficiency will impact how fast your greenhouse will work, or any other MKS converter for that matter. If you get 200% it means you'll produce enough for feeding 4 kerbals. On the other hand, if you don't have enough machinery it will work proportionally slower. There's a lot more to know about it, go to the [[efficiency page|Efficiency-and-Load]] for detailed info.
 
@@ -163,7 +171,6 @@ Land on your chosen spot, and start having fun!
  1. You should see a button for scraping, that will allow you to turn that part into recyclables at a 75% loss ratio.
  1. You can also ??? and convert them into specialized parts, which is a special resource that can't be produced outside KSC. More detail on those later.
  1. The Pioneer and most MKII modules can hold up to 2000 recyclables.
- 1. Save your space garbage! A single 3.5m Rhino rocket engine will yield about 2000 Recyclables when scraped! And it'll take you a long time to get to that level on your initial base, so try and avoid losing those precious resources, they'll really allow you to quickstart your industries
 * Soil sampler facts:
  1. right click on it and hit "run analysis", for an accurate reading of crust concentrations of many resources of interest. If you use ScanSat biome locks this will unlock the biome you're in.
 * Sifter facts:
@@ -181,7 +188,7 @@ Land on your chosen spot, and start having fun!
 Congratulations, your base is set, and ready to get bigger! Enjoy your new sunsets!
 
 # Phase 2: getting ships built the MKS way
-
+> To boldly go where no Kerbal has gone before
 
 Congratulations! As soon as the first rocket parts shipment arrives you can produce your first module. You can get through this phase for aprox. 3000 Rocket parts if you're savy enough. Is there a best investment for your first batch of rocket parts than producing a rocket parts producer?
 
@@ -192,36 +199,37 @@ The big picture is turning mined MetalOre (the counterpart of MetallicOre) into 
 ## 2.1 Starting your industrial imperium: the Fabricator
 ### SPH (allows better placement than the VAB here)
 
-It costs 2740 Rocket parts, and with my productivity on 0.835 took me some 6 days to build with EPL:
+It costs 3100 Rocket parts, and with my productivity on 0.835 took me some 6 days to build with EPL:
 
 * Start with a Fabricator
- 1. If you forget to bring a small item with you just open its inventory and add it
+ 1. If you forget to bring a small item with you just open its inventory and add it there
 * Put an octolander in each end.
  1. Deploy the legs so you make sure they're pointing the right way.
  1. right click in one of them, and change the texture to chemicals/polymers/metals
  1. right click the other one and change the texture to machinery/recyclables/rocket parts
 * Put a FlexoTube in the center of each octolander
-* Get yourself a MKV smelter on one of the nodes
-* Get yourself a MKV workshop on the other node
+* Get yourself a MKV smelter on one of the gray nodes nodes
+* Get yourself a MKV workshop on the other gray node
+* Get yourself a small MKV ILM somewhere. Right click it and set the texture to recyclables.
+* put a ladder next to the exit so you can get your kerbals in and out
 
-Now get into your base, right click on the pioneer module and click "Open Gui". Choose the new craft, and click BUILD. If you use KAC it will create an alarm automatically for you.
+Maybe it sounds like too much, but we really need to stretch some resources to get a quick start.
+Now get into your base, right click on the pioneer module and click "Open Gui". Choose the new craft, and click BUILD. If you use KAC it will create an alarm automatically for you (thanks to EPL).
 
 Or launch it from Kerbin if that's your preferred style.
 
 ### Set up the new vessel
 * When it's ready/arrives from Kerbin place it near the Pioneer module
  1. review EPL mallet/stakes usage instructions on EPL docs
+* Shake out the antenna and wireless power transmitter for the Fabricator: turn on its lights without having anyone on board
 * Connect it to the Pioneer module. You can use KAS pipes, flexotubes or retractotubes.
  1. review how to make KAS connections on KAS docs
-* Get it the smelter and Fabricator some machinery
- 1. Fill the smelter with machinery to the top
- 1. Remember: it's right click on the pioneer and alt+right click on the smelter - replace alt by right shift on linux
- 1. Then in the smelter popup hit IN
- 1. transfer whatever is left of machinery to the Fabrication module, so it will run closest to the best efficiency it can get
+* Get some machinery for the Fabricator
+ 1. Transfer machinery from the Pioneer into the Fabricator (It's stock behaviour: right click on the pioneer and alt+right click on the smelter - replace alt by right shift on linux)
 
 ### Producing the first batch of Rocket Parts
 
-You don't need to worry about mining yet, as probably you have some recyclables around you. If not, look around for any rocket engines, tanks, that you don't need. Get your engineer over there and scrap a little batch of them. You're not going far anywhere soon, so you better put them to good use. Just don't scrap everything you can, or a) you'll throw away the recyclables and b) you can have problems turning on any UKS converter.
+You don't need to worry about mining yet, as probably you have some recyclables around you. If not, look around for any rocket engines, tanks that you don't need. Get your engineer over there and scrap a little batch of them. You're not going far anywhere soon, so you better put them to good use. Just don't scrap everything right now, or a) you'll throw away the recyclables and b) you can have problems turning on any UKS converter.
 
 * MKIII Fabricator Facts:
  1. Put your engineer into the fabricator so it gets more efficiency. And if your scientist is free put him there too
@@ -231,14 +239,19 @@ You don't need to worry about mining yet, as probably you have some recyclables 
 * MKV workshop facts
  1. The workshop can turn intermediate products into either Rocket Parts or Machinery
  1. It doesn't have a recycler
- 1. The workshop can work without a Fabricator, but a Fabricator will be extremely inefficient unless you also have a workshop around. You don't even need it in the same vessel.
+ 1. The correct Fabricator setup involves having a MKV workshop somewhere in your base, or it will be extremely inefficient. However don't turn on any converters on the workshop, the right way is to use only the ones in the Fabricator.
+ 1. The workshop can work without a Fabricator, but it's not that efficient. And it would need specialized parts which cannot be neither obtained nor produced out of KSC
+ 1. Each MKV workshop added increases the Fabricator efficiency. You don't even need them in the same vessel.
 * Smelter facts
- 1. You can turn mined products into intermediary products, and feed them into a fabricator.
+ 1. You can turn mined products into intermediary products, and feed them into a fabricator. However we won't be using it right now.
 
 When your first batch of recyclables runs out go out there and recycle a little more, until you're able to get a decent amount of Rocket Parts.
 
 ## 2.2 Energy matters: the PDU
-If your energy source is running out/inadequate it may be a good idea to make your first PDU right now. If not, skip to phase 4 and get back here later. Consider building some solar panels if you're on a stretch but have enough EC for spending the whole night alive.
+(WIP: under testing on the Mun)
+If your energy source is running out/inadequate it may be a good idea to make your first PDU right now. If not, skip to phase 2.3 (big drills) and get back here later. Consider building some solar panels if you're on a stretch but have enough EC for spending the whole night alive.
+
+This is an expensive part to build, it takes approximately 4000 Rocket Parts due to its heavy size.
 
 If you decided to build your PID right now, you'll need a modest amount of Rocket Parts (less than 2000 for a PDU + MKII base?).
 
@@ -249,28 +262,31 @@ Take your engineer inside the PDU and power it up. Have a look on the available 
 ## 2.3 Big Drills
 Now that you have a fabrication module, a smelter and a long term power source on your base, start drilling everywhere to get MetalOre, Substrate,Minerals and get that base going. After getting a steady supply of those items you must have at least 4000U worth of rocket parts before going to the next phase.
 
-If you can find any of these right where you are in a concentration above 2.5% you can mine them with your shovel. Consider mining in your local terrain even if concentration is low. You'll save on fuel/time/tanks and best of all, you won't lose your focus. The MKS big drills can mine for resource if at least a ?? concentration is available.
+Drills are expensive to build and power hungry to operate. Get as much drills as you can afford, because this phase is probably the slowest to ramp up.
 
-
-If not the only option may be to build a drone mining ship. Put in at least one drill of the appropriate type (carefull, each will cost you about 1000 Rocket Parts) and an appropriate container. Do it using rocket engines, wheels, whatever you need, but you absolutely need to get at least a small amount (2000U?) of each of those resources right now.
-
-This can be a very hard or very easy phase, depending on your luck and proficiency. And estimating how many Rocket Parts you should have available BEFORE starting this phase is very hard to estimate.
+If you can find any of these right where you are in a concentration above 2.5% you can mine them with your shovel. Consider mining in your local terrain even if concentration is low. You'll save on fuel/time/tanks, can take advantage of energy at night, and best of all, you won't lose your focus.
 
 If you use any life support mod watch those resources closely, it's always easier to plan ahead of time than later, so you can pull in some tricks in time. Consider scrapping any non-essential ship if an emergency arises.
 
-## 2.4 Improving the industrial loop: The Refinery and Fuel Refinery
+Move some machinery into your smelter and turn it on as the raw resources arrive and get some chemicals, polymers, metals. Then use the converters on the Fabricator to get more Rocket Parts.
 
+## 2.4 Improving the industrial loop: The Refinery
+(WIP: under testing on the Mun)
 Now you can pratically claim auto suficiency! In case you use any life support mod you still should have some decent amount of supplies left. Hang on, we'll solve that problem soon.
 
-Build a refinery! Did you know that the smelter throws away aprox. 90% of the resources inputted? You'll notice a big difference on the speed you can get rocket parts. Transfer some amount of machinery into them so they go above 0% efficiency. Turn on all its converters and off the smelter's.
+Build a refinery! Did you know that the smelter throws away aprox. 90% of the resources inputted? You'll notice a 10x improvement on the speed you can get rocket parts. Transfer some amount of machinery into them so they go above 0% efficiency. Turn on all its converters and off the smelter's.
 
 It may be a nice time to build more machinery, you should still be counting on the initial amount of 2000 that you shipped from Kerbin.
 
+## 2.5 Fuel Refinery
+(WIP: under testing on the Mun)
 The only thing possibly missing on your base is a source of enriched uranium. You already know how to replenish those, right? Here's how to produce it: drill for uranite, use the centrifugue in the fuel refinery and get yourself a [space beer](http://forum.kerbalspaceprogram.com/threads/99013) to celebrate.
 
-## 2.5 Disconnected logistics
+## 2.6 Disconnected logistics
+(WIP: under testing on the Mun)
 
 # Phase 3: Life support
+(WIP: under testing on the Mun)
 “A blade of grass is a commonplace on Earth; it would be a miracle on Mars. Our descendants on Mars will know the value of a patch of green. And if a blade of grass is priceless, what is the value of a human being?”
 Carl Sagan
 
@@ -285,7 +301,8 @@ Carl Sagan
  1. Watch out for max oxygen,water levels, because when they're full your habitat converter will stop working. Use the valve from Smart Parts mod to dump excess resources in an emergency (they can be installed with the screwdriver, refer to KIS docs).
 
 # Phase 4: Other usefull gadgets
-‘Even at a million people you’re assuming an incredible amount of productivity per person, because you would need to recreate the entire industrial base on Mars’
+> Even at a million people you’re assuming an incredible amount of productivity per person, because you would need to recreate the entire industrial base on Mars
+
 Elon Musk
 
 ## Orbital Logistics
