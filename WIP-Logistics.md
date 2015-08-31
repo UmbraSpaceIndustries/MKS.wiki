@@ -7,7 +7,7 @@ Valid as of UKS 0.31.6.
 
 This method is initiated by UKS Resource Converter Modules (for example the Aeroponics module)
 It transfers resources from other vessels to the vessel with the Converter Module.
-As a prerequisite, a logistics rover (mass <= 3 ton) with a pilot must be within a 100m radius.
+As a prerequisite, a logistics rover (mass <= 3 ton) with a pilot must be within a 150m radius.
 
 Resources that are checked for transferring are:
 * Input resources of the converter Module (no Machinery and ElectricCharge). It does not matter, if the converter is activated or not.
