@@ -35,3 +35,5 @@ There is a [[detailled description|Logistics-Hub]] available.
 ## Maintenance
 
 ## Resource Distributor
+
+The source of UKS contains a Resource Distributor module that can handle distribution of a specified resource from warehouses to other parts. As of v0.31.6 this functionality is nowhere used.
