@@ -29,4 +29,4 @@ Parts that have the _ProxyLogistics_ Module (notably the UKS Inflatable Logistic
 
 ## Warehouse Range
 
-Performing Maintainance will draw Resources from vessels with a _USI_ModuleResourceWarehouse_ module and push Resources to vessels with a _USI_ModuleCleaningBin_ module within the Warehouse Range (500m).
+Performing Maintainance will draw Resources from vessels with a _USI_ModuleResourceWarehouse_ module within the Warehouse Range (500m).
