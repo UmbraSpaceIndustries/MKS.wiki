@@ -4,9 +4,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 In UKS for different functionalities different ranges are applied.
 
-**Proxy Logistic Range and Warehouse Range are not yet corrected in this picture!**
-
-[![Ranges infographic](https://cloud.githubusercontent.com/assets/5959600/9157470/17dcf3ca-3eff-11e5-9dd1-55d1c6f19963.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases/tag/v1.1)
+[![Ranges infographic](https://cloud.githubusercontent.com/assets/5959600/9587242/c0b84458-5021-11e5-828c-cee9224e08bb.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases/tag/v1.1)
 
 
 ## Depot Range
