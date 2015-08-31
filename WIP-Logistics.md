@@ -34,6 +34,11 @@ There is a [[detailled description|Logistics-Hub]] available.
 
 ## Maintenance
 
+Engineers can perform maintenance on certain UKS parts (mostly the converter parts). This is done during EVA by activating the "Perform maintenance" action in the contextmenu of the part.
+
+Machinery and EnrichedUranium are pulled from Warehouses within 500m to the targeted part.
+Recyclables and DepletedUranium are pushed to Warehouses within 500m from the targeted part.
+
 ## Resource Distributor
 
 UKS contains a Resource Distributor module that can draw a specified resource from warehouses within 500m to the current vessel. As of v0.31.6 this functionality is not used in UKS.
