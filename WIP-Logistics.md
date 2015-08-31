@@ -26,6 +26,12 @@ ElectricCharge is only transferred, if the current fill-level is below 50%.
 
 ## Proxy Logistics
 
+Proxy Logistics happens between "UKS Inflatable Logistics Module (ILM)" parts.
+
+The resources of the ILM's are balanced with other ILM's within a range of 2km.
+
+**Be aware that this does not apply to the "MK-V Inflatable Logistics Module", although they have a very similar name!**
+
 ## Orbital Logistics
 
 With orbital logistics it is possible to transfer resources between two vessels within the same SOI.
