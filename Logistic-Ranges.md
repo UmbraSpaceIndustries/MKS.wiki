@@ -4,6 +4,8 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 In UKS for different functionalities different ranges are applied.
 
+**Proxy Logistic Range and Warehouse Range are not yet corrected in this picture!**
+
 [![Ranges infographic](https://cloud.githubusercontent.com/assets/5959600/9157470/17dcf3ca-3eff-11e5-9dd1-55d1c6f19963.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases/tag/v1.1)
 
 
@@ -23,6 +25,8 @@ The Power Range (2km) is also the maximal distance to other vessels from which E
 
 ## Proxy Logistics Range
 
-Parts that have the _ProxyLogistics_ Module (notably the UKS Inflatable Logistics Module (ILM)) engage in Proxy Logistics with other _ProxyLogistics_ parts within the Proxy Logistics Range (500m).
+Parts that have the _ProxyLogistics_ Module (notably the UKS Inflatable Logistics Module (ILM)) engage in Proxy Logistics with other _ProxyLogistics_ parts within the Proxy Logistics Range (2km).
 
-Performing Maintainance will draw Resources from vessels with a _USI_ModuleResourceWarehouse_ module and push Resources to vessels with a _USI_ModuleCleaningBin_ module within the Proxy Logistics Range (500m).
+## Warehouse Range
+
+Performing Maintainance will draw Resources from vessels with a _USI_ModuleResourceWarehouse_ module and push Resources to vessels with a _USI_ModuleCleaningBin_ module within the Warehouse Range (500m).
