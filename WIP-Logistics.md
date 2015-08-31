@@ -36,4 +36,4 @@ There is a [[detailled description|Logistics-Hub]] available.
 
 ## Resource Distributor
 
-UKS contains a Resource Distributor module that can handle distribution of a specified resource from warehouses to other parts. As of v0.31.6 this functionality is not used in UKS.
+UKS contains a Resource Distributor module that can draw a specified resource from warehouses within 500m to the current vessel. As of v0.31.6 this functionality is not used in UKS.
