@@ -28,6 +28,10 @@ ElectricCharge is only transferred, if the current fill-level is below 50%.
 
 ## Orbital Logistics
 
+With orbital logistics it is possible to transfer resources between two vessels within the same SOI.
+
+There is a [[detailled description|Logistics-Hub]] available.
+
 ## Maintenance
 
 ## Resource Distributor
