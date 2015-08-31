@@ -1,7 +1,8 @@
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_.
+
 # Logistics
 
 UKS comes with several methods for transferring resources between vessels. This page describes them.
-Valid as of UKS v0.31.6.
 
 ## Rover Logistics
 
@@ -40,10 +41,17 @@ There is a [[detailled description|Logistics-Hub]] available.
 
 ## Maintenance
 
-[Engineers](http://wiki.kerbalspaceprogram.com/wiki/Engineer) can perform maintenance on certain UKS parts (mostly the converter parts). This is done during [EVA](http://wiki.kerbalspaceprogram.com/wiki/Extra-Vehicular_Activity) by activating the "Perform maintenance" action in the contextmenu of the part.
+[Engineers](http://wiki.kerbalspaceprogram.com/wiki/Engineer) can perform maintenance on certain UKS parts (converter parts that have storage space for Machinery or EnrichedUranium). This is done during [EVA](http://wiki.kerbalspaceprogram.com/wiki/Extra-Vehicular_Activity) by activating the "Perform maintenance" action in the contextmenu of the part.
 
-Machinery and EnrichedUranium are pulled from Warehouses within 500m to the targeted part.
+Machinery and EnrichedUranium are pulled from Warehouses (\*) within 500m to the targeted part.
 
 ## Resource Distributor
 
-UKS contains a Resource Distributor module that can draw a specified resource from warehouses within 500m to the current vessel. As of v0.31.6 this functionality is not used in UKS.
+UKS contains a Resource Distributor module that can draw a specified resource from warehouses (\*) within 500m to the current vessel. As of v0.31.6 this functionality is not used in UKS.
+
+# Comparison of the ranges
+
+[![Ranges infographic](https://cloud.githubusercontent.com/assets/5959600/9587242/c0b84458-5021-11e5-828c-cee9224e08bb.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases/tag/v1.1)
+
+***
+(\*) Warehouses are all Kontainers and basically all UKS-parts that can store resources.
