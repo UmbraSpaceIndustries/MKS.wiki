@@ -37,7 +37,7 @@ When a resource is drained completely from an ILM, 1% of the capacity is pulled 
 
 With orbital logistics it is possible to transfer resources between two vessels within the same [SOI](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence).
 
-There is a [[detailled description|Logistics-Hub]] available.
+There is a slightly outdated [[detailled description|Logistics-Hub]] available.
 
 ## Maintenance
 
