@@ -8,7 +8,7 @@ UKS comes with several methods for transferring resources between vessels. This 
 
 This method is initiated by UKS Resource Converter Modules. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
 It transfers resources from other vessels to the vessel with the Converter Module.
-As a prerequisite, a [logistics rover](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MiniRover) (mass <= 3 ton) with a [pilot](http://wiki.kerbalspaceprogram.com/wiki/Pilot) must be within the Depot range of 150m radius.
+As a prerequisite, a [logistics rover](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MiniRover) (mass <= 3 ton) with a [pilot](http://wiki.kerbalspaceprogram.com/wiki/Pilot) must be within a 150m radius.
 
 Resources that are checked for transferring are:
 * Input resources of the converter Module (no Machinery or ElectricCharge). It does not matter, if the converter is activated or not.
