@@ -6,9 +6,9 @@ UKS comes with several methods for transferring resources between vessels. This 
 
 ## Rover Logistics
 
-This method is initiated by UKS Resource Converter Modules (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module)).
+This method is initiated by UKS Resource Converter Modules. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
 It transfers resources from other vessels to the vessel with the Converter Module.
-As a prerequisite, a logistics rover (mass <= 3 ton) with a [pilot](http://wiki.kerbalspaceprogram.com/wiki/Pilot) must be within a 150m radius.
+As a prerequisite, a [logistics rover](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MiniRover) (mass <= 3 ton) with a [pilot](http://wiki.kerbalspaceprogram.com/wiki/Pilot) must be within a 150m radius.
 
 Resources that are checked for transferring are:
 * Input resources of the converter Module (no Machinery or ElectricCharge). It does not matter, if the converter is activated or not.
@@ -19,7 +19,7 @@ Resources are drawn from other vessels that are within a range of 750m.
 
 ## Electricity Logistics
 
-This method is initiated by UKS Resource Converter Modules (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module)).
+This method is initiated by UKS Resource Converter Modules. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
 It transfers ElectricCharge from [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) or [MK-V Power Packs](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack) that are within a 2km range to the vessel with the Converter Module. An [engineer](http://wiki.kerbalspaceprogram.com/wiki/Engineer) must be in the [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) or on the Vessel of the [MK-V Power Pack](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack).
 
 This happens only if ElectricCharge is an input resource of the converter or if there is crew on the vessel.
