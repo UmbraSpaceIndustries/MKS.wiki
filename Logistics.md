@@ -2,7 +2,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 # Logistics
 
-UKS comes with several methods for transferring resources between vessels. This page describes them.
+UKS comes with several methods for transferring resources automatically and manually between vessels. This page describes them.
 
 ## Rover Logistics
 
@@ -51,7 +51,7 @@ UKS contains a Resource Distributor module that can draw a specified resource fr
 
 # Comparison of the ranges
 
-[![Ranges infographic](https://cloud.githubusercontent.com/assets/5959600/9587242/c0b84458-5021-11e5-828c-cee9224e08bb.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases/tag/v1.1)
+[![Ranges infographic](https://cloud.githubusercontent.com/assets/5959600/9680794/bcecac1c-52f9-11e5-9765-bd7baa91b1d6.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases/tag/v1.1)
 
 ***
 (\*) Warehouses are all Kontainers and basically all UKS-parts that can store resources.
