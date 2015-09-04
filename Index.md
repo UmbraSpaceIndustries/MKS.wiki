@@ -14,6 +14,8 @@ This page serves as an index to document which wiki pages are updated to which v
 [[Resources: Finding & Extracting Resources|Resources:-Finding-&-Extracting-Resources]]  
 [[Resources: Stats|Resources:-Stats]]
 
+[[A primer on logistics and automated resource transfer|Logistics]]
+
 **Old layout**  
 [[Mark II (Life Support)|MK-II-–-Life-Support]]  
 [[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]  
@@ -23,8 +25,6 @@ This page serves as an index to document which wiki pages are updated to which v
 [[Life Support production/consumption per Kerbal|One-Kerbal]]  
 [[Life suppport|Life-Support]] (TAC-LS updated to latest version)  
 [[Efficiency and load|Efficiency-and-Load]]
-
-[[Ranges for logistics|Logistic Ranges]]
 
 ### Version 0.22.9
 [[Tutorial 00 - Jan 15|Tutorial-00---Jan-15]]  
