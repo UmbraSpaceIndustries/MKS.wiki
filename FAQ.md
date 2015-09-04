@@ -5,7 +5,7 @@
  * ...
 * [Obsolete](#obsolete)
  * [Great mod, but how to do I connect these modules together?](#connectingmodules)
-
+ * [Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?](#efficiencyline)
 # <a name="current">Current
 
 ## <a name="tutorialsoutdated">Tutorials are outdated, where do I start?
@@ -160,15 +160,6 @@ MKS/OKS currently does not utilize the Courage or Stupidity ratings, however EL 
 
 **NOTE:** This makes it dangerous to test a base in Sandbox mode with L5 Kerbals and bring it into a Career game with less experienced Kerbals. Design the base in Sandbox, import it into Career, and test it on Kerbin's surface before launching/assembling/sending to Duna.
 
-## Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
-
-[See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836#post1386836): 
-
-* 0 effective Kerbals in the module (adjusted by [[Kerbal experience and skill|FAQ#kerbal-experience-and-skills]]
-* 1.5 workspaces in the entire vessel(a Kerbal can use up to three).
-* 1 module reaction is currently active across the whole vessel. More reactions decrease the work available per reaction.
-* 0 effective crew in this module. Crew in the module gives a major boost to efficiency. Crew outside the module gives a small boost.
-
 ## How many Kerbals can fit in a station?
 
 This is a difficult question to answer a priori because of the large number of variables. The best and recommended way is to start small and work your way larger, but who has time for that?
@@ -247,3 +238,13 @@ Example:
 `(C3) -> Rocketparts Container -> Supplies Container -> Gigantor + Batteries -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc.)`
 
 `Deliver Rocketparts using docking, or Logistics Hub`
+
+## <a name="efficiencyline">Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
+
+[See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836#post1386836): 
+
+* 0 effective Kerbals in the module (adjusted by [[Kerbal experience and skill|FAQ#kerbal-experience-and-skills]]
+* 1.5 workspaces in the entire vessel(a Kerbal can use up to three).
+* 1 module reaction is currently active across the whole vessel. More reactions decrease the work available per reaction.
+* 0 effective crew in this module. Crew in the module gives a major boost to efficiency. Crew outside the module gives a small boost.
+
