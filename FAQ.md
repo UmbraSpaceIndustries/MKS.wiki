@@ -1,6 +1,7 @@
 * [Current](#current)
  * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
  * [How does efficiency work on disconnected bases?](#disconnectedefficiency)
+ * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
 * [Under Review](#review)
  * ...
 * [Obsolete](#obsolete)
@@ -21,6 +22,11 @@ C3 and punch cards are no more available, so if you're reading docs that contain
 
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2053941&viewfull=1#post2053941): Efficiency Parts work disconnected, as does living space.
 
+## <a name="modrequirements">Can I use UKS without the other packaged mods like Firespitter?
+
+They are intentionally packaged. Removing them will cause you troubles.
+
+For example [Firespitter's absence will flat out break your right click menus](http://forum.kerbalspaceprogram.com/threads/79588?p=2176777&viewfull=1#post2176777).
 
 # <a name="review">Under Review
 
