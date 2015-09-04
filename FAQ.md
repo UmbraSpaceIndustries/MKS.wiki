@@ -18,7 +18,7 @@ C3 and punch cards are no more available, so if you're reading docs that contain
 
 ## <a name="disconnectedefficiency">How does efficiency work on disconnected bases?
 
-Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
+[Quoting Rover Dude](http://forum.kerbalspaceprogram.com/threads/79588?p=2053941&viewfull=1#post2053941)RoverDude: Efficiency Parts work disconnected, as does living space.
 
 
 # <a name="review">Under Review
