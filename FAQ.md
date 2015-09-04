@@ -1,10 +1,28 @@
-## Tutorials are outdated, where do I start?
+* [Current](#current)
+ * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
+ * [How does efficiency work on disconnected bases?](#disconnectedefficiency)
+* [Under Review](#review)
+ * ...
+* [Obsolete](#obsolete)
+ * [Great mod, but how to do I connect these modules together?](#connectingmodules)
+
+# <a name="current">Current
+
+## <a name="tutorialsoutdated">Tutorials are outdated, where do I start?
 
 There are no up-to-date tutorials yet, but you can check out the [[Index|Index]] page that lists the various reference documentation in a more organized fashion.
 
 Or get started with the suggestions below in "How do I get a base started?" and "How can I get a space station started?"
 
 C3 and punch cards are no more available, so if you're reading docs that contain them they're probably not up to date.
+
+## <a name="disconnectedefficiency">How does efficiency work on disconnected bases?
+
+Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
+
+
+# <a name="review">Under Review
+
 
 ## What kind of modules are Mark V?
 
@@ -20,10 +38,6 @@ The Mk-IV components are the largest MKS/OKS parts, with both ground and orbital
 Short answer: yes.
 
 Long answer: you may end up running an extremely inefficient Mark III module. See more details in [this post](http://forum.kerbalspaceprogram.com/threads/79588?p=2053367#post2053367)
-
-## How does efficiency work on disconnected bases?
-
-Quoting RoverDude: Efficiency Parts work disconnected, as does living space.
 
 ## How can I replenish machinery and enriched uranium in disconnected bases
 
@@ -103,43 +117,6 @@ Also there's no equivalent of a recycle bin.
 ## I can't get the Regolith sifter to extract resources, I get a "Mineral Harvester: insufficient..." message, yep the window cuts it off
 This [forum post](http://forum.kerbalspaceprogram.com/threads/79588?p=2061716#post2061716) discusses that in the sifters description it requires a deposit of 2.5% or greater
 
-## Great mod, but how to do I connect these modules together?! 
-(obsolete)
-There are three ways to connect the modules together:
-
-1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (re-textured KAS pipes). Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link (range is 30ish meters). The link created is a *hard* link - so no moving modules etc. around after linking. If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled. 
-
-Example:
-
-`(Module) -> FoT........FoT <- (Stationary module, on wheels or skycrane)`
-
-`Kerbal on EVA connects using right-mouse-button menu Link option on both FoT`
-
-2. Use Expand-O-Tubes. These are essentially modified Klaw grabber arms. When using these, put the EoT on the mobile part of the base, and approach the stationary part. Do *not* connect to an already expanded EoT on a non-focused vessel, or KRAKEN (i.e., don't put the EoT on the stationary part of your base, or else you will have to run at it with the mobile part, and switch to the stationary before contact). 
-
-Example:
-
-`(Module)........EoT <- (Module on wheels or skycrane)`
-
-`.......................(this module is focused vessel)`
-
-3. Use Kerbitrail Docking Ports (re-textured docking ports). Use the Kerbitrail Kolony Tubes to extend the DP reach, and then just dock like in stock. Will require one on the stationary part of the base, and one on the mobile part of the base. 
-
-Example:
-
-`(Module) -> KDP........KDP <- KKT <- (Module on wheels or skycrane)`
-
-`Approach and dock like a typical docking - make sure ports are same height!`
-
-And a fourth "option":
-
-4. Design the whole base in the VAB/SPH, and use the C3 and Extraplanetary Launchpads’  Rocketparts to build the whole thing. If you have a Logistics Hub, you can deliver RPs to the C3 without manual docking. Be sure to place proper Punchcards-carrying antennas on the C3 and the new base, so they can share punchcards; solar panels for EC generation, and a few life support containers (supplies and wastes) on the C3 so the Kerbals there can survive in between resupply missions. 
-
-Example:
-
-`(C3) -> Rocketparts Container -> Supplies Container -> Gigantor + Batteries -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc.)`
-
-`Deliver Rocketparts using docking, or Logistics Hub`
 
 ## Help! My (insert module here) isn't working!
 
@@ -231,3 +208,42 @@ Remember
 
 ## My EC is dropping too fast
 The EC usage listed in the VAB is for a 100% efficiency reaction. As efficiency can go above 100% the EC demand will go up. This means fully solar powered stations will be difficult to maintain. Not focusing your station unless it is in sunlight, and leaving your station before it enters a shadow could help. Really though you should be running a PDU as soon as you unlock the tech.
+
+# <a name="obsolete">Obsolete
+
+## <a name="connectingmodules">Great mod, but how to do I connect these modules together?
+There are three ways to connect the modules together:
+
+1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (re-textured KAS pipes). Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link (range is 30ish meters). The link created is a *hard* link - so no moving modules etc. around after linking. If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled. 
+
+Example:
+
+`(Module) -> FoT........FoT <- (Stationary module, on wheels or skycrane)`
+
+`Kerbal on EVA connects using right-mouse-button menu Link option on both FoT`
+
+2. Use Expand-O-Tubes. These are essentially modified Klaw grabber arms. When using these, put the EoT on the mobile part of the base, and approach the stationary part. Do *not* connect to an already expanded EoT on a non-focused vessel, or KRAKEN (i.e., don't put the EoT on the stationary part of your base, or else you will have to run at it with the mobile part, and switch to the stationary before contact). 
+
+Example:
+
+`(Module)........EoT <- (Module on wheels or skycrane)`
+
+`.......................(this module is focused vessel)`
+
+3. Use Kerbitrail Docking Ports (re-textured docking ports). Use the Kerbitrail Kolony Tubes to extend the DP reach, and then just dock like in stock. Will require one on the stationary part of the base, and one on the mobile part of the base. 
+
+Example:
+
+`(Module) -> KDP........KDP <- KKT <- (Module on wheels or skycrane)`
+
+`Approach and dock like a typical docking - make sure ports are same height!`
+
+And a fourth "option":
+
+4. Design the whole base in the VAB/SPH, and use the C3 and Extraplanetary Launchpads’  Rocketparts to build the whole thing. If you have a Logistics Hub, you can deliver RPs to the C3 without manual docking. Be sure to place proper Punchcards-carrying antennas on the C3 and the new base, so they can share punchcards; solar panels for EC generation, and a few life support containers (supplies and wastes) on the C3 so the Kerbals there can survive in between resupply missions. 
+
+Example:
+
+`(C3) -> Rocketparts Container -> Supplies Container -> Gigantor + Batteries -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc.)`
+
+`Deliver Rocketparts using docking, or Logistics Hub`
