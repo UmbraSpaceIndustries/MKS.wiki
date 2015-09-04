@@ -304,6 +304,8 @@ Attach radially to the colony hub and provide low-efficiency in-situ resource ex
 
 The MK-V Regolith Sifter pulse drill can be used to excavate `Minerals`, `MetallicOre`, `Substrate`, and `Water` from planetary surfaces. The extraction rate is a function of the resource concentration at that location. Extraction rate is increased on vessels manned by a scientist. Extraction will consume ElectricCharge and will continue even when the vessel is out of focus and under warp. Later serves as an efficiency part for the MK-III Refinery module.
 
+Works only on resources that have a concentration of at least 2,5%.
+
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
 **Substrate Production** (at 100% workload efficiency):
