@@ -117,7 +117,6 @@ With these 5 variables we can begin to calculate the workload efficiency of a gi
     boundedEfficiency = 0.25 <= (workSpace/vesselCrew * moduleCrewEff + workSpace/vesselCrew * crewBonus)/converters <= 2.5
 	totalEfficiency = boundedEfficiency + effParts
 
-## Loneliness 
 ### <a name="workloadEfficiencyEx">Workload Efficiency Example
 Let's assume the following station crew:
 * Level 5 engineer with an effectiveness modifier of 3.75
