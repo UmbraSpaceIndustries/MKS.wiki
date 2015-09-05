@@ -53,6 +53,7 @@ Some factors have a higher impact than others. A (!) or (!!) mark factors that h
 * Sum of Kerbals in all vessels within 100m (the less the better)
 * Number of running modules on the vessel (the less the better) (!!)
 * Number of efficiency parts within 500m of the vessel (the more the better without a limit) (!!!)
+* Percentage of Required Resources available in the module (!)
 
 Critical stuff to keep in mind
 
