@@ -3,11 +3,14 @@
 _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
 * [Overview](#overview)
+* [A primer on Factors affecting the workload efficiency of conveter modules](#primer)
 * [Workload Efficiency Due to Living Space and Crew Composition](#crewEfficiency)
 * [Workload Efficiency Due to Workspace](#workspaceEfficiency)
     * [Workload Efficiency Example](#workloadEfficiencyEx)
 * [Load Due to Machinery](#machineryLoad)
 * [Load Due to Input/Output Resources](#resourceLoad)
+
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_.
 
 ## <a name="overview">Overview
 There are two types of _efficiency_ in a UKS system. One is _economic efficiency_. Economic efficiency is the ratio of how one resource gets converted into another resource. The stock ISRU part will convert `Ore` into `MonoPropellant` among other things. It will consume 0.5 `Ore` and 30 `ElectricCharge`, and produce 1.0 `MonoPropellant` and do that every second. The _economic efficiency_ of this conversion could be stated as `1 Ore: 2 MonoPropellant`, and we'll ignore `ElectricCharge` here because we'll assume we're working in an environment where solar panels provide us with limitless `ElectricCharge`. The _economic efficiency_ doesn't tell us how quickly we can convert `Ore` to `MonoPropellant`, just that we'll need one unit of the former to produce two units of the latter.
@@ -30,6 +33,34 @@ There are a number of variables:
 Each module will display a workload efficiency value in the following format:
 
     Efficiency % [crewInModule k/ workspaces s/ converters m/ vesselCrewEff c] 
+
+---
+## <a name="primer">A primer on Factors affecting the workload efficiency of conveter modules
+
+The efficiency of Converter Modules is based on multiple factors. This section summarizes them qualitatively.
+For details, please have a look at the function [GetEfficiency in the sourcecode](https://github.com/BobPalmer/MKS/blob/master/Source/KolonyTools/KolonyTools/MKSModule.cs).
+
+Some factors have a higher impact than others. A (!) or (!!) mark factors that have a subjectively higher impact.
+
+* Number of Workspaces on this vessel (the more the better up to a limit) (!)
+* Crew Capacity of the vessel (the more the better up to a limit)
+* Kerbals stationed in this module (the more the better up to a limit) (!!)
+* Kerbals stationed on this vessel (the more the better up to a limit)
+* The Experience of Kerbals on this vessel (* < ** < *** < **** < *****) (!)
+* The Job of Kerbals on this vessel (Pilot < Scientist < Engineer) (!)
+* Sum of Livingspaces of all vessels within 100m (the more the better up to a limit)
+* Sum of CrewCapacities of all vessels within 100m (the more the better up to a limit)
+* Sum of Kerbals in all vessels within 100m (the less the better)
+* Number of running modules on the vessel (the less the better) (!!)
+* Number of efficiency parts within 500m of the vessel (the more the better without a limit) (!!!)
+
+Critical stuff to keep in mind
+
+* Converters run only if crew is on the vessel or efficiencyparts are available within 500m (!!)
+* If the number of Kerbals within 100m is less than 5 then a strong penalty is induced for loneliness (!!)
+* The Workspace : Kerbal ratio has an upper bound of 3
+* The efficiency caused by Kerbals is in the range of 25% to 250%
+* The effect of efficiency parts is applied at the end
 
 ---
 ## <a name="crewEfficiency">Workload Efficiency Due to Living Space and Crew Composition
