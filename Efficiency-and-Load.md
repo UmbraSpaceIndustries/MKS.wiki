@@ -95,8 +95,12 @@ Examples:
 The last display variable _vesselCrewEff_ (c) expressed above is the sum of Kerbal effectiveness modifiers for all Kerbals on the vessel. For example, if our three Kerbals above were on the base with happiness 0.57, all modules on the vessel would have a _vesselCrewEff_ value of (3.75 + 1.5 + 1.0) * 0.57 = 3.5625. This is again rounded to an integer for display purposes.
 
 TODO: update section to account for loneliness factor.
+
 LonelinessFactor = Min(5, AllKerbalsWithin100m) * 0.2
+
 Modified happiness  = happiness * LonelinessFactor (to be confirmed)
+
+
 ---
 ## <a name="workspaceEfficiency">Workload Efficiency Due to Workspace
 Apart from living space, each module has workspace. The habitation modules and structural components (tubes, hubs, etc.) have 0 workspace. Mark-II modules such as the Pioneer Module, Aeroponics Module, and Kerbitat have workspace values of 1. Mark-III modules such as the Training Akademy and Mobile Refinery have workspace values of 5. Mark-V modules such as the Command Pod and the Colony Hub have workspace values of 1. The MKS Workspace Module has a workspace value of 2. The OKS Inflatable Workspace has a workspace value of 4. The Mark-V Inflatable Workshop has a workspace value of 4. The efficiency modifier _workSpace_ (s) above is the sum of workspaces on the vessel. A bonus of 25% of the vessel capacity _vesselCap_ is given.
