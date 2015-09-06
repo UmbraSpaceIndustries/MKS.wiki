@@ -3,7 +3,7 @@
 _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
 
 * [Overview](#overview)
-* [A primer on Factors affecting the workload efficiency of conveter modules](#primer)
+* [A primer on Factors affecting the workload efficiency of converter modules](#primer)
 * [Workload Efficiency Due to Living Space and Crew Composition](#crewEfficiency)
 * [Workload Efficiency Due to Workspace](#workspaceEfficiency)
     * [Workload Efficiency Example](#workloadEfficiencyEx)
@@ -35,7 +35,7 @@ Each module will display a workload efficiency value in the following format:
     Efficiency % [crewInModule k/ workspaces s/ converters m/ vesselCrewEff c] 
 
 ---
-## <a name="primer">A primer on Factors affecting the workload efficiency of conveter modules
+## <a name="primer">A primer on Factors affecting the workload efficiency of converter modules
 
 The efficiency of Converter Modules is based on multiple factors. This section summarizes them qualitatively.
 For details, please have a look at the function [GetEfficiency in the sourcecode](https://github.com/BobPalmer/MKS/blob/master/Source/KolonyTools/KolonyTools/MKSModule.cs).
