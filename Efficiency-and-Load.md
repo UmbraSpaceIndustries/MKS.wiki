@@ -57,7 +57,7 @@ Some factors have a higher impact than others. A (!) or (!!) mark factors that h
 
 Critical stuff to keep in mind
 
-* Converters run only if crew is on the vessel or efficiencyparts are available within 500m (!!)
+* Converters run only if crew is on the vessel or the module can be enhanced by efficiencyparts (!!)
 * If the number of Kerbals within 100m is less than 5 then a strong penalty is induced for loneliness (!!)
 * The Workspace : Kerbal ratio has an upper bound of 3
 * The efficiency caused by Kerbals is in the range of 25% to 250%
