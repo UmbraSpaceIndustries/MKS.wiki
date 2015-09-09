@@ -61,7 +61,7 @@ Critical stuff to keep in mind
 * If the number of Kerbals within 100m is less than 5 then a strong penalty is induced for loneliness (!!)
 * The Workspace : Kerbal ratio has an upper bound of 3
 * The efficiency caused by Kerbals is in the range of 25% to 250%
-* The effect of efficiency parts is applied at the end
+* The calculation of the efficiency happens in the following order: efficiency caused by Kerbals -> efficiency parts -> Reduction caused by Required Parts
 
 ---
 ## <a name="crewEfficiency">Workload Efficiency Due to Living Space and Crew Composition
