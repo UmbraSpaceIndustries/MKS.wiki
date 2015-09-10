@@ -6,12 +6,12 @@ UKS comes with several methods for transferring resources automatically and manu
 
 ## Rover Logistics
 
-This method is initiated by UKS Resource Converter Modules. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
-It transfers resources from other vessels to the vessel with the Converter Module.
+This method is initiated by UKS MKSModule parts. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
+It pulls resources from other vessels to the initiating vessel.
 As a prerequisite, a [logistics rover](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MiniRover) (mass <= 3 ton) with a [pilot](http://wiki.kerbalspaceprogram.com/wiki/Pilot) must be within a 150m radius.
 
 Resources that are checked for transferring are:
-* Input resources of the converter Module (no Machinery or ElectricCharge). It does not matter, if the converter is activated or not.
+* Input resources of of all UKS converter Modules in this part (no Machinery or ElectricCharge); it does not matter, if the converters are activated or not.
 * Supplies, Food, Water, Oxygen; only if the vessel has crew on board.
 
 Resources are only transferred, if the current fill-level is below 50%.
@@ -19,10 +19,11 @@ Resources are drawn from other vessels that are within a range of 750m.
 
 ## Power Logistics
 
-This method is initiated by UKS Resource Converter Modules. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
-It transfers ElectricCharge from [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) or [MK-V Power Packs](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack) that are within a 2km range to the vessel with the Converter Module. An [engineer](http://wiki.kerbalspaceprogram.com/wiki/Engineer) must be in the [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) or on the Vessel of the [MK-V Power Pack](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack).
+This method is initiated by UKS MKSModule parts. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
+It transfers ElectricCharge from [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) or [MK-V Power Packs](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack) that are within a 2km range to the initiating vessel.
+An [engineer](http://wiki.kerbalspaceprogram.com/wiki/Engineer) must be in the [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) or on the Vessel of the [MK-V Power Pack](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack).
 
-This happens only if ElectricCharge is an input resource of the converter or if there is crew on the vessel.
+This happens only if there is an UKS converter module with ElectricCharge as input resource in the part or if there is crew on the vessel.
 ElectricCharge is only transferred, if the current fill-level is below 50%.
 
 ## Proxy Logistics
