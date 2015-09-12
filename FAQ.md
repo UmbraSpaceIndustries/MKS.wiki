@@ -4,8 +4,8 @@
  * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
 * [Under Review](#review)
  * ...
-* [Obsolete](#obsolete)
  * [Great mod, but how to do I connect these modules together?](#connectingmodules)
+* [Obsolete](#obsolete)
  * [Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?](#efficiencyline)
 
 # <a name="current">Current
@@ -207,8 +207,6 @@ Remember
 ## My EC is dropping too fast
 The EC usage listed in the VAB is for a 100% efficiency reaction. As efficiency can go above 100% the EC demand will go up. This means fully solar powered stations will be difficult to maintain. Not focusing your station unless it is in sunlight, and leaving your station before it enters a shadow could help. Really though you should be running a PDU as soon as you unlock the tech.
 
-# <a name="obsolete">Obsolete
-
 ## <a name="connectingmodules">Great mod, but how to do I connect these modules together?
 There are three ways to connect the modules together:
 
@@ -245,6 +243,9 @@ Example:
 `(C3) -> Rocketparts Container -> Supplies Container -> Gigantor + Batteries -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc.)`
 
 `Deliver Rocketparts using docking, or Logistics Hub`
+
+
+# <a name="obsolete">Obsolete
 
 ## <a name="efficiencyline">Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
 
