@@ -17,12 +17,6 @@ This is a community maintained documentation of USI Kolonization Systems.
 
 ***
 
-**Restructuring in progress ... Before editing this wiki, we kindly ask you, to have a look at this forumpost:**
-
-**http://forum.kerbalspaceprogram.com/threads/79588?p=2127319#post2127319**
-
-***
-
 ### <a name="what">What is UKS?
 
 **USI Kolonization System (UKS) product lines**
