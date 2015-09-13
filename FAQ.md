@@ -2,6 +2,7 @@
  * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
  * [How does efficiency work on disconnected bases?](#disconnectedefficiency)
  * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
+ * [How can I store TAC-LS resources in the modules?](#tacresources)
 * [Under Review](#review)
  * ...
  * [Great mod, but how to do I connect these modules together?](#connectingmodules)
@@ -27,6 +28,11 @@ C3 and punch cards are no more available, so if you're reading docs that contain
 They are intentionally packaged. Removing them will cause you troubles.
 
 For example [Firespitter's absence will flat out break your right click menus](http://forum.kerbalspaceprogram.com/threads/79588?p=2176777&viewfull=1#post2176777).
+
+## <a name="tacresources">How can I store TAC-LS resources in the modules?
+
+You can't. UKS does not provide resource storage for TAC-LS resources (Oxygen, Food, Waste, WasteWater, CO2)  
+Two solutions are available: Either bring your own storage containers or change the UKS parts with MM-config files.
 
 # <a name="review">Under Review
 
