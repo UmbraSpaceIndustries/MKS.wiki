@@ -4,7 +4,8 @@ This page serves as an index to document which wiki pages are updated to which v
 ### General
 [[FAQ]]  
 [Forum](http://forum.kerbalspaceprogram.com/threads/79588)  
-[RoverDude explaining the basics](https://docs.google.com/document/d/1vHIc5zvvkjuEILrF46pcRono2ztzUhAkDAQldvzoatk)
+[RoverDude explaining the basics](https://docs.google.com/document/d/1vHIc5zvvkjuEILrF46pcRono2ztzUhAkDAQldvzoatk)  
+[[Integration with other KSP-Mods|Mod Support]]
 
 ### Version 0.31.6
 **New layout**  
