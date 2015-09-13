@@ -13,8 +13,8 @@ UKS provides CLS-configs for its parts.
 
 ## [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/threads/59545)
 
-UKS comes with UKS-styled parts that provide EL functionality, given that EL is installed.  
-So you can remove most of EL's parts.  
+UKS comes with UKS-styled parts that provide EPL functionality, given that EPL is installed.  
+So you can remove most of EPL's parts.  
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2070167&viewfull=1#post2070167): "you can kill all parts other than the survey stake and mallet"
 
 ## [Firespitter](http://forum.kerbalspaceprogram.com/threads/24551)
