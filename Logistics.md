@@ -4,7 +4,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 UKS comes with several methods for transferring resources automatically and manually between vessels. This page describes them.
 
-All methods perform transfers even if the resources are locked.
+All methods perform transfers even if the resources are locked ([#188](https://github.com/BobPalmer/MKS/issues/188)).
 
 ## Rover Logistics
 
