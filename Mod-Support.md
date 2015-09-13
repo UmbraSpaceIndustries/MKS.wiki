@@ -27,7 +27,7 @@ The UKS Logistics Hub can use Karbonite as fuel.
 
 ## [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514)
 
-The "UKS Kerbitrail(tm) FlexOTube" was based on KAS attachables. Since it's deprecation in v0.30.0 there are no hard dependencies to KAS.
+The "UKS Kerbitrail(tm) FlexOTube" is based on KAS attachables.
 
 ## [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111)
 
