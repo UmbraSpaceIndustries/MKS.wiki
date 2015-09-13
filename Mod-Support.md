@@ -1,6 +1,6 @@
 *Status as of UKS v0.31.6.*
 
-UKS works in differently well with other KSP-addons or integrates functionality of other mods.  
+UKS works in different ways with other KSP-addons or integrates functionality of other addons.  
 This site lists all dependencies and connections.
 
 ## [Community Resource Pack](http://forum.kerbalspaceprogram.com/threads/91998)
