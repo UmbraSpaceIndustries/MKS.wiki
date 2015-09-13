@@ -1,0 +1,55 @@
+*Status as of UKS v0.31.6.*
+
+UKS works in differently well with other KSP-addons or integrates functionality of other mods.  
+This site lists all dependencies and connections.
+
+## [Community Resource Pack](http://forum.kerbalspaceprogram.com/threads/91998)
+
+UKS uses resources defined in CRP. So it is a requirement for UKS.
+
+## [Connected Living Space](http://forum.kerbalspaceprogram.com/threads/122126)
+
+UKS provides CLS-configs for its parts.
+
+## [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/threads/59545)
+
+UKS comes with UKS-styled parts that provide EL functionality, given that EL is installed.  
+So you can remove most of EL's parts.  
+[Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2070167&viewfull=1#post2070167): "you can kill all parts other than the survey stake and mallet"
+
+## [Firespitter](http://forum.kerbalspaceprogram.com/threads/24551)
+
+The contents of UKS containers can be switched via FS. So it is a requirement for UKS.
+
+## [Karbonite](http://forum.kerbalspaceprogram.com/threads/89401)
+
+The UKS Logistics Hub can use Karbonite as fuel.
+
+## [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514)
+
+The "UKS Kerbitrail(tm) FlexOTube" was based on KAS attachables. Since it's deprecation in v0.30.0 there are no hard dependencies to KAS.
+
+## [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111)
+
+UKS provides several KIS-storage containers and also added KIS-storage functionality to some further modules.
+
+## [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219)
+
+Is a requirement for UKS.
+
+## [SETI](http://forum.kerbalspaceprogram.com/threads/106130)
+
+[Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2105601&viewfull=1#post2105601): "Don't use SETI as it's not supported."
+
+## [Snacks](http://forum.kerbalspaceprogram.com/threads/90841)
+
+Snacks is compatible and integrated via the [EZ-Snack Oven](http://forum.kerbalspaceprogram.com/threads/92309) mod.
+
+## [TAC Life Support](http://forum.kerbalspaceprogram.com/threads/40667)
+
+UKS comes with a MM-config [file that adjusts all converters](http://forum.kerbalspaceprogram.com/threads/79588?p=1967757&viewfull=1#post1967757) to the TAC-LS cycle.
+However you will need to bring your own storage containers.  
+In order to store TAC-LS resources in UKS modules, you have to change them with [MM-configs](http://forum.kerbalspaceprogram.com/threads/55219).
+
+## [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790)
+Fully integrated and supported.
