@@ -31,7 +31,7 @@ For example [Firespitter's absence will flat out break your right click menus](h
 
 ## <a name="tacresources">How can I store TAC-LS resources in the modules?
 
-You can't. UKS does not provide resource storage for TAC-LS resources (Oxygen, Food, Waste, WasteWater, CO2)  
+You can't. UKS does not provide resource storage for [TAC-LS](http://forum.kerbalspaceprogram.com/threads/40667) resources (Oxygen, Food, Waste, WasteWater, CO2)  
 Two solutions are available: Either [bring your own storage containers](http://forum.kerbalspaceprogram.com/threads/79588?p=1967757&viewfull=1#post1967757) or change the UKS parts with [MM-config](http://forum.kerbalspaceprogram.com/threads/55219) files.
 
 # <a name="review">Under Review
