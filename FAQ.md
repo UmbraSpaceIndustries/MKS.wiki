@@ -2,7 +2,6 @@
  * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
  * [How does efficiency work on disconnected bases?](#disconnectedefficiency)
  * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
- * [How can I store TAC-LS resources in the modules?](#tacresources)
 * [Under Review](#review)
  * ...
  * [Great mod, but how to do I connect these modules together?](#connectingmodules)
