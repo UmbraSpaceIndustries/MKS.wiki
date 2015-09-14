@@ -7,7 +7,7 @@
  * [Great mod, but how to do I connect these modules together?](#connectingmodules)
 * [Obsolete](#obsolete)
  * [Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?](#efficiencyline)
-
+ * [No Habitation/Agricultural Module](#nohabitat)
 # <a name="current">Current
 
 ## <a name="tutorialsoutdated">Tutorials are outdated, where do I start?
@@ -151,10 +151,6 @@ However, modules with multiple reactions on the same module will not require sep
 
 With full machinery, a reaction can run up to the efficiency number. With less than full machinery, the reaction will run up to a percentage of the efficiency number. If you have full machinery, and the reaction is less than the efficiency number, that reaction is not at full capacity, and you have headroom up to the efficiency number.
 
-### No Habitation/Agricultural Module
-
-The Kerbitat(tm) and the Aeroponics Module both require at least one Habitation Module or Agriculture Module respectively in order to function. The required modules do *not* need to be directly attached to the Kerbitat or Aeroponics module in order to function. However, they do need to be attached to the same vessel, and they do need to be inflated. Each additional inflatable will give an additional 100% efficiency, more or less.
-
 ## Kerbal Experience and Skills
 
 Kerbal Experience and Skill affect how much work each Kerbal can do. Each skill has a base rate (pilots = .5, scientists = 1, engineers 1.5) multiplied by 1/2 the number of stars they have, with a minimum of .05. 
@@ -255,4 +251,8 @@ Example:
 * 1.5 workspaces in the entire vessel(a Kerbal can use up to three).
 * 1 module reaction is currently active across the whole vessel. More reactions decrease the work available per reaction.
 * 0 effective crew in this module. Crew in the module gives a major boost to efficiency. Crew outside the module gives a small boost.
+
+## <a name="nohabitat">No Habitation/Agricultural Module
+
+The Kerbitat(tm) and the Aeroponics Module both require at least one Habitation Module or Agriculture Module respectively in order to function. The required modules do *not* need to be directly attached to the Kerbitat or Aeroponics module in order to function. However, they do need to be attached to the same vessel, and they do need to be inflated. Each additional inflatable will give an additional 100% efficiency, more or less.
 
