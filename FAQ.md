@@ -8,6 +8,7 @@
 * [Obsolete](#obsolete)
  * [Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?](#efficiencyline)
  * [No Habitation/Agricultural Module](#nohabitat)
+
 # <a name="current">Current
 
 ## <a name="tutorialsoutdated">Tutorials are outdated, where do I start?
