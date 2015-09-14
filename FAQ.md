@@ -2,6 +2,7 @@
  * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
  * [How does efficiency work on disconnected bases?](#disconnectedefficiency)
  * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
+ * [Why does my EC drop so fast?](#ecdropping)
 * [Under Review](#review)
  * ...
  * [Great mod, but how to do I connect these modules together?](#connectingmodules)
@@ -28,6 +29,9 @@ C3 and punch cards are no more available, so if you're reading docs that contain
 They are intentionally packaged. Removing them will cause you troubles.
 
 For example [Firespitter's absence will flat out break your right click menus](http://forum.kerbalspaceprogram.com/threads/79588?p=2176777&viewfull=1#post2176777).
+
+## <a name="ecdropping">Why does my EC drop so fast?
+The EC usage listed in the VAB is for a 100% efficiency reaction. As efficiency can go above 100% the EC demand will go up. This means fully solar powered stations will be difficult to maintain. Not focusing your station unless it is in sunlight, and leaving your station before it enters a shadow could help. Really though you should be running a PDU as soon as you unlock the tech.
 
 # <a name="review">Under Review
 
@@ -200,9 +204,6 @@ Remember
 * If your base while focused shows all intermediates at zero, or dropping, you are fine.
 * Keep enough storage of intermediate products for at least 6 hours of production/consumption
 * It is normal for a re-focused base to have some intermediates.
-
-## My EC is dropping too fast
-The EC usage listed in the VAB is for a 100% efficiency reaction. As efficiency can go above 100% the EC demand will go up. This means fully solar powered stations will be difficult to maintain. Not focusing your station unless it is in sunlight, and leaving your station before it enters a shadow could help. Really though you should be running a PDU as soon as you unlock the tech.
 
 ## <a name="connectingmodules">Great mod, but how to do I connect these modules together?
 There are three ways to connect the modules together:
