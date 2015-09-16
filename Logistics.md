@@ -10,7 +10,7 @@ All methods perform transfers even if the resources are locked ([#188](https://g
 
 This method is initiated by UKS MKSModule parts. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
 It pulls resources from other vessels to the initiating vessel.
-As a prerequisite, a [logistics rover](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MiniRover) (mass <= 3 ton) with a [pilot](http://wiki.kerbalspaceprogram.com/wiki/Pilot) must be within a 150m radius.
+As a prerequisite, a [logistics rover](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MiniRover) with a [pilot](http://wiki.kerbalspaceprogram.com/wiki/Pilot) and a maximal mass of 3 ton must be within a 150m radius.
 
 Resources that are checked for transferring are:
 * Input resources of of all UKS converter Modules in this part (no Machinery or ElectricCharge); it does not matter, if the converters are activated or not.
