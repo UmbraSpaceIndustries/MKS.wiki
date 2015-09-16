@@ -3,6 +3,9 @@
 UKS works in different ways with other KSP-addons or integrates functionality of other addons.  
 This site lists all dependencies and connections.
 
+While UKS should be compatible with most other addons, there are a few exceptions.  
+[Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2160319&viewfull=1#post2160319): "I make it a point not to be actively incompatible with anything"
+
 ## [Community Resource Pack](http://forum.kerbalspaceprogram.com/threads/91998)
 
 UKS uses resources defined in CRP. So it is a requirement for UKS.
