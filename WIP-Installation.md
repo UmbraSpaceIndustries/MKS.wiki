@@ -10,7 +10,7 @@ It is recommended to use the manual method, since CKAN can cause inconsistencies
 # Manual Installation
 
 ## Download
-Get the Installation zip from one of the official sites:  
+Get the Installation zip from one of the USI-official sites:  
 [USI mod catalog](http://bobpalmer.github.io/UmbraSpaceIndustries/)  
 [Dropbox](https://www.dropbox.com/sh/1fsuzvl35s2gppt/AAD8kNgBm6rO9m4paXmwuqA0a)
 
@@ -30,7 +30,7 @@ and that you have the following items in KSP_INSTALLATION_DIR/GameData/UmbraSpac
 - Kolonization
 - Kontainers
 
-If one of them is missing, then you have a first indication that something went wrong. In most cases it is advisable (read: faster, less errorprone) to start with a fresh KSP installation and perform a reinstallation of UKS.
+If one of them is missing, then you have a first indication that something went wrong. In most cases it is better (read: faster, less errorprone) to start with a fresh KSP installation and perform a reinstallation of UKS.
 
 # Manual Upgrade
 
