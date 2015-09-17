@@ -37,6 +37,7 @@ If one of them is missing, then you have a first indication that something went 
 1. delete Kolonization and Kontainers from KSP_INSTALLATION_DIR/GameData/UmbraSpaceIndustries
 2. delete 000_USITools, CommunityResourcePack & ModuleManager.X.X.X.dll from KSP_INSTALLATION_DIR/GameData
 3. install according to the instructions in the [installation section](#manual-installation)
+4. verify that files in KSP_INSTALLATION_DIR/GameData/firespitter are consistent (no multiple dll's)
 
 # CKAN installation
 
