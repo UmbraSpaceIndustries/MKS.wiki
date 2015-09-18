@@ -158,7 +158,7 @@ Now choose your crew for the Launch, as noted 3 star Kerbals are best and Engine
 
 **NOW LAUNCH !!!**
 
-After launch when you get into either space or complete your orbital insertion, extend your solar panels. Once you have achieved a stable orbit where you plan to park your station transfer over the two brave Kerbals you chose to live on this station. _(Unless you didn't like your Kerbals very much and launched with them already in the Pioneer)._ This is achieved by either right clicking the Hatch on your launch vehicle and selecting transfer next to the Kerbal you want, then clicking on the Pioneer Module. Or for more fun you could even EVA your Kerbals and space walk over, just watch out for those solar panels.
+After launch when you get into either space or complete your orbital insertion, extend your solar panels. Once you have achieved a stable orbit where you plan to park your station transfer over the two brave Kerbals you chose to live on this station. _(Unless you didn't like your Kerbals very much and launched with them already in the Pioneer)._ This is achieved by either left clicking the Hatch on your launch vehicle and selecting transfer next to the Kerbal you want, then clicking on the Pioneer Module. Or for more fun you could even EVA your Kerbals and space walk over, just watch out for those solar panels.
 
 **If you are using option 2 with the PDU on your station then put one Kerbal in the Pioneer and the other in the PDU for now. Then right click on the PDU and push the button that says "start PDU"** This will turn the PDU on and make it start to produce power for your base, one of this should power a complete OKS without any issues for many Kerbal years.
 
