@@ -1,4 +1,4 @@
-*Valid as of UKS V0.31.6*
+*Valid as of UKS V0.31.7*
 
 For the installation of UKS you might run into some caveeats. This page navigates you through most of the problems.
 
@@ -29,6 +29,7 @@ Make sure that you have the following items in KSP_INSTALLATION_DIR/GameData:
 and that you have the following items in KSP_INSTALLATION_DIR/GameData/UmbraSpaceIndustries:
 - Kolonization
 - Kontainers
+- ReactorPack
 
 If one of them is missing, then you have a first indication that something went wrong. In most cases it is better (read: faster, less errorprone) to start with a fresh KSP installation and perform a reinstallation of UKS.
 
