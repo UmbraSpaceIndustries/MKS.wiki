@@ -40,6 +40,11 @@ If one of them is missing, then you have a first indication that something went 
 3. install according to the instructions in the [installation section](#manual-installation)
 4. verify that files in KSP_INSTALLATION_DIR/GameData/firespitter are consistent (no multiple dll's)
 
+## Special note for updating from 0.31.6 to 0.31.7:
+
+[The Bahamuto style drills have been replaced with reskinned stock drills. NOTE!!! THIS WILL CAUSE SHIPS WITH THE OLD DRILLS TO LEAP INTO THE AIR!!! DETACH OLD DRILLS OR HILARITY MAY ENSUE!](http://forum.kerbalspaceprogram.com/threads/79588?p=2201466&viewfull=1#post2201466)
+
+
 # CKAN installation
 
 CKAN installations are not recommended and will not receive support.
