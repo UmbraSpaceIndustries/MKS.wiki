@@ -200,13 +200,13 @@ Its shown horizontally to save space, but when I build each section we launch it
 * 1x UKS Aeroponics Module (orbital) _make sure you use the orbital variant_
 * 2x Kerbitrail Docking Ports (or whatever docking ports you used for the first base)
 * 1x OKS Inflatable Storage Module (ISM) - set to Supplies.
-* 2x Cummunotron 88 Antennae - _(Not required but needed if Science transmission is planned at all. And may be needed for new feature hinted at in next KSP update)_
+* 2x Communotron 88-88 Antennae - _(Not required but needed if Science transmission is planned at all. And may be needed for new feature hinted at in next KSP update)_
 
-The first extension is pretty easy and slightly shorter in length than the second one. To build this first piece start with a UKS Aeroponics Module (orbital) and then add a docking port on the top of it as it sits vertically in the VAB. Then take an OKS Inflatable Storage Module and place it underneath the Aeroponics Module, and then add another docking port to the bottom of the ISM. Now right click on the ISM and hit the next texture button until you get the ISM set to Supplies. This will change the what the ISM stores to Supplies, Mulch, and Organics.
+The first extension is pretty easy and slightly shorter in length than the second one. To build this first piece start with a UKS Aeroponics Module (orbital) and then add a docking port on the top of it as it sits vertically in the VAB. Then take an OKS Inflatable Storage Module and place it underneath the Aeroponics Module, and then add another docking port to the bottom of the ISM. Now right click on the ISM and hit the next texture button until you get the ISM set to Supplies. This will change what the ISM stores to Supplies, Mulch, and Organics.
 
 **(NOTE to TAC_LS users.)** You will only use the ISM to store Organics, as they are still used in the recycling process for TAC resources. The Mulch and Supplies storage will never have anything stored in them, but that is the only way the part is configured.
 
-Now I've also added to two Cummonotron 88 antennas using the symmetry function and placed them on one of the middle panels that look like they have ridges (see pic below). This is for if you were to decide to use the station for transmitting science, and also in the future this may be needed for the new feature hinted at in the next KSP update.
+Now I've also added to two Communotron 88-88 antennas using the symmetry function and placed them on one of the middle panels that look like they have ridges (see pic below). This is for if you were to decide to use the station for transmitting science, and also in the future this may be needed for the new feature hinted at in the next KSP update.
 
 **(Note for bases without PDU:)** If you built option 1 above and still don't have a PDU unlocked and on your base, you may want to add a few batteries to the Aeroponics. The bigger the better as you may need a bit extra EC storage after you're done with both extensions. 4 - 8 or more of the Z-400 Batteries attached radially would work.
 
