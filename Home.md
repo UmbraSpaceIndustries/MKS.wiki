@@ -1,3 +1,5 @@
+**!! Currently (Sep 2015) a lot of changes have happened after V0.31.6. and are still on their way. So expect that most Wiki-pages are not up to date until after the dust settles. !!**
+
 * [What is UKS?](#what)
 * [Design Goals of UKS](#goals)
 * [How it Works](#how)
@@ -11,7 +13,6 @@
 This page is just a quick overview of what UKS is about and some of the features.
 
 This is a community maintained documentation of USI Kolonization Systems. 
-
 
 [The UKS thread is located here.](http://forum.kerbalspaceprogram.com/threads/79588)
 
