@@ -1,3 +1,5 @@
+[The official Changelog is located in the github repository](https://github.com/BobPalmer/MKS/blob/master/GameData/UmbraSpaceIndustries/Kolonization/CHANGELOG.txt).
+
 #### Version 0.31.6 - KSP Version: 1.0.4
 * Updated to CRP 0.4.4.
 * Made the MDS visible... again.
