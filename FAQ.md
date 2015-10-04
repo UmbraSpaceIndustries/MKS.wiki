@@ -3,6 +3,7 @@
  * [How does efficiency work on disconnected bases?](#disconnectedefficiency)
  * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
  * [Why does my EC drop so fast?](#ecdropping)
+ * [Is there a possibility to temporarily (or in a config file) disable the "Scrap part" and the "Salvage part" buttons on the action menus for every part when a Kerbal is on EVA?](#scrapParts)
 * [Under Review](#review)
  * ...
  * [Great mod, but how to do I connect these modules together?](#connectingmodules)
@@ -32,6 +33,9 @@ For example [Firespitter's absence will flat out break your right click menus](h
 
 ## <a name="ecdropping">Why does my EC drop so fast?
 The EC usage listed in the VAB is for a 100% efficiency reaction. As efficiency can go above 100% the EC demand will go up. This means fully solar powered stations will be difficult to maintain. Not focusing your station unless it is in sunlight, and leaving your station before it enters a shadow could help. Really though you should be running a PDU as soon as you unlock the tech.
+
+## <a name="scrapParts">Is there a possibility to temporarily (or in a config file) disable the "Scrap part" and the "Salvage part" buttons on the action menus for every part when a Kerbal is on EVA?
+It's possible to remove the file GameData/UmbraSpaceIndustries/Kolonization/ScrapParts.cfg. If you want to keep it for later, just rename it to ScrapParts.cfg.bak. ([See forum post](http://forum.kerbalspaceprogram.com/threads/79588?p=2228226&viewfull=1#post2228226))
 
 # <a name="review">Under Review
 
