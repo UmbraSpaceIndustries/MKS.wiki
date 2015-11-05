@@ -12,6 +12,8 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 
 _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_.
 
+New: [efficiency calculator online (beta)](http://bobpalmer.github.io/UmbraSpaceIndustries/efficiency.html)
+
 ## <a name="overview">Overview
 There are two types of _efficiency_ in a UKS system. One is _economic efficiency_. Economic efficiency is the ratio of how one resource gets converted into another resource. The stock ISRU part will convert `Ore` into `MonoPropellant` among other things. It will consume 0.5 `Ore` and 30 `ElectricCharge`, and produce 1.0 `MonoPropellant` and do that every second. The _economic efficiency_ of this conversion could be stated as `1 Ore: 2 MonoPropellant`, and we'll ignore `ElectricCharge` here because we'll assume we're working in an environment where solar panels provide us with limitless `ElectricCharge`. The _economic efficiency_ doesn't tell us how quickly we can convert `Ore` to `MonoPropellant`, just that we'll need one unit of the former to produce two units of the latter.
 
