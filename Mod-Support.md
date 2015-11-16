@@ -20,6 +20,10 @@ UKS comes with UKS-styled parts that provide EPL functionality, given that EPL i
 So you can remove most of EPL's parts.  
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2070167&viewfull=1#post2070167): "you can kill all parts other than the survey stake and mallet"
 
+## [FAR](http://forum.kerbalspaceprogram.com/threads/20451)
+
+FAR seems to cause troubles for interoperability: http://forum.kerbalspaceprogram.com/threads/79588?p=2296869&viewfull=1#post2296869
+
 ## [Firespitter](http://forum.kerbalspaceprogram.com/threads/24551)
 
 The contents of UKS containers can be switched via FS. So it is a requirement for UKS.
