@@ -21,22 +21,16 @@ Resources are drawn from other vessels that are within a range of 750m.
 
 ## Power logistics on version 0.31.12
 
-The power pack will distribute power to any mks converters and drills in a 500 radius. 
 
-With the introduction of reactors, the new PDU won't produce energy, and is more lightweight than its previous version. In order to transmit power over long distances you need a vessel with an engineer and equipped with a PDU and power pack. The remote vessel will need only a power pack. 
+The [MK-V Power Packs](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack) will distribute power to any mks converters and drills in a 500 radius. This method is initiated by UKS MKSModule parts. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module)). It transfers ElectricCharge from  or  that are within a 2km range to the initiating vessel. This happens only if there is an UKS converter module with ElectricCharge as input resource in the part or if there is crew on the vessel.
+
+ElectricCharge is only transferred if the current fill-level is below 50%.
+
+With the introduction of reactors, the new [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) won't produce energy, and is more lightweight than its previous version. In order to transmit power over long distances you need a) a vessel with an [engineer](http://wiki.kerbalspaceprogram.com/wiki/Engineer) and equipped with a [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) and b) have the the remote vessel equipped with a [MK-V Power Packs](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack). No plutonium is needed here since it will be receiving power only. 
 
 This setup should cover anything under physics range, but due to game limitations power won't get further than that. 
 
-
-
-### Power Logistics on version 0.31.6
-
-This method is initiated by UKS MKSModule parts. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
-It transfers ElectricCharge from [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) or [MK-V Power Packs](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack) that are within a 2km range to the initiating vessel.
-An [engineer](http://wiki.kerbalspaceprogram.com/wiki/Engineer) must be in the [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) or on the Vessel of the [MK-V Power Pack](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack).
-
-This happens only if there is an UKS converter module with ElectricCharge as input resource in the part or if there is crew on the vessel.
-ElectricCharge is only transferred, if the current fill-level is below 50%.
+In case you have an old PDU placed before the new [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) came into existance it will still work as previously, since it has its own separate internal ID.
 
 ## Proxy Logistics
 
