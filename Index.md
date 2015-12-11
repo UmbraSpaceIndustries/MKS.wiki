@@ -7,6 +7,7 @@ This page serves as an index to document which wiki pages are updated to which v
 [RoverDude explaining the basics](https://docs.google.com/document/d/1vHIc5zvvkjuEILrF46pcRono2ztzUhAkDAQldvzoatk)  
 [[Installation|WIP Installation]]  
 [[Integration with other KSP-Mods|Mod Support]]  
+[Pictures of all parts](http://bobpalmer.github.io/UmbraSpaceIndustries/uks_pictures.html)
 
 ### Version 0.31.7
 ### Version 0.31.6
