@@ -143,6 +143,8 @@ Includes small ball hub and a radial attachment point for science experiments an
 
 A 4-way hub for MK-V modules. 
 
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
+
 ---
 ### <a name="MKV_MountPoint">MK-V Attachment Point
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
