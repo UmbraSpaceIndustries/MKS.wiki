@@ -58,8 +58,8 @@ Supplies | USI-LS Only | w/ UKS
 Starting with USI Kolonization 0.32.0,  existing Recyler converters have been converted to a new recycling mechanic.  Instead of converting mulch back into supplies which created resource contention problems, the new recycler mechanic reduces the need for supplies by assuming that your Kerbals will use recycled materials in-situ before pulling new supplies from storage.
 
 Module Life Support Recyclers
-* [[MK-V Agricultural Module#MKV_AgModule]: Recycler rating of 25% for up to 5 crew.
-* [[MK-V Habitation Module#MKV_HabModule]]: Recycler rating of 25% for up to 5 crew.
+* [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Recycler rating of 25% for up to 5 crew.
+* [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]]: Recycler rating of 25% for up to 5 crew.
 * [[Pioneer Module (OKS/MKS)|MK II – Life Support#pioneer]]: Recycler rating of 75% for up to 5 crew.
 * [[Aeroponics Module (OKS/MKS)|MK II – Life Support#aeroponics]]: Recycler rating of 50% for up to 5 crew.
 * [[Kerbitat Module (OKS/MKS)|MK II – Life Support#kerbitat]]: Recycler rating of 50% for up to 5 crew.
