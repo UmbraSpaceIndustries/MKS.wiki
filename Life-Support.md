@@ -55,7 +55,7 @@ Supplies | USI-LS Only | w/ UKS
 15,000   | 13,888      | 925
 
 ### <a name="usi-parts">Parts in USI Kolonization Install
-Starting with USI Kolonization 0.32.0,  existing Recyler converters have been converted to a new recycling mechanic.  Instead of converting mulch back into supplies which created resource contention problems, the new recycler mechanic reduces the need for supplies by assuming that your Kerbals will use recycled materials in-situ before pulling new supplies from storage.
+Starting with USI Kolonization 0.32.0,  existing Recyler converters have been converted to a new recycling mechanic.  Instead of converting mulch back into supplies which created resource contention problems, the new recycler mechanic reduces the need for supplies by assuming that your Kerbals will use the recyclers as needed to reduce the amount of supplies pulled from storage.
 
 Module Life Support Recyclers
 * [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Recycler rating of 25% for up to 5 crew.
