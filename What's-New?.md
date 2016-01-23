@@ -1,0 +1,57 @@
+## Recent Changes to MKS and USI Life Support
+Periodically the USI/MKS constellation of mods undergo both minor and significant changes that can unleash the Kraken, starve your crew or otherwise break your existing bases/stations and building techniques.  Below is a summary of many of the recent changes.
+
+* [January 2016](#Jan2016)
+    * [Logistics](#Jan2016-logistics)
+    * [Power Modules](#Jan2016-power)
+    * [Rocket Parts / Material Kits](#Jan2016-epl)
+    * [Life Support](#Jan2016-ls)
+    * [Habitation](#Jan2016-hab)
+    * [Wear and Tear](#Jan2016-wear)
+
+
+---
+## <a name="Jan2016"> January 2016
+
+Starting with the 0.32.0.0 release on January there have been a number of major updates to Logistrics, Resource Chains, Supply Consumption and the introduction of two new mechanics for Habitation and Wear.
+
+### <a name="Jan2016-logistics">Major cleanup of the Logistics logic
+
+Older mechanics have been consolidated or replaced with Scavanging, Power Distribution, Resource Distribution, and Distributed Warehouses.  All logistics logic has been moved over to USITools so it can be shared with some of the other non-core mods. Default logistics times are 5 seconds for resources and power, and 10 seconds for warehouse distribution MKS-Lite will not be shown if UKS is installed.
+
+### <a name="Jan2016-power">Changes to power modules and maintenance
+
+* The PDU and Fuel Refinery now allow their EnrichedUranium to be transferred out during maintenance, and will try to pull in DepletedFuel for their fuel recyclers.
+* Added a small starter reactor to the MKS PDU Removed the MKS and OKS legacy PDUs
+
+### <a name="Jan2016-epl">RocketParts removed, replaced with MaterialKits
+
+When Extraplanetary Launchpads is present, RocketParts are replaced by a combination of SpecializedParts and MaterialKits in the resource chain.  
+
+### <a name="Jan2016-ls">Life Support
+
+Supply consumption has been increased from roughly 1 per Kerbal per day to approximately 15. Penalties for EVA loss and starvation have also been increased. You can alter these by changing USI-LS.cfg in the Kolonization folder.  This increase is balanced by increased efficiency in the habitation support modules and changes to the way the recyclers function.  However people operating small vessels and landers without recycler or resource conversion modules will need to significantly increase the amount of supplies they carry with them.
+
+* Organics have been deprecated. All converters now go straight to supplies. 
+    * Hab modules, Ag modules, and the Scout lander pod act as basic life support recyclers. Aeroponic and Kerbitat modules act as advanced life support recyclers. The Pioneer module comes with a colony-grade life support recycler. Note that all life support recyclers have cumulative effects - it's always good to add more, and there is no penalty for mixing types.
+    * The Kerbitat now serves as the best Habitation Multiplier for USI_LS, and a mid-range recycler.
+    * The Pioneer Module now serves as the best life support recycler, and also acts as a resource distributor for resource logistics (if a pilot is on board). 
+    * The Aeroponics Module has been trimmed down to a single module (cultivation), allowing for the conversion of substrate, water, and fertilizer directly into supplies. It also includes some habitat bonuses (plants are good!) and a mid-range life support recycler. 
+    * The MKS and OKS Agriculture Modules now only have the Agroponics Module (Mulch+Fertilizer=Supplies).  Inflatable Ag Modules now have crew capacity, so you can transfer crew to work in them. Also, for best efficiency in agriculture modules, use a Scientist not an Engineer (though Engineers are a decent second choice).
+    * The MKS and OKS Hab Module/Hab Ring no longer has a converter, but instead works to extend the habitation capacity of your base.
+
+### <a name="Jan2016-hab">Habitation
+A new mechanic called Habitation has been added. This represents both how long a Kerbal is willing to live on your vessel before he gets fed up with how lousy it is, and how long he's willing to be away from Kerbin before getting homesick.  
+
+By default a Kerbal is willing to live about a month away from Kerbin before he gets homesick and wants to return.  However if he's placed in a well built vessel, he can be tempted to forget about Kerbin for longer periods.  If you then move your crew to a smaller, less well built vessel, they'll get upset much more quickly and they'll long to return to the well built craft.  
+
+The habitation value is thus tracked as two values:
+* A max number of days for the current vessel before a crew member gets upset.  There is a counter that tracks against this number that is reset every time a crew member enters a new vessel.
+
+* A total maximun number of days a crew member is willing to be away from Kerbin.  The max value for this counter will be set to the largest "current vessel" habitation value that a crew member sees.  The max value will only change if the crew member visits a better vessel than the best they've visited so far.  The counter for this value never resets until the crew member returns to Kerbin.
+
+Example:  If a crew member launches from KSC in a small rocket, they may initially have a Current Vessel max value of 30 days and a Total Time max value of 30 days.  Each day they spend on that small rocket will be counted against both counters.  If they then dock with a large station with a habitation value of 300 days, then the max value for both counters will be increased to 300.  The counter for the current vessel will be reset to zero and start counting anew, however the counter for Total Time will not reset and will continue counting from where it left off.  If the crew member then transfers to a small Mun Lander, with a habitation value of 45 days, then the Current Vessel Max will drop to 45 days and the counter will reset to zero -- however the Total Time will continue to have a max of 300, and it will continue to count days without resetting.
+
+### <a name="Jan2016-wear">Wear and Tear
+
+A new mechanic has been introduced but is currently disabled that represents wear and tear on modules.  Over time modules will wear out and cease to function.  This new mechanic is currently disabled until some additional parts are introduced.
