@@ -35,9 +35,11 @@ When Extraplanetary Launchpads is present, RocketParts are replaced by a combina
 
 ### <a name="Jan2016-ls">Life Support
 
-Supply consumption has been increased from roughly 1 per Kerbal per day to approximately 15. Penalties for EVA loss and starvation have also been increased. You can alter these by changing USI-LS.cfg in the Kolonization folder.  This increase is balanced by increased efficiency in the habitation support modules and changes to the way the recyclers function.  However people operating small vessels and landers without recycler or resource conversion modules will need to significantly increase the amount of supplies they carry with them.
+If MKS-Lite or UKS is installed, supply consumption has been increased from roughly 1 per Kerbal per day to approximately 16. Penalties for EVA loss and starvation have also been increased. You can alter these by changing USI-LS.cfg in the Kolonization folder.  These increases are balanced by increased efficiency in the habitation support modules and changes to the way the recyclers function.  However people operating small vessels and landers without recyclers or resource conversion modules will need to significantly increase the amount of supplies they carry with them.
 
 * Organics have been deprecated. All converters now go straight to supplies. 
+
+* All converters that produce supplies will now require `Fertilizer`.
 
 * Hab modules, Ag modules, and the Scout lander pod act as basic life support recyclers. Aeroponic and Kerbitat modules act as advanced life support recyclers. The Pioneer module comes with a colony-grade life support recycler. Note that all life support recyclers have cumulative effects - it's always good to add more, and there is no penalty for mixing types.
 
