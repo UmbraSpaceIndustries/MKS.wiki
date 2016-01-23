@@ -26,30 +26,48 @@ USI Life Support is a simplified life support system that relies on four resourc
 * `Fertilizer`, used in some early conversion cycles and for more an efficient production. Can only be sourced at KSC and cannot be produced in the field.
 
 `ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 `ElectricCharge` per second which is very little. A small battery will keep a Kerbal alive for many, many days. 
-`Supplies` are provided by USI Life Support containers. Kerbals consume 1.08 `Supplies` per day (0.00005 per second) and produce 1.08 units of `Mulch` per day (0.00005 per second).
+`Supplies` are provided by USI Life Support containers. 
 
-Kerbals can go 15 days without `Supplies` without incident. After 15 days, non-exceptional Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided `Supplies`, they'll return to work. Orange-suited Kerbals consume `Supplies`, but they'll never quit. Additionally, on Kerbin Kerbals will not strike if below 50km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases and most atmospheric craft on Kerbin. 
+A single Kerbal | Supplies Consumed             | Mulch Produced               
+----------------|-------------------------------|------------------------------
+MKS-LS Only     | 1.08/day (.00005 per second)  | 1.08/day (.00005 per second)
+MKS-LS w/ UKS   | 16.2/day (.00075 per seoncd)  | 16.2/day (.00075 per seoncd)
+
+Kerbals can go 15 days without `Supplies` without incident. After 15 days Kerbals will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided `Supplies`, they'll return to work.  By default this includes exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) however you can change the 'NoSupplyEffectVets' configuration in the setting.cfg file so that they will be immune to the tourest effect. Orange-suited Kerbals consume `Supplies`, but they'll never quit. Additionally, on Kerbin Kerbals will not strike if below 50km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases and most atmospheric craft on Kerbin. 
 
 ### <a name="ls-parts">Parts in USI Life Support Install
-* Life Support MiniPak (Supplies): 100 `Supplies` (92 Kerbal-days), surface mount
+* Life Support MiniPak (Supplies): 100 `Supplies`, surface mount
 * Life Support MiniPak (Fertilizer): 100 `Fertilizer`, surface mount
 * Life Support MiniPak (Mulch): 100 `Mulch`, surface mount
-* Life Support Tank (1.25): 500 `Supplies` (462 Kerbal-days), inline mount
-* Life Support Tank (2.5): 4,500 `Supplies` (4,166 Kerbal-days), inline mount
-* Life Support Tank (3.75): 15,000 `Supplies` (13,888 Kerbal-days), inline mount
+* Life Support Tank (1.25): 500 `Supplies`, inline mount
+* Life Support Tank (2.5): 4,500 `Supplies`, inline mount
+* Life Support Tank (3.75): 15,000 `Supplies`, inline mount
 * Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch` and `ElectricCharge`
 * Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge` and optionally `Fertilizer`
 
-### <a name="usi-parts">Parts in USI Kolonization Install
-USI Kolonization adds only one additional resource:
-* `Organics`, an intermediary stage in the `Mulch` to `Supplies` process, can also be produced in-situ using `Water` and `Substrate`.
+**Quick Reference for how many days supplies will support a single Kerbal**
 
-And several new converter modules:
-* [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Produces `Organics` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
-* [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]]: Produces `Supplies` using `Organics`, `ElectricCharge`, and `Machinery`
-* [[Pioneer Module (OKS/MKS)|MK II – Life Support#pioneer]]: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Machinery`
-* [[Aeroponics Module (OKS/MKS)|MK II – Life Support#aeroponics]]: Produces `Organics` using `Mulch`, `ElectricCharge` and `Machinery`
-* [[Kerbitat Module (OKS/MKS)|MK II – Life Support#kerbitat]]: Produces `Supplies` using `Organics`, `ElectricCharge` and `Machinery`
+Supplies | USI-LS Only | w/ UKS 
+---------|-------------|--------
+100      | 92          | 6
+500      | 462         | 30
+4,500    | 4,166       | 277
+15,000   | 13,888      | 925
+
+### <a name="usi-parts">Parts in USI Kolonization Install
+Starting with USI Kolonization 0.32.0,  existing Recyler converters have been converted to a new recycling mechanic.  Instead of converting mulch back into supplies which created resource contention problems, the new recycler mechanic reduces the need for supplies by assuming that your Kerbals will use recycled materials in-situ before pulling new supplies from storage.
+
+Module Life Support Recyclers
+* [[MK-V Agricultural Module#MKV_AgModule]: Recycler rating of 25% for up to 5 crew.
+* [[MK-V Habitation Module#MKV_HabModule]]: Recycler rating of 25% for up to 5 crew.
+* [[Pioneer Module (OKS/MKS)|MK II – Life Support#pioneer]]: Recycler rating of 75% for up to 5 crew.
+* [[Aeroponics Module (OKS/MKS)|MK II – Life Support#aeroponics]]: Recycler rating of 50% for up to 5 crew.
+* [[Kerbitat Module (OKS/MKS)|MK II – Life Support#kerbitat]]: Recycler rating of 50% for up to 5 crew.
+
+Converter modules:
+* [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Produces `Supplies` and `Recyclables` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
+* [[Aeroponics Module (OKS/MKS)|MK II – Life Support#aeroponics]]: Produces `Supplies` and `Recyclables` using `Water`, `Substrate`, `Fertilizer`, `ElectricCharge` and `Machinery`
+
 
 Kolonization modules must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
