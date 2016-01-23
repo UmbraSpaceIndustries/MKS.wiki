@@ -38,12 +38,18 @@ When Extraplanetary Launchpads is present, RocketParts are replaced by a combina
 Supply consumption has been increased from roughly 1 per Kerbal per day to approximately 15. Penalties for EVA loss and starvation have also been increased. You can alter these by changing USI-LS.cfg in the Kolonization folder.  This increase is balanced by increased efficiency in the habitation support modules and changes to the way the recyclers function.  However people operating small vessels and landers without recycler or resource conversion modules will need to significantly increase the amount of supplies they carry with them.
 
 * Organics have been deprecated. All converters now go straight to supplies. 
-    * Hab modules, Ag modules, and the Scout lander pod act as basic life support recyclers. Aeroponic and Kerbitat modules act as advanced life support recyclers. The Pioneer module comes with a colony-grade life support recycler. Note that all life support recyclers have cumulative effects - it's always good to add more, and there is no penalty for mixing types.
-    * The Kerbitat now serves as the best Habitation Multiplier for USI_LS, and a mid-range recycler.
-    * The Pioneer Module now serves as the best life support recycler, and also acts as a resource distributor for resource logistics (if a pilot is on board). 
-    * The Aeroponics Module has been trimmed down to a single module (cultivation), allowing for the conversion of substrate, water, and fertilizer directly into supplies. It also includes some habitat bonuses (plants are good!) and a mid-range life support recycler. 
-    * The MKS and OKS Agriculture Modules now only have the Agroponics Module (Mulch+Fertilizer=Supplies).  Inflatable Ag Modules now have crew capacity, so you can transfer crew to work in them. Also, for best efficiency in agriculture modules, use a Scientist not an Engineer (though Engineers are a decent second choice).
-    * The MKS and OKS Hab Module/Hab Ring no longer has a converter, but instead works to extend the habitation capacity of your base.
+
+* Hab modules, Ag modules, and the Scout lander pod act as basic life support recyclers. Aeroponic and Kerbitat modules act as advanced life support recyclers. The Pioneer module comes with a colony-grade life support recycler. Note that all life support recyclers have cumulative effects - it's always good to add more, and there is no penalty for mixing types.
+
+* The Kerbitat now serves as the best Habitation Multiplier for USI_LS, and a mid-range recycler.
+
+* The Pioneer Module now serves as the best life support recycler, and also acts as a resource distributor for resource logistics (if a pilot is on board). 
+
+* The Aeroponics Module has been trimmed down to a single module (cultivation), allowing for the conversion of substrate, water, and fertilizer directly into supplies. It also includes some habitat bonuses (plants are good!) and a mid-range life support recycler. 
+
+* The MKS and OKS Agriculture Modules now only have the Agroponics Module (Mulch+Fertilizer=Supplies).  Inflatable Ag Modules now have crew capacity, so you can transfer crew to work in them. Also, for best efficiency in agriculture modules, use a Scientist not an Engineer (though Engineers are a decent second choice).
+
+* The MKS and OKS Hab Module/Hab Ring no longer has a converter, but instead works to extend the habitation capacity of your base.
 
 ### <a name="Jan2016-hab">Habitation
 A new mechanic called Habitation has been added. This represents both how long a Kerbal is willing to live on your vessel before he gets fed up with how lousy it is, and how long he's willing to be away from Kerbin before getting homesick.  
