@@ -2,6 +2,7 @@
 Periodically the USI/MKS constellation of mods undergo both minor and significant changes that can unleash the Kraken, starve your crew or otherwise break your existing bases/stations and building techniques.  Below is a summary of many of the recent changes.
 
 * [January 2016](#Jan2016)
+    * [Tutorial](#Jan2016-tutorial)
     * [Logistics](#Jan2016-logistics)
     * [Power Modules](#Jan2016-power)
     * [Rocket Parts / Material Kits](#Jan2016-epl)
@@ -14,6 +15,10 @@ Periodically the USI/MKS constellation of mods undergo both minor and significan
 ## <a name="Jan2016"> January 2016
 
 Starting with the 0.32.0.0 release on January there have been a number of major updates to Logistrics, Resource Chains, Supply Consumption and the introduction of two new mechanics for Habitation and Wear.
+
+### <a name="Jan2016-logistics">Tutorial
+
+RoverDude has indicated that a new walk-through tutorial that'll explain how everything now works together is in the works, but he is still focusing on getting all the major mechanics changes completes and bugs worked out before he'll finish the tutorial.  Once it's been posted, we'll update this section with a link.
 
 ### <a name="Jan2016-logistics">Major cleanup of the Logistics logic
 
