@@ -1,4 +1,4 @@
-**!! Currently (Oct 2015) a lot of changes have happened after V0.31.6. So expect that most Wiki-pages are not yet up to date. !!**
+**!! As of January 21st 2016 there have been a lot of changes that effect resource chains (no more organics), changed the way Recyclers work (they no longer convert mulch to supplies, they reduce the need for supplies) and greatly increased the amount of supplies that are required on ships that don't have Recyclers and/or Resource Converts for generating new resources (~15 Supplies per day instead of 1.) !!**
 
 * [What is UKS?](#what)
 * [Design Goals of UKS](#goals)
