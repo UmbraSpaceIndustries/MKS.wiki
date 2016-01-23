@@ -71,9 +71,9 @@ Converter modules:
 
 Kolonization modules must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
-**!! PLEASE NOTE: As of January 2016 Organics have been removed from the supply chain, Fertilizer is required for all converters that produce supplies and recyclers have been changed to a internal mechanic rather than a converter.  Many of the descriptions and charts below have not been updated to reflect these changes as of January 23rd 2016. !!**
-
 ### <a name="eco">Resource Economics
+
+**!! PLEASE NOTE: As of January 2016 Organics have been removed from the supply chain, Fertilizer is required for all converters that produce supplies and recyclers have been changed to a internal mechanic rather than a converter.  Many of the descriptions and charts below have not been updated to reflect these changes as of January 23rd 2016. !!**
 
 `Supplies` are part of a simple resource loop: `Supplies` -> `Mulch` + `Fertilizer` -> `Supplies`. `Fertilizer` is now a required resource for converters that produce supplies and no longer an efficiency booster. Methods for generating 'Fertilizer` will be introduced in an update.
 
