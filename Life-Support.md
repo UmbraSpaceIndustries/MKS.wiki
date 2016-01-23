@@ -71,11 +71,11 @@ Converter modules:
 
 Kolonization modules must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
-##!! PLEASE NOTE: As of January 2016 Organics have been removed from the supply chain, Fertilizer is required in a lot more places and recyclers have been changed to a internal mechanic rather than a converter.  Many of the descriptions and charts below have not been updated to reflect these changes as of January 23rd 2016. !!##
+##!! PLEASE NOTE: As of January 2016 Organics have been removed from the supply chain, Fertilizer is required for all converters that produce supplies and recyclers have been changed to a internal mechanic rather than a converter.  Many of the descriptions and charts below have not been updated to reflect these changes as of January 23rd 2016. !!##
 
 ### <a name="eco">Resource Economics
 
-`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch` -> `Supplies`. `Fertilizer` is used in some loops for greater `Mulch` -> `Supply` efficiency and for early unlock converters. 
+`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch` + `Fertilizer` -> `Supplies`. `Fertilizer` is now a required resource for converters that produce supplies and no longer an efficiency booster. Methods for generating 'Fertilizer` will be introduced in an update.
 
 Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` consumed. `Mulch` needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as it's produced. `Mulch` can be immediately recycled back to `Supplies` using only `ElectricCharge` in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much `Mulch` as a single Kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
 
