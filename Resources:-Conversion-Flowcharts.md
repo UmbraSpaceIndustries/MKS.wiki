@@ -16,7 +16,7 @@ See the [[Life Support|Life-Support]] page for a more detailed explanation on li
 
 ###Resource Flow as of USI-LS 0.32.0 and UKS 0.32.0 (January 2015)###
 
-![New Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/Ejor79n.png)
+![New Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/CzXXfIU.png)
 
 It is not possible as of USI-LS 0.3.3 / UKS 0.32.2 to generate fertilizer in-situ but RoverDude has promised that a future update will include parts for this.
 
