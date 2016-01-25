@@ -70,6 +70,6 @@ Example:  If a crew member launches from KSC in a small rocket, they may initial
 
 A new mechanic has been introduced but is currently disabled that represents wear and tear on modules.  Over time modules will wear out and cease to function.  This new mechanic is currently disabled until some additional parts are introduced.
 
-### < name="Jan2016-supplychart">Supply Chart
+### <a name="Jan2016-supplychart">Supply Chart
 
 ![Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/Ejor79n.png)
