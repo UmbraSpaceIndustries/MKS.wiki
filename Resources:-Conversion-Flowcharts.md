@@ -14,7 +14,14 @@ The diagrams below cover the _economic efficiency_ of UKS. Economic efficiency i
 ### <a name="conversion-ls" />Life Support
 See the [[Life Support|Life-Support]] page for a more detailed explanation on life support. 
 
-![Life Support](https://www.dropbox.com/s/ld3ktezzsh7bjrg/Prod_LifeSupport.png?dl=1)
+* Resource Flow as of USI-LS 0.32.0 and UKS 0.32.0 (January 2015) *
+
+![New Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/Ejor79n.png)
+
+It is not possible as of USI-LS 0.3.3 / UKS 0.32.2 to generate fertilizer in-situ but RoverDude has promised that a future update will include parts for this.
+
+* Resource Flow as of USI-LS 0.1.2 and UKS 0.31.4 *
+![Old Life Support Chart](https://www.dropbox.com/s/ld3ktezzsh7bjrg/Prod_LifeSupport.png?dl=1)
 
 ### <a name="conversion-fuel" />Fuel Refining
 The UKS Fuel Refinery handles off-world conversion of `Water` into `LiquidFuel`, `Oxidizer`, `Monopropellant`, and `LqdHydrogen`. It also handles conversion of `Uraninite` into `EnrichedUranium` and has a breeder reactor for the conversion of `DepletedUranium` into `EnrichedUranium`. `DepletedUranium` is a byproduct of the [[Power Distribution Unit|MK II – Life Support#pdu]], as is `XenonGas`. The breeder reactor has an economic efficiency of 33%, allowing an initial supply of `EnrichedUranium` to be extended by 50%.
