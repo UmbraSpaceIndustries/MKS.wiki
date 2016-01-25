@@ -83,6 +83,7 @@ Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` co
 
 ![Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/Ejor79n.png)
 
+It is not possible as of USI-LS 0.3.3 / UKS 0.32.2 to generate fertilizer in-situ but RoverDude has promised that a future update will include parts for this.
 
 ### <a name="usi-ls-flow">Resource Flow as of USI-LS 0.1.2 and UKS 0.31.4
 ![Life Support](https://www.dropbox.com/s/ld3ktezzsh7bjrg/Prod_LifeSupport.png?dl=1)
