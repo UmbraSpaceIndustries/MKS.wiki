@@ -72,4 +72,4 @@ A new mechanic has been introduced but is currently disabled that represents wea
 
 ### <a name="Jan2016-supplychart">Supply Chart
 
-![Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/Ejor79n.png)
+![Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/CzXXfIU.png)
