@@ -14,7 +14,7 @@ The diagrams below cover the _economic efficiency_ of UKS. Economic efficiency i
 ### <a name="conversion-ls" />Life Support
 See the [[Life Support|Life-Support]] page for a more detailed explanation on life support. 
 
-#Resource Flow as of USI-LS 0.32.0 and UKS 0.32.0 (January 2015)#
+###Resource Flow as of USI-LS 0.32.0 and UKS 0.32.0 (January 2015)###
 
 ![New Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/Ejor79n.png)
 
@@ -22,7 +22,7 @@ It is not possible as of USI-LS 0.3.3 / UKS 0.32.2 to generate fertilizer in-sit
 
 ***
 
-#Resource Flow as of USI-LS 0.1.2 and UKS 0.31.4#
+###Resource Flow as of USI-LS 0.1.2 and UKS 0.31.4###
 ![Old Life Support Chart](https://www.dropbox.com/s/ld3ktezzsh7bjrg/Prod_LifeSupport.png?dl=1)
 
 ### <a name="conversion-fuel" />Fuel Refining
