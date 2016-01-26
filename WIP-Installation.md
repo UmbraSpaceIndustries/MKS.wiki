@@ -30,7 +30,7 @@ and that you have the following items in KSP_INSTALLATION_DIR/GameData/UmbraSpac
 - Kolonization
 - Kontainers
 - ReactorPack
-
+- UKS
 If one of them is missing, then you have a first indication that something went wrong. In most cases it is better (read: faster, less errorprone) to start with a fresh KSP installation and perform a reinstallation of UKS.
 
 # Manual Upgrade
