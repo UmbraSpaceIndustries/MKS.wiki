@@ -7,6 +7,7 @@ Periodically the USI/MKS constellation of mods undergo both minor and significan
     * [Power Modules](#Jan2016-power)
     * [Rocket Parts / Material Kits](#Jan2016-epl)
     * [Life Support](#Jan2016-ls)
+    * [Recyclers](#Jan2016-recycle)
     * [Habitation](#Jan2016-hab)
     * [Wear and Tear](#Jan2016-wear)
     * [Supply Resource Chart](#Jan2016-supplychart)
@@ -53,6 +54,10 @@ If MKS-Lite or UKS is installed, supply consumption has been increased from roug
 * The MKS and OKS Agriculture Modules now only have the Agroponics Module (Mulch+Fertilizer=Supplies).  Inflatable Ag Modules now have crew capacity, so you can transfer crew to work in them. Also, for best efficiency in agriculture modules, use a Scientist not an Engineer (though Engineers are a decent second choice).
 
 * The MKS and OKS Hab Module/Hab Ring no longer has a converter, but instead works to extend the habitation capacity of your base.
+
+### <a name="#Jan2016-recycle">Recyclers
+The recyclers have undergone a number of significant changes. The largest change, is that they are no longer converters -- they no longer convert `mulch` to 'supplies', rather they now reduce the amount of supplies a Kerbal actually consumes.  Stock MKS/LS Recyclers have ratings that range from 25% to 75% for up to 5 Kerbals.  The effects are cumulative up to a limit of 50% total reduction in supplies for the entire vessel.
+
 
 ### <a name="Jan2016-hab">Habitation
 A new mechanic called Habitation has been added. This represents both how long a Kerbal is willing to live on your vessel before he gets fed up with how lousy it is, and how long he's willing to be away from Kerbin before getting homesick.  
