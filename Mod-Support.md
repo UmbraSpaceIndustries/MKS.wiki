@@ -44,6 +44,10 @@ UKS provides several KIS-storage containers and also added KIS-storage functiona
 
 Is a requirement for UKS.
 
+## [RasterPropMonitor](http://forum.kerbalspaceprogram.com/index.php?/topic/105821-105-rasterpropmonitor-still-putting-the-a-in-iva-v0242-24-december-2015/)
+
+[RPM causes lag](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2388452) with the Karibou Rover.
+
 ## [SETI](http://forum.kerbalspaceprogram.com/threads/106130)
 
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2105601&viewfull=1#post2105601): "Don't use SETI as it's not supported."
