@@ -1,64 +1,41 @@
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_.
+An illustrated version of the below guide is [also available](http://i.imgur.com/1SUCH9x.png).
 
-# Logistics
+## Scavenging
 
-UKS comes with several methods for transferring resources automatically and manually between vessels. This page describes them.
+When a vessel is short on stuff, the kerbals can grab what they need from nearby vessels and debris.
 
-All methods perform transfers even if the resources are locked ([#188](https://github.com/BobPalmer/MKS/issues/188)).
+Example: If your base is running out of life support, just drop a box of stuff nearby, and it will automatically be transferred into your ship!
 
-## Rover Logistics
+## Resource Logistics
 
-This method is initiated by UKS MKSModule parts. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module))
-It pulls resources from other vessels to the initiating vessel.
-As a prerequisite, a [logistics rover](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MiniRover) with a [pilot](http://wiki.kerbalspaceprogram.com/wiki/Pilot) and a maximal mass of 3 ton must be within a 150m radius.
+Sometimes you need stuff from far away. Having a piloted rover nearby lets your kerbals transport resources back and forth between much longer distances. 
 
-Resources that are checked for transferring are:
-* Input resources of of all UKS converter Modules in this part (no Machinery or ElectricCharge); it does not matter, if the converters are activated or not.
-* Supplies, Food, Water, Oxygen; only if the vessel has crew on board.
+Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in between, and resources will flow automatically to the ship that needs them.
 
-Resources are only transferred, if the current fill-level is below 50%.
-Resources are drawn from other vessels that are within a range of 750m.
+## Power Distribution
 
-## Power logistics on version 0.31.12
+Power is important too! Power distribution lets you send power from a "power distributor" (crewed by an engineer) to lots of vessels within range. Just like you need outlets in your hours to plug your power cords into, vessels will need a power coupler to tap into your power distribution network.
 
+Example: rather than having separate power sources (RTGs, solar, etc.) for your smaller vessels around the base, just wire them into one giant power source (like a nuclear reactor) and save on part count!
 
-The [MK-V Power Packs](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack) will distribute power to any mks converters and drills in a 500 radius. This method is initiated by UKS MKSModule parts. (for example the [Aeroponics module](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#aeroponics-module)). It transfers ElectricCharge from  or  that are within a 2km range to the initiating vessel. This happens only if there is an UKS converter module with ElectricCharge as input resource in the part or if there is crew on the vessel.
+## Distribution Warehouses
 
-ElectricCharge is only transferred if the current fill-level is below 50%.
+Sometimes you want to share resources across a lot of bases or vessels in an area. Distribution Warehouses are special parts that automatically "level" resources between them every few seconds. 
 
-With the introduction of reactors, the new [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) won't produce energy, and is more lightweight than its previous version. In order to transmit power over long distances you need a) a vessel with an [engineer](http://wiki.kerbalspaceprogram.com/wiki/Engineer) and equipped with a [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) and b) have the the remote vessel equipped with a [MK-V Power Packs](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#MKV_PowerPack). No plutonium is needed here since it will be receiving power only. 
+Example: you have a mining base next to a farming base, and want to make sure your miners always have life support supplies. Just drop a warehouse with supply storage on each, and as your farm's warehouse fills up, it will automatically transfer a bunch of its stuff to the warehouse on your mining base (where the supplies are consumed).
 
-This setup should cover anything under physics range, but due to game limitations power won't get further than that. 
+## Refueling Logistics
 
-In case you have an old PDU placed before the new [PDU](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support#power-distribution-unit) came into existance it will still work as previously, since it has its own separate internal ID.
+Refueling on the ground is hard. Docking ports are tough to line up, and using some mods can invoke the [kraken](http://wiki.kerbalspaceprogram.com/wiki/Deep_Space_Kraken). 
 
-## Proxy Logistics
+Refueling Logistics will push fuel or other resources from your warehouses into nearby landed vessels, provided a pilot is aboard both vessels to handle the refueling operations. 
 
-Proxy Logistics happens between "UKS Inflatable Logistics Module (ILM)" parts.
+## Planetary Logistics
 
-When a resource is drained completely from an ILM, 1% of the capacity is pulled from other ILM's within a range of 2km.
+Sometimes the stuff you want is on the other side of the planet. And sometimes you make so much stuff that you run out of a place to put it. Planetary Logistics is like a giant warehouse shared by every vessel on the planet, and uses special warehouses that can tap into planetary storage (which is infinite!)
 
-**Be aware that this does not apply to the "[MK-V Inflatable Logistics Module](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration#mk-v-inflatable-logistics-module)", although they have a very similar name!**
+If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse.
 
 ## Orbital Logistics
 
-With orbital logistics it is possible to transfer resources between two vessels within the same [SOI](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence).
-
-There is a slightly outdated [[detailled description|Logistics-Hub]] available.
-
-## Maintenance
-
-[Engineers](http://wiki.kerbalspaceprogram.com/wiki/Engineer) can perform maintenance on certain UKS parts (converter parts that have storage space for Machinery or EnrichedUranium). This is done during [EVA](http://wiki.kerbalspaceprogram.com/wiki/Extra-Vehicular_Activity) by activating the "Perform maintenance" action in the contextmenu of the part.
-
-Machinery and EnrichedUranium are pulled from Warehouses (\*) within 500m to the targeted part.
-
-## Resource Distributor
-
-UKS contains a Resource Distributor module that can draw a specified resource from warehouses (\*) within 500m to the current vessel. As of v0.31.6 this functionality is not used in UKS.
-
-# Comparison of the ranges
-
-[![Ranges infographic](https://cloud.githubusercontent.com/assets/5959600/9680794/bcecac1c-52f9-11e5-9765-bd7baa91b1d6.png)](https://github.com/mhoram-kerbin/USI-Kolonization-Systems-Resources/releases/tag/v1.1)
-
-***
-(\*) Warehouses are all Kontainers and basically all UKS-parts that can store resources.
+With orbital logistics it is possible to transfer resources between two vessels within the same [SOI](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). This system is described on [[its own page|Logistics Hub]].
