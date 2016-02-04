@@ -53,12 +53,12 @@ Sandbox mode is recommended because of the penalties of Kerbals possibly dying, 
 
 It's also recommended that players familiarize themselves with the different parts and their functions. The next section below has a basic description of the different class, or MK, of parts in UKS along with a link to their pages that would be beneficial to look over before going too far. Again this is just a recommendation before jumping straight into UKS.
 
-Since most players will be using UKS with some form of life support like USI LS or TAC-LS it is also a good idea to read over the [life support page](https://github.com/BobPalmer/MKS/wiki/Life-Support) to get some understanding of how life support is handled within UKS, if you will be using one of these life support mods.
+Since most players will be using UKS with some form of life support like USI LS or TAC-LS it is also a good idea to read over the (0.32) [life support page](https://github.com/BobPalmer/MKS/wiki/Life-Support) to get some understanding of how life support is handled within UKS, if you will be using one of these life support mods.
 
-It also tends to be very helpful to look at and even print out the [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)
+It also tends to be very helpful to look at and even print out the (<- 0.32) [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)
 These give a visual representation of how production is accomplished between different UKS parts, and also helps as a handy reference to the "recipes" of different resources as well.
 
-Or you could just jump to [here](#learn) and try to learn how to build a base if you wanted. Some of it may be not be as clear without looking over some of the suggested information first.
+Or you could just jump to (<- 0.32) [here](#learn) and try to learn how to build a base if you wanted. Some of it may be not be as clear without looking over some of the suggested information first.
 
 ---
 
