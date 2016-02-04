@@ -1,10 +1,12 @@
-An illustrated version of the below guide is [also available](http://i.imgur.com/1SUCH9x.png).
+An illustrated version of the below guide is [also available online](http://i.imgur.com/1SUCH9x.png) or as an [in-game help manual (require KIS).](https://www.dropbox.com/s/ibr4rb4shr6ucer/LogisticsGuide.zip?dl=0)
 
 ## Scavenging
 
 When a vessel is short on stuff, the kerbals can grab what they need from nearby vessels and debris.
 
 Example: If your base is running out of life support, just drop a box of stuff nearby, and it will automatically be transferred into your ship!
+
+Range: 150 meters
 
 ## Resource Logistics
 
@@ -17,6 +19,8 @@ Example: Your mining rig is over a kilometer away from your processing plant. Ju
 Power is important too! Power distribution lets you send power from a "power distributor" (crewed by an engineer) to lots of vessels within range. Just like you need outlets in your hours to plug your power cords into, vessels will need a power coupler to tap into your power distribution network.
 
 Example: rather than having separate power sources (RTGs, solar, etc.) for your smaller vessels around the base, just wire them into one giant power source (like a nuclear reactor) and save on part count!
+
+The small Power Pack will distribute power within 500 meters, and the larger Power Distribution Unit will distribute power within 2000 meters. All MkIII and Duna-class modules include a power coupler, as does the portable light globe, MkV command pod, and stock Fuel Cell Array.
 
 ## Distribution Warehouses
 
@@ -36,6 +40,10 @@ Sometimes the stuff you want is on the other side of the planet. And sometimes y
 
 If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse.
 
+Range: surface-wide
+
 ## Orbital Logistics
 
 With orbital logistics it is possible to transfer resources between two vessels within the same [SOI](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). This system is described on [[its own page|Logistics Hub]].
+
+Range: orbit and surface
