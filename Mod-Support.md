@@ -69,3 +69,7 @@ UKS comes with [no explicit TweakScale overrides](http://forum.kerbalspaceprogra
 ## [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790)
 
 Fully integrated and supported.
+
+## [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-105-ose-workshop-kis-addon-v0121-20151212/)
+
+UKS includes OSE workshop functionality for the Fabricator and Inflatable Workshop parts.
