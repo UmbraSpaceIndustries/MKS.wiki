@@ -24,13 +24,14 @@ The Training Akademy isn't focused on refining or manufacturing but on training 
 The Akademy also contains a high capacity science lab. It holds 3x as much data and science as a Mobile Processing Lab but requires two crew and processes at the same rate.
 
 ---
-##<a name="fuel">Fuel Refinery
+##<a name="fuel">Fuel Refinery (Legacy)
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Off-World Robotics
 * Capacity: 4; Workspace 5; Living space: 0
 
+This module was been marked as a legacy component in update 0.33.2.  This entry will remain for those that has not updated. 
 The Fuel Refinery has three converters for turning `Water` into both `LiquidFuel` and `Oxidizer`, `Water` into `MonoPropellant`, and `Water` into `LqdHydrogen`. In addition, it contains a converter for turning `Uraninite` into `EnrichedUranium`, and a converter for reprocessing `DepletedUranium` into `EnrichedUranium`. A Pioneer Module will be needed for an engineer to be able to transfer the radioactive materials from the Power Distribution Unit to the Fuel Refinery. Some players will build the Fuel Refinery ahead of the Refinery + Fabricator combination in a surface colony to allow for vessels to deliver greater payloads and refuel for a return trip. 
 
-Fuel Refinery's get a direct workload efficiency boost from Comm-Labs. The MK-III Fuel Refinery gets a boost of 100% from the [[MK-V Comm-Lab|MK V – Exploration#MKV_CommPak]].
+Fuel Refinerys get a direct workload efficiency boost from Comm-Labs. The MK-III Fuel Refinery gets a boost of 100% from the [[MK-V Comm-Lab|MK V – Exploration#MKV_CommPak]].
 
 Can store parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
@@ -102,7 +103,7 @@ EnrichedUranium | 0           | 1,000
 DepletedUranium | 0           | 1,000
 
 ---
-## <a name="refinery">Mobile Refinery
+## <a name="refinery">Mobile Refinery (Outdated)
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Off-World Robotics
 * Capacity: 4; Workspace 5; Living space: 0
 
@@ -158,53 +159,40 @@ Machinery       | 200         | 2,000
 Recyclables     | 0           | 2,000
 
 ---
-## <a name="fabrication">Fabrication Module
+## <a name="fabrication">Fabrication Module (Updated for 0.33.3)
 * Stock unlock: Tier 6 Advanced MetalWorks; CTT unlock: Tier 9 Orbital Assembly
-* Capacity: 4; Workspace 5; Living space: 0
+* Capacity: 4; Workspace 5; Living space: 0; EPL Productivity Factor: 5
 
-The Fabrication Module has three key converters. The most important converts equal quantities of `Polymers`, `Metals`, and `Chemicals` into `Machinery` which are consumed by most UKS converters. Without the ability to produce `Machinery `, colonies are dependent on periodic shipments from KSC. The second also converts equal quantities of `Polymers`, `Metals`, and `Chemicals` but into `RocketParts`. `RocketParts` are used by the Orbital Shipyard and Mobile Launch Platform to build vessels off-world. The third converts `Recyclables` into equal quantities of `Polymers`, `Metals`, and `Chemicals`. Combined with the engineer's ability to scrap vessel components and turn them into `Recyclables` or `SpecializedParts`, this provides a means to recycle approximately ⅔ of produced materials. 
+The Fabrication Module has two converters. The first converter (Specialized Parts)converts equal quantities of `Exotic Minerals` and `Rare Metals`, into `Specialized Parts`. `Specialized Parts` are needed by the workshop to manufacture `Material Kits`and `Machinery`. The second converter (Recycler) converts `Recyclables` into equal quantities of `Metals`, `Chemicals`, `Polymers` and `Specialized Parts`. Combined with the engineer's ability to scrap vessel components and turn them into `Recyclables`this provides a means to recycle approximately ⅔ of produced materials. 
 
 Fabricators get a direct workload efficiency boost from Inflatable Workspaces and Workshops. The MK-III Fabricator gets a boost of 100% from the [[MK-V Inflatable Workshop|MK V – Exploration#MKV_Workshop]] and also gets a boost of 100% from the [[OKS Inflatable Workspace|MK II – Life-Support#workspace]]. This boost allows the unit to function efficiently even when unstaffed.
 
-Can store parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
-
-![Fabrication](https://www.dropbox.com/s/2f2amhlem6pbp6h/Prod_Fabrication.png?dl=1)
-
-**RocketParts Converter Production** (at 100% workload efficiency):
-
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 12          |
-Metals         | 0.25        | 
-Chemicals      | 0.25        | 
-Polymers       | 0.25        |
-RocketParts    |             | 0.75
-Machinery      | 0.000001    | 
-Recyclables    |             | 0.000001
-2000 `Machinery` required for full operation
-
-**Machinery Converter Production** (at 100% workload efficiency):
-
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 12          |
-Metals         | 0.25        | 
-Chemicals      | 0.25        | 
-Polymers       | 0.25        |
-Machinery      | 0.000001    | 0.75
-Recyclables    |             | 0.000001
-2000 `Machinery` required for full operation
+Can store 6500L of parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
 **Recycler Converter Production** (at 100% workload efficiency):
 
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 12          |
-Recyclables    | 1           | 0.000001
-Metals         |             | 0.25 
-Chemicals      |             | 0.25
-Polymers       |             | 0.25
-Machinery      | 0.000001    | 
+Resource        | Consumes    | Produces
+----------------|-------------|------------
+ElectricCharge  | 12          |
+Recycleables    | 1.0         | 
+Chemicals       |             | 0.2
+Polymers        |             | 0.2
+Specilized Parts|             | 0.2
+Metals          |             | 0.2
+Machinery       | 0.000001    | 
+Recyclables     |             | 0.000001
+2000 `Machinery` required for full operation
+
+**Specialized Parts Converter Production** (at 100% workload efficiency):
+
+Resource        | Consumes    | Produces
+----------------|-------------|------------
+ElectricCharge  | 12          |
+Rare Metals     | 0.5         | 
+Exotic Metals   | 0.5         | 
+SpecializedParts|             | 1.0
+Machinery       | 0.000001    | 
+Recyclables     |             | 0.000001
 2000 `Machinery` required for full operation
 
 **Storage**
