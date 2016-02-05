@@ -26,6 +26,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
     * [MK-V Logistics Rover](#MiniRover)
 
 ## <a name="overview">Overview
+Please note that some of the info on this page is outdated as of the latest update (0.33.4).  The areas that have been updated will be marked updated.
 UKS MK-V 'Ranger' modules are the first parts players will encounter and are designed to ease players into colony building with manageable components that can be expanded to accommodate growth. 
 
 * Core components are the _Koala_ colony hub and matching _Scout_ 2-man command pod. The command pod has built in avionics so even a scientist can land it. The _Koala_ is also suitable to be mounted below a one-man lander can.
@@ -165,33 +166,22 @@ ElectricCharge   | 1000        | 1000
 Attach radially to the colony hub but also serve as efficiency parts for MK-II and MK-III parts that will be deployed later. 
 
 ---
-### <a name="MKV_AgModule">MK-V Agricultural Module
+### <a name="MKV_AgModule">MK-V Agricultural Module (Updated for 0.33.4)
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
-* Capacity: 0; Workspace 0; Living space: 0
+* Capacity(if inflated): 2; Workspace 0; Living space: 0
 
-Expandable module that performs both as an early low-efficiency greenhouse and later as an efficiency part for the MKS Aeroponics module. It does not work as an efficiency part for the OKS Aeroponics module.
+An Expandable module that performs both as an early low-efficiency greenhouse and later as an efficiency part for the MKS Aeroponics module. It does not work as an efficiency part for the OKS Aeroponics module.  For best efficiency, use a scientist in the module or an engineer (for reduced efficiency). Pilots give no added efficiency bonus.
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
-
-**Greenhouse Converter Production** (at 100% workload efficiency):
-
-Resource         | Consumes    | Produces
------------------|-------------|----------
-ElectricCharge   | 3           |
-Mulch            | 0.0001      |
-Organics         |             | 0.000075
-Machinery        | 0.00001     |
-Recyclables      |             | 0.00001
-200 machinery required for full operation
 
 **Agroponics Converter Production** (at 100% workload efficiency):
 
 Resource         | Consumes    | Produces
 -----------------|-------------|----------
 ElectricCharge   | 3           |
-Mulch            | 0.0001      |
-Fertilizer       | 0.00002     |
-Organics         |             | 0.00012
+Mulch            | 0.002       |
+Fertilizer       | 0.00025     |
+Supplies         |             | 0.00012
 Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 machinery required for full operation
@@ -201,7 +191,7 @@ Recyclables      |             | 0.00001
 Resource         | Default Qty | Max Qty
 -----------------|-------------|----------
 Mulch            | 0           | 200
-Organics         | 0           | 200
+Supplies         | 0           | 200
 Fertilizer       | 0           | 200
 Machinery        | 200         | 200
 
