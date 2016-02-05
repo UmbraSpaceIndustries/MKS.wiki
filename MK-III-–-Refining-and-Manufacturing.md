@@ -19,9 +19,9 @@ Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency a
 * Capacity: 12; Workspace 5; Living space: 0
 * Science: 1500; Data 1500; Data/Science Conversion: 5:1
 
-The Training Akademy isn't focused on refining or manufacturing but on training of Kerbals. The most experienced Kerbal will share his/her specific experience (excluding flag planting) with the other Kerbals housed in the Akademy. Experience transfer is class-specific - the most experienced pilot will only train up other pilots, etc. Trainees cannot be trained higher than the level below that of the most senior Kerbal, and can not be trained higher than one star if the Akademy is located on Kerbin, two stars if located in orbit, and three stars if located on the surface of another body. Trainees receive the experience on-site and don't need to return to Kerbin.
+The Training Akademy isn't focused on refining or manufacturing, but on the training of Kerbals. The most experienced Kerbal will share his/her specific experience (excluding flag planting) with the other Kerbals housed in the Akademy. Experience transfer is class-specific - the most experienced pilot will only train up other pilots, etc. Trainees cannot be trained higher than the level below that of the most senior Kerbal, and can not be trained higher than one star if the Akademy is located on Kerbin, two stars if located in orbit, and three stars if located on the surface of another body. Trainees receive the experience on-site and don't need to return to Kerbin.
 
-The Akademy also contains a high capacity science lab. It holds 3x as much data and science as a Mobile Processing Lab but requires two crew and processes at the same rate.
+The Akademy also contains a high capacity science lab. It holds 3 times as much data as the stock science lab at 1500 data and science.
 
 ---
 ##<a name="fuel">Fuel Refinery (Legacy)
@@ -103,17 +103,16 @@ EnrichedUranium | 0           | 1,000
 DepletedUranium | 0           | 1,000
 
 ---
-## <a name="refinery">Mobile Refinery (Outdated)
+## <a name="refinery">Mobile Refinery (Updated for 0.33.4)
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Off-World Robotics
-* Capacity: 4; Workspace 5; Living space: 0
+* Capacity: 4; Workspace 5; Living space: 0; EPL Productivity Factor: 5
 
-The Mobile Refinery has converters from `Substrate` to `Polymers`; from `MetallicOre` to `Metals` with some `RareMetals` as byproducts; and from `Minerals` to `Chemicals` with some `ExoticMinerals` as byproducts. `RareMetals` and `ExoticMinerals` currently have no productive use, but are quite valuable and can be sold by recovering their container at KSC. `Polymers`, `Metals`, and `Chemicals` are currently only used by the [Fabrication Module](#fabrication). Alone they are of moderate value and can be sold profitably at KSC with an efficient off-world fuel refining operation. 
+The Mobile Refinery has converters from `Substrate` to `Polymers`; from `MetallicOre` to `Metals` and from `Minerals` to `Chemicals`. `Polymers`, `Metals`, and `Chemicals` are currently only used by the [[OKS Inflatable Workspace|MK II – Life-Support#workspace]] and the orbital workshop to produce `MaterialKits`. Alone they are of moderate value and can be sold profitably at KSC with an efficient off-world fuel refining operation. 
 
-Refinery's get a direct workload efficiency boost from Smelters, Sifters and Inflatable Workspaces. The MK-III Refinery gets a boost of 100% from the [[MK-V Smelter|MK V – Exploration#MKV_Smelter]], gets a boost of 100% from the [[MK-V Sifter|MK V – Exploration#MKV_Sifter]] and also gets a boost of 100% from the [[OKS Inflatable Workspace|MK II – Life-Support#workspace]].
+The MK-III gets a 100% workload efficiency boost from each of MK-V SmelterSmelters, Sifters, and MK-V Inflatable Workspaces (including the Orbital Workshop.
 
-Can store parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
+Can store 6500L of parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-![Refining](https://www.dropbox.com/s/qjafvpwqeysxk0s/Prod_Refinery.png?dl=1)
 
 **Metals Converter Production** (at 100% workload efficiency):
 
@@ -159,7 +158,7 @@ Machinery       | 200         | 2,000
 Recyclables     | 0           | 2,000
 
 ---
-## <a name="fabrication">Fabrication Module (Updated for 0.33.3)
+## <a name="fabrication">Fabrication Module (Updated for 0.33.4)
 * Stock unlock: Tier 6 Advanced MetalWorks; CTT unlock: Tier 9 Orbital Assembly
 * Capacity: 4; Workspace 5; Living space: 0; EPL Productivity Factor: 5
 
