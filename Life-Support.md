@@ -26,12 +26,11 @@ USI Life Support is a simplified life support system that relies on four resourc
 * `Fertilizer`, used in some early conversion cycles and for more an efficient production. Can only be sourced at KSC and cannot be produced in the field.
 
 `ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 `ElectricCharge` per second which is very little. A small battery will keep a Kerbal alive for many, many days. 
-`Supplies` are provided by USI Life Support containers. 
+`Supplies` are provided by USI Life Support containers. The supplies consumed by a single kerbal is set at 16.2 per day for USI-LS with and without UKS installed.
 
-A single Kerbal | Supplies Consumed             | Mulch Produced               
+                | Supplies Consumed             | Mulch Produced               
 ----------------|-------------------------------|------------------------------
-MKS-LS Only     | 1.08/day (.00005 per second)  | 1.08/day (.00005 per second)
-MKS-LS w/ UKS   | 16.2/day (.00075 per seoncd)  | 16.2/day (.00075 per seoncd)
+A single Kerbal | 16.2/day (.00075 per second)  | 16.2/day (.00075 per second)
 
 Kerbals can go 15 days without `Supplies` without incident. After 15 days Kerbals will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided `Supplies`, they'll return to work.  By default this includes exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) however you can change the 'NoSupplyEffectVets' configuration in the setting.cfg file so that they will be immune to the tourest effect. Orange-suited Kerbals consume `Supplies`, but they'll never quit. Additionally, on Kerbin Kerbals will not strike if below 25km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage `Supplies` for ground bases and most atmospheric craft on Kerbin. 
 
@@ -47,15 +46,15 @@ Kerbals can go 15 days without `Supplies` without incident. After 15 days Kerbal
 
 **Quick Reference for how many days supplies will support a single Kerbal**
 
-Supplies | USI-LS Only | w/ UKS 
----------|-------------|--------
-100      | 92          | 6
-500      | 462         | 30
-4,500    | 4,166       | 277
-15,000   | 13,888      | 925
+Supplies | Days        | 
+---------|-------------|
+100      | 6           |
+500      | 30          |
+4,500    | 277         |
+15,000   | 925         |
 
 ### <a name="usi-parts">Parts in USI Kolonization Install
-Starting with USI Kolonization 0.32.0,  existing Recyler converters have been converted to a new recycling mechanic.  Instead of converting mulch back into supplies which created resource contention problems, the new recycler mechanic reduces the need for supplies by assuming that your Kerbals will use the recyclers as needed to reduce the amount of supplies pulled from storage.
+Starting with USI Kolonization 0.32.0,  existing Recycler converters have been converted to a new recycling mechanic.  Instead of converting mulch back into supplies which created resource contention problems, the new recycler mechanic reduces the need for supplies by assuming that your Kerbals will use the recyclers as needed to reduce the amount of supplies pulled from storage.
 
 Module Life Support Recyclers
 * [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Recycler rating of 25% for up to 5 crew.
@@ -75,9 +74,9 @@ Kolonization modules must be staffed and efficiency bonuses govern total through
 
 **!! PLEASE NOTE: As of January 2016 Organics have been removed from the supply chain, Fertilizer is required for all converters that produce supplies and recyclers have been changed to a internal mechanic rather than a converter.  Many of the descriptions and charts below have not been updated to reflect these changes as of January 23rd 2016. !!**
 
-`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch` + `Fertilizer` -> `Supplies`. `Fertilizer` is now a required resource for converters that produce supplies and no longer an efficiency booster. Methods for generating 'Fertilizer` will be introduced in an update.
+`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch` + `Fertilizer` -> `Supplies`. `Fertilizer` is now a required resource for converters that produce supplies and no longer an efficiency booster. Fertilizer generation can be accomplished by using the UKS industrial Regolith Shifter or the MK-V crush-o-matic portable extractor.
 
-Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` consumed. `Mulch` needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as it's produced. `Mulch` can be immediately recycled back to `Supplies` using only `ElectricCharge` in a Nom-O-Matic 5000 Greenhouse Module with a 50% efficiency rate and can process as much `Mulch` as a single Kerbal produces. Nom-O-Matic does not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
+Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` consumed. `Mulch` needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as it's produced. `Mulch` can be immediately recycled back to `Supplies` using `ElectricCharge` and `fertilizer` in a Nom-O-Matic 5000 or 25000 Greenhouse Module.  Nom-O-Matics do not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
 
 ### <a name="usi-ls-flow">Resource Flow as of USI-LS 0.32.0 and UKS 0.32.0 (January 2015)
 
