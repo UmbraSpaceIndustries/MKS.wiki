@@ -5,15 +5,15 @@
 
 ---
 ## <a name="usi-ls" />USI Life Support
-This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790) version 0.1.5. for KSP 1.0.4.
+This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790) version 0.3.9 for KSP 1.0.5.
 
 The bold values are produced by 1 Kerbal. The negative values are consumed by 1 Kerbal.
 
 Resource | Units / Second | Units / Day (6h)
 ---------|-----------------|-----------------
-[[Mulch|Resources]] | **0.00005** | **1.08**
-[[Supplies|Resources]] | -0.00005 | -1.08
-[[ElectricCharge|Resources]] | -0,01 | -216
+[[Mulch|Resources]] | **0.00075** | **16.2**
+[[Supplies|Resources]] | -0.00075 | -16.2
+[[ElectricCharge|Resources]] | -0.01 | -216
 
 ---
 ## <a name="tac-ls" />TAC Life Support
