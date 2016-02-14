@@ -60,6 +60,6 @@ Parts: MKS Inflatable Logistics Modules (the large surface-based donut-shaped IL
 
 ## Orbital Logistics
 
-With orbital logistics it is possible to transfer resources between two vessels within the same [SOI](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). This system is described on [[its own page|Logistics Hub]].
+With the orbital logistics hub it is possible to arrange transfers of resources between two vessels within the same [SOI](http://wiki.kerbalspaceprogram.com/wiki/Sphere_of_influence). This system is described on [[its own page|Logistics Hub]].
 
 Range: orbit and surface
