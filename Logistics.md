@@ -1,4 +1,4 @@
-An illustrated version of the below guide is [also available online](http://i.imgur.com/1SUCH9x.png) or as an [in-game help manual (require KIS).](https://www.dropbox.com/s/ibr4rb4shr6ucer/LogisticsGuide.zip?dl=0)
+An illustrated version of the below guide is [also available online](http://i.imgur.com/1SUCH9x.png) or as an [in-game help manual (requires KIS).](https://www.dropbox.com/s/ibr4rb4shr6ucer/LogisticsGuide.zip?dl=0)
 
 ## Scavenging
 
@@ -14,13 +14,25 @@ Sometimes you need stuff from far away. Having a piloted rover nearby lets your 
 
 Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in between, and resources will flow automatically to the ship that needs them.
 
+Qualifying rover parts include the small Logistics Rover, the Karibou Expedition Rover cockpit, and the surface Pioneer Module. 
+
+Range: 2000m
+
 ## Power Distribution
 
 Power is important too! Power distribution lets you send power from a "power distributor" (crewed by an engineer) to lots of vessels within range. Just like you need outlets in your hours to plug your power cords into, vessels will need a power coupler to tap into your power distribution network.
 
 Example: rather than having separate power sources (RTGs, solar, etc.) for your smaller vessels around the base, just wire them into one giant power source (like a nuclear reactor) and save on part count!
 
-The small Power Pack will distribute power within 500 meters, and the larger Power Distribution Unit will distribute power within 2000 meters. All MkIII and Duna-class modules include a power coupler, as does the portable light globe, MkV command pod, and stock Fuel Cell Array.
+The small Power Pack will distribute power within 500 meters, and the larger Power Distribution Unit will distribute power within 2000 meters. 
+
+Power couplers are included in:
+* All MkIII modules
+* All Duna-series modules
+* the portable light globe
+* the MkV command pod
+* the small Logistics Rover
+* and the stock Fuel Cell Array.
 
 ## Distribution Warehouses
 
@@ -28,11 +40,15 @@ Sometimes you want to share resources across a lot of bases or vessels in an are
 
 Example: you have a mining base next to a farming base, and want to make sure your miners always have life support supplies. Just drop a warehouse with supply storage on each, and as your farm's warehouse fills up, it will automatically transfer a bunch of its stuff to the warehouse on your mining base (where the supplies are consumed).
 
+[Range: TBD. Parts: everything with a USI_ModuleResourceWarehouse, probably, which includes all kontainers and various other storage parts.]
+
 ## Refueling Logistics
 
 Refueling on the ground is hard. Docking ports are tough to line up, and using some mods can invoke the [kraken](http://wiki.kerbalspaceprogram.com/wiki/Deep_Space_Kraken). 
 
 Refueling Logistics will push fuel or other resources from your warehouses into nearby landed vessels, provided a pilot is aboard both vessels to handle the refueling operations. 
+
+[Not yet implemented as of 0.33.7]
 
 ## Planetary Logistics
 
@@ -40,7 +56,7 @@ Sometimes the stuff you want is on the other side of the planet. And sometimes y
 
 If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse.
 
-Range: surface-wide
+Parts: MKS Inflatable Logistics Modules (the large surface-based donut-shaped ILMs, but not the smaller radial ILMs or orbital ILMs.) Range: surface-wide.
 
 ## Orbital Logistics
 
