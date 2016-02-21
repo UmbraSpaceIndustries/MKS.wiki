@@ -14,7 +14,7 @@ The diagrams below cover the _economic efficiency_ of UKS. Economic efficiency i
 ### <a name="conversion-ls" />Life Support
 See the [[Life Support|Life-Support]] page for a more detailed explanation on life support. 
 
-###Resource Flow as of USI-LS 0.32.0 and UKS 0.32.0 (January 2015)###
+###Resource Flow as of USI-LS 0.32.0 and UKS 0.32.0 (January 2016)###
 
 ![New Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/CzXXfIU.png)
 
