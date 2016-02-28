@@ -1,5 +1,5 @@
 ## Life Support in USI Kolonization System (UKS)
-This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790) version 0.1.5. TAC Life Support is covered below and is not current for KSP 1.0.4.
+This is based on [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790) version 0.1.5. For more USI Life Support documentation, check **[the USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)**. TAC Life Support is covered below and is not current for KSP 1.0.4.
 
 * [USI Life Support](#usi-ls)
     * [LS Parts](#ls-parts)
