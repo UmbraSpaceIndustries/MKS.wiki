@@ -56,7 +56,7 @@ If MKS-Lite or UKS is installed, supply consumption has been increased from roug
 * The MKS and OKS Hab Module/Hab Ring no longer has a converter, but instead works to extend the habitation capacity of your base.
 
 ### <a name="#Jan2016-recycle">Recyclers
-The recyclers have undergone a number of significant changes. The largest change, is that they are no longer converters -- they no longer convert `mulch` to 'supplies', rather they now reduce the amount of supplies a Kerbal actually consumes.  Stock MKS/LS Recyclers have ratings that range from 25% to 75% for up to 5 Kerbals.  The effects are cumulative up to a limit of 50% total reduction in supplies for the entire vessel.
+The recyclers have undergone a number of significant changes. The largest change, is that they are no longer converters -- they no longer convert `mulch` to 'supplies', rather they now reduce the amount of supplies a Kerbal actually consumes.  Stock MKS/LS Recyclers have ratings that range from 25% to 75% for up to 5 Kerbals.  The effects are cumulative up to a limit based on your best recycler for the entire vessel.
 
 
 ### <a name="Jan2016-hab">Habitation
