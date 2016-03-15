@@ -1,5 +1,3 @@
-**!! Please note, if upgrade to version 0.30.0 of UKS or USI-LAS 0.3.2 or newer, you need to update the entire USI Constellation together (UKS, Life, FTT, Karibou, USITools, etc).  If you upgrade only UKS or only USI-LS you will encounter weirdness!  You have been warned. !!**
-
 **!! As of January 21st 2016 there have been a lot of changes that effect resource chains (no more organics), changed the way Recyclers work (they no longer convert mulch to supplies, they reduce the need for supplies) and greatly increased the amount of supplies that are required on ships that don't have Recyclers and/or Resource Converts for generating new resources (~16.2 Supplies per day instead of 1.) !!**
 
 * [What is UKS?](#what)
