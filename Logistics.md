@@ -12,7 +12,7 @@ Range: 150 meters
 
 Sometimes you need stuff from far away. Having a piloted rover nearby lets your kerbals transport resources back and forth between much longer distances. 
 
-Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in between, and resources will flow automatically to the ship that needs them.
+Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in range of both, and resources will flow automatically to the ship that needs them.
 
 Qualifying rover parts include the small Logistics Rover, the Karibou Expedition Rover cockpit, and the surface Pioneer Module. 
 
@@ -36,11 +36,11 @@ Power couplers are included in:
 
 ## Distribution Warehouses
 
-Sometimes you want to share resources across a lot of bases or vessels in an area. Distribution Warehouses are special parts that automatically "level" resources between them every few seconds. 
+Sometimes you want to share resources across a lot of bases or vessels in an area. Distribution Warehouses are special parts that automatically "level" resources between them every 10 seconds. 
 
 Example: you have a mining base next to a farming base, and want to make sure your miners always have life support supplies. Just drop a warehouse with supply storage on each, and as your farm's warehouse fills up, it will automatically transfer a bunch of its stuff to the warehouse on your mining base (where the supplies are consumed).
 
-[Range: TBD. Parts: everything with a USI_ModuleResourceWarehouse, probably, which includes all kontainers and various other storage parts.]
+Range: 2000m. Parts: everything with a ModuleDistributedWarehouse, which means the size 3.75m and 5m kontainers and cylindrical tanks (not the round tanks!), and the small and large ILMs.
 
 ## Refueling Logistics
 
