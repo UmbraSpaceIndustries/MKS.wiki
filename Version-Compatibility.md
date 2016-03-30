@@ -1,4 +1,4 @@
-With the release of Kerbal Space Program 1.1 there have been a number of people requesting to know if the current versions of the Umbra Space Industries mods are still compatible with KSP 1.05.  They are not.  However, all of the older versions of the USI mods are still available for download from their respective github repositories.
+With the release of Kerbal Space Program 1.1 there have been a number of people requesting to know if the current versions of the Umbra Space Industries mods are still compatible with KSP 1.0.5.  They are not.  However, all of the older versions of the USI mods are still available for download from their respective github repositories.
 
 Here are links to the last versions of each mod that are still compatible with KSP 1.05.
 
