@@ -44,6 +44,8 @@ There are two configuration files, one each with USI-LS or MKS-Lite and one with
 
 Set NoSupplyEffectVets, EVAEffectVets and NoHomeEffectVets to 0.
 
+Note: If your Veteranhas already been affected by any of these conditions, switching the configuration to 0 will not return your Veteran to their normal selves.  You will either need to recover, feed, or pamper them back to happiness or you will need to hack your save file to restore their profession.
+
 ### Disabling Habitation
 
 The easiest way of disabling Habitation, is to simply make it so that there are no downsides to being homesick and tired of the vessel your kerbal is in.  Set both NoHomeEffect and NoHomeEffectVets to 0.
