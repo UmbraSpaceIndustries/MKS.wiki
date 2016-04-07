@@ -22,12 +22,19 @@ Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency a
 
 The Pioneer Module is the first that players will generally unlock. It's designed to be a bootstrap module, providing the very basics in base/station survivability. The Pioneer Module can store science experiments and includes a life support recycler with a 75% efficiency for up to 5 Kerbals, allowing it to quadruple the duration of any provided `Supplies`. It has an onboard battery and a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
 
+**Consumption**
+
+Function           | EC/sec consumed
+-------------------|-----------------
+Command Pod        | 0.025     
+Recycler (when on) | 1
+
 **Storage**
 
-Resource          | Default Qty | Max Qty
-------------------|-------------|------------
-ElectricCharge    | 1,000       | 1,000
-ReplacementParts  | 200         | 200
+Resource           | Default Qty | Max Qty
+-------------------|-------------|------------
+Electric Charge    | 1,000       | 1,000
+Replacement Parts  | 200         | 200
 
 ---
 ## <a name="pdu">Power Distribution Unit
