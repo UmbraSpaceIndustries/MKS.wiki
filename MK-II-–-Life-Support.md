@@ -19,30 +19,15 @@ Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency a
 ## <a name="pioneer">Pioneer Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
-* Data 500; Science 500; Data/Science Conversion: 5:1
 
-The Pioneer Module is the first that players will generally unlock. It's designed to be a bootstrap module, providing the very basics in base/station survivability. The Pioneer Module contains the same functionality as the stock science laboratory, and includes a greenhouse converter with a 50% economic conversion rate from `Mulch` to `Supplies` (internalizing the `Organics` step) allowing it to double the duration of any provided `Supplies`. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
-
-**Greenhouse Converter Production** (at 100% workload efficiency):
-
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 6           |
-Mulch          | 0.0002      |
-Supplies       |             | 0.0001
-Machinery      | 0.000001    |
-Recyclables    |             | 0.000001
-2000 `Machinery` required for full operation
+The Pioneer Module is the first that players will generally unlock. It's designed to be a bootstrap module, providing the very basics in base/station survivability. The Pioneer Module can store science experiments and includes a life support recycler with a 75% efficiency for up to 5 Kerbals, allowing it to quadruple the duration of any provided `Supplies`. It has an onboard battery and a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
 
 **Storage**
 
-Resource       | Default Qty | Max Qty
----------------|-------------|------------
-ElectricCharge | 10,000      | 10,000
-Machinery      | 200         | 2,000
-Recyclables    | 0           | 2,000
-Organics       | 0           | 500
-Mulch          | 0           | 500
+Resource          | Default Qty | Max Qty
+------------------|-------------|------------
+ElectricCharge    | 1,000       | 1,000
+ReplacementParts  | 200         | 200
 
 ---
 ## <a name="pdu">Power Distribution Unit
