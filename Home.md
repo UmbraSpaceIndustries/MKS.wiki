@@ -1,3 +1,6 @@
+**PRETTY MUCH EVERYTHING ON THESE PAGES IS WRONG. IT'S OLD AND WRONG. YOU WERE WARNED.**
+
+
 **!! As of January 21st 2016 there have been a lot of changes that effect resource chains (no more organics), changed the way Recyclers work (they no longer convert mulch to supplies, they reduce the need for supplies) and greatly increased the amount of supplies that are required on ships that don't have Recyclers and/or Resource Converts for generating new resources (~16.2 Supplies per day instead of 1.) !!**
 
 **!! If you are using KSP 1.05, please see https://github.com/BobPalmer/MKS/wiki/Version-Compatibility !!**
