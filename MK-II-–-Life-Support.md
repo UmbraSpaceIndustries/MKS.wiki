@@ -1,5 +1,5 @@
 # UKS MK-II Modules (Life Support)
-_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588), and is currently being updated from version 0.31.6 to 0.40.2.  Individual Sections have their version # listed.
+_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2, and is current as of 5/11/16.
 
 * [Overview](#overview)
 * [Pioneer Module](#pioneer)
@@ -16,7 +16,7 @@ UKS MK-II modules are the starting point for new orbiting and ground stations. T
 Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how Kerbal life support functions.
 
 ---
-## <a name="pioneer">Pioneer Module [0.40.2]
+## <a name="pioneer">Pioneer Module
 * Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 _Long Term Habitation_
 * Crew Capacity 2
 
@@ -46,11 +46,11 @@ Electric Charge    | 1,000       | 1,000
 Replacement Parts  | 200         | 200
 
 ---
-## <a name="pdu">Power Distribution Unit [0.40.2] 
+## <a name="pdu">Power Distribution Unit
 * Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 6 _Nuclear Power_
 * Crew Capacity 2
 
-The Power Distribution Unit (PDU) is typically the 2nd module players will unlock. It serves a dual function as both Nuclear Power Plant, and Power Distributor to any base part within 2 kilometers.  Its efficient nuclear reactor can be staffed for higher power generation rates, and works by converting `EnrichedUranium` to `DepletedFuel` at 67% efficiency, yielding the remainder as Xenon Gas. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. There is only an MKS version at this time.
+The Power Distribution Unit (PDU) is amongst the 2nd set of modules players will unlock. It serves a dual function as both Nuclear Power Plant, and Power Distributor to any base part within 2 kilometers.  Its efficient nuclear reactor can be staffed for higher power generation rates, and works by converting `EnrichedUranium` to `DepletedFuel` at 67% efficiency, yielding the remainder as Xenon Gas. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. There is only an MKS version at this time.
 
 **PDU Converter Production** (at 100% workload efficiency):
 
@@ -71,9 +71,9 @@ DepletedFuel    | 0           | 50
 XenonGas        | 0           | 50
 
 ---
-## <a name="habitation">OKS Habitation Ring [0.40.2]
+## <a name="habitation">OKS Habitation Ring
 * Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 _Long Term Habitation_
-* Capacity: 10; Workspace 0; Living space: 10
+* Crew Capacity 10; Workspace 0; Living space: 10
 
 The Habitation Ring is an effective way to create living space on your orbital bases which contributes to Kerbal happiness, and therefore workload efficiency. Further, it provides an efficiency boost to the [OKS Kerbitat Module](#kerbitat). The OKS Habitation Ring can also be occupied and increases the capacity of the vessel. Modules must be inflated for living space to be recognized for workload efficiency. There is no surface version.
 
@@ -94,52 +94,19 @@ Recycle %       | 25
 EC Consumption  | 1    
 
 ---
-## <a name="workspace">Workspace Module [0.40.2]
+## <a name="workspace">Workspace Module
 
-### UKS Orbital Workshop
-* Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 8 Long Term Habitation
-* Crew Capacity: 2
+### OKS Inflatable Workspace
+* Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 Long Term Habitation
+* Crew Capacity 2 (when inflated); Workspace 4; Living space: 0
 
-The UKS Orbital Workshop serves to make Machinery (from Metals, Chemicals, Polymers and Specialized Parts) and Material Kits (from Metals, Chemicals, and Polymers). The latter operation slowly consumes Machinery, and both must have 200 Machinery on hand.
+A heavier Workspace for your orbital stations.
 
-**Machinery**
-
-Resource        | Consumes    | Produces
-----------------|-------------|------------
-ElectricCharge  | 3           | 
-Metals          | 0.3         |
-Chemicals       | 0.3         | 
-Polymers        | 0.3         | 
-SpecializedParts| 0.1         | 
-Machinery       |             | 1
-
-**Material Kits**
-
-Resource        | Consumes    | Produces
-----------------|-------------|------------
-ElectricCharge  | 3           | 
-Metals          | 0.25        |
-Chemicals       | 0.25        | 
-Polymers        | 0.25        | 
-Material Kits   |             | 2.84
-Machinery       | 0.00001     | 
-Recyclabes      |             | 0.00001
-
-**Storage**
-
-Resource           | Default Qty | Max Qty
--------------------|-------------|------------
-Electric Charge    | 1,000       | 1,000
-Replacement Parts  | 200         | 200
-Material Kits      | 0           | 200
-Machinery          | 200         | 200
-Specialized Parts  | 0           | 200
-
-### MKS Workspace Module [0.40.2]
+### MKS Workspace Module
 * Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 Long Term Habitation
 * Crew Capacity 1; Workspace 2; Living space: 0
 
-Workspace Modules are designed to create workspace in your vessel faster/cheaper than adding modules that contain converters; this will help boost workload efficiency.  MKS Workspace Modules have few workspaces, but do have capacity for one Kerbal. MKS Workspace Modules are intended to be bolted to the top of a standard MK-II Module.
+Workspace Modules are designed to create workspace in your vessel faster/cheaper than adding modules that contain converters; this will help boost workload efficiency.  MKS Workspace Modules have fewer workspaces, but do have capacity for one Kerbal. MKS Workspace Modules are intended to be bolted to the top of a standard MK-II Module.
 
 Resource           | Default Qty | Max Qty
 -------------------|-------------|------------
@@ -150,8 +117,8 @@ Machinery          | 200         | 200
 Specialized Parts  | 0           | 200
 
 ---
-## <a name="aeroponics">Aeroponics Module [0.40.2]
-* Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
+## <a name="aeroponics">Aeroponics Module
+* Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 8 _Long Term Habitation_
 * Crew Capacity 2; Workspace 1; Living Space 0
 * Synergy: [[MK-V Inflatable Agricultural Module|MK-V – Exploration#MKV_AgModule]] (200% for MKS)
 * Synergy: [OKS Agricultural Module](#agricultural) (500% for OKS) 
@@ -201,7 +168,7 @@ Recyclables    | 0           | 2,000
 ReplacementParts|200         | 200
 
 ---
-## <a name="kerbitat">Kerbitat Module [0.31.6]
+## <a name="kerbitat">Kerbitat Module
 * Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 8 _Long Term Habitation_
 * Capacity: 2
 
@@ -232,7 +199,7 @@ ElectricCharge | 1000        | 1000
 ReplacementParts|200         | 200
 
 ---
-## <a name="agricultural">OKS Agricultural Module [0.31.6]
+## <a name="agricultural">OKS Agricultural Module
 * Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 _Long Term Habitation_
 * Crew Capacity 0; Workspace 2; Living space: 0
 * Primary Crew: Scientist
@@ -269,3 +236,42 @@ Fertilizer      | 0           | 1,000
 Mulch           | 0           | 1,000
 Machinery       | 400         | 400
 ReplacementParts| 400         | 400
+
+### UKS Orbital Workshop
+* Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 8 _Long Term Habitation_
+* Crew Capacity: 2
+
+The UKS Orbital Workshop serves to make Machinery (from Metals, Chemicals, Polymers and Specialized Parts) and Material Kits (from Metals, Chemicals, and Polymers). The latter operation slowly consumes Machinery, and both must have 200 Machinery on hand.
+
+**Machinery**
+
+Resource        | Consumes    | Produces
+----------------|-------------|------------
+ElectricCharge  | 3           | 
+Metals          | 0.3         |
+Chemicals       | 0.3         | 
+Polymers        | 0.3         | 
+SpecializedParts| 0.1         | 
+Machinery       |             | 1
+
+**Material Kits**
+
+Resource        | Consumes    | Produces
+----------------|-------------|------------
+ElectricCharge  | 3           | 
+Metals          | 0.25        |
+Chemicals       | 0.25        | 
+Polymers        | 0.25        | 
+Material Kits   |             | 2.84
+Machinery       | 0.00001     | 
+Recyclabes      |             | 0.00001
+
+**Storage**
+
+Resource           | Default Qty | Max Qty
+-------------------|-------------|------------
+Electric Charge    | 1,000       | 1,000
+Replacement Parts  | 200         | 200
+Material Kits      | 0           | 200
+Machinery          | 200         | 200
+Specialized Parts  | 0           | 200
