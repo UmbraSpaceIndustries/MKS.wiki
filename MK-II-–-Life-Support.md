@@ -178,8 +178,7 @@ Crew Supported  | 5
 Recycle %       | 50         
 EC Consumption  | 1    
 
-
-**Cultivator Converter Production** (at 100% workload efficiency):
+**Cultivator** (at 100% workload efficiency):
 
 Resource       | Consumes    | Produces
 ---------------|-------------|------------
@@ -207,7 +206,6 @@ ReplacementParts|200         | 200
 * Capacity: 2
 
 A Kerbitat Module combined with an [Agricultural Module](#agricultural) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. Both OKS and MKS versions include a Life Support Recycler and Habitation Space.  The Recycler is of note because it uses water to extend supplies ten-fold.
-Kerbitat Modules get a direct workload efficiency boost from Inflatable Habitation Modules. The MKS Kerbitat Module gets a boost of 200% from the [[MK-V Inflatable Habitation Module|MK-V – Exploration#MKV_HabModule]] and the OKS Kerbitat Module gets a boost of 500% from the [OKS Habitation Ring](#habitation). This boost allows the unit to function efficiently even when unstaffed.
 
 **Habitat**
 
@@ -235,17 +233,39 @@ ReplacementParts|200         | 200
 
 ---
 ## <a name="agricultural">OKS Agricultural Module [0.31.6]
-* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
-* Capacity: 0; Workspace 0; Living space: 0
+* Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 _Long Term Habitation_
+* Crew Capacity 0; Workspace 2; Living space: 0
+* Primary Crew: Scientist
+* Secondary Crew: Engineer
 
-Agricultural Modules are designed to directly boost the workload efficiency of the [OKS Aeroponics Module](#aeroponics) when inflated.
+The OKS Agricultural Module is designed to convert Kerbal waste Mulch with Fertilizer at an 8:1 ratio to make 9 units of Supplies.  Because of it's utility, this uses up much more machinery than other processes.  This also gets a bonus from Scientists and Engineers.
+
+**Life Support Recycler**
+
+Attribute       | Value 
+----------------|-------------
+Crew Supported  | 5      
+Recycle %       | 25         
+EC Consumption  | 1    
+
+**Agroponics**
+
+Resource       | Consumes    | Produces
+---------------|-------------|------------
+ElectricCharge | 6           |
+Mulch          | 0.004       |
+Fertilizer     | 0.0005      | 
+Supplies       |             | 0.0045
+Machinery      | 0.00002     |
+Recyclables    |             | 0.00002
+400 `Machinery` required for full operation
 
 **Storage**
 
 Resource        | Default Qty | Max Qty
 ----------------|-------------|------------
-Organics        | 0           | 1,000
-Water           | 0           | 1,000
-Substrate       | 0           | 1,000
+Supplies        | 0           | 1,000
 Fertilizer      | 0           | 1,000
 Mulch           | 0           | 1,000
+Machinery       | 400         | 400
+ReplacementParts| 400         | 400
