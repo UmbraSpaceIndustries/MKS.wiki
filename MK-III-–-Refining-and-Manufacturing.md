@@ -4,6 +4,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 * [Overview](#overview)
 * [Training Akademy](#akademy)
+* [Industrial Regolith Sifter](#sifter)
 * [Mobile Refinery](#refinery)
 * [Fabrication Module](#fabrication)
 * [Nuclear Fuel Processor](#nuclear)
@@ -25,6 +26,59 @@ Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency a
 The Training Akademy isn't focused on refining or manufacturing, but on the training of Kerbals. The most experienced Kerbal will share his/her specific experience (excluding flag planting) with the other Kerbals housed in the Akademy. Experience transfer is class-specific - the most experienced pilot will only train up other pilots, etc. Trainees can be trained to one level below the most senior Kerbal, to a maximum of one star if the Akademy is located on Kerbin, two stars if located in orbit, and three stars if located on the surface of another body. Trainees receive the experience on-site and don't need to return to Kerbin.
 
 The Akademy also contains a high capacity science lab. It holds 3 times as much data as the stock science lab at 1500 data and science.
+
+---
+## <a name="sifter">Industrial Regolith Sifter
+* Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Off-World Robotics
+* Capacity: 4; Workspace 5; Living space: 0; EPL Productivity Factor: 5
+
+The Industrial Regolith Sifter can take Dirt and extract small quantities of all resources found on a planet. It can also create Fertilizer from Gypsum, and Water from Hydrates. 
+
+The MK-III gets a 100% workload efficiency boost from each of MK-V Smelter, MK-V Sifter, Mk-V Crusher, and Orbital Inflatable Workspace.
+
+Can store 6500L of parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
+
+**Fertilizer Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes    | Produces
+---------------|-------------|------------
+ElectricCharge | 18          |
+Gypsum         | 2.5         |
+Fertilizer     |             | 0.25
+Machinery      | 0.000001    |
+Recyclables    |             | 0.000001
+2000 `Machinery` required for full operation
+
+**H2O Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes    | Produces
+---------------|-------------|------------
+ElectricCharge | 18          |
+Hydrates       | 2.5         |
+Water          |             | 0.25
+Machinery      | 0.000001    |
+Recyclables    |             | 0.000001
+2000 `Machinery` required for full operation
+
+**Dirt Sifter Production** (at 100% workload efficiency):
+
+Resource       | Consumes    | Produces
+---------------|-------------|------------
+ElectricCharge | 12          |
+Dirt           | 2.5         |
+Resources      |             | ???
+Machinery      | 0.000001    |
+Recyclables    |             | 0.000001
+2000 `Machinery` required for full operation
+
+**Storage**
+
+Resource        | Default Qty | Max Qty
+----------------|-------------|------------
+ElectricCharge  | 10,000      | 10,000
+Machinery       | 200         | 2,000
+Recyclables     | 0           | 2,000
+Dirt            | 0           | 2,000
 
 
 ---
