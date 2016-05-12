@@ -12,8 +12,9 @@ This page serves as an index to document which wiki pages are updated to which v
 
 ### Version 0.40.2
 [[Mark II (Life Support)|MK-II-–-Life-Support]]  
+[[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]  
+[[Mark V (Exploration)|MK-V-–-Exploration]] 
 
-### Version 0.31.7
 ### Version 0.31.6
 **New layout**  
 [[Tutorial (0.31.6)|Tutorial-August-2015-(0.31.6)]]
@@ -25,9 +26,6 @@ This page serves as an index to document which wiki pages are updated to which v
 [[A primer on logistics and automated resource transfer|Logistics]]
 
 **Old layout**  
-[[Mark II (Life Support)|MK-II-–-Life-Support]]  
-[[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]  
-[[Mark V (Exploration)|MK-V-–-Exploration]]  
 [[Part inventory|Part-Inventory]]
 
 [[Life Support production/consumption per Kerbal|One-Kerbal]]  
