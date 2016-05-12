@@ -203,29 +203,35 @@ ReplacementParts|200         | 200
 
 ---
 ## <a name="kerbitat">Kerbitat Module [0.31.6]
-* Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
-* Capacity: 2; Workspace 1; Living space: 0
+* Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 8 _Long Term Habitation_
+* Capacity: 2
 
-A Kerbitat Module combined with an [Agricultural Module](#agricultural) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. The module includes a habitat converter with a 100% economic conversion rate from `Organics` to `Supplies`, providing a 90% economic conversion rate from `Mulch` to `Supplies`. It offers some basic storage including a large capacity battery. MKS and OKS versions are functionally identical. Kerbitat Modules get a direct workload efficiency boost from Inflatable Habitation Modules. The MKS Kerbitat Module gets a boost of 200% from the [[MK-V Inflatable Habitation Module|MK-V – Exploration#MKV_HabModule]] and the OKS Kerbitat Module gets a boost of 500% from the [OKS Habitation Ring](#habitation). This boost allows the unit to function efficiently even when unstaffed.
+A Kerbitat Module combined with an [Agricultural Module](#agricultural) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. Both OKS and MKS versions include a Life Support Recycler and Habitation Space.  The Recycler is of note because it uses water to extend supplies ten-fold.
+Kerbitat Modules get a direct workload efficiency boost from Inflatable Habitation Modules. The MKS Kerbitat Module gets a boost of 200% from the [[MK-V Inflatable Habitation Module|MK-V – Exploration#MKV_HabModule]] and the OKS Kerbitat Module gets a boost of 500% from the [OKS Habitation Ring](#habitation). This boost allows the unit to function efficiently even when unstaffed.
 
-**Habitat Converter Production** (at 100% workload efficiency):
+**Habitat**
 
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 12          |
-Organics       | 0.0001      |
-Supplies       |             | 0.0001
-Machinery      | 0.000001    |
-Recyclables    |             | 0.000001
-2000 `Machinery` required for full operation
+Attribute       | Value 
+----------------|-------------
+Kerbal-Months   | 2      
+Crew Affected   | 10          
+Hab Multiplier  | 3          
+
+**Life Support Recycler**
+
+Attribute       | Value 
+----------------|-------------
+Crew Supported  | 5      
+Recycle %       | 90         
+EC Consumption  | 1 
+Water Consumption| 0.005   
 
 **Storage**
 
 Resource       | Default Qty | Max Qty
 ---------------|-------------|------------
-ElectricCharge | 10,000      | 10,000
-Machinery      | 200         | 2,000
-Recyclables    | 0           | 2,000
+ElectricCharge | 1000        | 1000
+ReplacementParts|200         | 200
 
 ---
 ## <a name="agricultural">OKS Agricultural Module [0.31.6]
