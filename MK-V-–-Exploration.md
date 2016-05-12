@@ -36,7 +36,7 @@ Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency a
 
 ---
 ## <a name="MKV_LS">Life Support
-MK-V command pod and colony hub are the core life support components on which all other components are attached. The colony hub has four attachment points for inflatables or radial modules including a decaying RTG for power, airlock, control module, and lab.
+The MK-V Command Pod ('Scout') and Colony Hub ('Koala') are the core life support components on which all other components are attached. Both have four attachment points for inflatables or radial modules including a decaying RTG for power, airlock, control module, and lab.
 
 ---
 ### <a name="MKV_Pod">MK-V 'Scout' Command Pod
@@ -80,8 +80,9 @@ ElectricCharge   | 400         | 400
 ### <a name="MKV_PowerPack">MK-V Scout-200 Power Pack
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
+* Crew Bonus 0.5; Max Efficiency 1
 
-Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. If an engineer is present it can be used to distribute power supply to any vessel within range that contains at least one MKS converter.
+Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. If an engineer is present it can be used to distribute power supply to any vessel within a 500m range that contains at least one MKS converter.
 
 It cannot be used in unmanned vessels because it'd have 0% productivity, meaning 0 EC produced. However even a 0 star pilot should be able to draw a small amount of EC from it, proportional to the productivity associated with him.
 
@@ -116,7 +117,7 @@ Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.k
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 1; Workspace 0; Living space: 0
 
-Serves as a small attachable command module for components that lack a command modules. Requires 1 kerbal for operation. Can store science experiments. Contains a built-in deployable antenna. 
+Serves as a small attachable command module for components that lack a command module. Requires 1 kerbal for operation. Can store science experiments. Contains a built-in deployable antenna. 
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
@@ -132,7 +133,7 @@ ElectricCharge   | 500         | 500
 * Capacity: 1; Workspace 0; Living space: 0
 * Science: 150; Data 150; Data/Science Conversion: 3:1
 
-Serves as a small attachable low-efficiency science laboratory. Requires 1 scientist for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory or 1500/1500 for the MKIII Academy. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly. Later serves as an efficiency part for the MK-III Fuel Refinery module.
+Serves as a small attachable low-efficiency science laboratory. Requires 1 scientist for operation. Can store and reset science experiments. Contains a built-in deployable antenna. Stores 150 data/150 science compared to 500 data/500 science for the Mobile Processing Laboratory or 1500/1500 for the MKIII Academy. Has a lower conversion ratio than the Mobile Processing Laboratory, requires one crew, and operates more slowly.
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
@@ -172,12 +173,13 @@ ElectricCharge   | 1000        | 1000
 
 ---
 ## <a name="MKV_Inflatables">Inflatables
-Attach radially to the colony hub but also serve as efficiency parts for MK-II and MK-III parts that will be deployed later. 
+Attach radially to the colony hub but also serve as efficiency parts for MKS (Mk-II and Mk-III) parts that will be deployed later. 
 
 ---
-### <a name="MKV_AgModule">MK-V Agricultural Module (Updated for 0.33.4)
+### <a name="MKV_AgModule">MK-V Agricultural Module
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
-* Capacity(if inflated): 2; Workspace 0; Living space: 0
+* Capacity(if inflated): 2; Workspace 1; Living space: 0
+* Crew Bonus: 1 (Primary Scientist, Secondary Engineer)
 
 An Expandable module that performs both as an early low-efficiency greenhouse and later as an efficiency part for the MKS Aeroponics module. It does not work as an efficiency part for the OKS Aeroponics module.  For best efficiency, use a scientist in the module or an engineer (for reduced efficiency). Pilots give no added efficiency bonus.
 
@@ -190,10 +192,18 @@ Resource         | Consumes    | Produces
 ElectricCharge   | 3           |
 Mulch            | 0.002       |
 Fertilizer       | 0.00025     |
-Supplies         |             | 0.00012
+Supplies         |             | 0.00225
 Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 machinery required for full operation
+
+**Life Support Recycler**
+
+Attribute       | Value 
+----------------|-------------
+Crew Supported  | 2      
+Recycle %       | 25          
+EC Consumption  | 1    
 
 **Storage**
 
@@ -201,7 +211,7 @@ Resource         | Default Qty | Max Qty
 -----------------|-------------|----------
 Mulch            | 0           | 200
 Supplies         | 0           | 200
-Fertilizer       | 0           | 200
+Fertilizer       | 20          | 200
 Machinery        | 200         | 200
 
 ---
@@ -209,33 +219,25 @@ Machinery        | 200         | 200
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 4; Workspace 0; Living space: 4
 
-Expandable module that performs both as an early low-efficiency habitat and later as an efficiency part for the MKS Kerbitat module. It does not work as an efficiency part for the OKS Kerbitat module.
+Expandable module that performs as an early low-efficiency habitat.  No longer provides synergy with Kerbitat.
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-**Habitat Converter Production for USI-LS** (at 100% workload efficiency):
+**Habitat**
 
-Resource         | Consumes    | Produces
------------------|-------------|----------
-ElectricCharge   | 3           |
-Organics         | 0.0001      |
-Supplies         |             | 0.0001
-Machinery        | 0.00001     |
-Recyclables      |             | 0.00001
-200 machinery required for full operation
+Attribute       | Value 
+----------------|-------------
+Kerbal-Months   | 3.75      
+Crew Affected   | 10          
+Hab Multiplier  | 0       
 
-**Habitat Converter Production for TAC-LS** (at 100% workload efficiency):
+**Life Support Recycler**
 
-Resource         | Consumes    | Produces
------------------|-------------|----------
-ElectricCharge   | 3           |
-Organics         | 2.16/day    |
-Food             |             | 0.73/day (approx. equivalent for 2 kerbals)
-Water            |             | 0.48/day (approx. equivalent for 2 kerbals)
-Oxygen           |             | 12.34/hour (roughly equivalent for 2 kerbals)
-Machinery        | 0.02/day    |
-Recyclables      |             | 0.02/day
-200 machinery required for full operation
+Attribute       | Value 
+----------------|-------------
+Crew Supported  | 2    
+Recycle %       | 25          
+EC Consumption  | 1    
 
 **Storage**
 
@@ -243,14 +245,13 @@ Resource         | Default Qty | Max Qty
 -----------------|-------------|----------
 Supplies         | 0           | 200
 Mulch            | 0           | 200
-Organics         | 0           | 200
-Machinery        | 200         | 200
 
 ### <a name="MKV_Workshop">MK-V Inflatable Workshop
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 4; Workspace 4; Living space: 0
+* Crew Bonus 0.5; Max Efficiency 1
 
-Expandable module that performs both as an early low-efficiency `Machinery` and `RocketParts` converter and later as an efficiency part for the MK-III Fabricator module.
+Expandable module that performs both as an early low-efficiency `Machinery` and `MaterialKits` converter and later as an efficiency part for the MK-III Fabricator module.
 
 It needs specialized parts, which cannot be built but can be obtained by salvaging vessel parts. Remember to add sufficient specializer containers to the specific vessel that is performing the salvaging, or you may lose those precious resources. When salvaging you have a 25% return on the equivalent rocket parts of the salvaged part. That means that you could produce and salvage parts repeatedly without ever running out of specialized parts.
 
@@ -263,16 +264,16 @@ Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.k
 Resource         | Consumes    | Produces
 -----------------|-------------|----------
 ElectricCharge   | 3           |
-Metals           | 0.25        |
-Chemicals        | 0.25        |
-Polymers         | 0.25        |
-SpecializedParts | 0.25        | 
+Metals           | 0.3         |
+Chemicals        | 0.3         |
+Polymers         | 0.3         |
+SpecializedParts | 0.1         | 
 Machinery        |             | 1
 Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 machinery required for full operation
 
-**RocketParts Converter Production** (at 100% workload efficiency):
+**MaterialKits Converter Production** (at 100% workload efficiency):
 
 Resource         | Consumes    | Produces
 -----------------|-------------|----------
@@ -281,7 +282,7 @@ Metals           | 0.25        |
 Chemicals        | 0.25        |
 Polymers         | 0.25        |
 SpecializedParts | 0.25        | 
-RocketParts      |             | 1
+MaterialKits     |             | 2.835
 Machinery        | 0.00001     |
 Recyclables      |             | 0.00001
 200 machinery required for full operation
@@ -290,7 +291,7 @@ Recyclables      |             | 0.00001
 
 Resource         | Default Qty | Max Qty
 -----------------|-------------|----------
-RocketParts      | 0           | 200
+MaterialKits     | 200         | 200
 SpecializedParts | 0           | 200
 Machinery        | 200         | 200
 
