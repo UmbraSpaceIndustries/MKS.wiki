@@ -1,5 +1,5 @@
 # UKS MK-V Modules – Exploration
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5_ **In process of updating to 0.40.2**
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2_
 
 * [Overview](#overview)
 * [MK-V Life Support](#MKV_LS)
