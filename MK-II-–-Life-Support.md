@@ -1,5 +1,5 @@
 # UKS MK-II Modules (Life Support)
-_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
+_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588), and is currently being updated from version 0.31.6 to 0.40.2.  Individual Sections have their version # listed.
 
 * [Overview](#overview)
 * [Pioneer Module](#pioneer)
@@ -11,12 +11,12 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 * [Agricultural Module](#agricultural)
 
 ## <a name="overview">Overview
-UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and all modules have a ground base design (MKS) and an orbital design (OKS). MK-II modules are focused on general life support and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.2](http://forum.kerbalspaceprogram.com/threads/100385).
+UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and all modules have a ground design (Modular Kolony System or MKS) and an orbital design (Orbital Kolony System or OKS). MK-II modules are focused on general life support and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.2](http://forum.kerbalspaceprogram.com/threads/100385).
 
 Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how Kerbal life support functions.
 
 ---
-## <a name="pioneer">Pioneer Module
+## <a name="pioneer">Pioneer Module [0.31.6]
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 
@@ -37,7 +37,7 @@ Electric Charge    | 1,000       | 1,000
 Replacement Parts  | 200         | 200
 
 ---
-## <a name="pdu">Power Distribution Unit
+## <a name="pdu">Power Distribution Unit [0.31.6]
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 6 Nuclear Power
 * Capacity: 2; Workspace 1; Living space: 0
 
@@ -62,28 +62,28 @@ DepletedUranium | 0           | 250
 XenonGas        | 0           | 250
 
 ---
-## <a name="habitation">OKS Habitation Ring
+## <a name="habitation">OKS Habitation Ring [0.31.6]
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 10; Workspace 0; Living space: 10
 
 The Habitation Ring is the only way currently to create living space on your orbital bases which contributes to Kerbal happiness, and therefore workload efficiency. Further, it provides an efficiency boost to the [OKS Kerbitat Module](#kerbitat). The OKS Habitation Ring can also be occupied and increases the capacity of the vessel. Modules must be inflated for living space to be recognized for workload efficiency. 
 
 ---
-## <a name="workspace">Workspace Module
+## <a name="workspace">Workspace Module [0.31.6]
 Workspace Modules are designed to create workspace in your vessel faster/cheaper than adding modules that contain converters. This will help boost workload efficiency but modules must be inflated to be recognized. Inflatable Workspace Modules also vary from MKS to OKS. MKS Workspace Module has fewer workspaces, but does have capacity for one Kerbal. MKS Workspace Modules are intended to be bolted to the top of a standard MK-II Module.
 
-### OKS Workspace Module
+### OKS Workspace Module [0.31.6]
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 0; Workspace 4; Living space: 0
 
 OKS Inflatable Workspaces are designed to directly boost the workload efficiency of the [[MK-III Fabricator|MK III – Refining and Manufacturing#fabrication]] and [[MK-III Refinery|MK III – Refining and Manufacturing#refinery]].  Module must be inflated for workspace to be recognized for workload efficiency.
 
-### MKS Workspace Module
+### MKS Workspace Module [0.31.6]
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 1; Workspace 2; Living space: 0
 
 ---
-## <a name="aeroponics">Aeroponics Module
+## <a name="aeroponics">Aeroponics Module [0.31.6]
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 
@@ -147,7 +147,7 @@ Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
 ---
-## <a name="kerbitat">Kerbitat Module
+## <a name="kerbitat">Kerbitat Module [0.31.6]
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 2; Workspace 1; Living space: 0
 
@@ -173,7 +173,7 @@ Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
 
 ---
-## <a name="agricultural">OKS Agricultural Module
+## <a name="agricultural">OKS Agricultural Module [0.31.6]
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
 
