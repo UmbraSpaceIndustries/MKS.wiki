@@ -11,23 +11,32 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
 * [Agricultural Module](#agricultural)
 
 ## <a name="overview">Overview
-UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and all modules have a ground design (Modular Kolony System or MKS) and an orbital design (Orbital Kolony System or OKS). MK-II modules are focused on general life support and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.2](http://forum.kerbalspaceprogram.com/threads/100385).
+UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and most modules have a ground design (Modular Kolony System or MKS) and an orbital design (Orbital Kolony System or OKS). MK-II modules are focused on general life support and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.4](http://forum.kerbalspaceprogram.com/threads/100385).
 
 Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how Kerbal life support functions.
 
 ---
-## <a name="pioneer">Pioneer Module [0.31.6]
-* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
-* Capacity: 2; Workspace 1; Living space: 0
+## <a name="pioneer">Pioneer Module [0.40.2]
+* Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 _Long Term Habitation_
+* Crew Capacity: 2; Workspace 1; Living space: 0
 
 The Pioneer Module is the first that players will generally unlock. It's designed to be a bootstrap module, providing the very basics in base/station survivability. The Pioneer Module can store science experiments and includes a life support recycler with a 75% efficiency for up to 5 Kerbals, allowing it to quadruple the duration of any provided `Supplies`. It has an onboard battery and a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
 
-**Consumption**
+**Habitat**
 
-Function           | EC/sec consumed
--------------------|-----------------
-Command Pod        | 0.025     
-Recycler (when on) | 1
+Attribute       | Value 
+----------------|-------------
+Kerbal-Months   | 2      
+Crew Affected   | 10          
+Hab Multiplier  | 0           
+
+**Life Support Recycler**
+
+Attribute       | Value 
+----------------|-------------
+Crew Supported  | 5      
+Recycle %       | 75          
+EC Consumption  | 1    
 
 **Storage**
 
@@ -37,36 +46,52 @@ Electric Charge    | 1,000       | 1,000
 Replacement Parts  | 200         | 200
 
 ---
-## <a name="pdu">Power Distribution Unit [0.31.6]
-* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 6 Nuclear Power
+## <a name="pdu">Power Distribution Unit [0.40.2] 
+* Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 6 _Nuclear Power_
 * Capacity: 2; Workspace 1; Living space: 0
 
-The Power Distribution Unit (PDU) is typically the 2nd module players will unlock. It's an efficient nuclear reactor that must be staffed for higher power generation rates. The PDU includes a PDU converter with a 66% economic conversion rate from `EnrichedUranium` to `DepletedUranium`. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
+The Power Distribution Unit (PDU) is typically the 2nd module players will unlock. It serves a dual function as both Nuclear Power Plant, and Power Distributor to any base part within 2 kilometers.  Its efficient nuclear reactor can be staffed for higher power generation rates, and works by converting `EnrichedUranium` to `DepletedFuel` at 67% efficiency, yielding the remainder as Xenon Gas. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. There is only an MKS version at this time.
 
 **PDU Converter Production** (at 100% workload efficiency):
 
 Resource        | Consumes    | Produces
 ----------------|-------------|------------
-ElectricCharge  |             | 1,500
-EnrichedUranium | 0.0000075   |
-DepletedUranium |             | 0.0000050
-XenonGas        |             | 0.000025
+ElectricCharge  |             | 30
+EnrichedUranium | 0.00000012  |
+DepletedFuel    |             | 0.00000008
+XenonGas        |             | 0.00000004
 
 **Storage**
 
 Resource        | Default Qty | Max Qty
 ----------------|-------------|------------
-ElectricCharge  | 120,000     | 120,000
-EnrichedUranium | 250         | 250
-DepletedUranium | 0           | 250
-XenonGas        | 0           | 250
+ElectricCharge  | 15,000      | 15,000
+EnrichedUranium | 50          | 50
+DepletedFuel    | 0           | 50
+XenonGas        | 0           | 50
 
 ---
-## <a name="habitation">OKS Habitation Ring [0.31.6]
-* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
+## <a name="habitation">OKS Habitation Ring [0.40.2]
+* Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 _Long Term Habitation_
 * Capacity: 10; Workspace 0; Living space: 10
 
-The Habitation Ring is the only way currently to create living space on your orbital bases which contributes to Kerbal happiness, and therefore workload efficiency. Further, it provides an efficiency boost to the [OKS Kerbitat Module](#kerbitat). The OKS Habitation Ring can also be occupied and increases the capacity of the vessel. Modules must be inflated for living space to be recognized for workload efficiency. 
+The Habitation Ring is an effective way to create living space on your orbital bases which contributes to Kerbal happiness, and therefore workload efficiency. Further, it provides an efficiency boost to the [OKS Kerbitat Module](#kerbitat). The OKS Habitation Ring can also be occupied and increases the capacity of the vessel. Modules must be inflated for living space to be recognized for workload efficiency. There is no surface version.
+
+**Habitat**
+
+Attribute       | Value 
+----------------|-------------
+Kerbal-Months   | 6.25      
+Crew Affected   | 10          
+Hab Multiplier  | 0           
+
+**Life Support Recycler**
+
+Attribute       | Value 
+----------------|-------------
+Crew Supported  | 5      
+Recycle %       | 25          
+EC Consumption  | 1    
 
 ---
 ## <a name="workspace">Workspace Module [0.31.6]
