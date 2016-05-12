@@ -1,5 +1,5 @@
 # UKS MK-V Modules – Exploration
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5_ **In process of updating to 0.40.2**
 
 * [Overview](#overview)
 * [MK-V Life Support](#MKV_LS)
@@ -26,12 +26,11 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
     * [MK-V Logistics Rover](#MiniRover)
 
 ## <a name="overview">Overview
-Please note that some of the info on this page is outdated as of the latest update (0.33.4).  The areas that have been updated will be marked updated.
 UKS MK-V 'Ranger' modules are the first parts players will encounter and are designed to ease players into colony building with manageable components that can be expanded to accommodate growth. 
 
 * Core components are the _Koala_ colony hub and matching _Scout_ 2-man command pod. The command pod has built in avionics so even a scientist can land it. The _Koala_ is also suitable to be mounted below a one-man lander can.
 * An outfitted colony pod (capsule, hub and four modules) will fit in a flared 2.5m fairing such as from KW Rocketry.
-* Includes a logistics rover that will fit in a 2.5m smooth fairing.
+* Includes a logistics rover part that will fit in a 2.5m smooth fairing.
 
 Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS. If you chose to install either USI-LS or TAC-LS it is strongly advised to understand how disconnected bases work (if you want your kerbals alive in one of those), and also reading [[Life Support|Life Support]] to understand how kerbal life support functions. 
 
@@ -41,16 +40,26 @@ MK-V command pod and colony hub are the core life support components on which al
 
 ---
 ### <a name="MKV_Pod">MK-V 'Scout' Command Pod
-* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
+* Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 7 _Short-Term Habitation_
 * Capacity: 2; Workspace 1; Living space: 0
 
 Available at start, seats two and includes a Level 2 SAS so that non-pilots can operate the vessel. 
+
+**Life Support Recycler**
+
+Attribute       | Value 
+----------------|-------------
+Crew Supported  | 2      
+Recycle %       | 25          
+EC Consumption  | 1    
 
 **Storage**
 
 Resource         | Default Qty | Max Qty
 -----------------|-------------|----------
 ElectricCharge   | 150         | 150
+ReplacementParts|  200|200
+
 
 ---
 ### <a name="MKV_Lander">MK-V 'Koala' Colony Hub
