@@ -9,6 +9,10 @@ This page serves as an index to document which wiki pages are updated to which v
 [[Integration with other KSP-Mods|Mod Support]]  
 [Pictures of most parts](http://bobpalmer.github.io/UmbraSpaceIndustries/uks_pictures.html)
 
+
+### Version 0.40.2
+[[Mark II (Life Support)|MK-II-–-Life-Support]]  
+
 ### Version 0.31.7
 ### Version 0.31.6
 **New layout**  
