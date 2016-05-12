@@ -18,7 +18,7 @@ Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency a
 ---
 ## <a name="pioneer">Pioneer Module [0.40.2]
 * Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 _Long Term Habitation_
-* Crew Capacity: 2; Workspace 1; Living space: 0
+* Crew Capacity 2
 
 The Pioneer Module is the first that players will generally unlock. It's designed to be a bootstrap module, providing the very basics in base/station survivability. The Pioneer Module can store science experiments and includes a life support recycler with a 75% efficiency for up to 5 Kerbals, allowing it to quadruple the duration of any provided `Supplies`. It has an onboard battery and a command module that allows it to function even when unmanned. MKS and OKS versions are functionally identical.
 
@@ -48,7 +48,7 @@ Replacement Parts  | 200         | 200
 ---
 ## <a name="pdu">Power Distribution Unit [0.40.2] 
 * Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 6 _Nuclear Power_
-* Capacity: 2; Workspace 1; Living space: 0
+* Crew Capacity 2
 
 The Power Distribution Unit (PDU) is typically the 2nd module players will unlock. It serves a dual function as both Nuclear Power Plant, and Power Distributor to any base part within 2 kilometers.  Its efficient nuclear reactor can be staffed for higher power generation rates, and works by converting `EnrichedUranium` to `DepletedFuel` at 67% efficiency, yielding the remainder as Xenon Gas. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. There is only an MKS version at this time.
 
@@ -94,71 +94,100 @@ Recycle %       | 25
 EC Consumption  | 1    
 
 ---
-## <a name="workspace">Workspace Module [0.31.6]
-Workspace Modules are designed to create workspace in your vessel faster/cheaper than adding modules that contain converters. This will help boost workload efficiency but modules must be inflated to be recognized. Inflatable Workspace Modules also vary from MKS to OKS. MKS Workspace Module has fewer workspaces, but does have capacity for one Kerbal. MKS Workspace Modules are intended to be bolted to the top of a standard MK-II Module.
+## <a name="workspace">Workspace Module [0.40.2]
 
-### OKS Workspace Module [0.31.6]
-* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
-* Capacity: 0; Workspace 4; Living space: 0
+### UKS Orbital Workshop
+* Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 8 Long Term Habitation
+* Crew Capacity: 2
 
-OKS Inflatable Workspaces are designed to directly boost the workload efficiency of the [[MK-III Fabricator|MK III – Refining and Manufacturing#fabrication]] and [[MK-III Refinery|MK III – Refining and Manufacturing#refinery]].  Module must be inflated for workspace to be recognized for workload efficiency.
+The UKS Orbital Workshop serves to make Machinery (from Metals, Chemicals, Polymers and Specialized Parts) and Material Kits (from Metals, Chemicals, and Polymers). The latter operation slowly consumes Machinery, and both must have 200 Machinery on hand.
 
-### MKS Workspace Module [0.31.6]
-* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 8 Long Term Habitation
-* Capacity: 1; Workspace 2; Living space: 0
+**Machinery**
+
+Resource        | Consumes    | Produces
+----------------|-------------|------------
+ElectricCharge  | 3           | 
+Metals          | 0.3         |
+Chemicals       | 0.3         | 
+Polymers        | 0.3         | 
+SpecializedParts| 0.1         | 
+Machinery       |             | 1
+
+**Material Kits**
+
+Resource        | Consumes    | Produces
+----------------|-------------|------------
+ElectricCharge  | 3           | 
+Metals          | 0.25        |
+Chemicals       | 0.25        | 
+Polymers        | 0.25        | 
+Material Kits   |             | 2.84
+Machinery       | 0.00001     | 
+Recyclabes      |             | 0.00001
+
+**Storage**
+
+Resource           | Default Qty | Max Qty
+-------------------|-------------|------------
+Electric Charge    | 1,000       | 1,000
+Replacement Parts  | 200         | 200
+Material Kits      | 0           | 200
+Machinery          | 200         | 200
+Specialized Parts  | 0           | 200
+
+### MKS Workspace Module [0.40.2]
+* Stock unlock: Tier 4 _Advanced Construction_; CTT unlock: Tier 8 Long Term Habitation
+* Crew Capacity 1; Workspace 2; Living space: 0
+
+Workspace Modules are designed to create workspace in your vessel faster/cheaper than adding modules that contain converters; this will help boost workload efficiency.  MKS Workspace Modules have few workspaces, but do have capacity for one Kerbal. MKS Workspace Modules are intended to be bolted to the top of a standard MK-II Module.
+
+Resource           | Default Qty | Max Qty
+-------------------|-------------|------------
+Electric Charge    | 1,000       | 1,000
+Replacement Parts  | 200         | 200
+Material Kits      | 0           | 200
+Machinery          | 200         | 200
+Specialized Parts  | 0           | 200
 
 ---
-## <a name="aeroponics">Aeroponics Module [0.31.6]
+## <a name="aeroponics">Aeroponics Module [0.40.2]
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Long Term Habitation
-* Capacity: 2; Workspace 1; Living space: 0
+* Crew Capacity 2; Workspace 1; Living Space 0
+* Synergy: [[MK-V Inflatable Agricultural Module|MK-V – Exploration#MKV_AgModule]] (200% for MKS)
+* Synergy: [OKS Agricultural Module](#agricultural) (500% for OKS) 
+* Synergy: USI-LS Nom-O-Matic 25000 (400%)
 
-An Aeroponics Module combined with a [Kerbitat](#kerbitat) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. The module includes a greenhouse converter with a 90% economic conversion rate from `Mulch` to `Organics`. It also includes a cultivator which can convert `Water` and `Substrate` into `Organics`, providing means for a closed-loop life support system using in-situ resource extraction. It offers some basic storage including a large capacity battery. MKS and OKS versions are functionally identical. Aeroponics Modules get a direct workload efficiency boost from Inflatable Agricultural Modules. The MKS Aeroponics Module gets a boost of 200% from the [[MK-V Inflatable Agricultural Module|MK-V – Exploration#MKV_AgModule]] and the OKS Aeroponics Module gets a boost of 500% from the [OKS Agricultural Module](#agricultural). This boost allows the unit to function efficiently even when unstaffed.
+The Aeroponics Module combined with a [Kerbitat](#kerbitat) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. The module includes a Life Support Recycler, Habitation Space, and Supplies Cultivator.  This Cultivator provides a means for a closed-loop life support system using in-situe resource extraction. 
+Aeroponics Modules get a direct workload efficiency boost from Inflatable Agricultural Modules. The MKS Aeroponics Module gets a boost of 200% from the [[MK-V Inflatable Agricultural Module|MK-V – Exploration#MKV_AgModule]] and the OKS Aeroponics Module gets a boost of 500% from the [OKS Agricultural Module](#agricultural). This boost allows the unit to function efficiently even when unstaffed.
 
-If you have USI Life Support installed the Aeroponics Modules can get another boost of 400% from the Nom-O-Matic 25000.
+There are MKS and OKS versions, which are functionally identical with the exception of their synergy bonuses.
 
-**Greenhouse Converter Production** (at 100% workload efficiency):
+**Habitat**
 
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 12          |
-Mulch          | 0.00005     |
-Organics       |             | 0.000045
-Machinery      | 0.000001    |
-Recyclables    |             | 0.000001
-2000 `Machinery` required for full operation
+Attribute       | Value 
+----------------|-------------
+Kerbal-Months   | 2      
+Crew Affected   | 10          
+Hab Multiplier  | 1.25           
 
-**Agroponics Converter Production** (at 100% workload efficiency):
+**Life Support Recycler**
 
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 12          |
-Mulch          | 0.00005     |
-Fertilizer     | 0.0000025   |
-Organics       |             | 0.0000525
-Machinery      | 0.000001    |
-Recyclables    |             | 0.000001
-2000 `Machinery` required for full operation
+Attribute       | Value 
+----------------|-------------
+Crew Supported  | 5      
+Recycle %       | 50         
+EC Consumption  | 1    
 
-**Cultivator Converter Production (MKS Version)** (at 100% workload efficiency):
+
+**Cultivator Converter Production** (at 100% workload efficiency):
 
 Resource       | Consumes    | Produces
 ---------------|-------------|------------
 ElectricCharge | 12          |
-Water          | 0.0005      |
-Substrate      | 0.0005      |
-Organics       |             | 0.00005
-Machinery      | 0.000001    |
-Recyclables    |             | 0.000001
-2000 `Machinery` required for full operation
-
-**Cultivator Converter Production (OKS Version)** (at 100% workload efficiency):
-
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 12          |
-Water          | 0.000625    |
-Substrate      | 0.000625    |
-Organics       |             | 0.00005
+Water          | 0.005       |
+Substrate      | 0.005       |
+Fertilizer     | 0.000025    | 
+Supplies       |             | 0.00250
 Machinery      | 0.000001    |
 Recyclables    |             | 0.000001
 2000 `Machinery` required for full operation
@@ -170,6 +199,7 @@ Resource       | Default Qty | Max Qty
 ElectricCharge | 10,000      | 10,000
 Machinery      | 200         | 2,000
 Recyclables    | 0           | 2,000
+ReplacementParts|200         | 200
 
 ---
 ## <a name="kerbitat">Kerbitat Module [0.31.6]
