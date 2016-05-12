@@ -19,6 +19,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [Resources](#MKV_Resources)
     * [MK-V Regolith Sifter](#MKV_Sifter)
     * [MK-V Smelt-O-Matic Portable Smelter](#MKV_Smelter)
+    * [MK-V Crush-O-Matic Portable Extractor](@MKV_Crusher)
     * [MK-V Supply Redi-Pak (1)](#MKV_SaddleTank)
     * [MK-V Supply Redi-Pak (2)](#MKV_SupPak)
     * [MK-V Inflatable Logistics Module](#MKV_ILM)
@@ -323,7 +324,7 @@ Machinery        | 200         | 200
 * Capacity: 0; Workspace 0; Living space: 0
 * Crew Bonus 0.5; Max Efficiency 1
 
-The MK-V Smelt-O-Matic Portable Smelter can process extracted resources into refined resources; Minerals>Chemicals, Substrate>Polymers, MetallicOre>Metals. Operates extremely slowly and inefficiently (1% conversion rate) but available very early. Later serves as an efficiency part for the MK-III Refinery module.
+The MK-V Smelt-O-Matic Portable Smelter can process extracted resources into refined resources; Minerals -> Chemicals, Substrate -> Polymers, MetallicOre -> Metals. Operates extremely slowly and inefficiently (1% conversion rate) but available very early. Later serves as an efficiency part for the MK-III Refinery module.
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
@@ -365,6 +366,45 @@ Recyclables      |             | 0.00001
 Resource         | Default Qty | Max Qty
 -----------------|-------------|----------
 Machinery        | 200         | 200
+
+
+### <a name="MKV_Crusher">MK-V Crush-O-Matic Portable Extractor
+* Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
+* Capacity: 0; Workspace 0; Living space: 0
+* Crew Bonus 0.5; Max Efficiency 1
+
+The MK-V Crush-O-Matic Portable Extractor can extract resources from mined material: Hydrates -> Water and Gypsum -> Fertilizer. Later serves as an efficiency part for the MK-III Refinery module.
+
+Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
+
+**Water Production** (at 100% workload efficiency):
+
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 3           | 
+Hydrates         | 2.5         |
+Water            |             | 0.025
+Machinery        | 0.00001     | 
+Recyclables      |             | 0.00001
+200 `Machinery` required for full operation
+
+**Fertilizer Production** (at 100% workload efficiency):
+
+Resource         | Consumes    | Produces
+-----------------|-------------|----------
+ElectricCharge   | 3           | 
+Gypsum           | 2.5         |
+Fertilizer       |             | 0.025
+Machinery        | 0.00001     | 
+Recyclables      |             | 0.00001
+200 `Machinery` required for full operation
+
+**Storage**
+
+Resource         | Default Qty | Max Qty
+-----------------|-------------|----------
+Machinery        | 200         | 200
+
 
 ---
 ### <a name="MKV_SaddleTank">MK-V Supply Redi-Pak
