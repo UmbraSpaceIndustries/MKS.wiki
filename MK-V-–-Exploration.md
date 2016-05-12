@@ -303,51 +303,27 @@ Attach radially to the colony hub and provide low-efficiency in-situ resource ex
 ### <a name="MKV_Sifter">MK-V Regolith Sifter
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
+* Crew Bonus 0.5; Max Efficiency 1
 
-The MK-V Regolith Sifter pulse drill can be used to excavate `Minerals`, `MetallicOre`, `Substrate`, and `Water` from planetary surfaces. The extraction rate is a function of the resource concentration at that location. Extraction rate is increased on vessels manned by a scientist. Extraction will consume ElectricCharge and will continue even when the vessel is out of focus and under warp. Later serves as an efficiency part for the MK-III Refinery module.
+The MK-V Regolith Sifter can be used to turn 'Dirt' into valuable materials depending on the planetary makeup.  The extraction rate is a function of the resource concentration at that location. Extraction rate is increased on vessels manned by a scientist. Extraction will consume ElectricCharge and will continue even when the vessel is out of focus and under warp. Later serves as an efficiency part for the MK-III Refinery module.
 
 Works only on resources that have a concentration of at least 2,5%.
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-**Substrate Production** (at 100% workload efficiency):
+**Storage**
 
-Resource         | Consumes    | Produces
+Resource         | Default Qty | Max Qty
 -----------------|-------------|----------
-ElectricCharge   | 2           | 
-Substrate        |             | 1
-Scientist required for full operation
-
-**Water Production** (at 100% workload efficiency):
-
-Resource         | Consumes    | Produces
------------------|-------------|----------
-ElectricCharge   | 2           | 
-Water            |             | 1
-Scientist required for full operation
-
-**Minerals Production** (at 100% workload efficiency):
-
-Resource         | Consumes    | Produces
------------------|-------------|----------
-ElectricCharge   | 2           | 
-Minerals         |             | 1
-Scientist required for full operation
-
-**MetallicOre Production** (at 100% workload efficiency):
-
-Resource         | Consumes    | Produces
------------------|-------------|----------
-ElectricCharge   | 2           | 
-MetallicOre      |             | 1
-Scientist required for full operation
+Machinery        | 200         | 200
 
 ---
 ### <a name="MKV_Smelter">MK-V Smelt-O-Matic Portable Smelter
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 0; Workspace 0; Living space: 0
+* Crew Bonus 0.5; Max Efficiency 1
 
-The MK-V Smelt-O-Matic Portable Smelter can process extracted resources into refined resources. Operates extremely slowly and inefficiently (1% conversion rate) but available very early. Later serves as an efficiency part for the MK-III Refinery module.
+The MK-V Smelt-O-Matic Portable Smelter can process extracted resources into refined resources; Minerals>Chemicals, Substrate>Polymers, MetallicOre>Metals. Operates extremely slowly and inefficiently (1% conversion rate) but available very early. Later serves as an efficiency part for the MK-III Refinery module.
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
@@ -504,10 +480,6 @@ LqdHydrogen      | 0           | 23       | 2,300
 Supplies         | 0           | 23       | 2,300
 Mulch            | 0           | 23       | 2,300
 Organics         | 0           | 23       | 2,300
-
----
-## <a name="MKV_Logistics">Logistics
-Provides simplified resource transfer between ground colony vessels.
 
 ---
 ### <a name="MiniRover">MK-V Logistics Rover
