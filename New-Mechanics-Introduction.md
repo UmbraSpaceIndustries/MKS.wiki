@@ -123,9 +123,8 @@ Additionally, all bases on an colonized planet or moon will receive an Planetary
 For Example: a Single Engineer on a Munar Base (2x Science Recovery Bonus) for 30 days would research (30d / 40s * 2 = ) 32,400 Geology.  The square root of this is 180, and dividing out by 10,000 yields a Drill Efficiency Bonus of 0.018, or 1.8%.
 
 
-
 ---
-## <a name="tech" />Technology Unlock for Community Tech Tree 2.4
+## <a name="techCTT" />Technology Unlock for Community Tech Tree 2.4
 Note that this only lists parts included in the MKS release; USI Life-Support Parts are all unlocked prior to Tier 4.
 
 ###Tier 4
@@ -138,7 +137,8 @@ Note that this only lists parts included in the MKS release; USI Life-Support Pa
 ###Tier 6
 
 - **Short Term Habitation**: Mk-V 'Ranger' Modules, Kerbtrail Colony Tube(s), UKS Anchor/Ball Hubs  
-- **Advanced Science Tech**: Portable Strip Miner, Industrial Strip Miner, MEU 250/500/750 Drills  
+- **Advanced Science Tech**: Portable Strip Miner*, Industrial Strip Miner, MEU 250/500/750 Drills  
+*= Confirmed by RoverDude to be a mistake, will be moved lower in next release.
 
 ###Tier 7
 - **Off-World Robotics**: Mk-III "UKS Nuclear Fuel Processor", Mk-III "UKS Mobile Refinery"  
@@ -153,3 +153,22 @@ Note that this only lists parts included in the MKS release; USI Life-Support Pa
 
 ###Tier 9
 - **Orbital Megastructures**: UKS Mobile Launch Platform, UKS Orbital Shipyard
+
+---
+## <a name="tech" />Technology Unlock for Vanilla KSP Tech Tree
+
+###Tier 3
+- **Advanced Construction**: Mk-V 'Ranger' Series, MK-III Octagonal Landing Module; UKS Integrated Mobile/Module Base, Inflatable Logistics Module, and Pioneer Module; OKS Agriculture, Habitation Ring, Inflatable Storage Module, Inflatable Workspace, and Pioneer Module; Various Colony Tube and Hub parts, Planetary Survey Camera, ScanOMatic Soil Sample System
+
+###Tier 4
+- **Advanced Exploration**: Mk-III "UKS Training Akademy"  
+- **Specialized Construction**: Mk-III "UKS Industrial Regolith Sifter", "UKS Mobile Refinery", "UKS Nuclear Fuel Processor"; Mk-II "UKS Kerbitat"s, "UKS Power Distribution Unit", "UKS Aeroponics Module"s; "UKS Orbital Workshop", UKS Mobile Launch Platform, UKS Orbital Shipyard
+
+###Tier 5
+- **Advanced MetalWorks**: Mk-III "UKS Fabrication Module"
+
+###Tier 6
+- **Advanced Science Tech**: Portable Strip Miner*, Industrial Strip Miner, MEU 250/500/750 Drills
+*= Confirmed by RoverDude to be a mistake, will be moved lower in next release.
+
+
