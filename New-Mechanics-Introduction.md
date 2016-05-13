@@ -108,7 +108,7 @@ Part with Crew Capacity X|X/4|X/10
 Building and maintaining a base can be an expensive and time-consuming prospect for many players, and the simple pride may not be enough reward.  To that end, off-world Kolonies will give the player periodic rewards of funds, rep, and science.  Additionally, an active base will gradually get bonuses to things like Drills, Converters, Greenhourses, and Habitation.  These will accrue in the background, but will not be rewarded until the base is actively focused on.
 
 ### Kolony Rewards
-While on a (non-Kerbal) base, each Kerbal will perform research into specific areas: Scientists will research Botany and yield Science, Pilots will research Kolonization and yield Reputation, and Engineers will research Geology and yield Funds.  These rewards are directly proportional to the number of Kerbals you have with each respective profession, and are modified by the location.
+While on a (non-Kerbin) base, each Kerbal will perform research into specific areas: Scientists will research Botany and yield Science, Pilots will research Kolonization and yield Reputation, and Engineers will research Geology and yield Funds.  These rewards are directly proportional to the number of Kerbals you have with each respective profession, and are modified by the location.
 
 It takes 1 Scientist 200,000 seconds (9d, 1h, ~33m) to research 1 Botany, worth 1 Science.  
 It takes 1 Pilot 100,000 seconds (4d, 3h, ~47m) to research 1 Kolonization, worth 1 Reputation.  
