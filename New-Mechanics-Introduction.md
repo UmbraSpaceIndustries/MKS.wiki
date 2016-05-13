@@ -16,15 +16,15 @@ Kerbals eat `Supplies` and convert them into `Mulch` at 100% rate.  There are wa
 All of these can be produced by the appropriate MEU Drill.  `Water` can also be made directly from `Hydrates`.  In addition to the uses of `Dirt` and `Water` with `Fertilizer` highlighted above, `Water` can also be used for a high-efficiency Life Support Recycler, detailed below.  `Hydrate` and `Gypsum`, on the other hand, are another way to get more `Water` and `Fertilizer`, respectively, and serve no other purpose.
 
 ### Drill-Derived Industrial Precursors:  
-###:small_blue_diamond:`MetallicOre`|:small_orange_diamond:`Minerals`|:black_small_square:`Substrate`  
+### :white_small_square:`MetallicOre`|:small_orange_diamond:`Minerals`|:black_small_square:`Substrate`  
 `MetallicOre`, `Minerals`, and `Substrate` can each be produced by an MEU Drill, and are each the primary ingredient for conversion to  Processed Resources:  `MetallicOre` into `Metals`, `Minerals` into `Chemicals`, and `Substrate` into `Polymers`.  
 
 ### Processed Resources:  
-###:large_blue_diamond:`Metals`|:large_orange_diamond:`Chemicals`|:black_large_square:`Polymers`  
+###:white_large_square:`Metals`|:large_orange_diamond:`Chemicals`|:black_large_square:`Polymers`  
 These resources, besides being quite valuable in and of themselves, are also used to craft more complex resources in the production chain.  Namely, `MaterialKits`, or (with a 10% input of `SpecializedParts`) `Machinery`.  Besides being made from their precursors listed above, they can also be made from `Recyclables`.
 
 ### Valuable Commodities:  
-###:paperclip:`RareMetals`|:diamond_shape_with_a_dot_inside:`ExoticMinerals`  
+###:white_circle:`RareMetals`|:diamond_shape_with_a_dot_inside:`ExoticMinerals`  
 The same drills that produce `MetallicOre` and `Minerals` can also produce these at a much lower rate.  When combined in a Fabricator, `SpecializedParts` are made.  If OSE Workshop is installed, it can be used to fabricate more complicated parts in-situ with the Orbital or MK-V Workshop.
 
 ### Base Upkeep:  
@@ -117,8 +117,8 @@ Orbital bases take 10x as long to perform research.
 All research is multiplied by the Location's Science Reward Modifier.  
 
 ### Kolony Bonuses
-As Kerbals get more used to living away from Kerbal, they get better at running their new home.  The more research you do on each of the three topics, the more bonus you get to specific aspects of the base.  This bonus is always equal to the square root of the total research performed on the plant/moon.  The specific bonuses are improved Habitability (from Kolonization), improved Drill efficiency (Geology).  
-Additionally, all bases on an colonized planet or moon will receive an Planetary efficiency bonus to all their converters based on the their Kolonization research if a Pilot is present, or their Botany research if no pilots are present but a Scientist is.  This will also apply to new bases, and is again equal to the square root of the total research performed on the plant/moon.
+As Kerbals get more used to living away from Kerbal, they get better at running their new home.  The more research you do on each of the three topics, the more bonus you get to specific aspects of the base.  This bonus is always equal to the square root of the total research performed on the plant/moon, then divided by 10,000.  The specific bonuses are improved Habitability (Kolonization), and improved Drill efficiency (Geology).  
+Additionally, all bases on an colonized planet or moon will receive an Planetary efficiency bonus to all their converters based on the their Kolonization research if a Pilot is present, their Botany research if no pilots are present but a Scientist is, or their Geology research if only Engineers are present.  This will also apply to new bases, and is calculated the same as above.
 
 
 
