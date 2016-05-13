@@ -2,10 +2,38 @@
 
 _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2_
 
----
-## <a name="concepts" />Concepts
-
 The MKS mod introduces several new concepts to end-game KSP saves that a player may be overwhelmed by.  A brief overview will be offered here, with links to pages with more specific information.
+
+---
+## <a name="resources" />New Resources
+
+### Life Support (with USI-LS): Supplies|Mulch|Fertilizer
+Kerbals eat Supplies and convert them into Mulch at 100% rate.  There are ways produce more Supplies, but they all require Fertilizer.  Agricultural Agroponics combine Fertilizer directly with Mulch (and a bit of Dirt) to get more Supplies at a mild loss of total mass. Aeroponics Cultivation produce entirely new Supplies from Fertilizer, Dirt, and Water without a loss of mass.  New Fertilizer must be shipped from Kerbin, unless you can find Gypsum on the planet's surface.
+
+### Drill-Derived Life Support Precursors: Water|Dirt|Hydrate|Gypsum
+All of these can be produced by the appropriate MEU Drill.  Water can also be made directly from Hydrates.  In addition to the uses of Dirt and Water with Fertilizer highlighted above, Water can also be used for a high-efficiency Life Support Recycler, detailed below.  Hydrate and Gypsum, on the other hand, are another way to get more Water and Fertilizer, respectively, and serve no other purpose.
+
+### Drill-Derived Industrial Precursors: Metal Ore|Mineral|Substrate
+Metal Ore, Mineral, and Substrate can each be produced by an MEU Drill, and are each the primary ingredient for conversion to  Processed Resources:  Metal Ore into Metal, Minerals into Chemicals, and Substrate into Polymers.  
+
+### Processed Resources: Metal|Chemicals|Polymers
+These resources, besides being quite valuable in and of themselves, are also used to craft more complex resources in the production chain.  Namely, Material Kits, or (with a 10% input of Specialized Parts) Machinery.  Besides being made from their precursors listed above, they can also be made from Recyclables.
+
+### Valuable Commodities: Rare Metals|Exotic Minerals
+The same drills that produce Metal Ore and Minerals can also produce these at a much lower rate.  When combined in a Fabricator, Spare Parts are made.  
+
+### Base Upkeep: Spare Parts|Machinery|Recyclabes
+Nearly all converters that MKS uses gradually consume Machinery (turning them into Recyclables), lowering their efficiency unless replenished.  In order to make more Machinery in-situ, you require Spare Parts along with Metals/Chemicals/Polymers.  Spare parts in turn can be made from aforementioned Rare Metals & Exotic Minerals, OR from processing Recyclables (aptly named, that).
+
+### Nuclear Fuels: Uraninite|Enriched Uranium|Depleted Fuel|Plutonium-238
+Obtain Uraninite with a Drill, and Centrifuge for Enriched Uranium at a 1:1 ratio. Consume 3 Units Enriched Uranium in the Reactor to produce large amounts of Electric Charge, 2 Units Depleted Fuel, and 1 Unit of Xenon Gas.  The Depleted Fuel can the be used in a Breeder converter to obtain more Enriched Uranium at 50% efficiency.  In contrast to this open-loop system, Plutonium-238 can only be packed in at the start of a mission, is consumed over time, and produces power based on its remaining amount.
+
+### Extraplanetary Launchpads: Material Kits
+Material Kits are made by Metals/Chemicals/Polymers, and replace other pathways in the EPL production chain.
+
+
+---
+## <a name="modules" />New Modules
 
 ### Converters
 
