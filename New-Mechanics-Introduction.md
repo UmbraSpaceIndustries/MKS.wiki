@@ -4,6 +4,15 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 
 The MKS mod introduces several new concepts to end-game KSP saves that a player may be overwhelmed by.  A brief overview will be offered here, with links to pages with more specific information.
 
+* [New Resources](#resources)
+* [New Modules](#modules)
+* [New Kolony Rewards and Bonuses](#kolonies)
+* [Community Tech Tree Unlocks](#techCTT)
+* [Stock Tech Tree Unlocks](#tech)
+
+
+
+
 ---
 ## <a name="resources" />New Resources
 
@@ -155,7 +164,7 @@ Note that this only lists parts included in the MKS release; USI Life-Support Pa
 - **Orbital Megastructures**: UKS Mobile Launch Platform, UKS Orbital Shipyard
 
 ---
-## <a name="tech" />Technology Unlock for Vanilla KSP Tech Tree
+## <a name="tech" />Technology Unlock for Stock KSP Tech Tree
 
 ###Tier 3
 - **Advanced Construction**: Mk-V 'Ranger' Series, MK-III Octagonal Landing Module; UKS Integrated Mobile/Module Base, Inflatable Logistics Module, and Pioneer Module; OKS Agriculture, Habitation Ring, Inflatable Storage Module, Inflatable Workspace, and Pioneer Module; Various Colony Tube and Hub parts, Planetary Survey Camera, ScanOMatic Soil Sample System
@@ -168,7 +177,7 @@ Note that this only lists parts included in the MKS release; USI Life-Support Pa
 - **Advanced MetalWorks**: Mk-III "UKS Fabrication Module"
 
 ###Tier 6
-- **Advanced Science Tech**: Portable Strip Miner*, Industrial Strip Miner, MEU 250/500/750 Drills
+- **Advanced Science Tech**: Portable Strip Miner*, Industrial Strip Miner, MEU 250/500/750 Drills  
 *= Confirmed by RoverDude to be a mistake, will be moved lower in next release.
 
 
