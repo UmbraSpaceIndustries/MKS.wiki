@@ -54,21 +54,24 @@ UKS Aeroponics |5         |50
 UKS Pioneer |5         |75
 UKS Kerbitat |5         |90*
 
-### Logistics
+### [[Logistics]]
 
-It's hard to micromanage different resources across distinct base elements on a planet.  To that end, there are parts that allow you to automatically shuttle required resources between the places that need them, even if disconnected, so long as they are within a specific radius (default 500m).  Currently the only part to possess the Planetary Logistics Module is the UKS Inflatable Logistics Module (ILM).
+It's hard to micromanage different resources across distinct base elements on a planet.  To that end, there are parts that allow you to automatically shuttle required resources between the places that need them, even if disconnected, so long as they are within a specific radius.  
 
-#### Distributed Warehouses
-Both the aforementioned UKS Inflatable Logistics Module, and the Mk-V Inflatable Storage Module have a Distributed Warehouse module to allow the management of all resources within their effective radius.
+### Planetary Logistics
+Currently the only part to possess the Planetary Logistics Module is the UKS Inflatable Logistics Module (ILM).  This part allows the transfer of resources throughout the surface of a body.  Additionally, it has a range of 2km for interfacing with other ILM's for so-called 'proxy logistics' to balance between them.
+
+#### Distribution Warehouses
+Both the aforementioned UKS Inflatable Logistics Module, and the Mk-V Inflatable Storage Module have a Distributed Warehouse module to allow the leveling of all resources within their effective radius of 2 km.
 
 #### Resource Warehouses
 Any part that has this module will automatically attempt to balance its resource inventory against other Warehouses within effect radius.  Parts included are: the aforementioned UKS Inflatable Logistics Module and Mk-V Inflatable Storage Module; MK-V Saddle Tank & Supplies Pack; MK-III Nuclear Processer and "Octagonal Landing Module"; OKS Inflatable Storage Module (ISM); UKS Integrated Mobile/Module Bases & Power Distribution Unit.
 
 #### Resource Distributor
-Even without dedicated storage of their own, these parts can relay resources between qualified parts within range.  Included are the Logistics Rover and MKS Pioneer.
+Even without dedicated storage of their own, these parts can relay resources between qualified parts within range.  Included are the Logistics Rover and MKS Pioneer.  Requires a pilot to operate, the rover must be <3 tons, can push resources 150m, and pull resources from 750m.
 
 #### Power Coupler
-Any part with this module can automatically and wirelessly receive power between in-range base components.  Note that the UKS Power Distribution Unit is the only part which allows Power Distribution (up to 2 km), and is thus required for any such arrangement.  Other Coupled parts include: MK-V 'Scout' Command Pod, Power-Pack; Logistics Rover; MK-III Akademy, Fabricator, Nuclear Processer, Refiner, and Sifter; and MKS Aeroponics, Pioneer, and Kerbitat.
+Any part with this module can automatically and wirelessly receive power.  Note that the UKS Power Distribution Unit and the MK-V Power-Pack are the only parts which allow Power Distribution (up to 2 km or 500m respectively), and one is thus required for any such arrangement.  Other Coupled parts include: MK-V 'Scout' Command Pod; Logistics Rover; MK-III Akademy, Fabricator, Nuclear Processer, Refiner, and Sifter; and MKS Aeroponics, Pioneer, and Kerbitat.
 
 ### Living and Working Spaces
 Despite having crew capacity, many parts are not built out for active living or working.  However, some parts are!  The effects of these are detailed more precisely under the Efficiency page, but boil down to having enough space for work and play to keep your Kerbals happy and productive.
