@@ -7,9 +7,6 @@
 * [Under Review](#review)
  * ...
  * [Great mod, but how to do I connect these modules together?](#connectingmodules)
-* [Obsolete](#obsolete)
- * [Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?](#efficiencyline)
- * [No Habitation/Agricultural Module](#nohabitat)
 
 # <a name="current">Current
 
@@ -245,20 +242,3 @@ Example:
 `(C3) -> Rocketparts Container -> Supplies Container -> Gigantor + Batteries -> Antenna........Antenna <- (Module) <- Kerbitrail Kolony Tube <- (Module) <- (etc.)`
 
 `Deliver Rocketparts using docking, or Logistics Hub`
-
-
-# <a name="obsolete">Obsolete
-
-## <a name="efficiencyline">Right clicking on the Kerbitat shows a line which says "Efficiency: 25% [0k/1.5s/1m/0c]" What do k, s, m and c mean?
-
-[See here](http://forum.kerbalspaceprogram.com/threads/79588?p=1386836#post1386836): 
-
-* 0 effective Kerbals in the module (adjusted by [[Kerbal experience and skill|FAQ#kerbal-experience-and-skills]]
-* 1.5 workspaces in the entire vessel(a Kerbal can use up to three).
-* 1 module reaction is currently active across the whole vessel. More reactions decrease the work available per reaction.
-* 0 effective crew in this module. Crew in the module gives a major boost to efficiency. Crew outside the module gives a small boost.
-
-## <a name="nohabitat">No Habitation/Agricultural Module
-
-The Kerbitat(tm) and the Aeroponics Module both require at least one Habitation Module or Agriculture Module respectively in order to function. The required modules do *not* need to be directly attached to the Kerbitat or Aeroponics module in order to function. However, they do need to be attached to the same vessel, and they do need to be inflated. Each additional inflatable will give an additional 100% efficiency, more or less.
-
