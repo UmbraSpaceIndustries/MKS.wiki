@@ -71,24 +71,18 @@ UKS Aeroponics |5         |50
 UKS Pioneer |5         |75
 UKS Kerbitat |5         |90*
 
-### [[Logistics]]
+###Habitats
+Even if a Kerbal has all the requirements to live off Kerbin, it's still not Home.  In order to prevent them from getting homesick, you can station them (even briefly) in a well-built vessel designed for Habitation, and/or move them to a different vessel.  A Kerbal will count down its time in a single vessel against that vessel's Habitation rating, but this is reset each time it transfers to a different vessel - even if just stretching their legs in the rover and returning!  A Kerbal will also count down how long until they get homesick.  If they are away longer than the *BEST* Habitation rating they've ever seen, they will become homesick.  This value never resets until they return to Kerbin.  There is no limit to the effects of Hab Multipliers.
 
-It's hard to micromanage different resources across distinct base elements on a planet.  To that end, there are parts that allow you to automatically shuttle required resources between the places that need them, even if disconnected, so long as they are within a specific radius.  
+Name            | Habitation Rating (Kerbal-Months) |Hab Multiplier 
+----------------|----------|-----
+MK-V Habitation |3.75         |0
+OKS Hab Ring |6.25       |0
+PPD-10 Hitchhiker Storage Container|12.5|0
+UKS Aeroponics |0         |1.25
+UKS Kerbitat |0         |3
 
-### Planetary Logistics
-Currently the only part to possess the Planetary Logistics Module is the UKS Inflatable Logistics Module (ILM).  This part allows the transfer of resources throughout the surface of a body.  Additionally, it has a range of 2km for interfacing with other ILM's for so-called 'proxy logistics' to balance between them.
 
-#### Distribution Warehouses
-Both the aforementioned UKS Inflatable Logistics Module, and the Mk-V Inflatable Storage Module have a Distributed Warehouse module to allow the leveling of all resources within their effective radius of 2 km.
-
-#### Resource Warehouses
-Any part that has this module will automatically attempt to balance its resource inventory against other Warehouses within effect radius.  Parts included are: the aforementioned UKS Inflatable Logistics Module and Mk-V Inflatable Storage Module; MK-V Saddle Tank & Supplies Pack; MK-III Nuclear Processer and "Octagonal Landing Module"; OKS Inflatable Storage Module (ISM); UKS Integrated Mobile/Module Bases & Power Distribution Unit.
-
-#### Resource Distributor
-Even without dedicated storage of their own, these parts can relay resources between qualified parts within range.  Included are the Logistics Rover and MKS Pioneer.  Requires a pilot to operate, the rover must be <3 tons, can push resources 150m, and pull resources from 750m.
-
-#### Power Coupler
-Any part with this module can automatically and wirelessly receive power.  Note that the UKS Power Distribution Unit and the MK-V Power-Pack are the only parts which allow Power Distribution (up to 2 km or 500m respectively), and one is thus required for any such arrangement.  Other Coupled parts include: MK-V 'Scout' Command Pod; Logistics Rover; MK-III Akademy, Fabricator, Nuclear Processer, Refiner, and Sifter; and MKS Aeroponics, Pioneer, and Kerbitat.
 
 ### Living and Working Spaces
 Despite having crew capacity, many parts are not built out for active living or working.  However, some parts are!  The effects of these are detailed more precisely under the Efficiency page, but boil down to having enough space for work and play to keep your Kerbals happy and productive.
@@ -110,6 +104,28 @@ MK-III Nuclear Processor|5|0
 MK-III Refinery|5|0 
 MK-III Sifter|5|0 
 Part with Crew Capacity X|X/4|X/10
+
+### [[Logistics]]
+
+It's hard to micromanage different resources across distinct base elements on a planet.  To that end, there are parts that allow you to automatically shuttle required resources between the places that need them, even if disconnected, so long as they are within a specific radius.  
+
+### Planetary Logistics
+Currently the only part to possess the Planetary Logistics Module is the UKS Inflatable Logistics Module (ILM).  This part allows the transfer of resources throughout the surface of a body.  Additionally, it has a range of 2km for interfacing with other ILM's for so-called 'proxy logistics' to balance between them.
+
+#### Distribution Warehouses
+Both the aforementioned UKS Inflatable Logistics Module, and the Mk-V Inflatable Storage Module have a Distributed Warehouse module to allow the leveling of all resources within their effective radius of 2 km.
+
+#### Resource Warehouses
+Any part that has this module will automatically attempt to balance its resource inventory against other Warehouses within effect radius.  Parts included are: the aforementioned UKS Inflatable Logistics Module and Mk-V Inflatable Storage Module; MK-V Saddle Tank & Supplies Pack; MK-III Nuclear Processer and "Octagonal Landing Module"; OKS Inflatable Storage Module (ISM); UKS Integrated Mobile/Module Bases & Power Distribution Unit.
+
+#### Resource Distributor
+Even without dedicated storage of their own, these parts can relay resources between qualified parts within range.  Included are the Logistics Rover and MKS Pioneer.  Requires a pilot to operate, the rover must be <3 tons, can push resources 150m, and pull resources from 750m.
+
+#### Power Coupler
+Any part with this module can automatically and wirelessly interface with your base's power network.  Note that the UKS Power Distribution Unit and the MK-V Power-Pack are the only parts which allow a Power Distribution Network to be created (up to 2 km or 500m respectively), and one is thus required for any such arrangement.  Other Coupled parts include: MK-V 'Scout' Command Pod; Logistics Rover; MK-III Akademy, Fabricator, Nuclear Processer, Refiner, and Sifter; and MKS Aeroponics, Pioneer, and Kerbitat.  Stock parts updated to include this are the Fuel Cell Arrays, 
+Additionally, adding the Microwave Power Tranceiver to any part allows both transmission and reception of power at up to 2km.
+
+
 
 
 ---
