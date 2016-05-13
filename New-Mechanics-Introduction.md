@@ -109,21 +109,27 @@ Part with Crew Capacity X|X/4|X/10
 
 It's hard to micromanage different resources across distinct base elements on a planet.  To that end, there are parts that allow you to automatically shuttle required resources between the places that need them, even if disconnected, so long as they are within a specific radius.  
 
-### Planetary Logistics
+### Planetary Logistics (entire surface)
 Currently the only part to possess the Planetary Logistics Module is the UKS Inflatable Logistics Module (ILM).  This part allows the transfer of resources throughout the surface of a body.  Additionally, it has a range of 2km for interfacing with other ILM's for so-called 'proxy logistics' to balance between them.
 
-#### Distribution Warehouses
-Both the aforementioned UKS Inflatable Logistics Module, and the Mk-V Inflatable Storage Module have a Distributed Warehouse module to allow the leveling of all resources within their effective radius of 2 km.
+#### Distribution Warehouses (2 km)  
+_previously Proxy Logistics_  
+Both the aforementioned UKS Inflatable Logistics Module, and the Mk-V Inflatable Storage Module have a Distributed Warehouse module to allow the transfer of resources between warehouses within 2km.  They will attempt to set each resource storage at a percentage that mirrors the overall percentage of capacity used. Think of them as your regional shipping center.
+
+#### Resource Distributor (1 km)
+Even without dedicated storage of their own, these parts can relay resources between parts within range, even if those parts are not set up to be warehouses.  Included are the Logistics Rover and MKS Pioneer.  Requires a pilot to operate.  The range means that it can theoretically connect two bases that are 2km apart if placed in the middle, or manage all resource storage in a 1000m circle. 
+
+### Scavenging (150 m)
+It doesn't take a genius to go to grab food from the Farm next door to prevent yourself from starving, and even Jebediah will be able to automatically pull resources from within a short range to where they need to go, even if it's a literal box of food.
 
 #### Resource Warehouses
-Any part that has this module will automatically attempt to balance its resource inventory against other Warehouses within effect radius.  Parts included are: the aforementioned UKS Inflatable Logistics Module and Mk-V Inflatable Storage Module; MK-V Saddle Tank & Supplies Pack; MK-III Nuclear Processer and "Octagonal Landing Module"; OKS Inflatable Storage Module (ISM); UKS Integrated Mobile/Module Bases & Power Distribution Unit.
+Any part that has this module will be used by a Distribution Warehouse in its attempt to balance resource inventories.  Parts included are: the aforementioned UKS Inflatable Logistics Module and Mk-V Inflatable Storage Module; MK-V Saddle Tank & Supplies Pack; MK-III Nuclear Processer and "Octagonal Landing Module"; OKS Inflatable Storage Module (ISM); UKS Integrated Mobile/Module Bases & Power Distribution Unit.
 
-#### Resource Distributor
-Even without dedicated storage of their own, these parts can relay resources between qualified parts within range.  Included are the Logistics Rover and MKS Pioneer.  Requires a pilot to operate, the rover must be <3 tons, can push resources 150m, and pull resources from 750m.
+#### Power Coupling (2 km, or 500m with MK-V Power-Pack)
+Any part with this module can automatically and wirelessly interface with your base's power network.  Note that the UKS Power Distribution Unit, MK-V Power-Pack, and Microwave Power Transceiver are the only parts which allow a Power Distribution Network to be created, and one is thus required for any such arrangement.  The range is also defined as originating from the Power Distributor.  Other Coupled parts include: MK-V 'Scout' Command Pod; Logistics Rover; MK-III Akademy, Fabricator, Nuclear Processer, Refiner, and Sifter; and MKS Aeroponics, Pioneer, and Kerbitat.  Stock parts updated to include this are the Fuel Cell Arrays.  
 
-#### Power Coupler
-Any part with this module can automatically and wirelessly interface with your base's power network.  Note that the UKS Power Distribution Unit and the MK-V Power-Pack are the only parts which allow a Power Distribution Network to be created (up to 2 km or 500m respectively), and one is thus required for any such arrangement.  Other Coupled parts include: MK-V 'Scout' Command Pod; Logistics Rover; MK-III Akademy, Fabricator, Nuclear Processer, Refiner, and Sifter; and MKS Aeroponics, Pioneer, and Kerbitat.  Stock parts updated to include this are the Fuel Cell Arrays, 
-Additionally, adding the Microwave Power Tranceiver to any part allows both transmission and reception of power at up to 2km.
+#### Repair (150 m)
+Some vessels need to be repaired with ReplacementParts.  This is the range at which this happens.
 
 
 
