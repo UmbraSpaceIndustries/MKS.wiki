@@ -29,23 +29,22 @@ They are intentionally packaged. Removing them will cause you troubles.
 For example [Firespitter's absence will flat out break your right click menus](http://forum.kerbalspaceprogram.com/threads/79588?p=2176777&viewfull=1#post2176777).
 
 ## <a name="ecdropping">Why does my EC drop so fast?
-The EC usage listed in the VAB is for a 100% efficiency reaction. As efficiency can go above 100% the EC demand will go up. This means fully solar powered stations will be difficult to maintain. Not focusing your station unless it is in sunlight, and leaving your station before it enters a shadow could help. Really though you should be running a PDU as soon as you unlock the tech.
+The EC usage listed in the VAB is for a 100% efficiency reaction. As efficiency can go above 100% the EC demand can also increase. This means solely solar-powered stations will be difficult to maintain. Not focusing your station unless it is in sunlight, and leaving your station before it enters a shadow could help. Really, though, you should be running a PDU as soon as you unlock the tech.
 
 ## <a name="scrapParts">Is there a possibility to temporarily (or in a config file) disable the "Scrap part" and the "Salvage part" buttons on the action menus for every part when a Kerbal is on EVA?
 It's possible to remove the file GameData/UmbraSpaceIndustries/Kolonization/ScrapParts.cfg. If you want to keep it for later, just rename it to ScrapParts.cfg.bak. ([See forum post](http://forum.kerbalspaceprogram.com/threads/79588?p=2228226&viewfull=1#post2228226))
 
 # <a name="review">Under Review
 
-
 ## What kind of modules are Mark V?
 
 Mark V modules are designed to get you quickly started on new bases. Later they act as efficiency parts for other modules, so they're still worth the effort in the long run.
 
-## What will be Mark IV modules?
+## What will the Mark IV modules be like?
 
 Mark IV are still not available, maybe in a future release.
 
-The Mk-IV components are the largest MKS/OKS parts, with both ground and orbital configurations. They consolidate a lot of the functionality normally spread across several of the MK-II/III components and generally have greater efficiencies at the cost of a very large form factor. These are 5m components, fit in flaired 5m fairings, and will definitely require either Extraplanetary Launchpads or a 5m launcher parts pack to move into position. [(RoverDude)](https://docs.google.com/document/d/1vHIc5zvvkjuEILrF46pcRono2ztzUhAkDAQldvzoatk/edit)
+The Mk-IV components will be largest MKS/OKS parts, with both ground and orbital configurations. They consolidate a lot of the functionality normally spread across several of the MK-II/III components and generally have greater efficiencies at the cost of a very large form factor. These are 5m components, fit in flaired 5m fairings, and will definitely require either Extraplanetary Launchpads or a 5m launcher parts pack to move into position. [(RoverDude)](https://docs.google.com/document/d/1vHIc5zvvkjuEILrF46pcRono2ztzUhAkDAQldvzoatk/edit)
 
 ## Do I need Mark V modules in order to have Mark III ?
 Short answer: yes.
@@ -54,9 +53,9 @@ Long answer: you may end up running an extremely inefficient Mark III module. Se
 
 ## How can I replenish machinery and enriched uranium in disconnected bases
 
-Over time moving parts will begin to break down and even the PDU will start to run out of fuel. New machinery and enriched uranium can be shipped from Kerbin or can be made on site with the Fabrication module and the Fuel Refinery respectively. If the base is disconnected, the items can't be installed by the pilot manning the logistics rover. An engineer will have to EVA to the module in need of maintenance. Right click on the part and choose perform maintenance and machinery (or enriched uranium) will be pulled from storage in range and added to the part. 
+Over time moving parts will begin to break down and even the PDU will start to run out of fuel. New machinery and enriched uranium can be shipped from Kerbin or can be made on site with the Fabrication module and the Nuclear Processor respectively. If the base is disconnected, the items can't be installed by the pilot manning the logistics rover. An engineer will have to EVA to the module in need of maintenance. Right click on the part and choose perform maintenance and machinery (or enriched uranium) will be pulled from storage in range and added to the part. 
 
-**NOTE:** I believe depleted uranium is moved to the Fuel Refinery the same way.
+**NOTE:** It is believed depleted uranium is moved to the Nuclear Processor the same way.
 
 (thanks on HarlyKin for contributing for the answer on [this post](http://forum.kerbalspaceprogram.com/threads/79588?p=2094753#post2094753) )
 
@@ -64,7 +63,7 @@ Over time moving parts will begin to break down and even the PDU will start to r
 
 There's enough freedom so you can find your own way.
 
-An absolute basic ground base is this. Power generation, a MK V Koala hub along with a MK V ag module, and a MK V hab module. That's a basic base with lifesupport recycling, it wont last long at all. (thanks [Hevak](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2122976&viewfull=1#post2122976)
+An absolute basic ground base is this. Power generation, a MK-V Koala Colony Hub along with a MK-V Agricultural Module, and a MK-V Habitation Module. That's a basic base with life support recycling, but it likely it wont last long at all. (thanks [Hevak](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2122976&viewfull=1#post2122976)
 
 See link for [Admac's suggestions](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2111475&viewfull=1#post2111475)
 
@@ -72,20 +71,8 @@ OakTree42 created a [twitch](http://www.twitch.tv/oaktree42/c/6984079) for that.
 
 Here's [Grumman's suggestions](http://forum.kerbalspaceprogram.com/threads/79588?p=2089737#post2089737)
 
-1. Nom-O-Matics (1 mulch -> 0.5 supplies)
-This is a very simple open loop system - it uses no machinery and doesn't need to be staffed, it just converts enough mulch into supplies to double how long you can go without being resupplied. It makes inefficient use of your mulch, but it's worth having as a backup if you need volume of production to keep up with demand for supplies.
-
-2. MK-V Agriculture + MK-V Habitation (1 mulch -> 0.75 organics -> 0.75 supplies)
-This system is still open loop, but is more efficient, letting your supplies last four times longer instead of twice as long. It also allows you to optionally use fertilizer as an input: it costs more, but shipping 1 kilogram of fertilizer is as useful as shipping 9 kilograms of supplies. The downside is that this system requires machinery, which must be shipped from Kerbin along with your fertilizer or "top-up" supplies.
-
-3. MKS Aeroponics + MKS Kerbitat (1 mulch -> 0.9 organics -> 0.9 supplies)
-Still an open loop, but more efficient still. Allows the use of the cultivator to produce organics without mulch by drilling for water and substrate, but still requires machinery shipped from Kerbin. Works faster if you keep your MK-V parts around.
-
-4. MKS Aeroponics + MKS Kerbitat + Fabrication Module
-Now you can start recycling machinery so you require less machinery shipped from Kerbin.
-
-5. MKS Aeroponics + MKS Kerbitat + Mobile Refinery + Fabrication Module
-A closed loop. The drills collect raw materials which are converted to organics by the Aeroponics and polymers, metals and chemicals by the mobile refinery, which are then converted into supplies and machinery by the Kerbitat and Fabrication Module, which are used and then recycled by the Aeroponics and Fabricator into more organics, polymers, metals and chemicals.
+1. Nom-O-Matics (15 mulch & 2 fertilizer -> 17 supplies)
+This is a very simple open loop system - it uses no machinery and doesn't need to be staffed, it just converts enough mulch into supplies to increase how long you can go without being resupplied. It makes inefficient use of your mulch, but it's worth having as a backup if you need volume of production to keep up with demand for supplies.
 
 ## How can I get a space station started? 
 [Grumman suggests:] (http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29?p=2119024&viewfull=1#post2119024)
@@ -191,11 +178,11 @@ Remember
 
 ## Catching Up
 (WIP)
-When off-focus, reactions don't actually occur continuously. Every 6 hours, Regolith processes the backlog. Because it can't do all the reactions simultaneously, this might leave some intermediate products since they weren't available for later processing steps until after the background processing completed. To make sure your base runs effectively, you need to have at minimum, storage for 6 hours of each stage of intermediate products.
+When off-focus, reactions don't actually occur continuously. Every 6 hours, Kolonization processes the backlog. Because it can't do all the reactions simultaneously, this might leave some intermediate products since they weren't available for later processing steps until after the background processing completed. To make sure your base runs effectively, you need to have at minimum, storage for 6 hours of each stage of intermediate products.
 
 Focus your base periodically to check in on the reactions and intermediate storage. Start with 1 day, and increment as you feel comfortable. Use Kerbal Alarm Clock to create a periodic alarm that resets when it triggers.
 
-Because of the 6 hour Regolith cycle, it might appear that your base isn't processing intermediate products, or that it always has some intermediate left over. This is normal because of the 6 hour cycling and the need for intermediates to be created for the next cycle. 
+Because of the 6 hour cycle, it might appear that your base isn't processing intermediate products, or that it always has some intermediate left over. This is normal because of the 6 hour cycling and the need for intermediates to be created for the next cycle. 
 
 For example, starting with a fresh base, the Kerbitat cannot make more food in the first 6 hours off focus because there is no Biomass to source from. After the first 6 hours, there will be Waste. The next run in 6 hours will turn that into Compost. 6 hours after that, the Aeroponics will turn that into Biomass. And 6 hours after that the Kerbitat will turn it into food. 
 
@@ -209,7 +196,7 @@ Remember
 ## <a name="connectingmodules">Great mod, but how to do I connect these modules together?
 There are three ways to connect the modules together:
 
-1. Install Kerbal Attachment System (Soon to be replaced/augmented with Kerbal Inventory System), and use Flex-O-Tubes (re-textured KAS pipes). Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link (range is 30ish meters). The link created is a *hard* link - so no moving modules etc. around after linking. If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled. 
+1. Install Kerbal Attachment System (augmented with Kerbal Inventory System), and use Flex-O-Tubes (re-textured KAS pipes). Attach one Flex-o-tube to the first module, right-click it and select Link, grab a second Flex-o-tube, attach it to the second module, select Link (range is 30ish meters). The link created is a *hard* link - so no moving modules etc. around after linking. If your base bounces, recommend unlinking all FoTs and then re-linking once all the modules have settled. 
 
 Example:
 
