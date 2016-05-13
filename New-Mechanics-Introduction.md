@@ -7,29 +7,29 @@ The MKS mod introduces several new concepts to end-game KSP saves that a player 
 ---
 ## <a name="resources" />New Resources
 
-### Life Support (with USI-LS): Supplies|Mulch|Fertilizer
-Kerbals eat Supplies and convert them into Mulch at 100% rate.  There are ways to produce more Supplies, but they all require Fertilizer.  Agricultural Agroponics combine Fertilizer directly with Mulch (and a bit of Dirt) to get more Supplies at a mild loss of total mass. Aeroponics Cultivation produce entirely new Supplies from Fertilizer, Dirt, and Water without a loss of mass.  New Fertilizer must be shipped from Kerbin, unless you can find Gypsum on the planet's surface.
+### Life Support (with USI-LS): `Supplies`|`Mulch`|`Fertilizer`
+Kerbals eat `Supplies` and convert them into `Mulch` at 100% rate.  There are ways to produce more `Supplies`, but they all require `Fertilizer`.  Agricultural Agroponics combine `Fertilizer` directly with `Mulch` (and a bit of `Dirt`) to get more `Supplies` at a mild loss of total mass. Aeroponics Cultivation produce entirely new `Supplies` from `Fertilizer`, `Dirt`, and `Water` without a loss of mass.  New `Fertilizer` must be shipped from Kerbin, unless you can find `Gypsum` on the planet's surface.
 
-### Drill-Derived Life Support Precursors: Water|Dirt|Hydrate|Gypsum
-All of these can be produced by the appropriate MEU Drill.  Water can also be made directly from Hydrates.  In addition to the uses of Dirt and Water with Fertilizer highlighted above, Water can also be used for a high-efficiency Life Support Recycler, detailed below.  Hydrate and Gypsum, on the other hand, are another way to get more Water and Fertilizer, respectively, and serve no other purpose.
+### Drill-Derived Life Support Precursors: `Water`|`Dirt`|`Hydrate`|`Gypsum`
+All of these can be produced by the appropriate MEU Drill.  `Water` can also be made directly from `Hydrates`.  In addition to the uses of `Dirt` and `Water` with `Fertilizer` highlighted above, `Water` can also be used for a high-efficiency Life Support Recycler, detailed below.  `Hydrate` and `Gypsum`, on the other hand, are another way to get more `Water` and `Fertilizer`, respectively, and serve no other purpose.
 
-### Drill-Derived Industrial Precursors: MetallicOre|Minerals|Substrate
-MetallicOre, Minerals, and Substrate can each be produced by an MEU Drill, and are each the primary ingredient for conversion to  Processed Resources:  MetallicOre into Metals, Minerals into Chemicals, and Substrate into Polymers.  
+### Drill-Derived Industrial Precursors: `MetallicOre`|`Minerals`|`Substrate`
+`MetallicOre`, `Minerals`, and `Substrate` can each be produced by an MEU Drill, and are each the primary ingredient for conversion to  Processed Resources:  `MetallicOre` into `Metals`, `Minerals` into `Chemicals`, and `Substrate` into `Polymers`.  
 
-### Processed Resources: Metals|Chemicals|Polymers
-These resources, besides being quite valuable in and of themselves, are also used to craft more complex resources in the production chain.  Namely, MaterialKits, or (with a 10% input of Specialized Parts) Machinery.  Besides being made from their precursors listed above, they can also be made from Recyclables.
+### Processed Resources: `Metals`|`Chemicals`|`Polymers`
+These resources, besides being quite valuable in and of themselves, are also used to craft more complex resources in the production chain.  Namely, `MaterialKits`, or (with a 10% input of `SpecializedParts`) `Machinery`.  Besides being made from their precursors listed above, they can also be made from `Recyclables`.
 
-### Valuable Commodities: RareMetals|ExoticMinerals
-The same drills that produce MetallicOre and Minerals can also produce these at a much lower rate.  When combined in a Fabricator, SpecializedParts are made.  If OSE Workshop is installed, it can be used to fabricate more complicated parts in-situ with the Orbital or MK-V Workshop.
+### Valuable Commodities: `RareMetals`|`ExoticMinerals`
+The same drills that produce `MetallicOre` and `Minerals` can also produce these at a much lower rate.  When combined in a Fabricator, `SpecializedParts` are made.  If OSE Workshop is installed, it can be used to fabricate more complicated parts in-situ with the Orbital or MK-V Workshop.
 
-### Base Upkeep: SpecializedParts|Machinery|Recyclabes
-Nearly all converters that MKS uses gradually consume Machinery (turning them into Recyclables), lowering their efficiency unless replenished.  In order to make more Machinery in-situ, you require SpecializedParts along with Metals/Chemicals/Polymers.  SpecializedParts in turn can be made from aforementioned RareMetals & ExoticMinerals, OR from processing Recyclables (aptly named, that).
+### Base Upkeep: `SpecializedParts`|`Machinery`|`Recyclables`
+Nearly all converters that MKS uses gradually consume `Machinery` (turning them into `Recyclables`), lowering their efficiency unless replenished.  In order to make more `Machinery` in-situ, you require `SpecializedParts` along with `Metals`/`Chemicals`/`Polymers`.  `SpecializedParts` in turn can be made from aforementioned `RareMetals` & `ExoticMinerals`, OR from processing `Recyclables` (aptly named, that).
 
-### Nuclear Fuels: Uraninite|EnrichedUranium|DepletedFuel|Plutonium-238
-Obtain Uraninite with a Drill, and Centrifuge for EnrichedUranium at a 1:1 ratio. Consume 3 Units Enriched Uranium in the Reactor to produce large amounts of Electric Charge, 2 Units DepletedFuel, and 1 Unit of Xenon Gas.  The DepletedFuel can the be used in a Breeder converter to obtain more EnrichedUranium at 50% efficiency.  In contrast to this open-loop system, Plutonium-238 can only be packed in at the start of a mission, is consumed over time, and produces power based on its remaining amount.
+### Nuclear Fuels: `Uraninite`|`EnrichedUranium`|`DepletedFuel`|`Plutonium-238`
+Obtain `Uraninite` with a Drill, and Centrifuge for `EnrichedUranium` at a 1:1 ratio. Consume 3 Units `EnrichedUranium` in the Reactor to produce large amounts of `ElectricCharge`, 2 Units `DepletedFuel`, and 1 Unit of `XenonGas`.  The `DepletedFuel` can the be used in a Breeder converter to obtain more `EnrichedUranium` at 50% efficiency.  In contrast to this open-loop system, `Plutonium-238` can only be packed in at the start of a mission, is consumed over time, and produces power based on its remaining amount.
 
-### Extraplanetary Launchpads/OSE Workshops: MaterialKits
-MaterialKits are made by Metals/Chemicals/Polymers or disassembling parts.  If EPL is installed, they replace other resources/pathways in the EPL production chain.  If OSE Workshop is installed, they can be made from Ore using that mod, and used to fabricate items in-situ with the Orbital or MK-V Workshop.
+### Extraplanetary Launchpads/OSE Workshops: `MaterialKits`
+`MaterialKits` are made by `Metals`/`Chemicals`/`Polymers` or disassembling parts.  If EPL is installed, they replace other resources/pathways in the EPL production chain.  If OSE Workshop is installed, they can be made from `Ore` using that mod, and used to fabricate items in-situ with the Orbital or MK-V Workshop.
 
 
 ---
@@ -41,7 +41,7 @@ A primary concept is the mod expanding use of vanilla KSP converters (Fuel into 
 
 ### Life Support Recyclers
 
-When used with USI-LS, TAC-LS, or on its own, the proper modules can be used to reduce Supplies consumption for a number of Kerbals by a percentage, as long as they are fed with Electric Charge.  The following modules have recycling components.  The Kerbitat is special in that it reduces Supplies consumption by an astounding 90%, but consumes water to do so.  These stack.
+When used with USI-LS, TAC-LS, or on its own, the proper modules can be used to reduce `Supplies` consumption for a number of Kerbals by a percentage, as long as they are fed with `ElectricCharge`.  The following modules have recycling components.  The Kerbitat is special in that it reduces `Supplies` consumption by an astounding 90%, but consumes water to do so.  These stack.
 
 Name            | Kerbals  |% Recycled 
 ----------------|----------|-----
