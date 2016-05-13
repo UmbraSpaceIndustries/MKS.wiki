@@ -120,6 +120,8 @@ All research is multiplied by the Location's Science Reward Modifier.
 As Kerbals get more used to living away from Kerbal, they get better at running their new home.  The more research you do on each of the three topics, the more bonus you get to specific aspects of the base.  This bonus is always equal to the square root of the total research performed on the plant/moon, then divided by 10,000.  The specific bonuses are improved Habitability (Kolonization), and improved Drill efficiency (Geology).  
 Additionally, all bases on an colonized planet or moon will receive an Planetary efficiency bonus to all their converters based on the their Kolonization research if a Pilot is present, their Botany research if no pilots are present but a Scientist is, or their Geology research if only Engineers are present.  This will also apply to new bases, and is calculated the same as above.
 
+For Example: a Single Engineer on a Munar Base (2x Science Recovery Bonus) for 30 days would research (30d / 40s * 2 = ) 32,400 Geology.  The square root of this is 180, and dividing out by 10,000 yields a Drill Efficiency Bonus of 0.018, or 1.8%.
+
 
 
 ---
