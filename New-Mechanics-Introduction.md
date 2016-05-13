@@ -38,7 +38,7 @@ The same drills that produce `MetallicOre` and `Minerals` can also produce these
 
 ### Base Upkeep:  
 ###|:nut_and_bolt:`Machinery`|:recycle:`Recyclables`|:wrench:`SpecializedParts`|:package:`MaterialKits` 
-Nearly all converters that MKS uses gradually consume `Machinery` (turning them into `Recyclables`), lowering their efficiency unless replenished.  In order to make more `Machinery` in-situ, you require `SpecializedParts` along with `Metals`/`Chemicals`/`Polymers`.  `SpecializedParts` in turn can be made from aforementioned `RareMetals` & `ExoticMinerals`, OR from processing `Recyclables` (aptly named, that).  Habitats and other modules also wear down over time, and need to be repaired using 'MaterialKits'.  `MaterialKits` are made by `Metals`/`Chemicals`/`Polymers` or disassembling parts.
+Nearly all converters that MKS uses gradually consume `Machinery` (turning them into `Recyclables`), lowering their efficiency unless replenished.  In order to make more `Machinery` in-situ, you require `SpecializedParts` along with `Metals`/`Chemicals`/`Polymers`.  `SpecializedParts` in turn can be made from aforementioned `RareMetals` & `ExoticMinerals`, OR from processing `Recyclables` (aptly named, that).  Habitats and Life Support will also wear down over time, and need to be repaired using 'MaterialKits'.  `MaterialKits` are made by `Metals`/`Chemicals`/`Polymers` or disassembling parts.
 
 ### Nuclear Fuels:  
 ###:sparkle:`Uraninite`|:eight_spoked_asterisk:`EnrichedUranium`|:negative_squared_cross_mark:`DepletedFuel`|:clock11:`Plutonium-238`  
@@ -57,7 +57,7 @@ A primary concept is the mod expanding use of vanilla KSP converters (Fuel into 
 
 ### Life Support Recyclers
 
-When used with USI-LS, TAC-LS, or on its own, the proper modules can be used to reduce `Supplies` consumption for a number of Kerbals by a percentage, as long as they are fed with `ElectricCharge`.  The following modules have recycling components.  The Kerbitat is special in that it reduces `Supplies` consumption by an astounding 90%, but consumes water to do so.  These stack.
+When used with USI-LS, TAC-LS, or on its own, the proper modules can be used to reduce `Supplies` consumption for a number of Kerbals by a percentage, as long as they are fed with `ElectricCharge`.  The following modules have recycling components.  The Kerbitat is special in that it reduces `Supplies` consumption by an astounding 90%, but consumes water to do so.  These stack.  In a future update, Life Support will need 'ReplacementParts' to continue functioning.
 
 Name            | Kerbals  |% Recycled 
 ----------------|----------|-----
@@ -67,6 +67,7 @@ MK-V  Agriculture |2         |25
 OKS Hab Ring |5         |25
 OKS Agriculture |5         |25
 UKS Aeroponics |5         |50
+Stock MPL|5|70
 UKS Pioneer |5         |75
 UKS Kerbitat |5         |90*
 
@@ -79,6 +80,7 @@ MK-V Habitation |3.75         |0
 OKS Hab Ring |6.25       |0
 PPD-10 Hitchhiker Storage Container|12.5|0
 UKS Aeroponics |0         |1.25
+Stock Cuopla|0|1.76
 UKS Kerbitat |0         |3
 
 
