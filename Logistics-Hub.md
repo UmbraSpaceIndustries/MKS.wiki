@@ -1,4 +1,4 @@
-This page is currently outdated!
+# This page is currently outdated and is only kept for legacy support.
 
 ### Logistics Hub
 A logistics hub with accompanying automated delivery drones that can shuttle resources between ships, both in the SOI of the planet you are on and on the surface. Requires fuel to shuttle resources.
