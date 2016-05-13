@@ -8,7 +8,7 @@ The MKS mod introduces several new concepts to end-game KSP saves that a player 
 ## <a name="resources" />New Resources
 
 ### Life Support (with USI-LS): Supplies|Mulch|Fertilizer
-Kerbals eat Supplies and convert them into Mulch at 100% rate.  There are ways produce more Supplies, but they all require Fertilizer.  Agricultural Agroponics combine Fertilizer directly with Mulch (and a bit of Dirt) to get more Supplies at a mild loss of total mass. Aeroponics Cultivation produce entirely new Supplies from Fertilizer, Dirt, and Water without a loss of mass.  New Fertilizer must be shipped from Kerbin, unless you can find Gypsum on the planet's surface.
+Kerbals eat Supplies and convert them into Mulch at 100% rate.  There are ways to produce more Supplies, but they all require Fertilizer.  Agricultural Agroponics combine Fertilizer directly with Mulch (and a bit of Dirt) to get more Supplies at a mild loss of total mass. Aeroponics Cultivation produce entirely new Supplies from Fertilizer, Dirt, and Water without a loss of mass.  New Fertilizer must be shipped from Kerbin, unless you can find Gypsum on the planet's surface.
 
 ### Drill-Derived Life Support Precursors: Water|Dirt|Hydrate|Gypsum
 All of these can be produced by the appropriate MEU Drill.  Water can also be made directly from Hydrates.  In addition to the uses of Dirt and Water with Fertilizer highlighted above, Water can also be used for a high-efficiency Life Support Recycler, detailed below.  Hydrate and Gypsum, on the other hand, are another way to get more Water and Fertilizer, respectively, and serve no other purpose.
