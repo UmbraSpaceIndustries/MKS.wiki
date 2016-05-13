@@ -37,16 +37,15 @@ These resources, besides being quite valuable in and of themselves, are also use
 The same drills that produce `MetallicOre` and `Minerals` can also produce these at a much lower rate.  When combined in a Fabricator, `SpecializedParts` are made.  If OSE Workshop is installed, it can be used to fabricate more complicated parts in-situ with the Orbital or MK-V Workshop.
 
 ### Base Upkeep:  
-###:wrench:`SpecializedParts`|:nut_and_bolt:`Machinery`|:recycle:`Recyclables`  
-Nearly all converters that MKS uses gradually consume `Machinery` (turning them into `Recyclables`), lowering their efficiency unless replenished.  In order to make more `Machinery` in-situ, you require `SpecializedParts` along with `Metals`/`Chemicals`/`Polymers`.  `SpecializedParts` in turn can be made from aforementioned `RareMetals` & `ExoticMinerals`, OR from processing `Recyclables` (aptly named, that).
+###|:nut_and_bolt:`Machinery`|:recycle:`Recyclables`|:wrench:`SpecializedParts`|:package:`MaterialKits` 
+Nearly all converters that MKS uses gradually consume `Machinery` (turning them into `Recyclables`), lowering their efficiency unless replenished.  In order to make more `Machinery` in-situ, you require `SpecializedParts` along with `Metals`/`Chemicals`/`Polymers`.  `SpecializedParts` in turn can be made from aforementioned `RareMetals` & `ExoticMinerals`, OR from processing `Recyclables` (aptly named, that).  Habitats and other modules also wear down over time, and need to be repaired using 'MaterialKits'.  `MaterialKits` are made by `Metals`/`Chemicals`/`Polymers` or disassembling parts.
 
 ### Nuclear Fuels:  
 ###:sparkle:`Uraninite`|:eight_spoked_asterisk:`EnrichedUranium`|:negative_squared_cross_mark:`DepletedFuel`|:clock11:`Plutonium-238`  
 Obtain `Uraninite` with a Drill, and Centrifuge for `EnrichedUranium` at a 1:1 ratio. Consume 3 Units `EnrichedUranium` in the Reactor to produce large amounts of `ElectricCharge`, 2 Units `DepletedFuel`, and 1 Unit of `XenonGas`.  The `DepletedFuel` can the be used in a Breeder converter to obtain more `EnrichedUranium` at 50% efficiency.  In contrast to this open-loop system, `Plutonium-238` can only be packed in at the start of a mission, is consumed over time, and produces power based on its remaining amount.
 
 ### Extraplanetary Launchpads/OSE Workshops:  
-###:package:`MaterialKits`  
-`MaterialKits` are made by `Metals`/`Chemicals`/`Polymers` or disassembling parts.  If EPL is installed, they replace other resources/pathways in the EPL production chain.  If OSE Workshop is installed, they can be made from `Ore` using that mod, and used to fabricate items in-situ with the Orbital or MK-V Workshop.
+If EPL is installed, 'MaterialKits' and 'SpecializedParts' replace other resources/pathways in the EPL production chain.  If OSE Workshop is installed, 'MaterialKits' can be made from `Ore` using that mod, and used to fabricate items in-situ with the Orbital or MK-V Workshop.
 
 
 ---
