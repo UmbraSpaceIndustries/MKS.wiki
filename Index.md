@@ -12,6 +12,7 @@ This page serves as an index to document which wiki pages are updated to which v
 
 ### Version 0.40.2
 [[New Mechanics|New-Mechanics-Introduction]]  
+[[Configuration]]
 [[Mark II (Life Support)|MK-II-–-Life-Support]]  
 [[Mark III (Refining)|MK-III-–-Refining-and-Manufacturing]]  
 [[Mark V (Exploration)|MK-V-–-Exploration]] 
