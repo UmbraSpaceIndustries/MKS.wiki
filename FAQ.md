@@ -12,11 +12,9 @@
 
 ## <a name="tutorialsoutdated">Tutorials are outdated, where do I start?
 
-There are no up-to-date tutorials yet, but you can check out the [[Index|Index]] page that lists the various reference documentation in a more organized fashion.
+There are no completely up-to-date tutorials yet, but you can check out the [[Index|Index]] page that lists the various reference documentation in a more organized fashion by version number.  Also try the [[New-Mechanics-Introduction]] for an overview of what this mod adds.
 
 Or get started with the suggestions below in "How do I get a base started?" and "How can I get a space station started?"
-
-C3 and punch cards are no more available, so if you're reading docs that contain them they're probably not up to date.
 
 ## <a name="disconnectedefficiency">How does efficiency work on disconnected bases?
 
