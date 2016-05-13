@@ -117,8 +117,8 @@ Orbital bases take 10x as long to perform research.
 All research is multiplied by the Location's Science Reward Modifier.  
 
 ### Kolony Bonuses
-As Kerbals get more used to living away from Kerbal, they get better at running their new home.  This manifests in the form of improved Habitability (equal to the square root of all Kolonization researched on the planet), and improved Drill efficiency (equal to the square root of all Geology researched on the planet).  
-Additionally, all bases on an colonized planet or moon will receive an Planetary efficiency bonus to all their converters based on the their Kolonization research if a Pilot is present, or their Botany research if no pilots are present but a Scientist is.  This will also apply to new bases, and is equal to the square root of all the research done.
+As Kerbals get more used to living away from Kerbal, they get better at running their new home.  The more research you do on each of the three topics, the more bonus you get to specific aspects of the base.  This bonus is always equal to the square root of the total research performed on the plant/moon.  The specific bonuses are improved Habitability (from Kolonization), improved Drill efficiency (Geology).  
+Additionally, all bases on an colonized planet or moon will receive an Planetary efficiency bonus to all their converters based on the their Kolonization research if a Pilot is present, or their Botany research if no pilots are present but a Scientist is.  This will also apply to new bases, and is again equal to the square root of the total research performed on the plant/moon.
 
 
 
