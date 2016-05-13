@@ -9,7 +9,7 @@ The MKS mod introduces several new concepts to end-game KSP saves that a player 
 
 ### Converters
 
-A primary concept is the mod expanding use of vanilla KSP converters (Fuel into Electrical Charge) to produce a whole chain of materials and supplies from constituent materials.  The following parts have converters onboard: Mk-V Agriculture, Crusher, Power Pack, Smelter, and Workshop; OKS Aeroponics, Agriculture, Inflatable Workshop; Mk-III Fabricator, Nuke Processor, Refinery, and Sifter; MKS Aeroponics, and Power Distribution Unit.
+A primary concept is the mod expanding use of vanilla KSP converters (Fuel into Electrical Charge) to produce a whole chain of materials and supplies from constituent materials.  The following parts have converters onboard: Mk-V Agriculture, Crusher, Power Pack, Smelter, and Workshop; OKS Aeroponics, Agriculture, Inflatable Workshop; Mk-III Fabricator, Nuke Processor, Refinery, and Sifter; MKS Aeroponics, and Power Distribution Unit.  An off-site spreadsheet of all converters is maintained [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing), and information is also available in each part's listing.
 
 ### Life Support Recyclers
 
