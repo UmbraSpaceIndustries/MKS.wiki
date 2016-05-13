@@ -13,23 +13,23 @@ Kerbals eat Supplies and convert them into Mulch at 100% rate.  There are ways t
 ### Drill-Derived Life Support Precursors: Water|Dirt|Hydrate|Gypsum
 All of these can be produced by the appropriate MEU Drill.  Water can also be made directly from Hydrates.  In addition to the uses of Dirt and Water with Fertilizer highlighted above, Water can also be used for a high-efficiency Life Support Recycler, detailed below.  Hydrate and Gypsum, on the other hand, are another way to get more Water and Fertilizer, respectively, and serve no other purpose.
 
-### Drill-Derived Industrial Precursors: Metallic Ore|Mineral|Substrate
-Metallic Ore, Mineral, and Substrate can each be produced by an MEU Drill, and are each the primary ingredient for conversion to  Processed Resources:  Metallic Ore into Metal, Minerals into Chemicals, and Substrate into Polymers.  
+### Drill-Derived Industrial Precursors: MetallicOre|Minerals|Substrate
+MetallicOre, Minerals, and Substrate can each be produced by an MEU Drill, and are each the primary ingredient for conversion to  Processed Resources:  MetallicOre into Metals, Minerals into Chemicals, and Substrate into Polymers.  
 
-### Processed Resources: Metal|Chemicals|Polymers
-These resources, besides being quite valuable in and of themselves, are also used to craft more complex resources in the production chain.  Namely, Material Kits, or (with a 10% input of Specialized Parts) Machinery.  Besides being made from their precursors listed above, they can also be made from Recyclables.
+### Processed Resources: Metals|Chemicals|Polymers
+These resources, besides being quite valuable in and of themselves, are also used to craft more complex resources in the production chain.  Namely, MaterialKits, or (with a 10% input of Specialized Parts) Machinery.  Besides being made from their precursors listed above, they can also be made from Recyclables.
 
-### Valuable Commodities: Rare Metals|Exotic Minerals
-The same drills that produce Metallic Ore and Minerals can also produce these at a much lower rate.  When combined in a Fabricator, Specialized Parts are made.  If OSE Workshop is installed, it can be used to fabricate more complicated parts in-situ with the Orbital or MK-V Workshop.
+### Valuable Commodities: RareMetals|ExoticMinerals
+The same drills that produce MetallicOre and Minerals can also produce these at a much lower rate.  When combined in a Fabricator, SpecializedParts are made.  If OSE Workshop is installed, it can be used to fabricate more complicated parts in-situ with the Orbital or MK-V Workshop.
 
-### Base Upkeep: Specialized Parts|Machinery|Recyclabes
-Nearly all converters that MKS uses gradually consume Machinery (turning them into Recyclables), lowering their efficiency unless replenished.  In order to make more Machinery in-situ, you require Specialized Parts along with Metals/Chemicals/Polymers.  Specialized parts in turn can be made from aforementioned Rare Metals & Exotic Minerals, OR from processing Recyclables (aptly named, that).
+### Base Upkeep: SpecializedParts|Machinery|Recyclabes
+Nearly all converters that MKS uses gradually consume Machinery (turning them into Recyclables), lowering their efficiency unless replenished.  In order to make more Machinery in-situ, you require SpecializedParts along with Metals/Chemicals/Polymers.  SpecializedParts in turn can be made from aforementioned RareMetals & ExoticMinerals, OR from processing Recyclables (aptly named, that).
 
-### Nuclear Fuels: Uraninite|Enriched Uranium|Depleted Fuel|Plutonium-238
-Obtain Uraninite with a Drill, and Centrifuge for Enriched Uranium at a 1:1 ratio. Consume 3 Units Enriched Uranium in the Reactor to produce large amounts of Electric Charge, 2 Units Depleted Fuel, and 1 Unit of Xenon Gas.  The Depleted Fuel can the be used in a Breeder converter to obtain more Enriched Uranium at 50% efficiency.  In contrast to this open-loop system, Plutonium-238 can only be packed in at the start of a mission, is consumed over time, and produces power based on its remaining amount.
+### Nuclear Fuels: Uraninite|EnrichedUranium|DepletedFuel|Plutonium-238
+Obtain Uraninite with a Drill, and Centrifuge for EnrichedUranium at a 1:1 ratio. Consume 3 Units Enriched Uranium in the Reactor to produce large amounts of Electric Charge, 2 Units DepletedFuel, and 1 Unit of Xenon Gas.  The DepletedFuel can the be used in a Breeder converter to obtain more EnrichedUranium at 50% efficiency.  In contrast to this open-loop system, Plutonium-238 can only be packed in at the start of a mission, is consumed over time, and produces power based on its remaining amount.
 
-### Extraplanetary Launchpads/OSE Workshops: Material Kits
-Material Kits are made by Metals/Chemicals/Polymers or disassembling parts.  If EPL is installed, they replace other pathways in the EPL production chain.  If OSE Workshop is installed, they can be made from Ore using that mod, and used to fabricate items in-situ with the Orbital or MK-V Workshop.
+### Extraplanetary Launchpads/OSE Workshops: MaterialKits
+MaterialKits are made by Metals/Chemicals/Polymers or disassembling parts.  If EPL is installed, they replace other resources/pathways in the EPL production chain.  If OSE Workshop is installed, they can be made from Ore using that mod, and used to fabricate items in-situ with the Orbital or MK-V Workshop.
 
 
 ---
