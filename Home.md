@@ -1,16 +1,16 @@
-**SOME THINGS ON THESE PAGES ARE WRONG. OLD AND WRONG. YOU WERE WARNED.**
+**THINGS ON THESE PAGES ARE GETTING LESS WRONG. YOU WERE WARNED.**
 
 
-**!! As of January 21st 2016 there have been a lot of changes that effect resource chains (no more organics), changed the way Recyclers work (they no longer convert mulch to supplies, they reduce the need for supplies) and greatly increased the amount of supplies that are required on ships that don't have Recyclers and/or Resource Converts for generating new resources (~16.2 Supplies per day instead of 1.) !!  The wiki is currently being updated, please see pages for specific versions.**
+**!! The wiki is currently being updated, please see pages for specific versions.As of January 21st 2016 there have been a lot of changes that effect resource chains (no more organics), changed the way Recyclers work (they no longer convert mulch to supplies, they reduce the need for supplies) and greatly increased the amount of supplies that are required on ships that don't have Recyclers and/or Resource Converts for generating new resources (~16.2 Supplies per day instead of 1.) !!  **
 
 **!! If you are using KSP 1.05, please see https://github.com/BobPalmer/MKS/wiki/Version-Compatibility !!**
 
 * [What is UKS?](#what)
 * [Design Goals of UKS](#goals)
 * [How it Works](#how)
+* [Getting Started](#started)
 * [About Life Support](#ls)
 * [Extraplanetary Launchpads](#epl)
-* [Getting Started](#started)
 * [A Bit of UKS History](#history)
 
 ---
@@ -53,6 +53,14 @@ A fully developed UKS base will provide the  life support resources for Kerbals 
 
 ---
 
+## <a name="started">Getting Started
+
+To get started it is recommended players read over the [[New Mechanics Introduction]] and [[Getting Started with UKS]] pages before starting to build bases. These pages have some introductory information that will prove useful to new players, as well as some suggestions on how to learn various aspects. Of course this is just a recommendation and  you can start building bases on your own at anytime, or even by checking out the some of the (outdated) tutorials below.
+
+GOOD LUCK DURING YOUR ADVENTURES WITH UKS!
+
+---
+
 ## <a name="ls">About Life Support
 
 **_As of KSP 1.0, (UKS release 0.30.0) USI-LS is the new default life support system for UKS. But TAC-LS is fully supported by UKS and any relevant parts automatically detect if TAC-LS is present and adjust accordingly. TAC-LS users will need to provide their own storage for TAC-LS resources though._**
@@ -72,14 +80,6 @@ The UKS parts for EPL introduce an enhanced Extraplanetary Launchpads production
 Using EPL with UKS requires players to download and install the EPL mod separately as UKS just makes parts to work with the mod. Please Note: that the existing EL parts will still be present once the mod is downloaded and installed. Most of these parts are duplicated by the UKS specific EPL parts. It is recommended that these parts be removed by the player, with the exception of the survey stakes and the mallet (if using KIS) to save on RAM. If you need help with this please ask in the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588)
 
 For more information on the basics of how to build things with EPL and to download EPL players should see the [EPL thread here.](http://forum.kerbalspaceprogram.com/threads/59545) As a result of the changes made by UKS to the resource chain its asked that players using the UKS specific parts with EPL limit the question they ask strictly to How to build crafts and using the UI. Any questions about the UKS specific resource chain should be directed to the [UKS thread here.](http://forum.kerbalspaceprogram.com/threads/79588)
-
----
-
-## <a name="started">Getting Started
-
-To get started it is recommended players read over the [[Getting Started with UKS]] page before starting to build bases. This page has some introductory information that will prove useful to new players, as well as some suggestions on how to learn various aspects. Of course this is just a recommendation and  you can start building bases on your own at anytime, or even by checking out the some of the (outdated) tutorials below.
-
-GOOD LUCK DURING YOUR ADVENTURES WITH UKS!
 
 ---
 
