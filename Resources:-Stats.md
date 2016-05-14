@@ -28,7 +28,7 @@ In the table below, resources _in Italics_ can be harvested with drills. **Bold 
 
 ---
 ## <a name="resources-usils" />USI-LS Resources
-These are provided by USI Life Support (version 0.1.5)
+These are provided by the Community Resource Pack (version 0.5.0) for USI-LS (0.4.0).
 
 Resource                                               | Density    | Cost      | Flow Mode      | Transfer
 -------------------------------------------------------|------------|-----------|----------------|---------
@@ -37,7 +37,7 @@ Resource                                               | Density    | Cost      
 <a name="res-fertilizer" />     Fertilizer             | 0.001      |   2      | ALL_VESSEL     | PUMP
 
 ## <a name="resources-uks" />UKS Resources
-These are provided by USI Kolonization Systems (version 0.30.4)
+These are provided by the Community Resource Pack (version 0.5.0) for UKS (0.40.2.).
 
 Resource                                               | Density    | Cost      | Flow Mode      | Transfer
 -------------------------------------------------------|------------|-----------|----------------|---------
