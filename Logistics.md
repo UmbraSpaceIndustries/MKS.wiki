@@ -29,21 +29,20 @@ Sometimes the stuff you want is on the other side of the planet. And sometimes y
 If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse.
 
 ##Summary
-A chart is provided below listing all parts that have any Planetary Logistics or Warehouse modules, as well as if they are themselves Consumers.  Note that the full list of Consumers is far longer.  
+A chart is provided below listing all Resource Warehouses currently implemented, as well as if they possess additional functionality. 
 
-
-Part|Planetary Logistics|Distribution Warehouse|Resource Warehouse|Consumer  
-----------------|-------------------------------|------------------------------|------------------------------|------------------------------  
+Part|Planetary Logistics|Distribution Warehouse  
+----------------|-------------------------------|------------------------------  
 MKS ILM (Inflatable Logistics Module)|X|X|X  
 MK-V ISM (Inflatable Storage Module) | |X|X  
 MK-V Saddle Tank|||X  
 MK-V Supply Redi-Pak|||X  
-Mk-III Nuclear Fuel Processor|||X |X  
+Mk-III Nuclear Fuel Processor*|||X |X  
 Nuclear Fuel Container|||X  
 Nuclear Waste Container|||X  
 UKS Octagonal Landing Module|||X  
 UKS Integrated Mobile/Module Base|||X  
-UKS Power Distribution Unit|||X |X  
+UKS Power Distribution Unit*|||X |X  
 Kontainer Tank (01.25m) | | |X  
 Kontainer Tank (02.5m) | | |X  
 Kontainer Tank (03.75m) | |X |X  
@@ -53,6 +52,7 @@ Kontainer (01.25m) | | |X
 Kontainer (02.5m) | | |X  
 Kontainer (03.75m) |X |X |X  
 Kontainer (05m) |X |X |X   
+*=Logistics Consumer
 
 Logistics Consumers are listed below.  These are the only parts which can initiate a pull request.
 * MK-V: 'Scout" Colony Pod, 'Koala' Colony Hub, Power-Pack, Sifter, Smelter, Workshop, Agriculture, Crusher, 
@@ -69,12 +69,11 @@ Power is important too! Power distribution lets you send power from a "power dis
 
 Example: rather than having separate power sources (RTGs, solar, etc.) for your smaller vessels around the base, just wire them into one giant power source (like a nuclear reactor) and save on part count!
 
-The small Power Pack will distribute power within 500 meters, while the larger Power Distribution Unit and Microwave Power Tranceiver will distribute power within 2000 meters. 
+The small Power Pack will distribute power within 500 meters, while the larger Power Distribution Unit and ad-hoc Microwave Power Tranceiver will distribute power within 2000 meters. 
 
 Power couplers are included in:
-* All MkIII modules
-* Duna-Class MKS Aeroponics, Pioneer, Kerbitat, and PDU
-* the MkV 'Scout' Command Pod, Power-Pack
-* Logistics Rover
-* the portable light globe
-* and the stock Fuel Cell Array.
+* MkV: 'Scout' Command Pod & Power-Pack
+* MK-III: Akademy, Fabricator, Nuclear Fuel Processor, Refiner, Sifter
+* (Duna-Class) MKS: Aeroponics, Pioneer, Kerbitat, and PDU
+* Logistics Rover, Light Globe, Microwave Power Transceiver
+* Stock Fuel Cell Array.
