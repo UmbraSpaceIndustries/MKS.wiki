@@ -1,6 +1,6 @@
-*Valid as of UKS V0.32.2*
+*Valid as of UKS V0.40.2*
 
-For the installation of UKS you might run into some caveeats. This page navigates you through most of the problems.
+For the installation of UKS you might run into some corner cases. This page navigates you through most of the problems.
 
 # Overview
 
@@ -38,13 +38,8 @@ If one of them is missing, then you have a first indication that something went 
 
 1. delete Kolonization and Kontainers from KSP_INSTALLATION_DIR/GameData/UmbraSpaceIndustries
 2. delete 000_USITools, CommunityResourcePack & ModuleManager.X.X.X.dll from KSP_INSTALLATION_DIR/GameData
-3. install according to the instructions in the [installation section](#manual-installation)
+3. re-install according to the above [instructions](#manual-installation)
 4. verify that files in KSP_INSTALLATION_DIR/GameData/firespitter are consistent (no multiple dll's)
-
-## Special note for updating from 0.31.6 to 0.31.7:
-
-[The Bahamuto style drills have been replaced with reskinned stock drills. NOTE!!! THIS WILL CAUSE SHIPS WITH THE OLD DRILLS TO LEAP INTO THE AIR!!! DETACH OLD DRILLS OR HILARITY MAY ENSUE!](http://forum.kerbalspaceprogram.com/threads/79588?p=2201466&viewfull=1#post2201466)
-
 
 # CKAN installation
 
