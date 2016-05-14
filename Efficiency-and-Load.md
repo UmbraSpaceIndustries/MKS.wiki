@@ -38,7 +38,7 @@ Each module will display a workload efficiency value in the following format:
 ## <a name="primer">A primer on Factors affecting the workload efficiency of converter modules
 
 The efficiency of Converter Modules is based on multiple factors. This section summarizes them qualitatively.
-For details, please have a look at the function [GetEfficiency in the sourcecode](https://github.com/BobPalmer/MKS/blob/master/Source/KolonyTools/KolonyTools/MKSModule.cs).
+For details, please have a look at the function [GetEfficiency in the sourcecode](https://github.com/BobPalmer/Kolonization/blob/master/Source/KolonyTools/KolonyTools/MKSModule.cs).
 
 Some factors have a higher impact than others. A (!) or (!!) mark factors that have a subjectively higher impact.
 
