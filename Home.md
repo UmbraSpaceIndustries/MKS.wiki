@@ -6,8 +6,9 @@ This mod is part of Umbra Space Industries' [catalog of products](http://bobpalm
 You've made the right choice in coming here for information!  This wiki will help you through each step of the mod, from Installation to optimizing that Eeloo research base!  Before you dive in, it will be helpful to get an overview of what resources are available on the wiki from the following Table of Contents.
 
 * [[Home]]: You are here!  :triangular_flag_on_post:
-* [[Design Goals]] For a completely qualitative look at the mod.
-* [[Changelog]]: A history of what's new with the mod
+* About
+     * [[About: Design Goals]] For a completely qualitative look at the mod.
+     * [[About: Changelog]]: A history of what's new with the mod
 * [[Configuration]]: Tailor your experience!
 * [[FAQ]]: Frequently Asked Questions
 * [[New Mechanics Introduction]]: A great place for beginners to learn about what the mod introduces.
