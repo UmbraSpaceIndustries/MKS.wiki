@@ -9,8 +9,8 @@ You've made the right choice in coming here for information!  This wiki will hel
 * About
      * [[About: Design Goals]] For a completely qualitative look at the mod.
      * [[About: Changelog]]: A history of what's new with the mod
+     * [[About: FAQ]]: Frequently Asked Questions
 * [[Configuration]]: Tailor your experience!
-* [[FAQ]]: Frequently Asked Questions
 * [[New Mechanics Introduction]]: A great place for beginners to learn about what the mod introduces.
 * Detailed Mechanical Explanation
     * [[Life Support]]
