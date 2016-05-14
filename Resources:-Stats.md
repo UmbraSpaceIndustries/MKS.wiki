@@ -1,6 +1,6 @@
 # Resource Stats
 
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2_
 
 * [Overview](#overview)
 * [Resource Stats](#stats)
@@ -32,9 +32,9 @@ These are provided by USI Life Support (version 0.1.5)
 
 Resource                                               | Density    | Cost      | Flow Mode      | Transfer
 -------------------------------------------------------|------------|-----------|----------------|---------
-<a name="res-supplies" />       Supplies               | 0.001      |  15.0     | ALL_VESSEL     | PUMP
-<a name="res-mulch" />          Mulch                  | 0.001      |   2.5     | ALL_VESSEL     | PUMP
-<a name="res-fertilizer" />     **Fertilizer**         | 0.001      |   5.0     | ALL_VESSEL     | PUMP
+<a name="res-supplies" />       Supplies               | 0.001      |   2.5     | ALL_VESSEL     | PUMP
+<a name="res-mulch" />          Mulch                  | 0.001      |   0     | ALL_VESSEL     | PUMP
+<a name="res-fertilizer" />     Fertilizer             | 0.001      |   2      | ALL_VESSEL     | PUMP
 
 ## <a name="resources-uks" />UKS Resources
 These are provided by USI Kolonization Systems (version 0.30.4)
@@ -46,11 +46,13 @@ Resource                                               | Density    | Cost      
 <a name="res-metallicore" />      _MetallicOre_        | 0.0055     |   1.76    | ALL_VESSEL     | PUMP
 <a name="res-minerals" />         _Minerals_           | 0.0027     |   0.8     | ALL_VESSEL     | PUMP
 <a name="res-uraninite" />        _Uraninite_          | 0.0075     |   0.7     | ALL_VESSEL     | PUMP
-<a name="res-organics" />         Organics             | 0.001      |   0.5     | ALL_VESSEL     | PUMP
+<a name="res-dirt" />             _Dirt_               | 0.0016     |   0.3    | ALL_VESSEL     | PUMP
+<a name="res-gypsum" />           _Gypsum_             | 0.0055     |   0.01    | ALL_VESSEL     | PUMP
+<a name="res-hydrates" />         _Hydrates_           | 0.0015     |   0.5     | ALL_VESSEL     | PUMP
 <a name="res-polymers" />         Polymers             | 0.00104    |   8.0     | ALL_VESSEL     | PUMP
 <a name="res-metals" />           Metals               | 0.0078     |  14.24    | ALL_VESSEL     | PUMP
 <a name="res-chemicals" />        Chemicals            | 0.0025     |  16.0     | ALL_VESSEL     | PUMP
-<a name="res-specializedparts" /> **SpecializedParts** | 0.00378    |  32.0     | ALL_VESSEL     | PUMP
+<a name="res-specializedparts" /> SpecializedParts     | 0.00378    |  32.0     | ALL_VESSEL     | PUMP
 <a name="res-lqdhyrdogen" />      LqdHydrogen          | 0.00007085 |   0.03675 | STACK_PRIORITY | PUMP
 <a name="res-plutonium238" />     **Plutonium-238**    | 0.011724   | 173.0     | NO_FLOW        | NONE
 <a name="res-enricheduranium" />  EnrichedUranium      | 0.01097    | 865.0     | NO_FLOW        | NONE
@@ -59,7 +61,7 @@ Resource                                               | Density    | Cost      
 <a name="res-depleteduranium" />  DepletedUranium      | 0.01097    |   0.0     | NO_FLOW        | NONE
 <a name="res-recyclables" />      Recyclables          | 0.00378    |   7.0     | ALL_VESSEL     | PUMP
 <a name="res-machinery" />        Machinery            | 0.00378    |  15.8     | ALL_VESSEL     | PUMP
-<a name="res-rocketparts" />      RocketParts          | 0.0025     |   1.5     | ALL_VESSEL     | PUMP
+<a name="res-rocketparts" />      MaterialKits         | 0.001     |   2     | ALL_VESSEL     | PUMP
 
 Every resource type has a _density_. A ship that brings a given volume of `MetallicOre` to orbit for processing expecting to return a comparable volume of `Metals` should be prepared to carry 40% more payload mass due to the higher density of `Metals` over `MetallicOre`. 
 
