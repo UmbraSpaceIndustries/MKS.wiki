@@ -71,9 +71,9 @@ Example: rather than having separate power sources (RTGs, solar, etc.) for your 
 
 The small Power Pack will distribute power within 500 meters, while the larger Power Distribution Unit and ad-hoc Microwave Power Tranceiver will distribute power within 2000 meters. 
 
-Power couplers are included in:
-* MkV: 'Scout' Command Pod & Power-Pack
+Power couplers are included in the following, which use the Power Distributor for their range unless noted:
+* MkV: 'Scout' Command Pod & Power-Pack (500m)
 * MK-III: Akademy, Fabricator, Nuclear Fuel Processor, Refiner, Sifter
-* (Duna-Class) MKS: Aeroponics, Pioneer, Kerbitat, and PDU
-* Logistics Rover, Light Globe, Microwave Power Transceiver
-* Stock Fuel Cell Array.
+* (Duna-Class) MKS: Aeroponics, Pioneer, Kerbitat, and PDU (2000m)
+* Logistics Rover (500m), Light Globe(250m), Microwave Power Transceiver (2000m)  
+* Stock Fuel Cell Array (500m)
