@@ -8,10 +8,9 @@ You've made the right choice in coming here for information!  This wiki will hel
 * [[Home]]: You are here!  :triangular_flag_on_post:
 * About
      * [[About: Design Goals]] For a completely qualitative look at the mod.
-     * [[About: Changelog]]: A history of what's new with the mod
      * [[About: FAQ]]: Frequently Asked Questions
-     * [[About: Glossary]]: Need to look up an abbreviation or word?  go here!
-* [[Configuration]]: Tailor your experience!
+     * [[About: Glossary]]: Need to look up an abbreviation or word?  Go here!
+     * [[About: Changelog]]: A history of what's new with the mod
 * [[New Mechanics Introduction]]: A great place for beginners to learn about what the mod introduces.
 * Detailed Mechanical Explanation
     * [[Life Support]]
@@ -22,6 +21,7 @@ You've made the right choice in coming here for information!  This wiki will hel
          * [[Resources: Stats]]
          * [[Resources: Scaning & Extracting]]
          * [[Resources: Conversion Flowcharts]]
+* [[Configuration]]: Tailor your experience!
 * [[Mod Support]]
 * Parts
     * [MK-II aka 'Duna' Class](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support)
