@@ -42,18 +42,18 @@ For details, please have a look at the function [GetEfficiency in the sourcecode
 
 Some factors have a higher impact than others. A (!) or (!!) mark factors that have a subjectively higher impact.
 
-* Number of Workspaces on this vessel (the more the better up to a limit) (!)
-* Crew Capacity of the vessel (the more the better up to a limit)
-* Kerbals stationed in this module (the more the better up to a limit) (!!)
-* Kerbals stationed on this vessel (the more the better up to a limit)
-* The Experience of Kerbals on this vessel (* < ** < *** < **** < *****) (!)
-* The Job of Kerbals on this vessel (Pilot < Scientist < Engineer) (!)
-* Sum of Livingspaces of all vessels within 100m (the more the better up to a limit)
-* Sum of CrewCapacities of all vessels within 100m (the more the better up to a limit)
-* Sum of Kerbals in all vessels within 100m (the less the better)
-* Number of running modules on the vessel (the less the better) (!!)
+* Number of Workspaces on this vessel (up to 3x Kerbal Crew) (!)
+* Crew Capacity of the vessel (adds 1 Workspace per 4 Capacity)
+* Kerbals stationed in this module (contribute XPRating*JobRating*Happiness) (!!)
+* Kerbals stationed on this vessel (contribute XPRating*JobRating*Happiness/10)
+* The Experience of each Kerbal on this vessel (level/2, or 0.1 if level 0) (!)
+* The Job of each Kerbal on this vessel (Pilot 0.5 < Scientist 1.0 < Engineer 1.5) (!)
+* Sum of Livingspaces of all vessels within 100m (up to 1.5x Kerbal Crew)
+* Sum of CrewCapacities of all vessels within 100m (adds 1 Livingspaces per 10 Capacity)
+* Sum of Kerbals in all vessels within 100m (need 5 total to not be lonely)
+* Number of running modules on the vessel (each one takes an equal share of the total efficiency) (!!)
 * Number of efficiency parts within 500m of the vessel (the more the better without a limit) (!!!)
-* Percentage of Required Resources available in the module (!)
+* Percentage of Required Resources available in the module (linearly related)
 
 Critical stuff to keep in mind
 
@@ -65,19 +65,21 @@ Critical stuff to keep in mind
 
 ---
 ## <a name="crewEfficiency">Workload Efficiency Due to Living Space and Crew Composition
-Each Kerbal has an experience level from 0 to 5 (number of stars next to them) and a profession which carries a multiplier of 1.5 for engineers, 1.0 for scientists, 0.5 for pilots. Tourists provide no value. Career factor is ½ their level times the value of their profession, with a minimum value of 0.05 given to level 0 pilots.
+Each Kerbal has an experience level from 0 to 5 (number of stars next to them) and a profession which carries a multiplier of 1.5 for engineers, 1.0 for scientists, 0.5 for pilots. Tourists provide no value. Career factor is ½ their level (using 0.5 for level 0) times the value of their profession, with a minimum value of 0.05 given to level 0 pilots.
 
 Examples:
 * Level 5 engineer would have a career factor of ½ * 5 * 1.5 = 3.75. 
 * Level 3 scientist would have a career factor of ½ * 3 * 1.0 = 1.5. 
 * Level 4 pilot would have a career factor of ½ * 4 * 0.5 = 1.0. 
 
-Kerbals have a happiness factor which is the simple ratio of the amount of living space divided by number of Kerbals on the entire vessel (livingSpace / shipCrew). Living space and workspace are different measurements and separate from capacity. The only modules with living space are the OKS Habitation Ring with living space for 10, and the MK-V Inflatable Habitation Module with living space for 4. Minimum happiness is 0.5 and maximum is 1.5.
+Kerbals have a happiness factor which is the simple ratio of the amount of living space divided by number of Kerbals in the entire Kolony (livingSpace / kolonyCrew). Living space and workspace are different measurements and separate from capacity. The only modules with living space are the OKS Habitation Ring with living space for 10, and the MK-V Inflatable Habitation Module with living space for 4 _(currently not working)_. Each 10 of Crew Capacity also provides 1 Living Space.  Minimum happiness is 0.5 and maximum is 1.5.
+
+If kerbals are at a Kolony with less than 5 total Kerbals within 100m, their happiness is reduced to 20% times the number of Kerbals present.  This directly modifies the happiness after it has been bounded - giving one Kerbal a mansion won't help!
 
 Examples:
 * Station with 8 Kerbals and a single OKS Habitation Ring would have a happiness of 10 / 8 = 1.25
 * Base with 7 Kerbals and 1 MK-V Inflatable Habitation Module would have a happiness of 4 / 7 = 0.57
-* Station with 4 Kerbals and a single OKS Habitation Ring would have a happiness of 10 / 4 = 2.5 which would be limited to 1.5. You can't boost efficiency by overbuilding living space.
+* Station with 4 Kerbals and a single OKS Habitation Ring would have a happiness of 10 / 4 *0.8 = 2.0 which would be limited to 1.5. You can't boost efficiency by overbuilding living space, but it did help defray the loneliness.
 
 The effectiveness modifier for a given Kerbal is the product of their career factor and the happiness factor for the entire vessel.
 
@@ -92,13 +94,7 @@ Examples:
 * Module has only the engineer staffing it, that module would have a _moduleCrewEff_ value of 4.6875 
 * Module has both the scientist and pilot staffing it, that module would have a _moduleCrewEff_ value of 1.5 + 0.855 = 2.355. It is rounded to an integer only for display purposes.
 
-The last display variable _vesselCrewEff_ (c) expressed above is the sum of Kerbal effectiveness modifiers for all Kerbals on the vessel. For example, if our three Kerbals above were on the base with happiness 0.57, all modules on the vessel would have a _vesselCrewEff_ value of (3.75 + 1.5 + 1.0) * 0.57 = 3.5625. This is again rounded to an integer for display purposes.
-
-TODO: update section to account for loneliness factor.
-
-LonelinessFactor = Min(5, AllKerbalsWithin100m) * 0.2
-
-Modified happiness  = happiness * LonelinessFactor (to be confirmed)
+The last display variable _vesselCrewEff_ (c) expressed above is the sum of Kerbal effectiveness modifiers for all Kerbals on the vessel. For example, if our three Kerbals above were on the base with happiness 0.57, all modules on the vessel would have a _vesselCrewEff_ value of (3.75 + 1.5 + 1.0) * 0.57 = 3.5625. This is 1/10 as good as directly manning the module, but is counted for every module.  This is again rounded to an integer for display purposes.
 
 
 ---
@@ -110,15 +106,18 @@ Examples:
 * Base with 3 Mark-II modules, 2 Workspace Modules, and 1 Mark-III module and a total capacity of 16 would have (3 * 1) + (2 * 2) + (1 * 5) + (16 * 0.25) = 16 workspaces 
 * Station with 6 Mark-II modules, 2 Mark-III modules, 3 Inflatable Workspace Modules, and a total capacity of 26 would have (6 * 1) + (2 * 5) + (3 * 4) + (26 * 0.25) = 34.5 workspaces 
 
-The variable _converters_ (m) is the amount of work being done on the vessel. Most modules have one or more converters, such as the greenhouse, agroponics and cultivator on the Aeroponics Module, generator on the PDU, and habitat on the Kerbitat. _m_ is simply the number of active converters on the ship, regardless of whether Kerbals are in the module or not. A ship with those five converters running would have a _converters_ of 5. 
+The variable _converters_ (m) is the amount of work being done on the vessel. Most modules have one or more converters, such as the agroponics and cultivator on the Aeroponics Module, and generator on the PDU. _m_ is simply the number of active converters on the ship, regardless of whether Kerbals are in the module or not. A ship with those five converters running would have a _converters_ of 5. 
 
-There are a number of modules that benefit from having other modules on the vessel. These efficiency parts add directly to the efficiency of the base module. For example, an OKS Agricultural Module has a _effParts_ value of 5 for the OKS Aeroponics Module, while the MK-V Inflatable Agricultural Module has a _effParts_ value of 2 for the MKS Aeroponics Module. The OKS Habitation Ring adds 5 to the efficiency of an OKS Kerbitat, while the MK-V Inflatable Habitation Module adds 2 to the efficiency of an MKS Kerbitat. These only get applied if the efficiency part module is inflated.
-
-A _crewBonus_ is applied for additional crew on the ship. For MK-II and MK-III parts this is 10% (0.10) of the workSpace/vesselCrew ratio for the entire vessel. For MK-V parts it is 50% (0.50) for the entire vessel, on the assumption that MK-V vessels are much smaller. 
+There are a number of parts that benefit from having other parts on the vessel. These efficiency parts add directly to the efficiency of the base part. For example, an OKS Agricultural Module has a _effParts_ value of 5 for the OKS Aeroponics Module, while the MK-V Inflatable Agricultural Module has a _effParts_ value of 2 for the MKS Aeroponics Module. These only get applied if the efficiency part module is inflated.
 
 With these 5 variables we can begin to calculate the workload efficiency of a given module:
+    boundedHappiness (0.5-1.5) = KolonyCrew/KolonyLivingSpace
+    totalHappiness = boundedHappiness * Min(1,(KolonyCrew/5)
+    
+    moduleCrewEff = Level / 2 * Profession Rating * totalHappiness (only for Kerbals in the part)
+    crewBonus = Level / 2 * Profession Rating * totalHappiness / 10 (for all Kerbals in the vessel)
 
-    boundedEfficiency = 0.25 <= (workSpace/vesselCrew * moduleCrewEff + workSpace/vesselCrew * crewBonus)/converters <= 2.5
+    boundedEfficiency (0.25-2.5) = (vesselWorkSpace/vesselCrew * [moduleCrewEff +  crewBonus])/converters
 	totalEfficiency = boundedEfficiency + effParts
 
 ### <a name="workloadEfficiencyEx">Workload Efficiency Example
@@ -130,68 +129,46 @@ Let's assume the following station crew:
 _vesselCrew_ = 3
 
 And the following station design (OKS):
-* Kerbitat (2 capacity, 1 workspace, 0 living space, 1 converter: habitat)
-* Aeroponics Module (2 capacity, 1 workspace, 0 living space, 3 converters: greenhouse, agroponics, and cultivator)
-* Agricultural Module (0 capacity, 0 workspace, 0 living space, 0 converters)
-* Workspace Module (0 capacity, 4 workspace, 0 living space, 0 converters)
-* Habitation Ring (10 capacity, 0 workspace, 10 living space, 0 converters)
-* PDU (2 capacity, 1 workspace, 0 living space, 1 converter: pdu)
-* Pioneer Module (2 capacity, 1 workspace, 0 living space, 1 converter: greenhouse)
+* OKS Kerbitat (2 capacity, 0 workspace, 0 living space)
+* OKS Aeroponics Module (2 capacity, 2 workspace, 0 living space, 1 converters: cultivator)
+* OKS Agricultural Module (4 capacity, 0 workspace, 0 living space, 1 converters: agroponics, 1* Skill Scientist)
+* OKS Workspace Module (2 capacity, 4 workspace, 0 living space, 0 converters)
+* OKS Habitation Ring (10 capacity, 0 workspace, 10 living space, 0 converters)
+* PDU (2 capacity, 0 workspace, 0 living space, 1 converter: reactor)
+* Pioneer Module (2 capacity, 0 workspace, 0 living space, 0 converter)
 
-_vesselCap_ = 2 + 2 + 10 + 2 + 2 = 18
+_vesselCap_ = 2 + 2 + 4 + 2 + 10 + 2 + 2 = 24
 
-_workSpace_ = (1 + 1 + 4 + 1) + (18 * 0.25) = 11.5
+_workSpace_ = (2 + 4) + (24 * 0.25) = 12
 
-_livingSpace_ = 10
+_livingSpace_ = 10 + (24 * 0.1) = 12.4
 
-Happiness modifier is then 10 / 3 = 3.33, limited to 1.5. Our crew would therefore have the following effectiveness modifiers:
-* Level 5 engineer with an effectiveness modifier of 3.75 * 1.5 = 5.625
-* Level 3 scientist with an effectiveness modifier of 1.5 * 1.5 = 2.25
-* Level 4 pilot with an effectiveness modifier of 1.0 * 1.5 = 1.5
+Happiness modifier is then 12.4 / 3 = 4.13, limited to 1.5. Having only 3/5 required Kerbals to combat loneliness drops this to 0.9.  Our crew would therefore have the following effectiveness modifiers:
+* Level 5 engineer with an effectiveness modifier of 3.75 * 0.9 = 3.375
+* Level 3 scientist with an effectiveness modifier of 1.5 * 0.9 = 1.35
+* Level 4 pilot with an effectiveness modifier of 1.0 * 0.9 = 0.9
 
-_vesselCrewEff_ = 5.625 + 2.25 + 1.5 = 9.375
+_vesselCrewEff_ = 3.375 + 1.35 + 0.9 = 5.625
 
 Scenario 1: The scientist is manning the Aeroponics Module and the Inflatable Agricultural Module is **not** inflated. Only the cultivator in the Aeroponics Module is operating and no other converters are running.
 
 _converters_ = 1
-_moduleCrewEff_ = 2.25
+_moduleCrewEff_ = 1.35
 
 The workload efficiency of the Aeroponics Module (and therefore of all operating converters on that module) would be:
 
-    boundedEfficiency: (11.5 / 3 * 2.25 + 11.5 / 3 / 10) / 1 = 9.01, limited to 2.5 (250%)
+    boundedEfficiency: (12 / 3 * [1.35 + 5.625 / 10) / 1 = 7.65, limited to 2.5 (250%)
     totalEfficiency: 2.5 + 0 = 2.5 (250%)
 
 If we then inflate the Agricultural Module we change _effParts_ from 0 to 5:
 
     totalEfficiency: 2.5 + 5 = 7.5 (750%)
 
-If we turn on the PDU in an unmanned module, we have _moduleCrewEff_ of 0 and we increase _converters_ from 1 to 2:
+If we turn on the Generator in the (unmanned) PDU, we have _moduleCrewEff_ of 0 and we increase _converters_ from 1 to 2:
 
-    boundedEfficiency: (11.5 / 3 * 0 + 11.5 / 3 / 10) / 2 = 0.191, limited to 0.25 (25%)
-    totalEfficiency: 0.25 + 0 = 0.25 (25%)
+    boundedEfficiency: (12 / 3 * [0 + 5.625 / 10) / 2 = 1.125, or 112.5%
+    totalEfficiency: 1.125 + 0 = 1.125 (112.5%)
 
-If we also turn on the greenhouse converter in the Pioneer manned by the pilot, we have _moduleCrewEff_ of 1 and increase _converters_ from 2 to 3:
-
-    boundedEfficiency: (11.5 / 3 * 1 + 11.5 / 3 / 10) / 3 = 1.41 (141%)
-    totalEfficiency: 1.41 + 0 = 1.41 (141%)
-
-If we then also turn on the greenhouse in the Aeroponics Module, we then change _converters_ from 3 to 4:
-
-    boundedEfficiency: (11.5 / 3 * 2.25 + 11.5 / 3 / 10) / 4 = 2.25 (225%)
-    totalEfficiency: 2.25 + 5 = 7.25 (725%)
-
-As would the efficiency of all of the other modules change as each converter is activated. Adding a 4th Kerbal:
-* Level 1 engineer with an effectiveness modifier of (1/2 * 1 * 1.5) * 1.5 = 1.125
-
-If stationed in the PDU, _moduleCrewEff_ of 1.125, and _vesselCrew_ increases from 3 to 4 but _converters_ remains unchanged because it was running previously:
-
-    boundedEfficiency: (11.5 / 4 * 1.125 + 11.5 / 4 / 10) / 4 = 0.88 (88%)
-    totalEfficiency: 0.88 + 0 = 0.88 (88%)
-
-And the Aeroponics Module would change again because of the increase to _vesselCrew_:
-
-    boundedEfficiency: (11.5 / 4 * 2.25 + 11.5 / 4 / 10) / 4 = 1.69 (169%)
-    totalEfficiency: 1.69 + 5 = 6.69 (669%)
 
 ---
 ## <a name="machineryLoad">Load Due to Machinery
@@ -203,9 +180,7 @@ Many UKS modules require `Machinery` for the converters to operate. `Machinery` 
 
 ---
 ## <a name="resourceLoad">Load Due to Input/Output Resources
-Your _load_ can fall below the above value if there aren't enough resources to consume.
+Your _load_ can fall below the above value if there aren't enough resources to consume.  It will work as fast as it can obtain resources, and the peak efficiency is modified by the ratio of ResourceAvailable/ResourceRequired for Machinery.
 
 Example:
-We have a small base with a Pioneer Module with a _workload efficiency_ of 250%. The greenhouse converter can consume 0.0002 `Mulch`/s and produce 0.0001 `Supplies`/s when at a _workload efficiency_ of 100%. With our improved _workload efficiency_ of 250%, it can theoretically consume 0.0005 `Mulch`/s and produce 0.00025 `Supplies`/s. If we have 1000 `Machinery`/2000, our _load_ can go no higher than 1000 / 2000 * 250% = 125% until we bring in more `Machinery`. So we are now limited to consuming 0.00025 `Mulch`/s and producing 0.000125 `Supplies`/s. 
-
-The station has 3 Kerbals on board each producing 0.00005 `Mulch`/s or 0.00015 `Mulch`/s combined. If there is `Mulch` in storage, the greenhouse converter will run with a load of 125% consuming 0.00025 `Mulch`/s. If the storage runs out, the converter will only have 0.00015 `Mulch`/s to consume, which is 0.00015 / 0.0002 = 75% efficiency. Though the converter could run as high as 250% workload efficiency, it's limited to 125% due to the lack of `Machinery`, and then to 75% due to the lack of input resources.
+Need an updated example
