@@ -4,17 +4,13 @@
  * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
  * [Why does my EC drop so fast?](#ecdropping)
  * [Is there a possibility to temporarily (or in a config file) disable the "Scrap part" and the "Salvage part" buttons on the action menus for every part when a Kerbal is on EVA?](#scrapParts)
-* [Under Review](#review)
- * ...
- * [Great mod, but how to do I connect these modules together?](#connectingmodules)
+ * [How to do I connect these modules together?](#connectingmodules)
 
 # <a name="current">Current
 
 ## <a name="tutorialsoutdated">Tutorials are outdated, where do I start?
 
-There are no completely up-to-date tutorials yet, but you can check out the [[Index|Index]] page that lists the various reference documentation in a more organized fashion by version number.  Also try the [[New-Mechanics-Introduction]] for an overview of what this mod adds.
-
-Or get started with the suggestions below in "How do I get a base started?" and "How can I get a space station started?"
+There are no completely up-to-date tutorials yet, but you can check out the [[Home]] page that lists the various reference documentation in a more organized fashion.  Also try the [[New-Mechanics-Introduction]] for an overview of what this mod adds.
 
 ## <a name="disconnectedefficiency">How does efficiency work on disconnected bases?
 
@@ -31,8 +27,6 @@ The EC usage listed in the VAB is for a 100% efficiency reaction. As efficiency 
 
 ## <a name="scrapParts">Is there a possibility to temporarily (or in a config file) disable the "Scrap part" and the "Salvage part" buttons on the action menus for every part when a Kerbal is on EVA?
 It's possible to remove the file GameData/UmbraSpaceIndustries/Kolonization/ScrapParts.cfg. If you want to keep it for later, just rename it to ScrapParts.cfg.bak. ([See forum post](http://forum.kerbalspaceprogram.com/threads/79588?p=2228226&viewfull=1#post2228226))
-
-# <a name="review">Under Review
 
 ## What kind of modules are Mark V?
 
