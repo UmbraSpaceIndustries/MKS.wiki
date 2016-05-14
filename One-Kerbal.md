@@ -11,9 +11,9 @@ The bold values are produced by 1 Kerbal. The negative values are consumed by 1 
 
 Resource | Units / Second | Units / Day (6h)
 ---------|-----------------|-----------------
-[[Mulch|Resources]] | **0.00075** | **16.2**
-[[Supplies|Resources]] | -0.00075 | -16.2
-[[ElectricCharge|Resources]] | -0.01 | -216
+`Mulch` | **0.00075** | **16.2**
+`Supplies` | -0.00075 | -16.2
+`ElectricCharge`]] | -0.01 | -216
 
 ---
 ## <a name="tac-ls" />TAC Life Support
@@ -23,10 +23,10 @@ The bold values are produced by 1 Kerbal. The negative values are consumed by 1 
 
 Resource | Units / Day (6h)
 ---------|-----------------
-[[CarbonDioxide|Resources]] | **31,971**
-[[Waste|Resources]] | **0,033**
-[[WasteWater|Resources]] | **0,308**
-[[Food|Resources]] | -0,366
-[[Oxygen|Resources]] | -37,012
-[[Water|Resources]] | -0,242
-[[ElectricCharge|Resources]] | -306
+CarbonDioxide| **31,971**
+Waste | **0,033**
+WasteWater| **0,308**
+Food| -0,366
+Oxygen| -37,012
+Water | -0,242
+ElectricCharge| -306
