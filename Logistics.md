@@ -16,9 +16,9 @@ Example: Your mining rig is over a kilometer away from your processing plant. Ju
 
 ## Distribution Warehouses (2 km)
 
-Sometimes you want to share resources across a lot of bases or vessels in an area. Distribution Warehouses are special parts that automatically "level" resources between themselves and other Distribution Warehouses every 10 seconds. 
+Sometimes you want to share resources across a lot of bases or vessels in an area. Distribution Warehouses are special parts that automatically "level" resources between themselves and other Distribution Warehouses every 10 seconds.  Note that the Distribution Warehouses function best when attached to a vessel with active converter to refill the resources that are distributed.
 
-Example: You have a mining base next to a farming base, and want to make sure your miners always have life support supplies. Just drop a warehouse with Supplies storage on each, and as your farm's warehouse fills up, it will automatically transfer a bunch of its stuff to the warehouse on your mining base (where the supplies are consumed).
+Example: You have a mining base next to a farming base, and want to make sure your miners always have life support supplies. Just connect a warehouse with Supplies storage on each using docking ports or KAS, and as your farm's warehouse fills up, it will automatically transfer a bunch of its stuff to the warehouse on your mining base (where the supplies are consumed).
 
 Qualifying Parts: everything with a ModuleDistributedWarehouse, so the MK-V Inflatable Storage Module and the bigger MKS Inflatable Logistics Module, as well as 3.75m-5m Kontainers & Cylindrical Tanks, but not the spherical tanks.
 
@@ -28,7 +28,34 @@ Sometimes the stuff you want is on the other side of the planet. And sometimes y
 
 If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse.
 
-Currently the only qualifying part is the large MKS Inflatable Logistics Module, which also counts as a Distributed Warehouse.
+##Summary
+A chart is provided below listing all parts that have any Planetary Logistics or Warehouse modules, as well as if they are themselves Consumers.  Note that the full list of Consumers is far longer.  
+
+
+Part|Planetary Logistics|Distribution Warehouse|Resource Warehouse|Consumer  
+----------------|-------------------------------|------------------------------|------------------------------|------------------------------  
+MKS ILM (Inflatable Logistics Module)|X|X|X  
+MK-V ISM (Inflatable Storage Module) | |X|X  
+MK-V Saddle Tank|||X  
+MK-V Supply Redi-Pak|||X  
+Mk-III Nuclear Fuel Processor|||X |X  
+Nuclear Fuel Container|||X  
+Nuclear Waste Container|||X  
+UKS Octagonal Landing Module|||X  
+UKS Integrated Mobile/Module Base|||X  
+UKS Power Distribution Unit|||X |X  
+Kontainer Tank (01.25m) | | |X  
+Kontainer Tank (02.5m) | | |X  
+Kontainer Tank (03.75m) | |X |X  
+Kontainer Tank (05m) |X |X |X   
+Kontainer Tank - Round (all sizes)|||X  
+Kontainer (01.25m) | | |X  
+Kontainer (02.5m) | | |X  
+Kontainer (03.75m) |X |X |X  
+Kontainer (05m) |X |X |X   
+
+
+
 
 ## Power Distribution (500m or 2 km)
 
