@@ -20,7 +20,7 @@ Sometimes you want to share resources across a lot of bases or vessels in an are
 
 Example: You have a mining base next to a farming base, and want to make sure your miners always have life support supplies. Just drop a warehouse with Supplies storage on each, and as your farm's warehouse fills up, it will automatically transfer a bunch of its stuff to the warehouse on your mining base (where the supplies are consumed).
 
-Qualifying Parts: everything with a ModuleDistributedWarehouse, so the MK-V Inflatable Storage Module and the bigger MKS Inflatable Logistics Module, as well as 3.75m and 5m Kontainers and cylindrical tanks, but not the spherical tanks.
+Qualifying Parts: everything with a ModuleDistributedWarehouse, so the MK-V Inflatable Storage Module and the bigger MKS Inflatable Logistics Module, as well as 3.75m-5m Kontainers & Cylindrical Tanks, but not the spherical tanks.
 
 ## Planetary Logistics (Surface-Wide)
 
@@ -28,7 +28,7 @@ Sometimes the stuff you want is on the other side of the planet. And sometimes y
 
 If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse.
 
-Currently the only qualifying part is the large MKS Inflatable Logistics Module, shaped like a donut.
+Currently the only qualifying part is the large MKS Inflatable Logistics Module, which also counts as a Distributed Warehouse.
 
 ## Power Distribution (500m or 2 km)
 
