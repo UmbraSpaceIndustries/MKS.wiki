@@ -1,6 +1,6 @@
 # Workload Efficiency and Load of UKS Modules
 
-_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6, but is being updated for 0.40.2.
+_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2.
 
 * [Overview](#overview)
 * [A primer on Factors affecting the workload efficiency of converter modules](#primer)
@@ -51,7 +51,7 @@ Some factors have a higher impact than others. A (!) or (!!) mark factors that h
 * Sum of Livingspaces of all vessels within 100m (up to 1.5x Kerbal Crew)
 * Sum of CrewCapacities of all vessels within 100m (adds 1 Livingspaces per 10 Capacity)
 * Sum of Kerbals in all vessels within 100m (need 5 total to not be lonely)
-* Number of running modules on the vessel (each one takes an equal share of the total efficiency) (!!)
+* Number of running modules on the vessel (each one takes an equal share of the total work available) (!!)
 * Number of efficiency parts within 500m of the vessel (the more the better without a limit) (!!!)
 * Percentage of Required Resources available in the module (linearly related)
 
@@ -60,7 +60,7 @@ Critical stuff to keep in mind
 * Converters run only if crew is on the vessel or the module can be enhanced by efficiencyparts (!!)
 * If the number of Kerbals within 100m is less than 5 then a strong penalty is induced for loneliness (!!)
 * The Workspace : Kerbal ratio has an upper bound of 3
-* The efficiency caused by Kerbals is in the range of 25% to 250%
+* The efficiency caused by Kerbal's Profession, Level, Happiness, and Loneliness is in the range of 25% to 250%
 * The calculation of the efficiency happens in the following order: efficiency caused by Kerbals -> efficiency parts -> Reduction caused by Required Parts
 
 ---
