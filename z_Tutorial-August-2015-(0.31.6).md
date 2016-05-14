@@ -1,4 +1,4 @@
-(This page is a work in progress)
+# (This page was a work in progress, and is now very outdated)
 
 
 Pinky Hacking Shack, a subsidiary of Brain Industries, selected the best engineers and scientists for this mission. Lizliana and Samlin Kerbin, a young kerbonaut couple, will be manning the inaugural flight. Don't let them down, and help their marriage prosper!
