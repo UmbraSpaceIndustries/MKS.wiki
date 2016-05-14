@@ -1,6 +1,6 @@
 # Workload Efficiency and Load of UKS Modules
 
-_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_
+_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6, but is being updated for 0.40.2.
 
 * [Overview](#overview)
 * [A primer on Factors affecting the workload efficiency of converter modules](#primer)
@@ -9,8 +9,6 @@ _This is based on source code for [USI Kolonization Systems (UKS)](http://forum.
     * [Workload Efficiency Example](#workloadEfficiencyEx)
 * [Load Due to Machinery](#machineryLoad)
 * [Load Due to Input/Output Resources](#resourceLoad)
-
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.6_.
 
 New: [efficiency calculator online (beta)](http://bobpalmer.github.io/UmbraSpaceIndustries/efficiency.html)
 
