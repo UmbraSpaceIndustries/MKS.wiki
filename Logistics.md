@@ -4,7 +4,7 @@ In MKS, Logistics is the process of moving things from one vessel (the Warehouse
 
 ## Scavenging (150m)
 
-When a vessel is short on stuff, the Kerbals can grab what they need from nearby vessels and debris.  Pretty much any vessel with a converter is capable of this.
+When a vessel is short on stuff, the Kerbals can grab what they need from nearby vessels and debris.
 
 Example: If your base is running out of life support, just drop a box of stuff nearby, and it will automatically be transferred into your ship as necessary!
 
