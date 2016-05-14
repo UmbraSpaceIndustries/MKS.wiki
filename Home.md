@@ -1,4 +1,32 @@
-**!! If you are new to the mod entirely, the [[New-Mechanics-Introduction]] might be helpful.  If you haven't played since before January 18, 2016, the [[Changelog]] may be more your speed as significant changes happened then. If you are using KSP 1.05, check out the [compatability page](https://github.com/BobPalmer/MKS/wiki/Version-Compatibility). !!**
+#**Umbral Space Industries Modular Kolonization System**
+
+Welcome to the wide and wonderful worlds of Umbra Space Industries' latest venture.  A world leader in corrugated paper products, Umbra Space Industries is now applying their formidable boxing and packaging skills to their latest product - the Modular Kolonization System, a series of interlocking modules for building long-term, self sustaining colonies on other planets and moons.  This mod is part of Umbra Space Industries' [catalog of products](http://bobpalmer.github.io/UmbraSpaceIndustries/), all of which support and build on each other.
+
+You've made the right choice in coming here for information!  This wiki will help you through each step of the mod, from Installation to optimizing that Eeloo research base!  Before you dive in, it will be helpful to get an overview of what resources are available on the wiki from the following Table of Contents.
+
+* [[Home]]: You are here!  :triangular_flag_on_post:
+* [[Changelog]]: A history of what's new with the mod
+* [[Configuration]]: Tailor your experience!
+* [[FAQ]]: Frequently Asked Questions
+* [[New Mechanics Introduction]]: A great place for beginners to learn about what the mod introduces.
+* Detailed Mechanical Explanation
+    * [[Life Support]]
+    * [[Efficiency and Load]]
+    * [[Logistics]]
+    * Wear, Tear, & Repair
+    * Resources
+         * [[Resources: Stats]]
+         * [[Resources: Scaning & Extracting]]
+         * [[Resources: Conversion Flowcharts]]
+
+* Parts
+    * [MK-II aka 'Duna' Class](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support)
+    * [MK-III Class](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing)
+    * [MK-V aka 'Ranger' Class](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration)
+    * Kolony Equipment
+    * Kontainers 
+    * Reactors
+    * Life Support
 
 * [What is UKS?](#what)
 * [Design Goals of UKS](#goals)
