@@ -1,6 +1,13 @@
-## Recent Changes to MKS and USI Life Support
-Periodically the USI/MKS constellation of mods undergo both minor and significant changes that can unleash the Kraken, starve your crew or otherwise break your existing bases/stations and building techniques.  Below is a summary of many of the recent changes.
+## Recent Changes to MKS, Kolonization, and USI Life Support
+Periodically the USI/MKS constellation of mods undergo both minor and significant changes that can unleash the Kraken, starve your crew or otherwise break your existing bases/stations and building techniques.  This page serves to keep you updated and in-the-know.  Note that because the mod is separated into UKS (Parts), Kolonization (Logic, bundled with MKS and MKS-L), USI-Tools (shared dependencies), USI Core (Nuclear and Kontainer parts) and USI-LS (Life Support), there are multiple changelogs to consult.
 
+[Kolonization Changelog](https://github.com/BobPalmer/MKS/blob/master/FOR_RELEASE/GameData/UmbraSpaceIndustries/Kolonization/CHANGELOG.txt)  
+[UKS Changelog](https://github.com/BobPalmer/MKS/blob/master/FOR_RELEASE/GameData/UmbraSpaceIndustries/UKS/CHANGELOG.txt)  
+[USI Core Changelog](https://github.com/BobPalmer/MKS/blob/master/FOR_RELEASE/GameData/UmbraSpaceIndustries/CHANGELOG.txt)  
+[USI Tools Changelog](https://github.com/BobPalmer/MKS/blob/master/FOR_RELEASE/GameData/000_USITools/CHANGELOG.txt)  
+[USI-LS Changelog](https://github.com/BobPalmer/USI-LS/blob/master/FOR_RELEASE/GameData/UmbraSpaceIndustries/LifeSupport/ChangeLog.txt) 
+
+Below is a list of many of the recent changes, sorted chronologically. 
 * [January 2016](#Jan2016)
     * [Tutorial](#Jan2016-tutorial)
     * [Logistics](#Jan2016-logistics)
