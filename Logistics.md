@@ -54,7 +54,13 @@ Kontainer (02.5m) | | |X
 Kontainer (03.75m) |X |X |X  
 Kontainer (05m) |X |X |X   
 
-
+Logistics Consumers are listed below.  These are the only parts which can initiate a pull request.
+* MK-V: 'Scout" Colony Pod, 'Koala' Colony Hub, Power-Pack, Sifter, Smelter, Workshop, Agriculture, Crusher, 
+* OKS: Aeroponics, Pioneer, Habitation Ring, Kerbitat, Workshop, Workspace
+* MKS: Aeroponics, Pioneer, Kerbitat, PDU, Workspace
+* Mk-III: Akademy, Fabricator, Nuclear Fuel Processor, Refinery, Sifter, 
+* Logistics Rover, MEU Drills, Light Globe
+* Stock: Radial Drill, Fuel Cell Array, ISRU's
 
 
 ## Power Distribution (500m or 2 km)
