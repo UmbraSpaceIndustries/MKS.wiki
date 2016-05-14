@@ -1,48 +1,8 @@
 ## <a name="starting">Getting Started with UKS
-
-* [Overview](#overview)
-* [Terminology](#terms)
 * [Where to Start](#start)
 * [Part Classes](#parts)
 * [Generating Funds in Career Mode](#funds)
 * [Learning To Build Bases With UKS](#learn)
-
----
-
-## <a name="rec">Recommendation
-
-Its recommended new players read this whole page before progressing to building bases. It offers some suggestions on how to learn UKS as well as some initial information on various aspects of the different things you will be introduced to, so that much of what you may see and read will make a little more sense.
-
-Although it is recommend to read this page if you would rather just jump into building a base with UKS you can check out the Building Your First Base page.
-
----
-
-## <a name="overview">Overview
-
-This page serves are a brief introduction to UKS and a few suggested pages to view to learn to work with the UKS mod. This mod will seem to be very difficult and complicated at first, yet while it is a much more intricate and complex mod compared to most KSP mods, it really isn't all that difficult once players get acclimated with the different parts and processes and build a few bases. 
-
-It does add a bit more difficulty than a stock KSP game has, but UKS is intended to be sort of an endgame type of addition to KSP. It's meant to extend your play-thru of any given save game after you've done all the planetary exploring that stock KSP has to offer by allowing long term colonization of space. This mod is fully capable of being used in any of the three version of KSP save games, Sandbox, Science or Career Mode, though it really tends to shine best in career mode where all aspects of KSP come into play.
-
-If at anytime you are having trouble with UKS, no matter if its just not understanding something, or something seems broken or not working right, you find what may be a bug or issue with anything or you just plain get stuck, you will find some very nice and helpful people in the [UKS thread.](http://forum.kerbalspaceprogram.com/threads/79588-1-0-4-USI-Kolonization-Systems-%28MKS-OKS%29-%280-31-6%29-2015-07-29) There is usually someone there that will be able to help you through issues. 
-
-If you are having trouble with your base its always good to post and image or two of your base, as well as listing what your specific issue is, what parts you have on your base, what the professions are of the Kerbals you have in the base, what level or how many stars they have, and what converters you have running on the parts.
-
----
-
-## <a name="terms">Terminology
-
-Before venturing into UKS there are some terms new players should familiarize themselves with as many are often used throughout this wiki and in the thread.
-
-**UKS** - This is the commonly used acronym for this mod now. It stands for USI Kolonization systems. The mod used to be referred to as MKS and still is sometimes but UKS is the better way to refer to it because of the next term.
-
-**MKS** - This is now the more commonly used term to refer to any ground base built with UKS. And many of the UKS parts designated for ground use will have an MKS or (surface) tag on them, as orbital and ground bases have some slight differences between the way they work.
-
-**OKS** - This is the more commonly used term to refer to orbital bases built with UKS. Many of the the orbital versions of parts will have an OKS or (orbital) tag on them to help distinguish them from those used on the ground.
-
-**MK** - This is an abbreviation of the word MARK that you will see often in reference of parts classes in UKS. Such as MK-II or MK-III and others. This just refers to the purpose and form factor or look of parts and the class they are in. These were designated in the order they began to be created by Roverdude. Just because a part has a higher MK designation does not necessarily mean its a better part.
-
-**Converter** - This refers to functions of any UKS part that can transform some resource into another resource which are used for various forms of production with UKS bases.
-
 ---
 
 ## <a name="start">Where to Start
@@ -53,12 +13,10 @@ Sandbox mode is recommended because of the penalties of Kerbals possibly dying, 
 
 It's also recommended that players familiarize themselves with the different parts and their functions. The next section below has a basic description of the different class, or MK, of parts in UKS along with a link to their pages that would be beneficial to look over before going too far. Again this is just a recommendation before jumping straight into UKS.
 
-Since most players will be using UKS with some form of life support like USI LS or TAC-LS it is also a good idea to read over the (0.32) [life support page](https://github.com/BobPalmer/MKS/wiki/Life-Support) to get some understanding of how life support is handled within UKS, if you will be using one of these life support mods.
+Since most players will be using UKS with some form of life support like USI LS or TAC-LS it is also a good idea to read over the [life support page](https://github.com/BobPalmer/MKS/wiki/Life-Support) to get some understanding of how life support is handled within UKS, if you will be using one of these life support mods.
 
-It also tends to be very helpful to look at and even print out the (<- 0.32) [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)
+It also tends to be very helpful to look at and even print out the [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)
 These give a visual representation of how production is accomplished between different UKS parts, and also helps as a handy reference to the "recipes" of different resources as well.
-
-Or you could just jump to (<- 0.32) [here](#learn) and try to learn how to build a base if you wanted. Some of it may be not be as clear without looking over some of the suggested information first.
 
 ---
 
