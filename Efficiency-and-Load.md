@@ -44,8 +44,8 @@ Some factors have a higher impact than others. A (!) or (!!) mark factors that h
 
 * Number of Workspaces on this vessel (up to 3x Kerbal Crew) (!)
 * Crew Capacity of the vessel (adds 1 Workspace per 4 Capacity)
-* Kerbals stationed in this module (contribute XPRating*JobRating*Happiness) (!!)
-* Kerbals stationed on this vessel (contribute XPRating*JobRating*Happiness/10)
+* Kerbals stationed in this module (contribute XPRating * JobRating *Happiness) (!!)
+* Kerbals stationed on this vessel (contribute XPRating * JobRating *Happiness/10)
 * The Experience of each Kerbal on this vessel (level/2, or 0.1 if level 0) (!)
 * The Job of each Kerbal on this vessel (Pilot 0.5 < Scientist 1.0 < Engineer 1.5) (!)
 * Sum of Livingspaces of all vessels within 100m (up to 1.5x Kerbal Crew)
