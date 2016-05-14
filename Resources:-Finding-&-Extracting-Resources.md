@@ -85,7 +85,7 @@ _Note: Although these resources can be shipped in from the KSC, eventually you w
 
 This is accurate as of Community Resource Pack (version 0.5.0)
 
-Resource      | Biome                | Frequency   | Abundance    |Variance|Dispersal  
+Resource      | Body & Situation     | Frequency   | Abundance    |Variance|Dispersal  
 --------------|----------------------|-------------|--------------|--------------|--------------  
 Water         | Kerbin Crust         | 100%        | 1-50          |20|3  
 Water         | Kerbin Water         | 100%        | 90            |0|3  
@@ -94,18 +94,28 @@ Water         | Laythe Crust         | 100%        | 1-50          |20|3
 Water         | Laythe Water         | 100%        | 10-90          |0|3  
 Water         | Laythe Atmosphere    | 100%        | 1-20          |10|3  
 Water         | Duna Poles           | 100%        | 5-20          |10|3  
-Water         | Other Crust          | 20%         | <10          |50|3  
-Water         | Other  Ocean         | 20%         | <50          |20|3  
-Water         | Other  Atmosphere    | 20%         | <50          |50|3  
+Water         | Crust          | 20%         | <10          |50|3  
+Water         | Ocean         | 20%         | <50          |20|3  
+Water         | Atmosphere    | 20%         | <50          |50|3  
 Water         | Interplanetary Space (0.2km-2km of body) | 20%         | <0.5          ||  
 Substrate     | Kerbin Crust         | 100%        | < 10          |50 |3   
-Substrate     | Global Crust         | 70%         | < 10          | |   
-MetallicOre   | Kerbin Crust         | 100%        | < 10          | |   
-MetallicOre   | Global Crust         | 70%         | < 10          | |   
-Minerals      | Kerbin Crust         | 100%        | < 10          | |   
-Minerals      | Global Crust         | 70%         | < 10          | |   
-Uraninite     | Kerbin Crust         | 100%        | < 10          | |   
-Uraninite     | Global Crust         | 70%         | < 10          | |   
-_NOTE: There are no resources on Jool's Crust. Global also applies to asteroids._
+Substrate     | Crust         | 70%         | < 10          |50|3   
+MetallicOre   | Kerbin Crust         | 100%        | < 10          |50|3  
+MetallicOre   | Crust         | 70%         | < 10          |50|3 
+Minerals      | Kerbin Crust         | 100%        | < 10          |50|3 
+Minerals      | Crust         | 70%         | < 10          |50|3 
+Uraninite     | Kerbin Crust         | 100%        | < 10          |50|3 
+Uraninite     | Crust         | 70%         | < 10          |50|3 
+Dirt | Crust | 100% |20-50 |50|3
+Gypsum| Crust| 70% |<10|50|3
+Gypsum|Kerbin Crust|100%|<10|50|3
+Hydrates| Crust         | 70%         | < 10          |50|3 
+Hydrates| Kerbin Crust         | 100%        | < 10          |50|3 
+ExoticMinerals|Crust|50|<10|50|10  
+RareMetals|Crust||50|<10|50|10
+
+
+
+_NOTE: There are no resources on Jool's Crust. Asteroids use the default crust values._
 
 
