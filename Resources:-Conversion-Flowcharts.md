@@ -1,8 +1,5 @@
 * [Resource Conversion Flowcharts](#conversion)
     * [Life Support](#conversion-ls)
-    * [Fuel Refining](#conversion-fuel)
-    * [Refining](#conversion-ref)
-    * [Fabrication](#conversion-fab)
 
 ---
 
