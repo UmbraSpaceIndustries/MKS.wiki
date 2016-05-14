@@ -16,13 +16,13 @@ The MKS mod introduces several new concepts to end-game KSP saves that a player 
 ---
 ## <a name="resources" />New Resources
 
-### Life Support (with USI-LS):  
+### [[Life Support]] (with USI-LS):  
 ###:green_apple:`Supplies`|:poop:`Mulch`|:seedling:`Fertilizer`  
-Kerbals eat `Supplies` and convert them into `Mulch` at 100% rate.  There are ways to produce more `Supplies`, but they all require `Fertilizer`.  Agricultural Agroponics combine `Fertilizer` directly with `Mulch` (and a bit of `Dirt`) to get more `Supplies` at a mild loss of total mass. Aeroponics Cultivation produce entirely new `Supplies` from `Fertilizer`, `Dirt`, and `Water` without a loss of mass.  New `Fertilizer` must be shipped from Kerbin, unless you can find `Gypsum` on the planet's surface.
+Kerbals eat `Supplies` and convert them into `Mulch`.  There are ways to produce more `Supplies`, but they all require `Fertilizer`:  Agroponics combines `Fertilizer` with `Mulch` (and a bit of `Dirt`) for `Supplies`, while Cultivation combines `Fertilizer`, `Dirt`, and `Water` to make entirely new `Supplies`.  New `Fertilizer` must be shipped from Kerbin, unless you can find `Gypsum` on the planet's surface.
 
 ### Drill-Derived Life Support Precursors:  
 ###:droplet:`Water`|:earth_americas:`Dirt`|:snowflake:`Hydrate`|:chestnut:`Gypsum`  
-All of these can be produced by the appropriate MEU Drill.  `Water` can also be made directly from `Hydrates`.  In addition to the uses of `Dirt` and `Water` with `Fertilizer` highlighted above, `Water` can also be used for a high-efficiency Life Support Recycler, detailed below.  `Hydrate` and `Gypsum`, on the other hand, are another way to get more `Water` and `Fertilizer`, respectively, and serve no other purpose.
+All of these can be produced by the appropriate MEU Drill (or Strip Miner for Dirt).  `Water` can also be made directly from `Hydrates`.  In addition to the uses of `Dirt` and `Water` with `Fertilizer` highlighted above, `Water` can also be used for a high-efficiency Life Support Recycler, detailed below.  `Hydrate` and `Gypsum`, on the other hand, are another way to get more `Water` and `Fertilizer`, respectively, and serve no other purpose.
 
 ### Drill-Derived Industrial Precursors:  
 ### :white_small_square:`MetallicOre`|:small_orange_diamond:`Minerals`|:black_small_square:`Substrate`  
@@ -42,7 +42,7 @@ Nearly all converters that MKS uses gradually consume `Machinery` (turning them 
 
 ### Nuclear Fuels:  
 ###:sparkle:`Uraninite`|:eight_spoked_asterisk:`EnrichedUranium`|:negative_squared_cross_mark:`DepletedFuel`|:clock11:`Plutonium-238`  
-Obtain `Uraninite` with a Drill, and Centrifuge for `EnrichedUranium` at a 1:1 ratio. Consume 3 Units `EnrichedUranium` in the Reactor to produce large amounts of `ElectricCharge`, 2 Units `DepletedFuel`, and 1 Unit of `XenonGas`.  The `DepletedFuel` can the be used in a Breeder converter to obtain more `EnrichedUranium` at 50% efficiency.  In contrast to this open-loop system, `Plutonium-238` can only be packed in at the start of a mission, is consumed over time, and produces power based on its remaining amount.
+Obtain `Uraninite` with a Drill, Centrifuge for `EnrichedUranium`.  Consume `EnrichedUranium` in the Reactor to produce large amounts of `ElectricCharge`, plus `DepletedFuel` & `XenonGas`.  The `DepletedFuel` can the be used in a Breeder converter to obtain more `EnrichedUranium`.  In contrast to this open-loop system, `Plutonium-238` can only be packed in at the start of a mission, is consumed over time, and produces power based on its remaining amount, but does not require any converters.
 
 ### Extraplanetary Launchpads/OSE Workshops:  
 If EPL is installed, 'MaterialKits' and 'SpecializedParts' replace other resources/pathways in the EPL production chain.  If OSE Workshop is installed, 'MaterialKits' can be made from `Ore` using that mod, and used to fabricate items in-situ with the Orbital or MK-V Workshop.
@@ -53,7 +53,7 @@ If EPL is installed, 'MaterialKits' and 'SpecializedParts' replace other resourc
 
 ### Converters
 
-A primary concept is the mod expanding use of vanilla KSP converters (Fuel into Electrical Charge) to produce a whole chain of materials and supplies from constituent materials.  The following parts have converters onboard: Mk-V Agriculture, Crusher, Power Pack, Smelter, and Workshop; OKS Aeroponics, Agriculture, Inflatable Workshop; Mk-III Fabricator, Nuke Processor, Refinery, and Sifter; MKS Aeroponics, and Power Distribution Unit.  An off-site spreadsheet of all converters is maintained [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing), and information is also available in each part's listing.
+A primary concept is the mod expanding use of vanilla KSP converter mechanic (such as ISRU or Fuel Cell) to produce a whole chain of materials and supplies from constituent materials.  The following parts have converters onboard: Mk-V Agriculture, Crusher, Power Pack, Smelter, and Workshop; OKS Aeroponics, Agriculture, Inflatable Workshop; Mk-III Fabricator, Nuke Processor, Refinery, and Sifter; MKS Aeroponics, and Power Distribution Unit.  An off-site spreadsheet of all converters is maintained [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing), and information is also available in each part's listing.
 
 ### Life Support Recyclers
 
@@ -86,7 +86,7 @@ UKS Kerbitat |0         |3
 
 
 ### Living and Working Spaces
-Despite having crew capacity, many parts are not built out for active living or working.  However, some parts are!  The effects of these are detailed more precisely under the Efficiency page, but boil down to having enough space for work and play to keep your Kerbals happy and productive.
+Despite having crew capacity, many parts are not built out for active living or working.  However, some parts are!  The effects of these are detailed more precisely under the [[Efficiency and Load]] page, but boil down to having enough space for work and play to keep your Kerbals happy and productive.
 
 Module Name     | Workspace|Living Space 
 ----------------|----------|-----
@@ -110,10 +110,7 @@ Part with Crew Capacity X|X/4|X/10
 
 It's hard to micromanage different resources across distinct base elements on a planet.  To that end, there are parts that allow you to automatically shuttle required resources between the places that need them, even if disconnected, so long as they are within a specific radius.  For more detailed information, click the Logistics link above.
 
-Currently you can use Planetary Logistics across the surface a body, Distribution Warehouses to locally pool resources amongst other Distribution Warehouses, Rovers to act as Resource Distributors, or just straight up scavenge what you need nearby without any need for special parts.
-
-#### Power Coupling (2 km, or 500m with MK-V Power-Pack)
-Any part with this module can automatically and wirelessly interface with your base's power network.  Note that the UKS Power Distribution Unit, MK-V Power-Pack, and Microwave Power Transceiver are the only parts which allow a Power Distribution Network to be created, and one is thus required for any such arrangement.  The range is also defined as originating from the Power Distributor.  Other Coupled parts include: MK-V 'Scout' Command Pod; Logistics Rover; MK-III Akademy, Fabricator, Nuclear Processer, Refiner, and Sifter; and MKS Aeroponics, Pioneer, and Kerbitat.  Stock parts updated to include this are the Fuel Cell Arrays.  
+Currently you can use Planetary Logistics across the surface a body, Distribution Warehouses to locally pool resources amongst other Distribution Warehouses, Rovers to act as Resource Distributors, or just straight up scavenge what you need nearby from Warehouses without any requirements.  You can also create a Power Distribution Network with specific parts.
 
 #### Repair (150 m)
 Some vessels need to be repaired with ReplacementParts, which wear out very slowly.  An autorepairing vessel will daily repair vessels within this range.
