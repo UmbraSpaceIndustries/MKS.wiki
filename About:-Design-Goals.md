@@ -42,3 +42,8 @@ As a result of the changes made by UKS to the EPL resource chain, you should onl
 
 ###OSE Workshop
 UKS supports [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-11-ose-workshop-kis-addon-v0130-20160426/), which uses Kerbal Inventory System (KIS) to make new parts off-world.
+
+#Historical Documents
+For those interested, the following are provided as a glimpse into initial planning and explanation work by RoverDude.  No guarantee is made as to their utility.
+[Catalog and Product Guide](https://docs.google.com/document/d/1vHIc5zvvkjuEILrF46pcRono2ztzUhAkDAQldvzoatk/edit)
+[Kolonization - Step-by-Step](https://docs.google.com/document/d/1KK6uJGFm98EjhU5RvbD5mnp4Sm0PtrwKdB2gGtZsTAE/edit#)
