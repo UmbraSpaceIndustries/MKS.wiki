@@ -1,6 +1,6 @@
 #Part Inventory
 
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5.  And is being updated to 0.40.2!_
 
 * [Overview](#overview)
 * [USI Life Support](#usi-ls)
