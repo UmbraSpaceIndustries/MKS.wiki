@@ -10,7 +10,7 @@ Example: If your base is running out of life support, just drop a box of stuff n
 
 ## Resource Distribution (2 km)
 
-Sometimes you need stuff from far away. Even without dedicated storage of their own, these vessels can relay resources between parts within range so long as they are piloted. Qualifying rover parts include the small Logistics Rover, the Karibou Expedition Rover cockpit, and the surface Pioneer Module. 
+Sometimes you need stuff from far away. Even without dedicated storage of their own, these vessels can relay resources between parts within range so long as they are piloted. Qualifying rover parts include the Karibou Expedition Rover cockpit, and the surface Pioneer Module. (also the the small Logistics Rover which is now deprecated) 
 
 Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in range of both, and resources will flow automatically to the ship that needs them.
 
