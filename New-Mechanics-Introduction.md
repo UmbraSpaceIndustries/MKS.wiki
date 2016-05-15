@@ -57,7 +57,7 @@ A primary concept is the mod expanding use of vanilla KSP converter mechanic (su
 
 ### Life Support Recyclers
 
-When used with USI-LS, TAC-LS, or on its own, the proper modules can be used to reduce `Supplies` consumption for a number of Kerbals by a percentage, as long as they are fed with `ElectricCharge`.  The following modules have recycling components.  The Kerbitat is special in that it reduces `Supplies` consumption by an astounding 90%, but consumes water to do so.  These stack.  In a future update, Life Support will need 'ReplacementParts' to continue functioning.
+When used with USI-LS, TAC-LS, or on its own, the proper modules can be used to reduce `Supplies` consumption for a number of Kerbals by a percentage, as long as they are fed with `ElectricCharge`.  The following modules have recycling components.  The Kerbitat is special in that it reduces `Supplies` consumption by an astounding 90%, but consumes water to do so.  These stack.  Life Support will gradually consume 'ReplacementParts' to continue functioning.
 
 Name            | Kerbals  |% Recycled 
 ----------------|----------|-----
