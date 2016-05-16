@@ -1,8 +1,13 @@
+__Editor's Note: While this page is 0.40.3 updated and accurate, it is not COMPLETE.  If anyone has graphic design experience and can contribute flowcharts, please speak up in the [thread](http://forum.kerbalspaceprogram.com/threads/79588).  A mathematical representation of all converters is currently maintained off-site [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing).-SirReality__
+
+
+
 * [Resource Conversion Flowcharts](#conversion)
     * [Life Support](#conversion-ls)
 
----
 
+
+---
 ## <a name="conversion" />Resource Conversion Flowcharts
 Resource conversion is accomplished through a variety of [[UKS MK-II|MK II – Life Support]], [[UKS MK-III|MK-III – Refining-and-Manufacturing]], and [[UKS MK-V|MK V – Exploration]] modules. Details of each module can be found on the respective pages. 
 
