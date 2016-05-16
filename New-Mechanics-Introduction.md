@@ -174,13 +174,12 @@ Note that this only lists parts included in the MKS release; USI Life-Support Pa
 
 ###Tier 4
 - **Advanced Exploration**: Mk-III "UKS Training Akademy"  
-- **Specialized Construction**: Mk-III "UKS Industrial Regolith Sifter", "UKS Mobile Refinery", "UKS Nuclear Fuel Processor"; Mk-II "UKS Kerbitat"s, "UKS Power Distribution Unit", "UKS Aeroponics Module"s; "UKS Orbital Workshop", UKS Mobile Launch Platform, UKS Orbital Shipyard
+- **Specialized Construction**: Mk-III "UKS Industrial Regolith Sifter", "UKS Mobile Refinery", "UKS Nuclear Fuel Processor"; Mk-II "UKS Kerbitat"s, "UKS Power Distribution Unit", "UKS Aeroponics Module"s; "UKS Orbital Workshop", "UKS Mobile Launch Platform", "UKS Orbital Shipyard", "Portable Strip Miner"
 
 ###Tier 5
 - **Advanced MetalWorks**: Mk-III "UKS Fabrication Module"
 
 ###Tier 6
-- **Advanced Science Tech**: Portable Strip Miner*, Industrial Strip Miner, MEU 250/500/750 Drills  
-*= Confirmed by RoverDude to be a mistake, will be moved lower in next release.
+- **Advanced Science Tech**: Industrial Strip Miner, MEU 250/500/750 Drills  
 
 
