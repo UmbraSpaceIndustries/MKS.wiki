@@ -23,3 +23,21 @@ MK-V Agriculture|64,800|48.6|43.2|5.4||216|0.216
 OKS Agriculture|129,600|9.72|8.64|10.8||216|0.432
 UKS Aeroponics|259,200|54||0.54|108||0.0216
 
+#Raw Materials
+Life support can only last so long without new materials brought in.  If you have a distant base (or are just too lazy to mount resupply missions), you'll need to extract raw materials at the base site.  While not technically converters, these items convert the ground under your Kerbals' feet into useful ingredients, based directly on the local concentration at that site.  The portable Strip-Miner will be your first unlock in this area, with all others unlocking simultaneously later.
+
+Note that this table is transposed with parts on the top, and resources descending, for ease of readability.
+
+
+Resource|MEU-250|MEU-500|MEU-750|Strip-Miner
+---|---|---|---|---
+Water|||Y|
+Dirt|Y|||Y
+Hydrate|Y
+Gypsum|Y
+Uraninite||Y
+MetallicOre||Y
+Mineral|||Y|
+Substrate||Y
+RareMetals||Y
+ExoticMinerals|||Y|
