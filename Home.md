@@ -30,7 +30,7 @@ You've made the right choice in coming here for information!  This wiki will hel
     * Kolony Equipment
     * Kontainers 
     * Reactors
-    * Life Support
+    * [Life Support](https://github.com/BobPalmer/MKS/wiki/Parts:-USI-LS)
 
 
 
