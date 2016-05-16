@@ -63,7 +63,7 @@ Things to look for in a site
 Several options are provided for the extraction of UKS resources:
 
 ### Portable and Industrial Strip Miners
-Sometimes, you just need to move some kerbin.  These will allow you to excavate dirt from the body's surface, at a speed dependent on concentration at that location.  This dirt can then be used either to grow more supplies, or used in a Sifter to extract the other resources present on that body as a whole.  The Portable Strip Miner has the advantage of being unlocked earlier, and so allows you to get something up from the ground on your early bases. __Please note the portable Strip Miner is currently [bugged](https://github.com/BobPalmer/MKS/issues/877) to unlock with the Industrial Strip Miner__
+Sometimes, you just need to move some kerbin.  These will allow you to excavate dirt from the body's surface, at a speed dependent on concentration at that location.  This dirt can then be used either to grow more supplies, or used in a Sifter to extract the other resources present on that body as a whole.  The Portable Strip Miner has the advantage of being unlocked earlier, and so allows you to get something up from the ground on your early bases.
 
 
 ### <a name="mks_drill" />MEU-X50 Drills 
