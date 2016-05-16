@@ -1,0 +1,15 @@
+#Converters
+
+Whenever a part changes one resource into another, it's using a converter.  Some have only one, while some have up to three.  This page will explain all the different converters, and help you understand their relationships.  For an at-a-glance mathematical reference, please see [this sheet](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing) maintained by SirReality off-site.
+
+##Life Support
+Some converters will help your Kerbals live longer by making `Supplies` for them - either from their waste `Mulch` or with fresh `Substrate` and `Water`, but always needing `Fertilizer`.  The charts below summarizes the parts capable of this reaction.  For Reference, Kerbals themselves convert 0.00075 `Supplies` into `Fertilizer` each second (or 16.2 per 6-hour day).
+
+Part|Converter|-EC|+Supplies|-Mulch|-Fertilizer|-Substrate|-Water|-Dirt|Machinery->Recyclables   
+---|---|---|---|---|---|---|---|---|--- |--- 
+Nom-O-Matic 5000|Agroponics|5|0.001275|0.001125|0.00015
+Nom-O-Matic 25000|Agroponics|20|0.0051|0.0045|0.0006
+MK-V Agriculture|Agroponics|-3|+0.00225|-0.0020|-0.00025|||-0.01|-0.00001
+OKS Agriculture|Agroponics|6|0.00045|0.00040|0.0005|||0.01|0.00002
+OKS Aeroponics|Cultivator|12|0.00250||0.000025|0.005|0.005||0.000001
+
