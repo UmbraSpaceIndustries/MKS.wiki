@@ -46,7 +46,7 @@ RareMetals||Y
 ExoticMinerals|||Y|
 
 ##Intermediate Processing
-Whether you are Sifting, Crushing, Refining, or Smelting, you have to do something to those Raw Materials to make them usable.  Note that these are entirely intermediate steps - the product here will not be final!  In all cases, the Mk-III will yield 10x the finished product at 1/10th the machinery use.
+Whether you are Crushing and Sifting (for Fertilizer/Water/Raw Materials), or Refining & Smelting (for Metals/Chemical/Polymers), you have to do something to those Raw Materials to make them usable in your production line.  In all cases, the Mk-III will yield 10x the finished product at 1/10th the machinery use.
 
 ###Sifting and Crushing  
 Part|Converter|-EC|+Fertilizer|+Water|+Raw Materials*|-Gypsum|-Hydrates|-Dirt|-Machinery**   
@@ -66,7 +66,19 @@ Part|Converter|-EC|+Metals|+Chemicals|+Polymers|-Metallic Ore|-Minerals|-Substra
 MK-V Smelt-O-Matic|Metals|3|0.025|||2.5|||0.00001
 MK-V Smelt-O-Matic|Chemicals|3||0.025|||2.5||0.00001
 MK-V Smelt-O-Matic|Polymers|3|||0.025|||2.5|0.00001
-MK-III Mobile Refinery|Metals|3|0.25|||2.5|||0.000001
-MK-III Mobile Refinery|Chemicals|3||0.25|||2.5||0.000001
-MK-III Mobile Refinery|Polymers|3|||0.25|||2.5|0.000001
+MK-III Mobile Refinery|Metals|18|0.25|||2.5|||0.000001
+MK-III Mobile Refinery|Chemicals|18||0.25|||2.5||0.000001
+MK-III Mobile Refinery|Polymers|18|||0.25|||2.5|0.000001
 \*=Also produces equal amount of Recyclables.
+
+##Industrial Production
+Here is where you take your processed intermediates, and transform them into final usable products!  These machines  create the SecializedParts, MaterialKits, and Machinery that will make your base last for the ages, and can even use your accumulated Recyclables!
+  
+Part|Converter|EC|Specialized Parts|Material Kits|Machinery|Recyclables|Metals, Chemicals, Polymers|Rare Metals & Exotic Minerals|-Machinery*  
+---|---|---|---|---|---|---|---|---|---|---  
+MK-V or OKS Workshop|Material Kits|-3||2.835|||-0.25||-0.00001
+MK-V or OKS Workshop|Machinery|-3|-0.1||1||-0.3||
+MK-III Fabrication|Specialized Parts|-12|1|||||-0.5|-0.000001
+MK-III Fabrication|Recycler|0.1||||-1|0.3||-0.000001
+\*=Also produces equal amount of Recyclables.
+
