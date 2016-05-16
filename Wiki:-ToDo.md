@@ -3,7 +3,7 @@ This page serves to organize, assign, and prioritize the writing of the wiki its
 
 * Pages To Create
     * Wear, Tear, & Repair
-    * Converters page (Got this - SirR) (NOTE: "Portable Strip Miner" needs to be correctly placed in CTT & bug note removed)
+
     * Parts: Kolony Equipment (parts in the USI/Kolonization folder)
     * Parts: Kontainers (in USI/Kontainers)
     * Parts: Reactors (in USI/ReactorPack)
@@ -11,5 +11,7 @@ This page serves to organize, assign, and prioritize the writing of the wiki its
 * Things to create
     * Resource converter flowcharts (anybody have graphic design skills?)
     * Good Tutorial
+* Pages to Edit
+    * Parts:"Portable Strip Miner" needs to be correctly placed in CTT & bug note removed)
 
 If you feel you can contribute to this wiki, please feel free to edit this page, and use it as a communication method.
