@@ -13,3 +13,13 @@ MK-V Agriculture (Agroponics)|3|0.00225|0.0020|0.00025||0.01|0.00001
 OKS Agriculture (Agroponics)|6|0.00045|0.00040|0.0005||0.01|0.00002
 OKS Aeroponics (Cultivator)|12|0.00250||0.000025|0.005||0.000001
 
+And here's that same chart in daily use:  
+
+Part|-EC|+Supplies|-Mulch|-Fertilizer|-Substrate & Water|-Dirt|Machinery-> Recyclables   
+---|---|---|---|---|---|---|---|---|---|--- 
+Nom-O-Matic 5000|108,000|27.54|24.3|3.24
+Nom-O-Matic 25000|432,000|110.6|97.2|12.96
+MK-V Agriculture|64,800|48.6|43.2|5.4||216|0.216
+OKS Agriculture|129,600|9.72|8.64|10.8||216|0.432
+OKS Aeroponics|259,200|54||0.54|108||0.0216
+
