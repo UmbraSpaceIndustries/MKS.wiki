@@ -1,6 +1,6 @@
 # Workload Efficiency and Load of UKS Modules
 
-_This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2.
+This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2.
 
 * [Overview](#overview)
 * [A primer on Factors affecting the workload efficiency of converter modules](#primer)
@@ -47,7 +47,7 @@ Some factors have a higher impact than others. A (!) or (!!) mark factors that h
 * Kerbals stationed in this module (contribute XPRating * JobRating *Happiness) (!!)
 * Kerbals stationed on this vessel (contribute XPRating * JobRating *Happiness/10)
 * The Experience of each Kerbal on this vessel (level/2, or 0.1 if level 0) (!)
-* The Job of each Kerbal on this vessel (Pilot 0.5 < Scientist 1.0 < Engineer 1.5) (!)
+* The Job of each Kerbal on this vessel (Pilot 0.5 < hobo 1.0 < Engineer 1.5) (!)
 * Sum of Livingspaces of all vessels within 100m (up to 1.5x Kerbal Crew)
 * Sum of CrewCapacities of all vessels within 100m (adds 1 Livingspaces per 10 Capacity)
 * Sum of Kerbals in all vessels within 100m (need 5 total to not be lonely)
@@ -65,11 +65,11 @@ Critical stuff to keep in mind
 
 ---
 ## <a name="crewEfficiency">Workload Efficiency Due to Living Space and Crew Composition
-Each Kerbal has an experience level from 0 to 5 (number of stars next to them) and a profession which carries a multiplier of 1.5 for engineers, 1.0 for scientists, 0.5 for pilots. Tourists provide no value. Career factor is ½ their level (using 0.5 for level 0) times the value of their profession, with a minimum value of 0.05 given to level 0 pilots.
+Each Kerbal has an experience level from 0 to 5 (number of stars next to them) and a profession which carries a multiplier of 1.5 for engineers, 1.0 for hobos, 0.5 for pilots. Tourists provide no value. Career factor is ½ their level (using 0.5 for level 0) times the value of their profession, with a minimum value of 0.05 given to level 0 pilots.
 
 Examples:
 * Level 5 engineer would have a career factor of ½ * 5 * 1.5 = 3.75. 
-* Level 3 scientist would have a career factor of ½ * 3 * 1.0 = 1.5. 
+* Level 3 hobo would have a career factor of ½ * 3 * 1.0 = 1.5. 
 * Level 4 pilot would have a career factor of ½ * 4 * 0.5 = 1.0. 
 
 Kerbals have a happiness factor which is the simple ratio of the amount of living space divided by number of Kerbals in the entire Kolony (livingSpace / kolonyCrew). Living space and workspace are different measurements and separate from capacity. The only modules with living space are the OKS Habitation Ring with living space for 10, and the MK-V Inflatable Habitation Module with living space for 4 _(currently not working)_. Each 10 of Crew Capacity also provides 1 Living Space.  Minimum happiness is 0.5 and maximum is 1.5.
@@ -85,14 +85,14 @@ The effectiveness modifier for a given Kerbal is the product of their career fac
 
 Examples:
 * Level 5 engineer on the first station would have an effectiveness modifier of 3.75 * 1.25 = 4.6875 
-* Level 3 scientist on the base would have an effectiveness modifier of 1.5 * 0.57 = 0.855 
+* Level 3 hobo on the base would have an effectiveness modifier of 1.5 * 0.57 = 0.855 
 * Level 4 pilot on the last station would have an effectiveness modifier of 1.0 * 1.5 = 1.5 
 
 The first efficiency variable _moduleCrewEff_ (k) expressed above is the sum of Kerbal effectiveness modifiers for the Kerbals manning that particular module.
 
 Examples:
 * Module has only the engineer staffing it, that module would have a _moduleCrewEff_ value of 4.6875 
-* Module has both the scientist and pilot staffing it, that module would have a _moduleCrewEff_ value of 1.5 + 0.855 = 2.355. It is rounded to an integer only for display purposes.
+* Module has both the hobo and pilot staffing it, that module would have a _moduleCrewEff_ value of 1.5 + 0.855 = 2.355. It is rounded to an integer only for display purposes.
 
 The last display variable _vesselCrewEff_ (c) expressed above is the sum of Kerbal effectiveness modifiers for all Kerbals on the vessel. For example, if our three Kerbals above were on the base with happiness 0.57, all modules on the vessel would have a _vesselCrewEff_ value of (3.75 + 1.5 + 1.0) * 0.57 = 3.5625. This is 1/10 as good as directly manning the module, but is counted for every module.  This is again rounded to an integer for display purposes.
 
@@ -123,7 +123,7 @@ With these 5 variables we can begin to calculate the workload efficiency of a gi
 ### <a name="workloadEfficiencyEx">Workload Efficiency Example
 Let's assume the following station crew:
 * Level 5 engineer with an effectiveness modifier of 3.75
-* Level 3 scientist with an effectiveness modifier of 1.5
+* Level 3 hobo with an effectiveness modifier of 1.5
 * Level 4 pilot with an effectiveness modifier of 1.0
 
 _vesselCrew_ = 3
@@ -131,7 +131,7 @@ _vesselCrew_ = 3
 And the following station design (OKS):
 * OKS Kerbitat (2 capacity, 0 workspace, 0 living space)
 * OKS Aeroponics Module (2 capacity, 2 workspace, 0 living space, 1 converters: cultivator)
-* OKS Agricultural Module (4 capacity, 0 workspace, 0 living space, 1 converters: agroponics, 1* Skill Scientist)
+* OKS Agricultural Module (4 capacity, 0 workspace, 0 living space, 1 converters: agroponics, 1* Skill hobo)
 * OKS Workspace Module (2 capacity, 4 workspace, 0 living space, 0 converters)
 * OKS Habitation Ring (10 capacity, 0 workspace, 10 living space, 0 converters)
 * PDU (2 capacity, 0 workspace, 0 living space, 1 converter: reactor)
@@ -145,12 +145,12 @@ _livingSpace_ = 10 + (24 * 0.1) = 12.4
 
 Happiness modifier is then 12.4 / 3 = 4.13, limited to 1.5. Having only 3/5 required Kerbals to combat loneliness drops this to 0.9.  Our crew would therefore have the following effectiveness modifiers:
 * Level 5 engineer with an effectiveness modifier of 3.75 * 0.9 = 3.375
-* Level 3 scientist with an effectiveness modifier of 1.5 * 0.9 = 1.35
+* Level 3 hobo with an effectiveness modifier of 1.5 * 0.9 = 1.35
 * Level 4 pilot with an effectiveness modifier of 1.0 * 0.9 = 0.9
 
 _vesselCrewEff_ = 3.375 + 1.35 + 0.9 = 5.625
 
-Scenario 1: The scientist is manning the Aeroponics Module and the Inflatable Agricultural Module is **not** inflated. Only the cultivator in the Aeroponics Module is operating and no other converters are running.
+Scenario 1: The hobo is manning the Aeroponics Module and the Inflatable Agricultural Module is **not** inflated. Only the cultivator in the Aeroponics Module is operating and no other converters are running.
 
 _converters_ = 1
 _moduleCrewEff_ = 1.35
