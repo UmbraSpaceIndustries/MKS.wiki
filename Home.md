@@ -24,9 +24,9 @@ You've made the right choice in coming here for information!  This wiki will hel
 * [[Configuration]]: Tailor your experience!
 * [[Mod Support]]
 * Parts
-    * [MK-II aka 'Duna' Class](https://github.com/BobPalmer/MKS/wiki/MK-II-%E2%80%93-Life-Support)
-    * [MK-III Class](https://github.com/BobPalmer/MKS/wiki/MK-III-%E2%80%93-Refining-and-Manufacturing)
-    * [MK-V aka 'Ranger' Class](https://github.com/BobPalmer/MKS/wiki/MK-V-%E2%80%93-Exploration)
+    * [MK-II aka 'Duna' Class](https://github.com/BobPalmer/MKS/wiki/Parts:-MK-II)
+    * [MK-III Class](https://github.com/BobPalmer/MKS/wiki/Parts:-MK-III)
+    * [MK-V aka 'Ranger' Class](https://github.com/BobPalmer/MKS/wiki/Parts:-MK-V)
     * Kolony Equipment
     * Kontainers 
     * Reactors
