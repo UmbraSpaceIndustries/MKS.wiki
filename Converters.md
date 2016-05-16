@@ -74,7 +74,7 @@ MK-III Mobile Refinery|Polymers|18|||0.25|||2.5|0.000001
 ##Industrial Production
 Here is where you take your processed intermediates, and transform them into final usable products!  These machines  create the SecializedParts, MaterialKits, and Machinery that will make your base last for the ages, and can even use your accumulated Recyclables!
   
-Part|Converter|EC|Specialized Parts|Material Kits|Machinery|Recyclables|Metals, Chemicals, Polymers|Rare Metals & Exotic Minerals|-Machinery*  
+Part|Converter|EC|Specialized Parts|Material Kits|Machinery|Recyclables|Metals, Chemicals, Polymers|Rare Metals & Exotic Minerals|Machinery*  
 ---|---|---|---|---|---|---|---|---|---|---  
 MK-V or OKS Workshop|Material Kits|-3||2.835|||-0.25||-0.00001
 MK-V or OKS Workshop|Machinery|-3|-0.1||1||-0.3||
@@ -82,3 +82,12 @@ MK-III Fabrication|Specialized Parts|-12|1|||||-0.5|-0.000001
 MK-III Fabrication|Recycler|0.1||||-1|0.3||-0.000001
 \*=Also produces equal amount of Recyclables.
 
+##Nuclear Power
+If your solar panels aren't satisfying your requirements, and you have entirely too many shiny rocks building up, this is where you come to for reliable, large power!  By running 3 units of mined Uraninite through a Centrifuge, you get an equal 3 Units of EnrichedUranium.  Put that in an MKS Power Distributor and you not only get a lot of power, but 2 units of DepletedFuel and 1 unit of Xenon gas.  Finally, those 2 units of DepletedFuel can be put into the Breeder reactor to get 1 Unit of Enriched Uranium, ready to enter the cycle again!  Note that none of this touches upon Plutonium-238's use in the MK-V Power-Pack, which is nonrefuelable, nonreusable, and is consumed over time.
+
+Part|Converter|EC|Uraninite|Enriched Uranium|Depleted Fuel|Xenon Gas|Machinery* 
+---|---|---|---|---|---|---|---|  
+MK-III Nuclear Fuel Processor|Centrifuge|-6|-0.00085|+0.00085|||-0.000001
+MK-III Nuclear Fuel Processor|Breeder|-18||+0.000425|-0.00085||-0.000001
+MKS Power Distribution Unit|Reactor|+30||-0.00000012|+0.00000008|+0.00000004
+\*=Also produces equal amount of Recyclables.
