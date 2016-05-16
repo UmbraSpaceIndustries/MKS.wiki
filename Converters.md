@@ -5,23 +5,26 @@ Whenever a part changes one resource into another, it's using a converter.  Some
 ##Life Support
 Some converters will help your Kerbals live longer by making `Supplies` for them via multiple methods, but always needing `Fertilizer`.  Nom-O-Matics directly back-convert `Mulch` into `Supplies`, Agriculture/Agriponics use `Dirt` and `Machinery`, while Aeroponics uses `Substrate`, `Water`, and `Machinery`.  The charts below details the parts capable of these reactions.  For Reference, Kerbals themselves convert 0.00075 `Supplies` into `Fertilizer` each second (or 16.2 per 6-hour day).
 
-Part|-EC|+Supplies|-Mulch|-Fertilizer|-Substrate & Water|-Dirt|Machinery-> Recyclables   
+Part|-EC|+Supplies|-Mulch|-Fertilizer|-Substrate & Water|-Dirt|-Machinery*   
 ---|---|---|---|---|---|---|---|---|--- |--- 
 Nom-O-Matic 5000|5|0.001275|0.001125|0.00015
 Nom-O-Matic 25000|20|0.0051|0.0045|0.0006
 MK-V Agriculture|3|0.00225|0.0020|0.00025||0.01|0.00001
 OKS Agriculture|6|0.00045|0.00040|0.0005||0.01|0.00002
 UKS Aeroponics|12|0.00250||0.000025|0.005||0.000001
+*=Also produces equal amount of Recyclables.
 
 And here's that same chart in daily use:  
 
-Part|-EC|+Supplies|-Mulch|-Fertilizer|-Substrate & Water|-Dirt|Machinery-> Recyclables   
+Part|-EC|+Supplies|-Mulch|-Fertilizer|-Substrate & Water|-Dirt|-Machinery   
 ---|---|---|---|---|---|---|---|---|---|--- 
 Nom-O-Matic 5000|108,000|27.54|24.3|3.24
 Nom-O-Matic 25000|432,000|110.6|97.2|12.96
 MK-V Agriculture|64,800|48.6|43.2|5.4||216|0.216
 OKS Agriculture|129,600|9.72|8.64|10.8||216|0.432
 UKS Aeroponics|259,200|54||0.54|108||0.0216
+*=Also produces equal amount of Recyclables.
+
 
 #Raw Materials
 Life support can only last so long without new materials brought in.  If you have a distant base (or are just too lazy to mount resupply missions), you'll need to extract raw materials at the base site.  While not technically converters, these items convert the ground under your Kerbals' feet into useful ingredients, based directly on the local concentration at that site.  The portable Strip-Miner will be your first unlock in this area, with all others unlocking simultaneously later.
@@ -41,3 +44,29 @@ Mineral|||Y|
 Substrate||Y
 RareMetals||Y
 ExoticMinerals|||Y|
+
+##Intermediate Processing
+Whether you are Sifting, Crushing, Refining, or Smelting, you have to do something to those Raw Materials to make them usable.  Note that these are entirely intermediate steps - the product here will not be final!  In all cases, the Mk-III will yield 10x the finished product at 1/10th the machinery use.
+
+###Sifting and Crushing  
+Part|Converter|-EC|+Fertilizer|+Water|+Raw Materials*|-Gypsum|-Hydrates|-Dirt|-Machinery**   
+---|---|---|---|---|---|---|---|---|---  
+MK-V Crush-O-Matic|Fertilizer|3|0.025|||2.5|||0.00001 
+MK-V Crush-O-Matic|Water|3||0.025|||2.5||0.00001  
+MK-V Regolith Sifter|Sifter|3|||Y|||10
+MK-III Industrial Regolith Sifter|Fertilizer|18|0.25|||2.5|||0.000001 
+MK-III Industrial Regolith Sifter|Water|18||0.25|||2.5||0.000001
+MK-III Industrial Regolith Sifter|Sifter|18|||Y|||20|0.000001
+\*=Provides resources based on planet average, if that resource is >2.5% globally  
+\*\*=Also produces equal amount of Recyclables.
+
+###Refining and Smelting
+Part|Converter|-EC|+Metals|+Chemicals|+Polymers|-Metallic Ore|-Minerals|-Substrate|-Machinery*   
+---|---|---|---|---|---|---|---|---|---  
+MK-V Smelt-O-Matic|Metals|3|0.025|||2.5|||0.00001
+MK-V Smelt-O-Matic|Chemicals|3||0.025|||2.5||0.00001
+MK-V Smelt-O-Matic|Polymers|3|||0.025|||2.5|0.00001
+MK-III Mobile Refinery|Metals|3|0.25|||2.5|||0.000001
+MK-III Mobile Refinery|Chemicals|3||0.25|||2.5||0.000001
+MK-III Mobile Refinery|Polymers|3|||0.25|||2.5|0.000001
+\*=Also produces equal amount of Recyclables.
