@@ -59,7 +59,7 @@ An off-site matrix combining Livingspaces, Workspaces, Habitation, and Life Supp
 Kerbals are social creatures at heart.  Unless there are 5+ Kerbals at a Kolony (within 100m, including the vessel itself), the Kerbals that ARE there will get lonely and less productive.  Their overall efficiency will be multiplied by 20% * (# of kerbals).  If there are NO Kerbals present, your AI system will be interminably lonely, and no UKS converters will function!
 
 ##Synergy
-Some parts or modules are greatly aided by having another part nearby to work with.  As long as the primary part has a synergy part within 500m, its own efficiency will be boosted without any work on the synergy part required.  There is no limit to the Efficiency boost provided in this way.  These boosts are also listed on relevant part entries, but are collected here for ease-of-reference.
+Some parts or modules are greatly aided by having another part nearby to work with.  As long as the primary part has an efficiency part within 500m, its own efficiency will be boosted automatically.  There is no limit to the Efficiency boost provided in this way.  These boosts are also listed on relevant part entries, but are collected here for ease-of-reference.
 
 Primary Part|Efficiency Part|Boost
 ---|---|---
@@ -76,10 +76,6 @@ OKS Aeroponics|OKS Agriculture|+500%
 OKS Aeroponics|Nom-O-Matic 25000|+400%
 MKS Aeroponics|MK-V Agriculture|+200%
 MKS Aeroponics|Nom-O-Matic 25000|+400%
-
-
-
-
 
 
 ##Further Design
