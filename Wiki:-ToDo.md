@@ -8,7 +8,5 @@ This page serves to organize, assign, and prioritize the writing of the wiki its
     * Parts: Reactors (in USI/ReactorPack)
 * Things to create
     * Resource converter flowcharts (anybody have graphic design skills?)
-* Pages to Edit
-    * Parts:"Portable Strip Miner" needs to be correctly placed in CTT & bug note removed)
 
 If you feel you can contribute to this wiki, please feel free to edit this page, and use it as a communication method.
