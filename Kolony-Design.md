@@ -53,6 +53,8 @@ MK-III Refinery|5|0
 MK-III Sifter|5|0 
 Part with Crew Capacity X|X/4|X/10
 
+##Further Design
+If you've satisfied all the requirements above, you should have a Kolony full of happy efficient Kerbals for a long time.  If you want more, check out [[Converters]] to see how to start up off-world industry, [[Efficiency and Load]] for a lot of math behind how to make your base more productive, or [[Logistics]] to link multiple bases together.
 An off-site matrix combining Livingspaces, Workspaces, Habitation, and Life Support Recycling for all relevant parts is located [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing) under the 'Spaces' sheet.
 
 ##Loneliness
