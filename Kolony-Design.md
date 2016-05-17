@@ -1,7 +1,7 @@
-As MKS can seem to throw a lot at the player, this guide will serve as an introduction to the basic requirements of an off-world Kolony.
+No matter what kind of Kolony you're developing, they all need certain things.  This page will tell you how to design a Kolony to satisfy your Kerbal's basic needs to be satiated, comfortable, efficient, and happy.
 
 ##Supplies
-Kerbals need to eat. You may be tempted to simply pack many tons of Supplies, but this turns out to be suboptimal for longer missions. Instead, pack a small amount of supplies, and use the produced mulch in a greenhouse with fertilizer! Each unit of fertilizer is worth NINE supplies, as long as your greenhouses have enough throughput.  In this way, you only pack enough supplies to last until you can deploy the greenhouse, and use the rest of the mass for Fertilizer.  It's also a good idea to pack in a strong Life Support Recycler, as that will reduce the demand greatly.
+Kerbals need to eat. You may be tempted to simply pack many tons of Supplies, but this turns out to be suboptimal for longer missions. Instead, pack a small amount of supplies, and use the produced mulch in a greenhouse with fertilizer! Each unit of fertilizer is worth NINE supplies, as long as your greenhouses have enough throughput.  In this way, you only pack enough supplies to last until you can deploy the greenhouse, and use the rest of the mass for Fertilizer.  Check out [Life Support Converters](https://github.com/BobPalmer/MKS/wiki/Converters#life-support) to see what size of greenhouse is good for your Kolony, and [[Life Support]] for a general overview.  It's also a good idea to pack in a strong Life Support Recycler, as that will reduce the demand greatly. These recyclers also stack! 
 
 Name            | Kerbals  |% Recycled 
 ----------------|----------|-----
@@ -19,7 +19,7 @@ UKS Kerbitat |5         |90*
 ##Habitation
 _Note: this only applies to installs including USI-LS._
 
-Even if properly fed, Kerbals can get cabin-fever or homesickness.  In order to prevent them from getting homesick, you can station them (even briefly) in a well-built vessel designed for Habitation.  A Kerbal will not enjoy spending more time in a single vessel than it is rated for.  You can help them by transferring them to a new vessel - even if just stretching their legs in the rover and returning!  A Kerbal will also count down how long until they get homesick.  If they are away longer than the *BEST* Habitation rating they've ever seen, they will become homesick.  This value never resets until they return to Kerbin.
+Even if properly fed, Kerbals can get cabin-fever or homesickness.  A Kerbal will not enjoy spending more time in a single vessel than it is rated for.  You can help them by transferring them to a new vessel - even if just stretching their legs in the rover and returning!  A Kerbal will also count down how long until they get homesick.  If they are away longer than the *BEST* Habitation rating they've ever seen, they will become homesick.  This value never resets until they return to Kerbin.
 
 Name            | Extra Habitation Rating (Kerbal-Months) |Hab Multiplier 
 ----------------|----------|-----
@@ -33,7 +33,7 @@ Any part with crew capacity X|X|0
 Note: Hab Multipliers stack additively (two Kerbitats will give +600%, not +900%).
 
 ##Spaces
-So now your Kerbals are fed, and aren't getting homesick in LKO.  In order for them to be good at whatever job you give them, they're going to need space to work, and space to live in.  These are both separate from the Hab-Rating, even though large Crew Capacity will help all of them.  Workspaces are only counted in individual vessels, while Living Spaces are counted from the entire Kolony (within 100m).
+So now your Kerbals are fed, and aren't getting homesick in LKO.  In order for them to be good at whatever job you give them, they're going to need space to work, and space to live in.  These are both separate from the Hab-Rating, even though large Crew Capacity will help all of them.  Workspaces are only counted in individual vessels, while Living Spaces are counted from the entire Kolony (within 100m).  In either case, Kerbals like to have one space of each type per crew, and can benefit from up to 3x that in Workspace and 1.5x that in Livingspace.
 
 Module Name     | Workspace|Living Space 
 ----------------|----------|-----
