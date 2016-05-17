@@ -58,6 +58,30 @@ An off-site matrix combining Livingspaces, Workspaces, Habitation, and Life Supp
 ##Loneliness
 Kerbals are social creatures at heart.  Unless there are 5+ Kerbals at a Kolony (within 100m, including the vessel itself), the Kerbals that ARE there will get lonely and less productive.  Their overall efficiency will be multiplied by 20% * (# of kerbals).  If there are NO Kerbals present, your AI system will be interminably lonely, and no UKS converters will function!
 
+##Synergy
+Some parts or modules are greatly aided by having another part nearby to work with.  As long as the primary part has a synergy part within 500m, its own efficiency will be boosted without any work on the synergy part required.  There is no limit to the Efficiency boost provided in this way.  These boosts are also listed on relevant part entries, but are collected here for ease-of-reference.
+
+Primary Part|Efficiency Part|Boost
+---|---|---
+MK-III Mobile Refinery|MK-V Smelter|+100%
+MK-III Mobile Refinery|MK-V Sifter|+100%
+MK-III Mobile Refinery|OKS Workspace|+100%
+MK-III Fabricator|MK-V Workshop|+100%
+MK-III Fabricator|OKS Workspace|+100%
+MK-III Sifter|MK-V Smelter|+100%
+MK-III Sifter|MK-V Sifter|+100%
+MK-III Sifter|MK-V Crusher|+100%
+MK-III Sifter|OKS Workspace|+100%
+OKS Aeroponics|OKS Agriculture|+500%
+OKS Aeroponics|Nom-O-Matic 25000|+400%
+MKS Aeroponics|MK-V Agriculture|+200%
+MKS Aeroponics|Nom-O-Matic 25000|+400%
+
+
+
+
+
+
 ##Further Design
 If you've satisfied all the requirements above, you should have a Kolony full of happy efficient Kerbals for a long time.  If you want more, check out [[Converters]] to see how to start up off-world industry, [[Efficiency and Load]] for a lot of math behind how to make your base more productive, or [[Logistics]] to link multiple bases together.
 
