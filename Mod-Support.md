@@ -51,19 +51,7 @@ UKS comes with a MM-config [file that adjusts all converters](http://forum.kerba
 However you will need to bring your own storage containers.  
 In order to store TAC-LS resources in UKS modules, you have to change them with [MM-configs](http://forum.kerbalspaceprogram.com/threads/55219).
 
-## [TweakScale](http://forum.kerbalspaceprogram.com/index.php?/topic/101540-105-tweakscale-v226jan-2-bugfix-release/)
-
-UKS comes with [no explicit TweakScale overrides](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2369750).
-
 #Incompatible
-
-## [FAR](http://forum.kerbalspaceprogram.com/threads/20451)
-
-FAR seems to cause troubles for [interoperability](http://forum.kerbalspaceprogram.com/threads/79588?p=2296869&viewfull=1#post2296869).
-
-## [RasterPropMonitor](http://forum.kerbalspaceprogram.com/index.php?/topic/105821-105-rasterpropmonitor-still-putting-the-a-in-iva-v0242-24-december-2015/)
-
-[RPM causes lag](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2388452) with the Karibou Rover.
 
 ## [SETI](http://forum.kerbalspaceprogram.com/threads/106130)
 
