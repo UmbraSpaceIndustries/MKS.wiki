@@ -52,11 +52,11 @@ Below is a nice step by step approach thanks to a post in the MKS thread from Ad
     * Land your base as close as you can to your rover.
 
 Things to look for in a site
+* Gypsum will alow you to indefinitely extend your life support.
 * Either `Ore` or `Karbonite` is essential if you want to launch again, since you'll need a supply of LFO.
-* `MetalicOre`, `Substrate`, & `Minerals`, in roughly equal quantities. All that matters is the lowest of the three, since that'll govern your production.
+* `MetalicOre`, `Substrate`, & `Minerals`, in roughly equal quantities. All that matters is the lowest of the three, since that'll govern your industrial production.
 * `Water`, `Uraninite` and a second fuel resource don't really matter at all, and can be ignored in your initial base.
 * Landing near (within 100 meters of) a biome border allows you to use proxy logistics to mine from 2 different biomes in one base. making a finding a high yield site easier/possible.
-
 
 ## <a name="extraction" />Resource Extraction
 
@@ -87,33 +87,32 @@ This is accurate as of Community Resource Pack (version 0.5.0)
 
 Resource      | Body & Situation     | Frequency   | Abundance    |Variance|Dispersal  
 --------------|----------------------|-------------|--------------|--------------|--------------  
-Water         | Kerbin Crust         | 100%        | 1-50          |20|3  
-Water         | Kerbin Water         | 100%        | 90            |0|3  
-Water         | Kerbin Atmosphere    | 100%        | 1-20          |10|3  
-Water         | Laythe Crust         | 100%        | 1-50          |20|3  
-Water         | Laythe Water         | 100%        | 10-90          |0|3  
-Water         | Laythe Atmosphere    | 100%        | 1-20          |10|3  
-Water         | Duna Poles           | 100%        | 5-20          |10|3  
 Water         | Crust          | 20%         | <10          |50|3  
 Water         | Ocean         | 20%         | <50          |20|3  
 Water         | Atmosphere    | 20%         | <50          |50|3  
 Water         | Interplanetary Space (0.2km-2km of body) | 20%         | <0.5          ||  
-Substrate     | Kerbin Crust         | 100%        | < 10          |50 |3   
 Substrate     | Crust         | 70%         | < 10          |50|3   
-MetallicOre   | Kerbin Crust         | 100%        | < 10          |50|3  
 MetallicOre   | Crust         | 70%         | < 10          |50|3 
-Minerals      | Kerbin Crust         | 100%        | < 10          |50|3 
 Minerals      | Crust         | 70%         | < 10          |50|3 
-Uraninite     | Kerbin Crust         | 100%        | < 10          |50|3 
 Uraninite     | Crust         | 70%         | < 10          |50|3 
 Dirt | Crust | 100% |20-50 |50|3
 Gypsum| Crust| 70% |<10|50|3
-Gypsum|Kerbin Crust|100%|<10|50|3
 Hydrates| Crust         | 70%         | < 10          |50|3 
+ExoticMinerals|Crust|50%|<10|50|10  
+RareMetals|Crust|50%|<10|50|10
+Water         | Laythe Crust         | 100%        | 1-50          |20|3  
+Water         | Laythe Water         | 100%        | 10-90          |0|3  
+Water         | Laythe Atmosphere    | 100%        | 1-20          |10|3  
+Water         | Duna Poles           | 100%        | 5-20          |10|3  
+Substrate     | Kerbin Crust         | 100%        | < 10          |50 |3   
+MetallicOre   | Kerbin Crust         | 100%        | < 10          |50|3  
+Minerals      | Kerbin Crust         | 100%        | < 10          |50|3 
+Uraninite     | Kerbin Crust         | 100%        | < 10          |50|3 
+Gypsum|Kerbin Crust|100%|<10|50|3
 Hydrates| Kerbin Crust         | 100%        | < 10          |50|3 
-ExoticMinerals|Crust|50|<10|50|10  
-RareMetals|Crust||50|<10|50|10
-
+Water         | Kerbin Crust         | 100%        | 1-50          |20|3  
+Water         | Kerbin Water         | 100%        | 90            |0|3  
+Water         | Kerbin Atmosphere    | 100%        | 1-20          |10|3  
 
 
 _NOTE: There are no resources on Jool's Crust. Asteroids use the default crust values._
