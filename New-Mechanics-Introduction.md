@@ -57,54 +57,14 @@ A primary concept is the mod expanding use of vanilla KSP converter mechanic (su
 
 ### Life Support Recyclers
 
-When used with USI-LS, TAC-LS, or on its own, the proper modules can be used to reduce `Supplies` consumption for a number of Kerbals by a percentage, as long as they are fed with `ElectricCharge`.  The following modules have recycling components.  The Kerbitat is special in that it reduces `Supplies` consumption by an astounding 90%, but consumes water to do so.  These stack.  Life Support will gradually consume 'ReplacementParts' to continue functioning.
+When used with USI-LS, TAC-LS, or on its own, the proper modules can be used to reduce `Supplies` consumption for a number of Kerbals by a percentage from 25-90%, and each addition recycler stacks.  Life Support will gradually consume 'ReplacementParts' to continue functioning.
 
-Name            | Kerbals  |% Recycled 
-----------------|----------|-----
-MK-V Habitation |2         |25
-MK-V 'Scout' Command Pod |2         |25
-MK-V  Agriculture |2         |25
-OKS Hab Ring |5         |25
-OKS Agriculture |5         |25
-UKS Aeroponics |5         |50
-Stock MPL|5|70
-UKS Pioneer |5         |75
-UKS Kerbitat |5         |90*
 
 ###Habitats
-Even if a Kerbal has all the requirements to live off Kerbin, it's still not Home.  In order to prevent them from getting homesick, you can station them (even briefly) in a well-built vessel designed for Habitation, and/or move them to a different vessel.  A Kerbal will count down its time in a single vessel against that vessel's Habitation rating, but this is reset each time it transfers to a different vessel - even if just stretching their legs in the rover and returning!  A Kerbal will also count down how long until they get homesick.  If they are away longer than the *BEST* Habitation rating they've ever seen, they will become homesick.  This value never resets until they return to Kerbin.  There is no limit to the effects of Hab Multipliers.
-
-Name            | Habitation Rating (Kerbal-Months) |Hab Multiplier 
-----------------|----------|-----
-MK-V Habitation |3.75         |0
-OKS Hab Ring |6.25       |0
-PPD-10 Hitchhiker Storage Container|12.5|0
-UKS Aeroponics |0         |1.25
-Stock Cuopla|0|1.76
-UKS Kerbitat |0         |3
-
-
+Even if a Kerbal has all the requirements to live off Kerbin, it's still not home.  They will count the days they're forced to spend in a single vessel without rotating, and their total time away from Kerbin.  For more info, see [[Kolony-Design]].
 
 ### Living and Working Spaces
-Despite having crew capacity, many parts are not built out for active living or working.  However, some parts are!  The effects of these are detailed more precisely under the [[Efficiency and Load]] page, but boil down to having enough space for work and play to keep your Kerbals happy and productive.
-
-Module Name     | Workspace|Living Space 
-----------------|----------|-----
-MK-V 'Koala' Colony Pod|1|0
-MK-V 'Scout' Command Pod|1|0
-MK-V Inflatable Workshop|4|0
-MK-V Agricultural|1|0
-MK-V Habitation|0|???
-UKS Aeroponics|1|0
-OKS Agriculture|2|0
-OKS Habitation Ring|0|10
-OKS Inflatable Workspace|4|0
-MKS Workspace|2|0
-MK-III Fabricator|5|0 
-MK-III Nuclear Processor|5|0 
-MK-III Refinery|5|0 
-MK-III Sifter|5|0 
-Part with Crew Capacity X|X/4|X/10
+Despite having crew capacity, many parts are not built out for active living or working.  However, some parts are!  The effects of these are detailed more precisely under the [[Efficiency and Load]] page, but boil down to having enough space for work and play to keep your Kerbals happy and productive - 1 each per Kerbal will keep them at 100% efficiency.  See [[Kolony Design]] for exact specifications.
 
 ### [[Logistics]]
 
