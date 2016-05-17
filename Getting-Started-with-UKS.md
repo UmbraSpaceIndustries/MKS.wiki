@@ -1,3 +1,5 @@
+_This page updated to reflect UKS 0.40.3_
+
 ## <a name="starting">Getting Started with UKS
 * [Where to Start](#start)
 * [Part Classes](#parts)
@@ -15,8 +17,7 @@ It's also recommended that players familiarize themselves with the different par
 
 Since most players will be using UKS with some form of life support like USI LS or TAC-LS it is also a good idea to read over the [life support page](https://github.com/BobPalmer/MKS/wiki/Life-Support) to get some understanding of how life support is handled within UKS, if you will be using one of these life support mods.
 
-It also tends to be very helpful to look at and even print out the [Resource Conversion Flowcharts.](https://github.com/BobPalmer/MKS/wiki/Resources:-Conversion-Flowcharts)
-These give a visual representation of how production is accomplished between different UKS parts, and also helps as a handy reference to the "recipes" of different resources as well.
+It also tends to be very helpful to look at [[Converters]] to get a feel of how production is accomplished between different UKS parts, and also helps as a handy reference to the "recipes" of different resources as well.
 
 ---
 
@@ -52,11 +53,11 @@ These parts are explained in a little more detail along with a short description
 
 Building large or multiple UKS bases can become very expensive very quickly in a KSP career mode. As a result of this many players utilize the process of refining and manufacturing with various UKS parts. All of the raw resources can be harvested and processed into a series of increasingly valuable finished goods. Many of these goods vary in how valuable they are including a couple that are considered rare resources. Any resource produced by any one of the many UKS parts can be loaded on a Spacecraft and shipped back to Kerbin where the Spacecraft and the resources onboard can be recovered for extra funds. This can be a very helpful way to fund the building of large bases, or even multiple bases in the Kerbin system.
 
+Additionally, all Kolonies will generate Funds, Science, and Reputation passively as long as there are Kerbals doing research on the base.  This is detailed elsewhere.
+
 ---
 ## <a name="learn">Learning To Build Bases With UKS
 
 Hopefully you have looked over the above information and various parts pages, at least the MK-II pages and have a slight familiarity with the parts you will soon encounter in UKS. As noted above its recommended you start in a separate sandbox mode game to learn with your first couple of bases before doing this in an established career. Now I'm sure you're just itching to dive in and get building so please check out some of the tutorials available below. GOOD LUCK!
 
-See this tutorial to learn to build your first [orbital base](https://github.com/BobPalmer/MKS/wiki/WIP-Build-Your-First-Base-(OKS))
-
-For a slightly more advanced tutorial on building a ground base using EPL see this [tutorial](https://github.com/BobPalmer/MKS/wiki/Tutorial-August-2015-(0.31.6)) Please note this is a work in progress still, but it has some good info already.
+You may be interested in [[Kolony Design]] to continue your education.
