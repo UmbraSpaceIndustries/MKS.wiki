@@ -30,7 +30,7 @@ UKS Aeroponics |0         |+125%
 Stock Cuopla|0|+176%
 UKS Kerbitat |0         |+300%
 Any part with crew capacity X|X|0
-Note: Hab Multipliers stack additively (two Kerbitats will give +600%, not +900%).
+Note: Hab Multipliers stack additively (two Kerbitats will give +600% base value, not +900%).
 
 ##Spaces
 So now your Kerbals are fed, and aren't getting homesick in LKO.  In order for them to be good at whatever job you give them, they're going to need space to work, and space to live in.  These are both separate from the Hab-Rating, even though large Crew Capacity will help all of them.  Workspaces are only counted in individual vessels, while Living Spaces are counted from the entire Kolony (within 100m).  In either case, Kerbals like to have one space of each type per crew, and can benefit from up to 3x that in Workspace and 1.5x that in Livingspace.
@@ -53,12 +53,15 @@ MK-III Refinery|5|0
 MK-III Sifter|5|0 
 Part with Crew Capacity X|X/4|X/10
 
-##Further Design
-If you've satisfied all the requirements above, you should have a Kolony full of happy efficient Kerbals for a long time.  If you want more, check out [[Converters]] to see how to start up off-world industry, [[Efficiency and Load]] for a lot of math behind how to make your base more productive, or [[Logistics]] to link multiple bases together.
 An off-site matrix combining Livingspaces, Workspaces, Habitation, and Life Support Recycling for all relevant parts is located [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing) under the 'Spaces' sheet.
 
 ##Loneliness
 Kerbals are social creatures at heart.  Unless there are 5+ Kerbals at a Kolony (within 100m, including the vessel itself), the Kerbals that ARE there will get lonely and less productive.  Their overall efficiency will be multiplied by 20% * (# of kerbals).  If there are NO Kerbals present, your AI system will be interminably lonely, and no UKS converters will function!
+
+##Further Design
+If you've satisfied all the requirements above, you should have a Kolony full of happy efficient Kerbals for a long time.  If you want more, check out [[Converters]] to see how to start up off-world industry, [[Efficiency and Load]] for a lot of math behind how to make your base more productive, or [[Logistics]] to link multiple bases together.
+
+
 
 
 
