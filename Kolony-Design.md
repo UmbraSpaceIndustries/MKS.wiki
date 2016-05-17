@@ -14,6 +14,7 @@ UKS Aeroponics |5         |50
 Stock MPL|5|70
 UKS Pioneer |5         |75
 UKS Kerbitat |5         |90*
+\*=Consumes water
 
 ##Habitation
 _Note: this only applies to installs including USI-LS._
