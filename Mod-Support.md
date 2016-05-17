@@ -1,56 +1,45 @@
-*Status as of UKS v0.31.6.*
+*Status as of UKS v0.40.3*
 
-UKS works in different ways with other KSP-addons or integrates functionality of other addons.  
-This site lists all dependencies and connections.
+UKS contains many systems within in, some of which depend on other mods, or change based on which mods are installed.  This site lists all dependencies and connections.
 
 While UKS should be compatible with most other addons, there are a few exceptions.  
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2160319&viewfull=1#post2160319): "I make it a point not to be actively incompatible with anything"
 
-## [Community Resource Pack](http://forum.kerbalspaceprogram.com/threads/91998)
+#Bundled - Must-Haves!
 
-UKS uses resources defined in CRP. So it is a requirement for UKS.
-
-## [Connected Living Space](http://forum.kerbalspaceprogram.com/threads/122126)
-
-UKS provides CLS-configs for its parts.
-
-## [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/threads/59545)
-
-UKS comes with UKS-styled parts that provide EPL functionality, given that EPL is installed.  
-So you can remove most of EPL's parts.  
-[Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2070167&viewfull=1#post2070167): "you can kill all parts other than the survey stake and mallet"
-
-## [FAR](http://forum.kerbalspaceprogram.com/threads/20451)
-
-FAR seems to cause troubles for interoperability: http://forum.kerbalspaceprogram.com/threads/79588?p=2296869&viewfull=1#post2296869
+## [Community Resource Pack](http://forum.kerbalspaceprogram.com/threads/91998)  
+UKS uses resources as defined in the CRP, and so is required and bundled with UKS.
 
 ## [Firespitter](http://forum.kerbalspaceprogram.com/threads/24551)
-
-The contents of UKS containers can be switched via FS. So it is a requirement for UKS.
-
-## [Karbonite](http://forum.kerbalspaceprogram.com/threads/89401)
-
-The UKS Logistics Hub can use Karbonite as fuel.
-
-## [Kerbal Attachment System (KAS)](http://forum.kerbalspaceprogram.com/threads/92514)
-
-The "UKS Kerbitrail(tm) FlexOTube" is based on KAS attachables.
-
-## [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111)
-
-UKS provides several KIS-storage containers and also added KIS-storage functionality to some further modules.
+The contents of UKS containers can be switched via FS, and will not work without.
 
 ## [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219)
+This is the thing that makes most mods possible, and allows you to dynamically modify parts upon loading.
 
-Is a requirement for UKS.
+#Compatible & Recommended
+
+## Umbra Space Industries [Catalog](http://bobpalmer.github.io/UmbraSpaceIndustries/)
+All other USI mods are explicitly supported and encouraged as they extend the UKS design space considerably and are built from the ground up to work with each other.  Specifically: 
+* USI-LS is heavily used by UKS players for their [[life support]], and UKS parts are designed with USI-LS in mind
+* Karibou and Malemute rovers provide Resource Distribution [[Logistics]]
+* Karbonite and Karbonite+ have supported Kontainer options
+* Asteroid Recycling Technologies provide tools for asteroidal bases
+* All USI parts have a unified design philosophy and aesthetic
+
+## [Connected Living Space](http://forum.kerbalspaceprogram.com/threads/122126):  
+UKS provides CLS-configs for its parts, so Kerbals can move about according to those rules.
+
+## [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/threads/59545)  
+UKS has parts contained within it, in its own style, that provides EPL functionality.  These parts require EPL be installed to function in this way.  However, all EPL parts other than the survey stake and mallet are nonessential to UKS, and can be deleted if the player does not wish to use them.  
+[Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2070167&viewfull=1#post2070167): "you can kill all parts other than the survey stake and mallet"
+
+##Kerbal Attachment System [(KAS)](http://forum.kerbalspaceprogram.com/index.php?/topic/83468-112-kerbal-attachment-system-kas-057/), Kerbal Inventory System [(KIS)](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/), & [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/)
+Three mods that build off of each other in order.  All UKS parts are encouraged to be used with KAS to assemble a base on-site, and you can't use Kerbitrail FlexOTube without it.  KIS allows you to pack those parts into shipping Kontainers provided with UKS, and even move MK-V modules around!  Finally, OSE Workshop allows you to build parts on-site with UKS workshops and resource chains.  All three are highly recommended for a full base-building experience! 
+
+# Compatible
 
 ## [RasterPropMonitor](http://forum.kerbalspaceprogram.com/index.php?/topic/105821-105-rasterpropmonitor-still-putting-the-a-in-iva-v0242-24-december-2015/)
-
-[RPM causes lag](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2388452) with the Karibou Rover.
-
-## [SETI](http://forum.kerbalspaceprogram.com/threads/106130)
-
-[Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2105601&viewfull=1#post2105601): "Don't use SETI as it's not supported."
+A way to use IVA for more data, RPM is compatible, but may cause [lag](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2388452) with the Karibou Rover.  Additionally, not all parts have properly working IVA's, so won't work with RPM.
 
 ## [Snacks](http://forum.kerbalspaceprogram.com/threads/90841)
 
@@ -66,10 +55,16 @@ In order to store TAC-LS resources in UKS modules, you have to change them with 
 
 UKS comes with [no explicit TweakScale overrides](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2369750).
 
-## [USI Life Support](http://forum.kerbalspaceprogram.com/threads/116790)
+#Incompatible
 
-Fully integrated and supported.
+## [FAR](http://forum.kerbalspaceprogram.com/threads/20451)
 
-## [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-105-ose-workshop-kis-addon-v0121-20151212/)
+FAR seems to cause troubles for [interoperability](http://forum.kerbalspaceprogram.com/threads/79588?p=2296869&viewfull=1#post2296869).
 
-UKS includes OSE workshop functionality for the Fabricator and Inflatable Workshop parts.
+## [RasterPropMonitor](http://forum.kerbalspaceprogram.com/index.php?/topic/105821-105-rasterpropmonitor-still-putting-the-a-in-iva-v0242-24-december-2015/)
+
+[RPM causes lag](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2388452) with the Karibou Rover.
+
+## [SETI](http://forum.kerbalspaceprogram.com/threads/106130)
+
+[Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2105601&viewfull=1#post2105601): "Don't use SETI as it's not supported."
