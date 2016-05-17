@@ -1,9 +1,63 @@
 As MKS can seem to throw a lot at the player, this guide will serve as an introduction to the basic requirements of an off-world Kolony.
 
 ##Supplies
-Kerbals need to eat. You may be tempted to simply pack many tons of Supplies, but this turns out to be suboptimal for longer missions. Instead, pack a small amount of supplies, and use the produced mulch in a greenhouse with fertilizer! Each unit of fertilizer is worth NINE supplies, as long as your greenhouses have enough throughput.  In this way, you only pack enough supplies to last until you can deploy the greenhouse, and use the rest of the mass for Fertilizer.
+Kerbals need to eat. You may be tempted to simply pack many tons of Supplies, but this turns out to be suboptimal for longer missions. Instead, pack a small amount of supplies, and use the produced mulch in a greenhouse with fertilizer! Each unit of fertilizer is worth NINE supplies, as long as your greenhouses have enough throughput.  In this way, you only pack enough supplies to last until you can deploy the greenhouse, and use the rest of the mass for Fertilizer.  It's also a good idea to pack in a strong Life Support Recycler, as that will reduce the demand greatly.
+
+Name            | Kerbals  |% Recycled 
+----------------|----------|-----
+MK-V Habitation |2         |25
+MK-V 'Scout' Command Pod |2         |25
+MK-V  Agriculture |2         |25
+OKS Hab Ring |5         |25
+OKS Agriculture |5         |25
+UKS Aeroponics |5         |50
+Stock MPL|5|70
+UKS Pioneer |5         |75
+UKS Kerbitat |5         |90*
 
 ##Habitation
 _Note: this only applies to installs including USI-LS._
 
-Even if properly fed, Kerbals can get cabin-fever or
+Even if properly fed, Kerbals can get cabin-fever or homesickness.  In order to prevent them from getting homesick, you can station them (even briefly) in a well-built vessel designed for Habitation.  A Kerbal will not enjoy spending more time in a single vessel than it is rated for.  You can help them by transferring them to a new vessel - even if just stretching their legs in the rover and returning!  A Kerbal will also count down how long until they get homesick.  If they are away longer than the *BEST* Habitation rating they've ever seen, they will become homesick.  This value never resets until they return to Kerbin.
+
+Name            | Extra Habitation Rating (Kerbal-Months) |Hab Multiplier 
+----------------|----------|-----
+MK-V Habitation |3.75         |0
+OKS Hab Ring |6.25       |0
+PPD-10 Hitchhiker Storage Container|12.5|0
+UKS Aeroponics |0         |+125%
+Stock Cuopla|0|+176%
+UKS Kerbitat |0         |+300%
+Any part with crew capacity X|X|0
+Note: Hab Multipliers stack additively (two Kerbitats will give +600%, not +900%).
+
+##Spaces
+So now your Kerbals are fed, and aren't getting homesick in LKO.  In order for them to be good at whatever job you give them, they're going to need space to work, and space to live in.  These are both separate from the Hab-Rating, even though large Crew Capacity will help all of them.  Workspaces are only counted in individual vessels, while Living Spaces are counted from the entire Kolony (within 100m).
+
+Module Name     | Workspace|Living Space 
+----------------|----------|-----
+MK-V 'Koala' Colony Pod|1|0
+MK-V 'Scout' Command Pod|1|0
+MK-V Inflatable Workshop|4|0
+MK-V Agricultural|1|0
+MK-V Habitation|0|4
+UKS Aeroponics|1|0
+OKS Agriculture|2|0
+OKS Habitation Ring|0|10
+OKS Inflatable Workspace|4|0
+MKS Workspace|2|0
+MK-III Fabricator|5|0 
+MK-III Nuclear Processor|5|0 
+MK-III Refinery|5|0 
+MK-III Sifter|5|0 
+Part with Crew Capacity X|X/4|X/10
+
+An off-site matrix combining Livingspaces, Workspaces, Habitation, and Life Support Recycling for all relevant parts is located [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing) under the 'Spaces' sheet.
+
+##Loneliness
+Kerbals are social creatures at heart.  Unless there are 5+ Kerbals at a Kolony (within 100m, including the vessel itself), the Kerbals that ARE there will get lonely and less productive.  Their overall efficiency will be multiplied by 20% * (# of kerbals).  If there are NO Kerbals present, your AI system will be interminably lonely, and no UKS converters will function!
+
+
+
+
+
