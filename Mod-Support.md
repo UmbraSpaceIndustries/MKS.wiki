@@ -36,7 +36,17 @@ UKS has parts contained within it, in its own style, that provides EPL functiona
 ##Kerbal Attachment System [(KAS)](http://forum.kerbalspaceprogram.com/index.php?/topic/83468-112-kerbal-attachment-system-kas-057/), Kerbal Inventory System [(KIS)](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/), & [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/)
 Three mods that build off of each other in order.  All UKS parts are encouraged to be used with KAS to assemble a base on-site, and you can't use Kerbitrail FlexOTube without it.  KIS allows you to pack those parts into shipping Kontainers provided with UKS, and even move MK-V modules around!  Finally, OSE Workshop allows you to build parts on-site with UKS workshops and resource chains.  All three are highly recommended for a full base-building experience! 
 
+##[Infernal Robotitcs](http://forum.kerbalspaceprogram.com/index.php?/topic/104535-112-magic-smoke-industries-infernal-robotics-202/)
+"This mod introduces robotics parts to the game, letting you create moving or spinning contraptions that just aren't possible under stock KSP."  This can make off-world Kolony building easier, not to mention opening up design space previously not possible, like walking Kolonies.
+
 # Compatible
+
+##[ScanSAT](http://forum.kerbalspaceprogram.com/index.php?/topic/72679-112-scansat-v161-real-scanning-real-science-at-warp-speed-may-2-2016/)
+Revamping the resource scanning mechanic, SCANsat allows you to get detailed maps of UKS resources and using UKS parts in a way more realistic than stock KSP.
+
+##Near Future Electrical ([NFE](http://forum.kerbalspaceprogram.com/index.php?/topic/47786-112-near-future-technologies-may-10-most-stuff-updated/))
+Adding large batteries in underused form factors, nuclear reactors to fuel your Kolonies, and capacitors for those high-density storage needs, NFE has its own config bundled with UKS to allow compatibility. 
+ 
 
 ## [RasterPropMonitor](http://forum.kerbalspaceprogram.com/index.php?/topic/105821-105-rasterpropmonitor-still-putting-the-a-in-iva-v0242-24-december-2015/)
 A way to use IVA for more data, RPM is compatible, but may cause [lag](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2388452) with the Karibou Rover.  Additionally, not all parts have properly working IVA's, so won't work with RPM.
