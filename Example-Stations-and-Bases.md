@@ -12,10 +12,10 @@ The base has a total mass of 18,704 kg. Launching the base from below isn't poss
 
 Craft Files (as a .rar archive): [Link](https://drive.google.com/file/d/0B4Rt7Cyo760PYzA0dENuU2NKSG8)
 
+![Starter Orbital Base: VAB](http://i.imgur.com/NlPZm48.jpg)
 
 
-
-
+![Starter Orbital Base: Space](http://i.imgur.com/jKp1XJb.jpg)
 
 
 
