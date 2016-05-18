@@ -65,15 +65,15 @@ Starting with UKS 0.32.0,  existing Recycler converters have been converted to a
 
 Module Life Support Recyclers
 * Stock [[Mobile Processing Lab|http://wiki.kerbalspaceprogram.com/wiki/Mobile_Processing_Lab_MPL-LG-2]]: Recycler rating of 70% for up to 5 crew.
-* [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Recycler rating of 25% for up to 5 crew.
-* [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]]: Recycler rating of 25% for up to 5 crew.
-* [[Pioneer Module (OKS/MKS)|MK II – Life Support#pioneer]]: Recycler rating of 75% for up to 5 crew.
-* [[Aeroponics Module (OKS/MKS)|MK II – Life Support#aeroponics]]: Recycler rating of 50% for up to 5 crew.
-* [[Kerbitat Module (OKS/MKS)|MK II – Life Support#kerbitat]]: Recycler rating of 90% for up to 5 crew, requires 0.005 water per second to operate, i.e. 108 water per day (Water Purifier).
+* [[MK-V Agricultural Module|Parts: MK-V#MKV_AgModule]]: Recycler rating of 25% for up to 5 crew.
+* [[MK-V Habitation Module|Parts: MK V#MKV_HabModule]]: Recycler rating of 25% for up to 5 crew.
+* [[Pioneer Module (OKS/MKS)|Parts: MK-II#pioneer]]: Recycler rating of 75% for up to 5 crew.
+* [[Aeroponics Module (OKS/MKS)|Parts: MK-II#aeroponics]]: Recycler rating of 50% for up to 5 crew.
+* [[Kerbitat Module (OKS/MKS)|Parts: MK-II#kerbitat]]: Recycler rating of 90% for up to 5 crew, requires 0.005 water per second to operate, i.e. 108 water per day (Water Purifier).
 
 Converter modules:
-* [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]]: Produces `Supplies` and `Recyclables` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
-* [[Aeroponics Module (OKS/MKS)|MK II – Life Support#aeroponics]]: Produces `Supplies` and `Recyclables` using `Water`, `Substrate`, `Fertilizer`, `ElectricCharge` and `Machinery`
+* [[MK-V Agricultural Module|Parts: MK-V#MKV_AgModule]]: Produces `Supplies` and `Recyclables` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
+* [[Aeroponics Module (OKS/MKS)|Parts: MK-II#aeroponics]]: Produces `Supplies` and `Recyclables` using `Water`, `Substrate`, `Fertilizer`, `ElectricCharge` and `Machinery`
 * Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch` and `ElectricCharge` and `Fertilizer`
 * Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Fertilizer`
 
