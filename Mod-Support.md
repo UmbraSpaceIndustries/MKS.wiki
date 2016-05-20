@@ -51,9 +51,9 @@ Adding large batteries in underused form factors, nuclear reactors to fuel your 
 ## [RasterPropMonitor](http://forum.kerbalspaceprogram.com/index.php?/topic/105821-105-rasterpropmonitor-still-putting-the-a-in-iva-v0242-24-december-2015/)
 A way to use IVA for more data, RPM is compatible, but may cause [lag](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2388452) with the Karibou Rover.  Additionally, not all parts have properly working IVA's, so won't work with RPM.
 
-## [Snacks](http://forum.kerbalspaceprogram.com/threads/90841)
-
-Snacks is compatible and integrated via the [EZ-Snack Oven](http://forum.kerbalspaceprogram.com/threads/92309) mod.
+## [Snacks!](http://forum.kerbalspaceprogram.com/threads/90841)
+Not supported anymore with [EZ-Snack Oven](http://forum.kerbalspaceprogram.com/threads/92309), but it is compatible with UKS.  
+If installed, you can produce Snacks by converting `Ore` into `Snacks`.
 
 ## [TAC Life Support](http://forum.kerbalspaceprogram.com/threads/40667)
 
