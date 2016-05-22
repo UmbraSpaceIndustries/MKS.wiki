@@ -17,7 +17,7 @@ Players will use these extracted resources to keep their bases supplied with lit
 
 Below is some information on where resources can be found in the environment, as well as how to detect and find these resources, and how to extract these resources with UKS parts.
 
-_Note: KSP 1.0 introduced stock `Ore` resource and a basic resource extraction and conversion system. UKS does not use this stock KSP `Ore` resource or the stock extraction and conversion system. For that information, check the_ [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
+_Note: KSP 1.0 introduced stock `Ore` resource and a basic resource extraction and conversion system. UKS does not use or replace this stock KSP `Ore` resource or the stock extraction and conversion system. For that information, check the_ [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
 
 ---
 
