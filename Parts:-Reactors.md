@@ -1,4 +1,6 @@
-All Nuclear Reactors take 3 units of `EnrichedUranium` and produce large amounts of `ElectricCharge` while producing 2 units `DepletedFuel` and 1 Unit `XenonGas` as byproduct.  In the below chart, the consumption and production rates of `EnrichedUranium` and `ElectricCharge` are reproduced, as well as the reactor's efficiency (expressed as EC/EnrichedUranium), and Lifespan (expressed as the 6-hour, 426-day Kerbal years it will take consume the included fuel at 100% usage).
+_Current as of UKS v0.40.3_
+
+All Nuclear Reactors take 3 units of `EnrichedUranium` and produce large amounts of `ElectricCharge` while producing 2 units `DepletedFuel` and 1 Unit `XenonGas` as byproduct.  In the below chart, the consumption and production rates of `EnrichedUranium` and `ElectricCharge` are reproduced, as well as the reactor's efficiency (expressed as `ElectricCharge`/`EnrichedUranium`), and Lifespan (expressed as the 6-hour, 426-day Kerbal years it will take consume the included fuel at 100% reactor usage).
 
 
 Name|Dry mass|Storage|-Uranium|+EC|Effic|Life
