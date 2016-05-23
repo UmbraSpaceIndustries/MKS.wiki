@@ -7,8 +7,11 @@ Kontainer (01.25m)|0.4|2500|
 Kontainer (02.5m)|2.5|20,000|
 Kontainer (03.75m)|8.125|65,000|Distributed Warehouse and Planetary Logistics
 Kontainer (05.0m)|25|160,000|Distributed Warehouse and Planetary Logistics
+MK-V Supply Redi-Pak|0.15625|1250|Radial Attachment
+Nuclear Fuel Container|0.1|300|Only holds `EnrichedUranium`
+Nuclear Waste Container|0.1|300|Only holds `DepletedFuel`
 
-Each rectangular Kontainer can hold the given Volume of a single solid resource, or split its volume by half to store two related resources.  Any given Kontainer can store only 25% its given rating in Ore.  
+Each rectangular Kontainer can hold the given Volume of a single solid resource, or split its volume by half to store two related resources.  Any given Kontainer can store only 25% its given rating in Ore.  All are Warehouses.
 
 Single Resource: `MetallicOre`, `Uraninite`, `Substrate`,`Minerals`, `Karbonite`, `MaterialKits`, `Metals`, `Polymers`, `Supplies`, `Machinery`, `Recyclables`, `SpecializedParts`, `Fertilizer`, `Hydrates`, `Gypsum`, or `Dirt`.  25% Rating in `Ore`.  
 
@@ -30,6 +33,7 @@ Kontainer Tank - Round (05.6m)|12.5|100,000|
 Kontainer Tank - Round (07.5m)|28.75|230,000|
 Kontainer Tank - Round (11m)|93.75|750,000|
 Kontainer Tank - Round (15m)|225|1,800,000|
+MK-V Saddle Tank|0.15625|1250|
 
 
 20% Volume: `Liquid Fuel`, `Monopropellant`, `Liquid Fuel` & `Oxidizer`  
@@ -38,7 +42,7 @@ Standard Volume: `Water`, `Karborundum`, `Chemicals`, `Mulch`
 10x Volume: `XenonGas`  
 100x Volume: `ArgonGas`  
 
-When you need more slosh in your Kontainment, the Kontainer Tanks will hold the given volume of Water.  Fluids which are more or less dense have their storage modified appropriately.  Larger models also incorporate Distributed Warehouse and Planetary Logistics capabilities.
+When you need more slosh in your Kontainment, the Kontainer Tanks will hold the given volume of Water.  Fluids which are more or less dense have their storage modified appropriately.  While all models are Warehouses, larger models also incorporate Distributed Warehouse and Planetary Logistics capabilities.
 
 #Kerbal Inventory System Kontainment
 Name|Dry Mass (t)|Volume Rating (L)|Notes|
@@ -48,3 +52,5 @@ KIS Kontainer (01.25m)|0.4|2500|
 KIS Kontainer (02.5m)|3.2|20,000|
 KIS Kontainer (03.75m)|10.4|65,000|
 KIS Kontainer (05.0m)|25|160,000|
+
+These rectangular Kontainers can hold their rated volume in miscellaneous KIS tools, or parts to build out a Kolony on-site with KAS.  For more info, see [[Mod Support]].
