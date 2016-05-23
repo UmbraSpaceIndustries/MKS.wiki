@@ -1,6 +1,6 @@
 Bundled with the UKS install are a variety of Kontainers for all your shipping needs.  Located in the game install under GameData/UmbraSpaceIndustries/Kontainers, and in the VAB under 'Freight', these come in several different form factors and sizes, and most are customizable to hold specific payloads.  
 
-#Kontainers
+#Shipping Kontainers
 Name|Dry Mass (t)|Volume Rating (units)|Notes|
 ---|---|---|---
 Kontainer (01.25m)|0.4|2500|
@@ -13,4 +13,21 @@ Each rectangular Kontainer can hold the given Volume of a single resource, or sp
 Single Resource: `MetallicOre`, `Uraninite`, `Substrate`,`Minerals`, `Karbonite`, `MaterialKits`, `Metals`, `Polymers`, `Supplies`, `Machinery`, `Recyclables`, `SpecializedParts`, `Fertilizer`, `Hydrates`, `Gypsum`, or `Dirt`.  25% Rating in `Ore`.  
 
 Paired Resources: `ExoticMinerals` & `RareMetals`; `EnrichedUranium` & `DepletedFuel`
+
+#Kontainer Tanks
+Name|Dry Mass (t)|Volume Rating (units)|Notes|
+---|---|---|---
+Kontainer Tank (01.25m)|0.3125|2500|
+Kontainer Tank (02.5m)|2.5|20,000|
+Kontainer Tank (03.75m)|8.125|65,000|Distributed Warehouse
+Kontainer Tank (05.0m)|25|160,000|Distributed Warehouse and Planetary Logistics
+
+20% Volume: `Liquid Fuel`, `Monopropellant`, `Liquid Fuel` & `Oxidizer`  
+Standard Volume: `Water`, `Karborundum`, `Chemicals`, `Mulch`  
+4x Volume: `LqdHydrogen`  
+10x Volume: `XenonGas`  
+100x Volume: `ArgonGas`  
+
+Taking advantage of spherical objects' unique ability to contain fluids in low-g environments, the Kontainer Tanks will hold the given volume of Water.  Fluids which are more or less dense have their storage modified appropriately.  Larger models also incorporate Distributed Warehouse and Planetary Logistics capabilities.
+
 
