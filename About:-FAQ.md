@@ -1,4 +1,5 @@
 * [Current](#current)
+ * [MK-V Ag Module won't load](#mkvag)
  * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
  * [How does efficiency work on disconnected bases?](#disconnectedefficiency)
  * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
@@ -7,6 +8,10 @@
  * [How to do I connect these modules together?](#connectingmodules)
 
 # <a name="current">Current
+
+## <a name="mkvag">The game won't load the MK-V Ag-Module and freezes
+
+You have outdated Kolonization Core, which is causing a compatibility issue with TAC-LS.  Download KSP-AVC, or just get the latest Kolonization Core from [here](https://github.com/BobPalmer/Kolonization/tree/master/FOR_RELEASE).
 
 ## <a name="tutorialsoutdated">Tutorials are outdated, where do I start?
 
