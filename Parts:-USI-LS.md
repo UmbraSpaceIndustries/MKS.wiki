@@ -7,6 +7,8 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [In-Line Tanks](#tank)
 * [Greenhouses](#greenhouse)
 
+![](http://i.imgur.com/DDkD8m6.png)
+
 ## <a name="overview">Overview
 USI Life Support parts are a relatively simple collection of storage parts and two greenhouses, which form the foundation of being able to feed your Kerbals, and recycle their waste.  Players should review [[Life Support]] for more details on how these work.
 
