@@ -26,6 +26,8 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [Logistics](#MKV_Logistics)
     * [MK-V Logistics Rover](#MiniRover)
 
+![](http://i.imgur.com/U9Nt6nB.png)
+
 ## <a name="overview">Overview
 UKS MK-V 'Ranger' modules are the first parts players will encounter and are designed to ease players into colony building with manageable components that can be expanded to accommodate growth. 
 
