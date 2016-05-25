@@ -11,6 +11,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 * [Octagonal Landing Module](#lander)
 * [Fuel Refinery/Legacy](#fuel)
 
+![](http://i.imgur.com/zerEWkQ.png)
 
 ## <a name="overview">Overview
 UKS MK-III parts are 3.75m parts, and the same part is used for both orbital stations and ground colonies. MK-III modules are generally focused on resource processing and manufacturing and are typically late-game parts. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.4](http://forum.kerbalspaceprogram.com/threads/100385).
