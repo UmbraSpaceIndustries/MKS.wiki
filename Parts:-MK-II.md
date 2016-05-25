@@ -10,6 +10,8 @@ _This is updated for [USI Kolonization Systems (UKS)](http://forum.kerbalspacepr
 * [Kerbitat](#kerbitat)
 * [Agricultural Module](#agricultural)
 
+![](http://i.imgur.com/Kaqdflj.png)
+
 ## <a name="overview">Overview
 UKS MK-II modules are the starting point for new orbiting and ground stations. These are 2.5m parts and most modules have a ground design (Modular Kolony System or MKS) and an orbital design (Orbital Kolony System or OKS). MK-II modules are focused on general life support and are necessary first steps before moving on to MK-III modules which are focused on resource processing and manufacturing. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.4](http://forum.kerbalspaceprogram.com/threads/100385).
 
