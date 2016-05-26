@@ -25,6 +25,7 @@ You've made the right choice in coming here for information!  This wiki will hel
          * [[Resources: Conversion Flowcharts]]
 * [[Configuration]]: Tailor your experience!
 * [[Mod Support]]
+    * [[Supporting MKS in your mod]]
 * Parts
     * [MK-II aka 'Duna' Class](https://github.com/BobPalmer/MKS/wiki/Parts:-MK-II)
     * [MK-III Class](https://github.com/BobPalmer/MKS/wiki/Parts:-MK-III)
