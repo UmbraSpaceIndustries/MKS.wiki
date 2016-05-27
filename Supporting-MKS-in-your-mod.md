@@ -1,6 +1,13 @@
 - [Distribution](#distribution)
+  - [Logistics Consumer](#logistics-consumer)
   - [Warehouses](#warehouses)
-  - [Rovers](#rovers)
+    - [Regular](#regular)
+    - [Distributed](#distributed)
+    - [Planetary](#planetary)
+  - [Logistics Helpers](#logistics-helpers)
+    - [Recycle Bin](#recycle-bin)
+    - [Rovers](#rovers)
+    - [Orbital Logistics](#orbital-logistics)
 - [Kolonization Bonuses](#kolonization-bonuses)
 
 ---
@@ -17,10 +24,126 @@
 
 One of the main mechanics that USI-Colonization adds is it’s variety of disconnected distribution methods.  You’ll likely want to enable some or all of them in your parts if you want to fully support integration.
 
+### Logistics Consumer
+
+The simplest is to be a logistics consumer - this can be applied to any part that uses resources (or if USI-LS is installed then any part that has seating so the Kerbals can pull supplies) to allow the part to pull resources to it using any of the logistics methods.
+
+Example:
+```
+MODULE
+    {
+        name = ModuleLogisticsConsumer
+    }
+```
+
 ### Warehouses
 
-### Rovers
+UKS has three forms of warehouses - local warehouses, distributed warehouses, and planetary warehouses.  Conceptually they do the same thing, just on different scales: They balance their resources among themselves, and allow resources to be pulled from them.
 
+Not all storage should be a warehouse - it’s really supposed to be base storage, not ship storage.
+
+#### Regular
+Regular warehouses work within 150 meters, or can be pulled from using a rover.  In general, any part that intends to be a warehouse of any type should also be a regular warehouse, as well as parts designed for base building that aren’t dedicated storage.
+
+Example:
+```
+MODULE
+{
+    name = USI_ModuleResourceWarehouse
+}
+```
+
+#### Distributed
+Distributed warehouses share within the local area - up to physics range, of 2km.  No other parts or ships are needed to enable sharing within that, but they can only share with other local warehouses.  These should be medium sized dedicated storage parts.
+
+Example:
+```
+MODULE
+{
+    name = ModuleDistributedWarehouse
+}
+```
+
+#### Planetary
+Planetary warehouse parts can push or pull to planet-wide storage - when enabled they will try to keep themselves half full, either pushing to planet-wide storage or pulling from it.  These should be the largest warehouse parts only.
+
+```
+MODULE
+{
+    name = ModulePlanetaryLogistics
+}
+```
+
+### Logistics Helpers
+
+#### Recycle Bin
+UKS allows Kerbals to recycle parts into their components - distributing their resources (and the materials that made up the part) into nearby containers.  Add USI_ModuleRecycleBin to allow Kerbals to put stuff into storage when recycling.
+
+Example
+```
+MODULE
+{
+    name = USI_ModuleRecycleBin
+}
+```
+
+
+#### Rovers
+
+Rovers (manned with a pilot) allow consumers to pull from a larger range - up to the physics limit.  To allow a rover to work as logistics rover, the command cab should have resource distributor.
+
+Example:
+```
+MODULE
+{
+    name = ModuleResourceDistributor
+}
+```
+
+#### Orbital Logistics
+
+*Orbital logistics is currently being reworked - as of 0.04.3 it is non-functional, but may return in the previous form until it gets reworked into a new form.  This documentation covers the previous form, without going into detail.*
+
+Orbital Logistics operates differently from the other logistics options - it’s contained entirely within one part, which offers the player a GUI to set up and start transfers between any two ships within a SOI - landed or orbiting.  (Highly elliptical or parabolic/hyperbolic orbits will cause the transfer to fail.)
+
+Example:
+```
+MODULE
+{
+    name = MKSLcentral
+    ManagedResources = Machinery,Chemicals,ExoticMinerals,Karbonite,LiquidFuel,MetallicOre,Metals,Minerals,MonoPropellant,Ore,Oxidizer,Polymers,RareMetals,Recyclables,Substrate,Water
+
+
+    //Delivery time variables
+    //preperation time in seconds, a base time for each transfer
+    PrepTime = 3600
+    //for surface to surface transfers: the seconds per meter a transfer takes
+    TimePerDistance = 0.0001
+    //for orbit to surface and surface to orbit: the seconds a transfer takes
+    TimeToFromLO = 21600
+
+    //Cost variables
+    //surface to surface
+    DistanceModifier = 0.00015
+    //surface to orbit
+    SurfaceOrbitModifier = 0.00075
+    //orbit to surface
+    OrbitSurfaceModifier = 0.00075
+
+    //additional multiplier for takeoff in atmospehere
+    AtmosphereUpModifier = 1.10
+    //additional multiplier for descent in atmospehere
+    AtmosphereDownModifier = 0.75
+
+    Mix1CostName = LFO
+    Mix1CostResources = Oxidizer:1.1, LiquidFuel:.9
+    Mix2CostName = Karbonite
+    Mix2CostResources = Karbonite:2
+
+    transferTime = 300
+    maxTransferMass = 1000000
+}
+```
 ## Kolonization Bonuses
 
 Kolonization bonuses are benefits Kerbals get for having a colonization presence on or near a body for period of time.  It’s enabled by having them in a part with the FIXME module.  Note that not all crewable parts should have this module - just those intended for long-term presence on the planet/moon in question.
