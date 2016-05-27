@@ -12,6 +12,7 @@ This page is current to UKS v0.40.3.  A mathematical representation of all conve
 Resource conversion is accomplished through a variety of [[MK-II|Parts: MK II]], [[MK-III|Parts: MK-III]], and [[MK-V|Parts: MK-V]] modules. Details of each module can be found on the respective pages. 
 
 ![](http://i.imgur.com/cylCAPM.png)
+_[click here for full size chart](http://i.imgur.com/cylCAPM.png)_
 
 For a more detailed explanation of all UKS efficiencies, see the [[Efficiency and Load|Efficiency-and-Load]] page.
 
