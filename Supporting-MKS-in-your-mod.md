@@ -1,3 +1,16 @@
+- [Distribution](#distribution)
+  - [Warehouses](#warehouses)
+  - [Rovers](#rovers)
+- [Kolonization Bonuses](#kolonization-bonuses)
+
+---
+
+- [USI-LS](#usi-ls)
+  - [Habitation](#habitation)
+  - [Recycling](#recycling)
+  - [Wear](#wear)
+    - [Repair](#repair)
+
 # Module Author Integration Notes
 
 ## Distribution
