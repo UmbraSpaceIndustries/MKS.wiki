@@ -31,9 +31,9 @@ The simplest is to be a logistics consumer - this can be applied to any part tha
 Example:
 ```
 MODULE
-    {
-        name = ModuleLogisticsConsumer
-    }
+{
+    name = ModuleLogisticsConsumer
+}
 ```
 
 ### Warehouses
@@ -112,7 +112,6 @@ MODULE
 {
     name = MKSLcentral
     ManagedResources = Machinery,Chemicals,ExoticMinerals,Karbonite,LiquidFuel,MetallicOre,Metals,Minerals,MonoPropellant,Ore,Oxidizer,Polymers,RareMetals,Recyclables,Substrate,Water
-
 
     //Delivery time variables
     //preperation time in seconds, a base time for each transfer
