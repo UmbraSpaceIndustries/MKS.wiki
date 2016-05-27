@@ -54,7 +54,7 @@ MODULE
 ```
 
 #### Distributed
-Distributed warehouses share within the local area - up to physics range, of 2km.  No other parts or ships are needed to enable sharing within that, but they can only share with other local warehouses.  These should be medium sized dedicated storage parts.
+Distributed warehouses share within the local area - up to physics range, of 2km.  No other parts or ships are needed to enable sharing within that, but they can only share with other local warehouses or consumers.  These should be medium sized dedicated storage parts.
 
 Example:
 ```
@@ -203,7 +203,7 @@ MODULE
 
 Recycling is a bit more complex of a mechanic.  It represents what percentage of your supplies a Kerbal can reuse - it can be something as simple as a CO2 scrubber, or it can be something as complex as an areoponics greenhouse support system.  (Note that the latter may also be able to generate supplies, as well as just recycle them.)  It’s important to keep in mind that supplies is more than just food: it includes air, water, food, and other disposables.  (Clothing, wrappers, etc.  Anything a Kerbal uses in day-to-day life in space.)
 
-Recyclers have two things to worry about: Their percentage, and their crew capacity.  Crew capacity is different then seating capacity; it is the number of crew that this part can recycle (at 100%) for.  That may be higher or lower than the seating capacity.  The percentage is the amount they reduce the life support load by (for that crew capacity).
+Recyclers have two things to worry about: Their percentage, and their crew capacity.  Crew capacity is different then seating capacity; it is the number of crew that this part can recycle (at 100% of rated recycle rate) for.  That may be higher or lower than the seating capacity.  The percentage is the amount they reduce the life support load by (for that crew capacity).
 
 Resist the temptation to make all recyclers high-percentage.  A CO2 scrubbing part can be useful, and be a part of good gameplay.
 
