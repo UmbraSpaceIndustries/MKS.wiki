@@ -1,5 +1,6 @@
 - [Distribution](#distribution)
   - [Logistics Consumer](#logistics-consumer)
+  - [Power Transfer](#power-transfer)
   - [Warehouses](#warehouses)
     - [Regular](#regular)
     - [Distributed](#distributed)
@@ -34,6 +35,18 @@ MODULE
 {
     name = ModuleLogisticsConsumer
 }
+```
+
+### Power Transfer
+
+UKS allows short-rage (up to physics distance) wireless power transfer between ships.  Should either be a central command part, or a dedicated power generation/transfer part.
+
+Example:
+```
+MODULE
+{
+    name = ModulePowerCoupler
+}	
 ```
 
 ### Warehouses
