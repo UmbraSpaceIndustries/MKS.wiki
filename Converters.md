@@ -6,7 +6,7 @@ Whenever a part changes one resource into another, it's using a converter.  Some
 _[click here for full size chart](http://i.imgur.com/cylCAPM.png)_
 
 ##Life Support
-Some converters will help your Kerbals live longer by making `Supplies` for them via multiple methods, but always needing `Fertilizer`.  Nom-O-Matics directly back-convert `Mulch` into `Supplies`, Agriculture/Agroponics convert `Mulch` into `Supplies` as well while also consuming `Machinery`, and Aeroponics uses `Substrate`, `Water`, and `Machinery`.  The charts below details the parts capable of these reactions.  For Reference, Kerbals themselves convert 0.00075 `Supplies` into `Fertilizer` each second (or 16.2 per 6-hour day).
+Some converters will help your Kerbals live longer by making `Supplies` for them via multiple methods, but always needing `Fertilizer`.  Nom-O-Matics directly back-convert `Mulch` into `Supplies`, Agriculture/Agroponics convert `Mulch` into `Supplies` as well while also consuming `Machinery`, and Aeroponics uses `Substrate`, `Water`, and `Machinery`.  The charts below details the parts capable of these reactions.  For Reference, Kerbals themselves convert 0.00075 `Supplies` into `Mulch` each second (or 16.2 per 6-hour day).
 
 Part|EC|Supplies|Mulch|Fertilizer|Substrate,Water|Dirt|Machinery*   
 ---|---|---|---|---|---|---|---|---|--- |--- 
