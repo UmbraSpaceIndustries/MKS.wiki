@@ -61,8 +61,3 @@ UKS comes with a MM-config [file that adjusts all converters](http://forum.kerba
 However you will need to bring your own storage containers.  
 In order to store TAC-LS resources in UKS modules, you have to change them with [MM-configs](http://forum.kerbalspaceprogram.com/threads/55219).
 
-#Incompatible
-
-## [SETI](http://forum.kerbalspaceprogram.com/threads/106130)
-
-[Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2105601&viewfull=1#post2105601): "Don't use SETI as it's not supported."
