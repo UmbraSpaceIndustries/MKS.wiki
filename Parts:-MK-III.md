@@ -35,7 +35,7 @@ The Akademy also contains a high capacity science lab. It holds 3 times as much 
 
 The Industrial Regolith Sifter can take Dirt and extract small quantities of all resources found on a planet. It can also create Fertilizer from Gypsum, and Water from Hydrates. 
 
-The MK-III gets a 100% workload efficiency boost from each of MK-V Smelter, MK-V Sifter, Mk-V Crusher, and Orbital Inflatable Workspace.
+The Regolith Sifter gets a 100% workload efficiency boost from each of MK-V Smelter, MK-V Sifter, Mk-V Crusher, and Orbital Inflatable Workspace.
 
 Can store 6500L of parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
@@ -87,7 +87,7 @@ Dirt            | 0           | 2,000
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Off-World Robotics
 * Capacity: 4; Workspace 5; Living space: 0; EPL Productivity Factor: 5
 
-The Mobile Refinery has Convers that will change `Substrate` to `Polymers`; `MetallicOre` to `Metals` and `Minerals` to `Chemicals` at 10% efficiency. `Polymers`, `Metals`, and `Chemicals` are currently only used by the [[OKS Inflatable Workspace|MK II – Life-Support#workspace]] and the orbital workshop to produce `MaterialKits`. Alone they are of moderate value and can be sold profitably at KSC with an efficient off-world fuel refining operation. 
+The Mobile Refinery has Convers that will change `Substrate` to `Polymers`; `MetallicOre` to `Metals` and `Minerals` to `Chemicals` at 10% efficiency. `Polymers`, `Metals`, and `Chemicals` are currently only used by the [[OKS Inflatable Workspace|Parts:-Mk-II#workspace]] and the orbital workshop to produce `MaterialKits`. Alone they are of moderate value and can be sold profitably at KSC with an efficient off-world fuel refining operation. 
 
 The MK-III gets a 100% workload efficiency boost from each of MK-V Smelter, MK-V Sifter, and Orbital Inflatable Workspaces.
 
@@ -142,7 +142,7 @@ Recyclables     | 0           | 2,000
 
 The Fabrication Module has two converters. The first converter (Specialized Parts)converts equal quantities of `Exotic Minerals` and `Rare Metals`, into `Specialized Parts`. `Specialized Parts` are needed by the workshop to manufacture `Machinery`. The second converter (Recycler) converts `Recyclables` into 30% each of `Metals`, `Chemicals`, and `Polymers`, and 10% `Specialized Parts`. Combined with the engineer's ability to scrap vessel components and turn them into `Recyclables` this provides a means to recycle produced materials efficiently. 
 
-Fabricators get a direct workload efficiency boost from Inflatable Workspaces and Workshops. The MK-III Fabricator gets a boost of 100% from the [[MK-V Inflatable Workshop|MK V – Exploration#MKV_Workshop]] and also gets a boost of 100% from the [[OKS Inflatable Workspace|Parts:-MK-II#workspace]]. This boost allows the unit to function efficiently even when unstaffed.
+Fabricators get a direct workload efficiency boost from Inflatable Workspaces and Workshops. The MK-III Fabricator gets a boost of 100% from the [[MK-V Inflatable Workshop|Parts:-Mk-V#MKV_Workshop]] and also gets a boost of 100% from the [[OKS Inflatable Workspace|Parts:-MK-II#workspace]]. This boost allows the unit to function efficiently even when unstaffed.
 
 Can store 6500L of parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
@@ -262,7 +262,7 @@ Organics        | 0           | 1,000
 This module was been marked as a legacy component in update 0.33.2.  This entry will remain for those players that have not updated, but all new players should forgo its use.
 The Fuel Refinery has three converters for turning `Water` into both `LiquidFuel` and `Oxidizer`, `Water` into `MonoPropellant`, and `Water` into `LqdHydrogen`. In addition, it contains a converter for turning `Uraninite` into `EnrichedUranium`, and a converter for reprocessing `DepletedUranium` into `EnrichedUranium`. A Pioneer Module will be needed for an engineer to be able to transfer the radioactive materials from the Power Distribution Unit to the Fuel Refinery. Some players will build the Fuel Refinery ahead of the Refinery + Fabricator combination in a surface colony to allow for vessels to deliver greater payloads and refuel for a return trip. 
 
-Fuel Refineries get a direct workload efficiency boost from Comm-Labs. The MK-III Fuel Refinery gets a boost of 100% from the [[MK-V Comm-Lab|MK V – Exploration#MKV_CommPak]].
+Fuel Refineries get a direct workload efficiency boost from Comm-Labs. The MK-III Fuel Refinery gets a boost of 100% from the [[MK-V Comm-Lab|Parts:-Mk-V#MKV_CommPak]].
 
 Can store parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
