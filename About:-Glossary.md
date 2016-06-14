@@ -10,6 +10,8 @@ The USI Kolonization Systems mod introduces many new terms and abbreviations can
 
 **OKS**: Orbital Kolonization Systems.  Any part or vessel concerning building a Kolony in orbit of a body.  The complement to MKS.  
 
+**Recycler**: In USI-LS, a part which can reduce the rate at which Kerbals consume supplies.
+
 **USI**: Umbra Space Industries. the corporation under which RoverDude publishes many of his mods.  
 
 **USI-LS**: Umbra Space Industries Life Support.  The default life support mod to use with UKS (although others are supported).
