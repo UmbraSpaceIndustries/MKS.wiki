@@ -72,7 +72,7 @@ Mulch         | 0.0045     |
 Fertilizer     | 0.0006      | 
 Supplies | |0.0051
 
-At nominal efficiency, one N.O.M. 5000 can process the waste from 6 Kerbals.
+At nominal efficiency, one N.O.M. 25000 can process the waste from 6 Kerbals.
 
 **Storage**
 
