@@ -12,6 +12,6 @@ MK: Abbreviation for Mark, used to indicate distinct groupings of parts such as 
 
 **USI**: Umbra Space Industries. the corporation under which RoverDude publishes many of his mods.  
 
-**USI-LS**: Umbra Space Industries Life Support.  The default for this mod.  
+**USI-LS**: Umbra Space Industries Life Support.  The default life support mod to use with UKS (although others are supported).
 
 **UKS**: USI Kolonization Systems. This mod!  
