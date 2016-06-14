@@ -10,8 +10,8 @@ MK: Abbreviation for Mark, used to indicate distinct groupings of parts such as 
 
 **OKS**: Orbital Kolonization Systems.  Any part or vessel concerning building a Kolony in orbit of a body.  The complement to MKS.  
 
-**USI**: Umbral Space Industries. the corporation under which RoverDude publishes many of his mods.  
+**USI**: Umbra Space Industries. the corporation under which RoverDude publishes many of his mods.  
 
-**USI-LS**: Umbral Space Industries Life Support.  The default for this mod.  
+**USI-LS**: Umbra Space Industries Life Support.  The default for this mod.  
 
 **UKS**: USI Kolonization Systems. This mod!  
