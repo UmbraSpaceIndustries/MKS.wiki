@@ -16,7 +16,7 @@ _This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspac
 ## <a name="overview">Overview
 UKS MK-III parts are 3.75m parts, and the same part is used for both orbital stations and ground colonies. MK-III modules are generally focused on resource processing and manufacturing and are typically late-game parts. Parts will unlock at different points whether you are playing with the stock tech tree or are using the Community Tech Tree and are noted with each component. This guide assumes [Community Tech Tree 2.4](http://forum.kerbalspaceprogram.com/threads/100385).
 
-Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how Kerbal life support functions, and the [[MK II - Life Support|MK II – Life Support]] pages.
+Players should review [[Workload Efficiency and Load of UKS Modules|Efficiency and Load]] to understand how converters operate in UKS, as well as [[Life Support|Life Support]] to understand how Kerbal life support functions, and the [[MK II - Life Support|Parts:-MK-II]] pages.
 
 ---
 ## <a name="akademy">UKS Training Akademy
@@ -142,7 +142,7 @@ Recyclables     | 0           | 2,000
 
 The Fabrication Module has two converters. The first converter (Specialized Parts)converts equal quantities of `Exotic Minerals` and `Rare Metals`, into `Specialized Parts`. `Specialized Parts` are needed by the workshop to manufacture `Machinery`. The second converter (Recycler) converts `Recyclables` into 30% each of `Metals`, `Chemicals`, and `Polymers`, and 10% `Specialized Parts`. Combined with the engineer's ability to scrap vessel components and turn them into `Recyclables` this provides a means to recycle produced materials efficiently. 
 
-Fabricators get a direct workload efficiency boost from Inflatable Workspaces and Workshops. The MK-III Fabricator gets a boost of 100% from the [[MK-V Inflatable Workshop|MK V – Exploration#MKV_Workshop]] and also gets a boost of 100% from the [[OKS Inflatable Workspace|MK II – Life-Support#workspace]]. This boost allows the unit to function efficiently even when unstaffed.
+Fabricators get a direct workload efficiency boost from Inflatable Workspaces and Workshops. The MK-III Fabricator gets a boost of 100% from the [[MK-V Inflatable Workshop|MK V – Exploration#MKV_Workshop]] and also gets a boost of 100% from the [[OKS Inflatable Workspace|Parts:-MK-II#workspace]]. This boost allows the unit to function efficiently even when unstaffed.
 
 Can store 6500L of parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
