@@ -122,12 +122,12 @@ Specialized Parts  | 0           | 200
 ## <a name="aeroponics">Aeroponics Module
 * Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 8 _Long Term Habitation_
 * Crew Capacity 2; Workspace 1; Living Space 0
-* Synergy: [[MK-V Inflatable Agricultural Module|MK-V – Exploration#MKV_AgModule]] (200% for MKS)
+* Synergy: [[MK-V Inflatable Agricultural Module|Parts:-MK-V#MKV_AgModule]] (200% for MKS)
 * Synergy: [OKS Agricultural Module](#agricultural) (500% for OKS) 
 * Synergy: USI-LS Nom-O-Matic 25000 (400%)
 
 The Aeroponics Module combined with a [Kerbitat](#kerbitat) make up the advanced life support system and are intended to take over from the Pioneer Module in late game. The module includes a Life Support Recycler, Habitation Space, and Supplies Cultivator.  This Cultivator provides a means for a closed-loop life support system using in-situe resource extraction. 
-Aeroponics Modules get a direct workload efficiency boost from Inflatable Agricultural Modules. The MKS Aeroponics Module gets a boost of 200% from the [[MK-V Inflatable Agricultural Module|MK-V – Exploration#MKV_AgModule]] and the OKS Aeroponics Module gets a boost of 500% from the [OKS Agricultural Module](#agricultural). This boost allows the unit to function efficiently even when unstaffed.
+Aeroponics Modules get a direct workload efficiency boost from Inflatable Agricultural Modules. The MKS Aeroponics Module gets a boost of 200% from the [[MK-V Inflatable Agricultural Module|Parts:-MK-V#MKV_AgModule]] and the OKS Aeroponics Module gets a boost of 500% from the [OKS Agricultural Module](#agricultural). This boost allows the unit to function efficiently even when unstaffed.
 
 There are MKS and OKS versions, which are functionally identical with the exception of their synergy bonuses.
 
