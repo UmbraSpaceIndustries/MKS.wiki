@@ -70,11 +70,11 @@ Module Life Support Recyclers
 * [[MK-V Habitation Module|Parts: MK V#MKV_HabModule]]: Recycler rating of 25% for up to 5 crew.
 * [[Pioneer Module (OKS/MKS)|Parts: MK-II#pioneer]]: Recycler rating of 75% for up to 5 crew.
 * [[Aeroponics Module (OKS/MKS)|Parts:-MK-II#aeroponics]]: Recycler rating of 50% for up to 5 crew.
-* [[Kerbitat Module (OKS/MKS)|Parts: MK-II#kerbitat]]: Recycler rating of 90% for up to 5 crew, requires 0.005 water per second to operate, i.e. 18 water per hour (Water Purifier).
+* [[Kerbitat Module (OKS/MKS)|Parts:-MK-II#kerbitat]]: Recycler rating of 90% for up to 5 crew, requires 0.005 water per second to operate, i.e. 18 water per hour (Water Purifier).
 
 Converter modules:
 * [[MK-V Agricultural Module|Parts: MK-V#MKV_AgModule]]: Produces `Supplies` and `Recyclables` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
-* [[Aeroponics Module (OKS/MKS)|Parts: MK-II#aeroponics]]: Produces `Supplies` and `Recyclables` using `Water`, `Substrate`, `Fertilizer`, `ElectricCharge` and `Machinery`
+* [[Aeroponics Module (OKS/MKS)|Parts:-MK-II#aeroponics]]: Produces `Supplies` and `Recyclables` using `Water`, `Substrate`, `Fertilizer`, `ElectricCharge` and `Machinery`
 * Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch` and `ElectricCharge` and `Fertilizer`
 * Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Fertilizer`
 
@@ -103,8 +103,8 @@ The rough idea is the same for USI-LS, as the same converters will use and produ
 Just want to know how to keep your Kerbals alive, read this. If you want more details skip to the sections below.
 
 In order to keep Kerbals alive, you will need:
-* 1 [[Aeroponics Module|MK II – Life Support#aeroponics]] with 200 `Machinery`
-* 1 [[Kerbitat(tm)|MK II – Life Support#kerbitat]] with 200 `Machinery`
+* 1 [[Aeroponics Module|Parts:-MK-II#aeroponics]] with 200 `Machinery`
+* 1 [[Kerbitat(tm)|Parts:-MK-II#kerbitat]] with 200 `Machinery`
 * For MKS: 1 [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]] per 2 Kerbals and 1 [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]] per 4 Kerbals
 * For OKS: 1 [[OKS Agricultural Module|MK II – Life-Support#agricultural]] per 5 Kerbals and 1 [[OKS Habitation Ring|MK II – Life-Support#habitation]] per 10 Kerbals
 * An initial amount of `Food`, `Oxygen` and `Water`
@@ -126,8 +126,8 @@ and they produce each (Kerbin-)Day:
 
 USI Kolonization Systems provide Converters to extend Life Support.
 * [[Pioneer Module|MK II – Life-Support#pioneer]]
-* [[Aeroponics Module|MK II – Life Support#aeroponics]]
-* [[Kerbitat(tm)|MK II – Life Support#kerbitat]]
+* [[Aeroponics Module|Parts:-MK-II#aeroponics]]
+* [[Kerbitat(tm)|Parts:-MK-II#kerbitat]]
 * [[Agricultural Module|MK V – Exploration#MKV_AgModule]]
 * [[Habitation Module|MK V – Exploration#MKV_HabModule]]
 
@@ -156,7 +156,7 @@ Recyclables    |                | 0.000001
 2000 `Machinery` required for full operation
 
 #### <a name="long">The Slower Conversion
-The [[Greenhouse|MK II – Life Support#aeroponics]] Converter of the Aeroponics Module converts `Waste`, `WasteWater` and `CarbonDioxide` into `Organics`.
+The [[Greenhouse|Parts:-MK-II#aeroponics]] Converter of the Aeroponics Module converts `Waste`, `WasteWater` and `CarbonDioxide` into `Organics`.
 
 **Greenhouse Converter Production** (at 100% workload efficiency):
 
@@ -203,7 +203,7 @@ Recyclables    |                | 0.000001
 2000 `Machinery` required for full operation
 
 #### <a name="organics">Using These Organics
-The [[Habitat|MK II – Life Support#kerbitat]] Converter of the Kerbitat(tm) converts `Organics` into `Food`, `Water` and `Oxygen`.
+The [[Habitat|Parts:-MK-II#kerbitat]] Converter of the Kerbitat(tm) converts `Organics` into `Food`, `Water` and `Oxygen`.
 
 The same process can be achieved with the [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]].
 
@@ -221,7 +221,7 @@ Recyclables    |                | 0.000001
 2000 `Machinery` required for full operation
 
 ### <a name="eff">Efficiency
-The [[Aeroponics Module|MK II – Life Support#aeroponics]] and [[Kerbitat(tm)|MK II – Life Support#kerbitat]] can support an unlimited number of Kerbals based on the number of available:
+The [[Aeroponics Module|Parts:-MK-II#aeroponics]] and [[Kerbitat(tm)|Parts:-MK-II#kerbitat]] can support an unlimited number of Kerbals based on the number of available:
 * [[MK-V Agricultural Modules|MK-V – Exploration#MKV_AgModule]] and [[MK-V Habitation Modules|MK-V – Exploration#MKV_HabModule]] for MKS
 * [[OKS Agricultural Modules|MK-II-–-Life-Support#agricultural]] and [[OKS Habitation Rings|MK-II – Life-Support#habitation]] for OKS
 
