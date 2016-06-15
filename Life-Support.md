@@ -69,7 +69,7 @@ Module Life Support Recyclers
 * [[MK-V Agricultural Module|Parts: MK-V#MKV_AgModule]]: Recycler rating of 25% for up to 5 crew.
 * [[MK-V Habitation Module|Parts: MK V#MKV_HabModule]]: Recycler rating of 25% for up to 5 crew.
 * [[Pioneer Module (OKS/MKS)|Parts: MK-II#pioneer]]: Recycler rating of 75% for up to 5 crew.
-* [[Aeroponics Module (OKS/MKS)|Parts: MK-II#aeroponics]]: Recycler rating of 50% for up to 5 crew.
+* [[Aeroponics Module (OKS/MKS)|Parts:-MK-II#aeroponics]]: Recycler rating of 50% for up to 5 crew.
 * [[Kerbitat Module (OKS/MKS)|Parts: MK-II#kerbitat]]: Recycler rating of 90% for up to 5 crew, requires 0.005 water per second to operate, i.e. 18 water per hour (Water Purifier).
 
 Converter modules:
