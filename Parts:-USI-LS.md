@@ -1,5 +1,5 @@
 # USI Life Support: To Feed and Grow!
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.3 and USI-LS 0.4.3  Please note that these parts are explicitly *NOT* bundled with UKS.  However, they are heavily used by UKS players, and thus are included here for completeness.  More details at the USI-LS [https://github.com/BobPalmer/USI-LS/wiki](wiki)._
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.3 and USI-LS 0.4.3  Please note that these parts are explicitly *NOT* bundled with UKS.  However, they are heavily used by UKS players, and thus are included here for completeness.  More details at the [USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)_
 
 
 * [Overview](#overview)
