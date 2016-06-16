@@ -160,9 +160,15 @@ MODULE
 
 Kolonization bonuses are benefits Kerbals get for having a colonization presence on or near a body for period of time.  It’s enabled by having them in a part with the FIXME module.  Note that not all crewable parts should have this module - just those intended for long-term presence on the planet/moon in question.
 
-Example:
+Example (from the OKS Workshop):
 ```
-FIXME
+MODULE
+{
+	name = MKSModule
+	workSpace = 4
+	livingSpace = 0
+	hasGenerators = false
+}
 ```
 
 ## USI-LS
