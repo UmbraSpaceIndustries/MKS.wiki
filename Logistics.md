@@ -20,7 +20,7 @@ Sometimes you want to share resources across a lot of bases or vessels in an are
 
 Example: You have a mining base next to a farming base, and want to make sure your miners always have life support supplies. Just connect a warehouse with Supplies storage on each using docking ports or KAS, and as your farm's warehouse fills up, it will automatically transfer a bunch of its stuff to the warehouse on your mining base (where the supplies are consumed).
 
-Qualifying Parts: everything with a ModuleDistributedWarehouse, so the MK-V Inflatable Storage Module and the bigger MKS Inflatable Logistics Module, as well as 3.75m-5m Kontainers & Cylindrical Tanks, but not the spherical tanks.
+Qualifying Parts: everything with a ModuleDistributedWarehouse, so the MK-V Inflatable Storage Module and the bigger MKS Inflatable Logistics Module, as well as 3.75m-5m Kontainers & Cylindrical Tanks, but not the spherical tanks. Note that some parts may have an 'Enable Warehouse' ui action, but are not self leveling warehouses, only those parts listed above can do self leveling.
 
 ## Planetary Logistics (Surface-Wide)
 
