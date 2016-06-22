@@ -7,13 +7,17 @@ Kontainer (01.25m)|0.4|2500|
 Kontainer (02.5m)|2.5|20,000|
 Kontainer (03.75m)|8.125|65,000|Distributed Warehouse and Planetary Logistics
 Kontainer (05.0m)|25|160,000|Distributed Warehouse and Planetary Logistics
+Kontainer - Flat (01.25m)|0.075|600|
+Kontainer - Flat (02.5m)|0.5625|4500|
+Kontainer - Flat (03.75m)|1.875|15000|
+Kontainer - Flat (05.0m)|4.6875|37500|
 MK-V Supply Redi-Pak|0.15625|1250|Radial Attachment
 Nuclear Fuel Container|0.1|300|Only holds `EnrichedUranium`
 Nuclear Waste Container|0.1|300|Only holds `DepletedFuel`
 
-Each rectangular Kontainer can hold the given Volume of a single solid resource, or split its volume by half to store two related resources.  Any given Kontainer can store only 25% its given rating in Ore.  All are Warehouses.
+Each Kontainer can hold the given Volume of a single solid resource, or split its volume by half to store two related resources.  Any given Kontainer can store only 20% its given rating in Ore.  All are Warehouses.
 
-Single Resource: `MetallicOre`, `Uraninite`, `Substrate`,`Minerals`, `Karbonite`, `MaterialKits`, `Metals`, `Polymers`, `Supplies`, `Machinery`, `Recyclables`, `SpecializedParts`, `Fertilizer`, `Hydrates`, `Gypsum`, or `Dirt`.  25% Rating in `Ore`.  
+Single Resource: `MetallicOre`, `Uraninite`, `Substrate`,`Minerals`, `Karbonite`, `MaterialKits`, `Metals`, `Polymers`, `Supplies`, `Machinery`, `Recyclables`, `SpecializedParts`, `Fertilizer`, `Hydrates`, `Gypsum`, or `Dirt`.  20% Rating in `Ore`.  
 
 Paired Resources: `ExoticMinerals` & `RareMetals`
 
@@ -33,6 +37,10 @@ Kontainer Tank - Round (05.6m)|12.5|100,000|
 Kontainer Tank - Round (07.5m)|28.75|230,000|
 Kontainer Tank - Round (11m)|93.75|750,000|
 Kontainer Tank - Round (15m)|225|1,800,000|
+Kontainer Tank - Cluster (01.25m)|0.075|600|Distributed Warehouse
+Kontainer Tank - Cluster (02.5m)|0.5625|4500|Distributed Warehouse
+Kontainer Tank - Cluster (03.75m)|1.875|15000|Distributed Warehouse
+Kontainer Tank - Cluster (05.0m)|4.6875|37500|Distributed Warehouse
 MK-V Saddle Tank|0.15625|1250|
 
 
