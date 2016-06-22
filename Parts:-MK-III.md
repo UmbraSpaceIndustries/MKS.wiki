@@ -33,13 +33,24 @@ The Akademy also contains a high capacity science lab. It holds 3 times as much 
 * Stock unlock: Tier 5 Specialized Construction; CTT unlock: Tier 8 Off-World Robotics
 * Capacity: 4; Workspace 5; Living space: 0; EPL Productivity Factor: 5
 
-The Industrial Regolith Sifter can take Dirt and extract small quantities of all resources found on a planet. It can also create Fertilizer from Gypsum, and Water from Hydrates. 
+The Industrial Regolith Sifter can take Dirt and extract small quantities of all resources found on a planet. It can also create Fertilizer from Gypsum or Minerals, and Water from Hydrates. 
 
 The Regolith Sifter gets a 100% workload efficiency boost from each of MK-V Smelter, MK-V Sifter, Mk-V Crusher, and Orbital Inflatable Workspace.
 
 Can store 6500L of parts if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
-**Fertilizer Converter Production** (at 100% workload efficiency):
+**Mineral Fertilizer Converter Production** (at 100% workload efficiency):
+
+Resource       | Consumes    | Produces
+---------------|-------------|------------
+ElectricCharge | 18          |
+Minerals       | 2.5         |
+Fertilizer     |             | 0.25
+Machinery      | 0.000001    |
+Recyclables    |             | 0.000001
+2000 `Machinery` required for full operation
+
+**Gypsum Fertilizer Converter Production** (at 100% workload efficiency):
 
 Resource       | Consumes    | Produces
 ---------------|-------------|------------
