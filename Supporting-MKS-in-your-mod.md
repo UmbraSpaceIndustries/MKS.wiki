@@ -29,6 +29,8 @@ One of the main mechanics that USI-Colonization adds is it’s variety of discon
 
 The simplest is to be a logistics consumer - this can be applied to any part that uses resources (or if USI-LS is installed then any part that has seating so the Kerbals can pull supplies) to allow the part to pull resources to it using any of the logistics methods.
 
+RoverDude now adds it to any part with seats or command, and it works on a per-vessel basis, so it can typically be ignored.  It would only be needed for parts that are intended to be stand-alone and unmanned.  (Like the light globe in UKS.)
+
 Example:
 ```
 MODULE
