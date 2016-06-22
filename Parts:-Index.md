@@ -1,6 +1,6 @@
 #Part Inventory
 
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5.  And is being updated to 0.40.2!_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.31.5.  And is being updated to 0.40.4!_
 
 * [Overview](#overview)
 * [USI Life Support](#usi-ls)
@@ -70,11 +70,6 @@ Used for locating resources from orbit and extracting resources while on the gro
 * <a name="MKV_Smelter">MK-V Smelt-O-Matic Portable Smelter
 * <a name="MKV_SupPak">MK-V Supply Redi-Pak
 * <a name="MKV_ILM">MK-V Inflatable Logistics Module
-
-###<a name="mkv-logistics" />Logistics
-Provide for simplified resource transfer between ground colony vessels.
-
-* <a name="USI_MiniRover">MK-V Logistics Rover
 
 ---
 ##<a name="oks" />MK-II OKS
