@@ -10,7 +10,7 @@ Example: If your base is running out of life support, just drop a box of stuff n
 
 ## Resource Distribution (2 km)
 
-Sometimes you need stuff from far away. Even without dedicated storage of their own, these vessels can relay resources between parts within range so long as they are piloted. Qualifying rover parts include the Karibou Expedition Rover cockpit, and the surface Pioneer Module. (also the the small Logistics Rover which is now deprecated) 
+Sometimes you need stuff from far away. Even without dedicated storage of their own, these vessels can relay resources between parts within range so long as they are piloted. Qualifying rover parts include the Karibou Expedition Rover cockpit, and the surface Pioneer Module. 
 
 Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in range of both, and resources will flow automatically to the ship that needs them.
 
@@ -59,7 +59,7 @@ Logistics Consumers are listed below.  These are the only parts which can initia
 * OKS: Aeroponics, Pioneer, Habitation Ring, Kerbitat, Workshop, Workspace
 * MKS: Aeroponics, Pioneer, Kerbitat, PDU, Workspace
 * Mk-III: Akademy, Fabricator, Nuclear Fuel Processor, Refinery, Sifter, 
-* Logistics Rover, MEU Drills, Light Globe
+* MEU Drills, Light Globe
 * Stock: Radial Drill, Fuel Cell Array, ISRU's
 
 
@@ -73,5 +73,5 @@ Power couplers are included in the following, which use the Power Distributor fo
 * MkV: 'Scout' Command Pod & Power-Pack (500m)
 * MK-III: Akademy, Fabricator, Nuclear Fuel Processor, Refiner, Sifter
 * (Duna-Class) MKS: Aeroponics, Pioneer, Kerbitat, and PDU (2000m)
-* Logistics Rover (500m), Light Globe(250m), Microwave Power Transceiver (2000m)  
+* Light Globe(250m), Microwave Power Transceiver (2000m)  
 * Stock Fuel Cell Array (500m)
