@@ -1,5 +1,5 @@
 # UKS MK-II Modules (Life Support)
-_This is updated for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2_
+_This is updated for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.4_
 
 * [Overview](#overview)
 * [Pioneer Module](#pioneer)
@@ -52,7 +52,7 @@ Replacement Parts  | 200         | 200
 * Stock unlock: Tier 5 _Specialized Construction_; CTT unlock: Tier 6 _Nuclear Power_
 * Crew Capacity 2
 
-The Power Distribution Unit (PDU) is amongst the 2nd set of modules players will unlock. It serves a dual function as both Nuclear Power Plant, and Power Distributor to any base part within 2 kilometers.  Its efficient nuclear reactor can be staffed for higher power generation rates, and works by converting `EnrichedUranium` to `DepletedFuel` at 67% efficiency, yielding the remainder as Xenon Gas. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. There is only an MKS version at this time.
+The Power Distribution Unit (PDU) is amongst the 2nd set of modules players will unlock. It functions as a Nuclear Power Plant, and as a Power Distributor and Coupler to any base part within 2 kilometers.  Its efficient nuclear reactor can be staffed for higher power generation rates, and works by converting `EnrichedUranium` to `DepletedFuel` at 67% efficiency, yielding the remainder as Xenon Gas. It offers some basic storage including a large capacity battery and has a command module that allows it to function even when unmanned. There is only an MKS version at this time.
 
 **PDU Converter Production** (at 100% workload efficiency):
 
