@@ -29,3 +29,6 @@ This fully deployable and carryable kit has it all!  100 EC storage, a solar pan
 
 ##Microwave Power Transceiver
 This part serves the useful purpose of adding power coupling and power distribution capabilities to any vessel containing it, up to 2km away.
+
+##Power Coupler
+This part, like the Microwave Power Transceiver, adds power coupling and distribution capabilities to its vessel, but has a more limited range of 500m
