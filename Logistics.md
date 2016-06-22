@@ -48,10 +48,12 @@ Kontainer Tank (02.5m) | | |X
 Kontainer Tank (03.75m) | |X |X  
 Kontainer Tank (05m) |X |X |X   
 Kontainer Tank - Round (all sizes)|||X  
+Kontainer Tank - Cluster (all sizes)||X|X
 Kontainer (01.25m) | | |X  
 Kontainer (02.5m) | | |X  
 Kontainer (03.75m) |X |X |X  
 Kontainer (05m) |X |X |X   
+Kontainer - Flat (all sizes) |||X
 *=Logistics Consumer
 
 Logistics Consumers are listed below.  These are the only parts which can initiate a pull request.
@@ -60,14 +62,14 @@ Logistics Consumers are listed below.  These are the only parts which can initia
 * MKS: Aeroponics, Pioneer, Kerbitat, PDU, Workspace
 * Mk-III: Akademy, Fabricator, Nuclear Fuel Processor, Refinery, Sifter, 
 * MEU Drills, Light Globe
-* Stock: Radial Drill, Fuel Cell Array, ISRU's
+* Stock: Radial Drill, Fuel Cell Array, ISRU's, all parts with command capabilities
 
 
 ## Power Distribution (500m or 2 km)
 
 Power is important too! Power distribution lets you send power from a "power distributor" (crewed by an engineer) to lots of vessels within range. Just like you need outlets in your hours to plug your power cords into, vessels will need a power coupler to tap into your power distribution network.  Example: rather than having separate power sources (RTGs, solar, etc.) for your smaller vessels around the base, just wire them into one giant power source (like a nuclear reactor) and save on part count!
 
-The small Power Pack will distribute power within 500 meters, while the larger Power Distribution Unit and ad-hoc Microwave Power Tranceiver will distribute power within 2000 meters. 
+The small Power Pack and Power Coupler will distribute (and receive) power within 500 meters, while the larger Power Distribution Unit and ad-hoc Microwave Power Tranceiver will distribute (and receive) power within 2000 meters. 
 
 Power couplers are included in the following, which use the Power Distributor for their range unless noted:
 * MkV: 'Scout' Command Pod & Power-Pack (500m)
