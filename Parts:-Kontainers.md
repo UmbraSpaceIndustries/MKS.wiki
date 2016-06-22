@@ -15,7 +15,7 @@ Each rectangular Kontainer can hold the given Volume of a single solid resource,
 
 Single Resource: `MetallicOre`, `Uraninite`, `Substrate`,`Minerals`, `Karbonite`, `MaterialKits`, `Metals`, `Polymers`, `Supplies`, `Machinery`, `Recyclables`, `SpecializedParts`, `Fertilizer`, `Hydrates`, `Gypsum`, or `Dirt`.  25% Rating in `Ore`.  
 
-Paired Resources: `ExoticMinerals` & `RareMetals`; `EnrichedUranium` & `DepletedFuel`
+Paired Resources: `ExoticMinerals` & `RareMetals`
 
 
 
