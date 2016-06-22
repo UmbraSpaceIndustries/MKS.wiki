@@ -1,5 +1,5 @@
 # UKS MK-III Modules (Refining and Manufacturing)
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.4_
 
 
 * [Overview](#overview)
@@ -192,7 +192,7 @@ The nuclear fuel processor has two converters onboard: a Centrifuge and a Breede
 Resource        | Consumes    | Produces
 ----------------|-------------|------------
 ElectricCharge  | 6           |
-Uraninite       | 0.00085     | 
+Uraninite       | 1           | 
 EnrichedUranium |             | 0.00085
 Machinery       | 0.000001    | 
 Recyclables     |             | 0.000001
@@ -203,7 +203,7 @@ Recyclables     |             | 0.000001
 Resource        | Consumes    | Produces
 ----------------|-------------|------------
 ElectricCharge  | 18          |
-DepletedFuel   | 0.00085     | 
+DepletedFuel    | 0.0017      | 
 EnrichedUranium |             | 0.000425
 Machinery       | 0.000001    | 
 Recyclables     |             | 0.000001
@@ -214,8 +214,8 @@ Recyclables     |             | 0.000001
 Resource        | Default Qty | Max Qty
 ----------------|-------------|------------
 ElectricCharge  | 10,000      | 10,000
-EnrichedUranium | 0           | 1,000
-Depleted Fuel   | 0           | 1,000
+EnrichedUranium | 0           | 500
+Depleted Fuel   | 0           | 500
 Machinery       | 200         | 2,000
 Recyclables     | 0           | 2,000
 ---
