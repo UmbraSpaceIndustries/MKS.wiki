@@ -107,6 +107,8 @@ MODULE
 
 Rovers (manned with a pilot) allow consumers to pull from a larger range - up to the physics limit.  To allow a rover to work as logistics rover, the command cab should have resource distributor.
 
+Note that while this is labeled 'Rovers', and was originally rolled out with a rover part, it need not be limited to rovers.  (UKS applies it to the Pioneer Module for instance - the central hub of a colony.)
+
 Example:
 ```
 MODULE
