@@ -1,5 +1,5 @@
 # UKS MK-V Modules – Exploration
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2_
+_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.4_
 
 * [Overview](#overview)
 * [MK-V Life Support](#MKV_LS)
@@ -85,7 +85,7 @@ ElectricCharge   | 400         | 400
 * Capacity: 0; Workspace 0; Living space: 0
 * Crew Bonus 0.5; Max Efficiency 1
 
-Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. If an engineer is present it can be used to distribute power supply to any vessel within a 500m range that contains at least one MKS converter.
+Early-stage power generator that functions as a steadily decaying RTG with a duration of approximately 1,000 days. It cannot be refueled, and power cannot be throttled. If an engineer is present it can be used as a power distributor and a converter, meaning it can be used to distribute power supply to any vessel within a 500m range that contains at least one MKS converter or to draw power supply from any vessel within a 500m range that contains at least one MKS distributor.
 
 It cannot be used in unmanned vessels because it'd have 0% productivity, meaning 0 EC produced. However even a 0 star pilot should be able to draw a small amount of EC from it, proportional to the productivity associated with him.
 
@@ -120,7 +120,8 @@ Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.k
 * Stock unlock: Tier 4 Advanced Construction; CTT unlock: Tier 7 Short-Term Habitation
 * Capacity: 1; Workspace 0; Living space: 0
 
-Serves as a small attachable command module for components that lack a command module. Requires 1 kerbal for operation. Can store science experiments. Contains a built-in deployable antenna. 
+Serves as a small attachable command module for components that lack a command module. Requires 1 kerbal for operation. Can store science experiments. Contains a built-in deployable antenna. If an engineer is present it can be used as a power distributor and a converter, meaning it can be used to distribute power supply to any vessel within a 500m range that contains at least one MKS converter or to draw power supply from any vessel within a 500m range that contains at least one MKS distributor.
+
 
 Can be installed/moved in-situ if [Kerbal Inventory System (KIS)](http://forum.kerbalspaceprogram.com/threads/113111) is installed.
 
@@ -522,14 +523,3 @@ LqdHydrogen      | 0           | 23       | 2,300
 Supplies         | 0           | 23       | 2,300
 Mulch            | 0           | 23       | 2,300
 Organics         | 0           | 23       | 2,300
-
----
-### <a name="MiniRover">MK-V Logistics Rover
-* Stock unlock: Tier 4 Advanced Construction
-* Capacity: 1; Workspace 0; Living space: 0
-
-Resource         | Default Qty | Max Qty
------------------|-------------|----------
-ElectricCharge   | 500         | 500
-Supplies         | 0           | 150
-Mulch            | 0           | 150
