@@ -1,5 +1,5 @@
 ## Life Support in USI Kolonization System (UKS)
-As of KSP 1.0 and UKS 0.30.0 [USI-LS] (https://github.com/BobPalmer/USI-LS/wiki) is the new default life support system for UKS. TAC-LS is still fully supported by UKS and any relevant parts automatically detect if TAC-LS is present and adjust accordingly. 
+As of KSP 1.1 and UKS 0.30.0 [USI-LS] (https://github.com/BobPalmer/USI-LS/wiki) is the new default life support system for UKS. TAC-LS is still fully supported by UKS and any relevant parts automatically detect if TAC-LS is present and adjust accordingly. 
 
 
 
@@ -20,7 +20,7 @@ As of KSP 1.0 and UKS 0.30.0 [USI-LS] (https://github.com/BobPalmer/USI-LS/wiki)
 * [Guidelines](#guidelines)
 
 ---
-### <a name="usi-ls">USI Life Support (0.4.0) for USI Kolonization System (UKS 0.40.2)
+### <a name="usi-ls">USI Life Support (0.4.4) for USI Kolonization System (UKS 0.40.4)
 For more USI Life Support documentation, check **[the USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)**.
 
 USI Life Support is a simplified life support system that relies on four resources to keep your Kerbals alive:
@@ -51,6 +51,7 @@ Kerbals can go 90 hours without `Supplies` without incident. After 90 hours Kerb
 * Fertilizer Tank (3.75): 15,000 `Fertilizer`, inline mount
 * Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch` and `ElectricCharge` and `Fertilizer`
 * Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Fertilizer`
+* Nom-O-Matic 25000 Greenhouse (Inline): Produces `Supplies` using `Mulch`, `ElectricCharge` and `Fertilizer`
 
 **Quick Reference for how many days supplies will support a single Kerbal**
 
@@ -66,6 +67,7 @@ Starting with UKS 0.32.0,  existing Recycler converters have been converted to a
 
 Module Life Support Recyclers
 * Stock [[Mobile Processing Lab|http://wiki.kerbalspaceprogram.com/wiki/Mobile_Processing_Lab_MPL-LG-2]]: Recycler rating of 70% for up to 5 crew.
+* [[USI-LS RT-500 Recycling Module|Parts: USI LS#recycler]]: Recycler rating of 60% for 1 crew. 
 * [[MK-V Agricultural Module|Parts: MK-V#MKV_AgModule]]: Recycler rating of 25% for up to 5 crew.
 * [[MK-V Habitation Module|Parts: MK V#MKV_HabModule]]: Recycler rating of 25% for up to 5 crew.
 * [[Pioneer Module (OKS/MKS)|Parts: MK-II#pioneer]]: Recycler rating of 75% for up to 5 crew.
@@ -75,23 +77,24 @@ Module Life Support Recyclers
 Converter modules:
 * [[MK-V Agricultural Module|Parts: MK-V#MKV_AgModule]]: Produces `Supplies` and `Recyclables` using `Mulch`, `ElectricCharge`, `Fertilizer`, and `Machinery`
 * [[Aeroponics Module (OKS/MKS)|Parts:-MK-II#aeroponics]]: Produces `Supplies` and `Recyclables` using `Water`, `Substrate`, `Fertilizer`, `ElectricCharge` and `Machinery`
-* Nom-O-Matic 5000 Greenhouse: Produces `Supplies` using `Mulch` and `ElectricCharge` and `Fertilizer`
-* Nom-O-Matic 25000 Greenhouse: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Fertilizer`
+* [[Nom-O-Matic 5000 Greenhouse|Parts: USI LS#greenhouse]]: Produces `Supplies` using `Mulch` and `ElectricCharge` and `Fertilizer`
+* [[Nom-O-Matic 25000 Greenhouse|Parts: USI LS#greenhouse]]: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Fertilizer`
+* [[Nom-O-Matic 25000-I Greenhouse (Inline)|Parts: USI LS#greenhouse]]: Produces `Supplies` using `Mulch`, `ElectricCharge` and `Fertilizer`
 
 
 Kolonization parts must be staffed and efficiency bonuses govern total throughput, but not conversion ratios. 
 
 #### <a name="eco">_Resource Economics_
 
-`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch`, `Mulch` + `Fertilizer` -> `Supplies`. `Fertilizer` is a required resource for converters that produce supplies. Fertilizer generation can be accomplished by using the MK-III Industrial Regolith Sifter or the MK-V Crush-O-Matic Portable Extractor with Gypsum.
+`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch`, `Mulch` + `Fertilizer` -> `Supplies`. `Fertilizer` is a required resource for converters that produce supplies. Fertilizer generation can be accomplished by using the MK-III Industrial Regolith Sifter or the MK-V Crush-O-Matic Portable Extractor with Gypsum. The MK-III Industrial regolith Sifter can also generate Fertilizer using `Minerals`. In addition, the stock mini ISRU can produce Fertilizer from `Ore`, though this process is inefficient. 
 
-Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` consumed. `Mulch` needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as it's produced. `Mulch` can be immediately recycled back to `Supplies` using `ElectricCharge` and `fertilizer` in a Nom-O-Matic 5000 or 25000 Greenhouse Module.  Nom-O-Matics do not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
+Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` consumed. `Mulch` needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as it's produced. `Mulch` can be immediately recycled back to `Supplies` using `ElectricCharge` and `fertilizer` in a Nom-O-Matic 5000 or 25000/25000-I Greenhouse Module.  Nom-O-Matics do not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
 
 ### <a name="usi-ls-flow">_Resource Flow as of USI-LS 0.32.0 and UKS 0.32.0 (January 2015)_
 
 ![Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/Ejor79n.png)
 
-There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Water`, `Dirt`, and `Gypsum` is required for self-sustaining colonies. Each unit of Fertilizer that is brought or fabricated is capable of turning 8 units of Mulch into 9 units of Fertilizer.
+There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to `Water`, `Dirt`, and `Gypsum`/`Minerals`/`Ore` is required for self-sustaining colonies. Each unit of Fertilizer that is brought or fabricated is capable of turning 8 units of Mulch into 9 units of Fertilizer.
 
 ---
 ## <a name="tac-ls">TAC Life Support for OKS/MKS:
