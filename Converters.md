@@ -52,14 +52,16 @@ ExoticMinerals|||Y|
 Whether you are Crushing and Sifting (for Fertilizer/Water/Raw Materials), or Refining & Smelting (for Metals/Chemical/Polymers), you have to do something to those Raw Materials to make them usable in your production line.  In all cases, the Mk-III will yield 10x the finished product at 1/10th the machinery use.
 
 ###Sifting and Crushing  
-Part|Converter|EC|Fertilizer|Water|Raw Materials*|Gypsum|Hydrates|Dirt|Machinery**   
----|---|---|---|---|---|---|---|---|---  
-MK-V Crush-O-Matic|Fertilizer|-3|+0.025|||-2.5|||-0.00001 
-MK-V Crush-O-Matic|Water|-3||+0.025|||-2.5||-0.00001  
-MK-V Regolith Sifter|Sifter|-3|||Y|||-10
-MK-III Industrial Regolith Sifter|Fertilizer|-18|+0.25|||-2.5|||-0.000001 
-MK-III Industrial Regolith Sifter|Water|-18||+0.25|||-2.5||-0.000001
-MK-III Industrial Regolith Sifter|Sifter|-18|||Y|||-20|-0.000001
+Part|Converter|EC|Fertilizer|Water|Raw Materials*|Gypsum|Hydrates|Dirt|Machinery**|Minerals|Ore   
+---|---|---|---|---|---|---|---|---|---|---|---  
+MK-V Crush-O-Matic|Fertilizer|-3|+0.025|||-2.5|||-0.00001|| 
+MK-V Crush-O-Matic|Water|-3||+0.025|||-2.5||-0.00001||  
+MK-V Regolith Sifter|Sifter|-3|||Y|||-10||
+MK-III Industrial Regolith Sifter|Fertilizer|-18|+0.25|||-2.5|||-0.000001|| 
+MK-III Industrial Regolith Sifter|Fertilizer|-18|+0.25||||||-0.000001|-2.5|
+MK-III Industrial Regolith Sifter|Water|-18||+0.25|||-2.5||-0.000001||
+MK-III Industrial Regolith Sifter|Sifter|-18|||Y|||-20|-0.000001||
+Stock Mini ISRU (Requires USI-LS)|Fertilizer|-30|+0.0025||||||||-2.5
 \*=Provides resources based on planet average, if that resource is >2.5% globally  
 \*\*=Also produces equal amount of Recyclables.
 
@@ -86,11 +88,11 @@ MK-III Fabrication|Recycler|0.1||||-1|+0.3||-0.000001
 \*=Also produces equal amount of Recyclables.
 
 ##Nuclear Power
-If your solar panels aren't satisfying your requirements, and you have entirely too many shiny rocks building up, this is where you come to for reliable, large power!  By running 3 units of mined Uraninite through a Centrifuge, you get an equal 3 Units of EnrichedUranium.  Put that in an MKS Power Distributor and you not only get a lot of power, but 2 units of DepletedFuel and 1 unit of Xenon gas.  Finally, those 2 units of DepletedFuel can be put into the Breeder reactor to get 1 Unit of Enriched Uranium, ready to enter the cycle again!  Note that none of this touches upon Plutonium-238's use in the MK-V Power-Pack, which is nonrefuelable, nonreusable, and is consumed over time.
+If your solar panels aren't satisfying your requirements, and you have entirely too many shiny rocks building up, this is where you come to for reliable, large power!  By running mined Uraninite through a Centrifuge, you get small amount of EnrichedUranium.  Put that in an MKS Power Distributor and you not only get a lot of power, but a 2:1 ratio of DepletedFuel and Xenon gas (total equaling the EnrichedUranium input).  Finally, that DepletedFuel can be put into the Breeder reactor to get a small amount of Enriched Uranium back, ready to enter the cycle again!  Note that none of this touches upon Plutonium-238's use in the MK-V Power-Pack, which is nonrefuelable, nonreusable, and is consumed over time.
 
 Part|Converter|EC|Uraninite|Enriched Uranium|Depleted Fuel|Xenon Gas|Machinery* 
 ---|---|---|---|---|---|---|---|  
-MK-III Nuclear Fuel Processor|Centrifuge|-6|-0.00085|+0.00085|||-0.000001
-MK-III Nuclear Fuel Processor|Breeder|-18||+0.000425|-0.00085||-0.000001
+MK-III Nuclear Fuel Processor|Centrifuge|-6|-1|+0.00085|||-0.000001
+MK-III Nuclear Fuel Processor|Breeder|-18||+0.000425|-0.0017||-0.000001
 MKS Power Distribution Unit|Reactor|+30||-0.00000012|+0.00000008|+0.00000004
 \*=Also produces equal amount of Recyclables.
