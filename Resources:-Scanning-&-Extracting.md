@@ -52,7 +52,7 @@ Below is a nice step by step approach thanks to a post in the MKS thread from Ad
     * Land your base as close as you can to your rover.
 
 Things to look for in a site
-* Gypsum will alow you to indefinitely extend your life support.
+* `Gypsum` and `Minerals` (and, with USI-LS 0.4.4, `Ore`) will alow you to indefinitely extend your life support.
 * Either `Ore` or `Karbonite` is essential if you want to launch again, since you'll need a supply of LFO.
 * `MetalicOre`, `Substrate`, & `Minerals`, in roughly equal quantities. All that matters is the lowest of the three, since that'll govern your industrial production.
 * `Water`, `Uraninite` and a second fuel resource don't really matter at all, and can be ignored in your initial base.
