@@ -86,7 +86,7 @@ Kolonization parts must be staffed and efficiency bonuses govern total throughpu
 
 #### <a name="eco">_Resource Economics_
 
-`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch`, `Mulch` + `Fertilizer` -> `Supplies`. `Fertilizer` is a required resource for converters that produce supplies. Fertilizer generation can be accomplished by using the MK-III Industrial Regolith Sifter or the MK-V Crush-O-Matic Portable Extractor with Gypsum. The MK-III Industrial regolith Sifter can also generate Fertilizer using `Minerals`. In addition, the stock mini ISRU can produce Fertilizer from `Ore`, though this process is inefficient. 
+`Supplies` are part of a simple resource loop: `Supplies` -> `Mulch`, `Mulch` + `Fertilizer` -> `Supplies`. `Fertilizer` is a required resource for converters that produce supplies. Fertilizer generation can be accomplished by using the MK-III Industrial Regolith Sifter or the MK-V Crush-O-Matic Portable Extractor with Gypsum. The MK-III Industrial regolith Sifter can also generate Fertilizer using `Minerals`. In addition, the stock Convert-O-Tron 125 can produce Fertilizer from `Ore`, though this process is inefficient. 
 
 Kerbals automatically produce one unit of `Mulch` for each unit of `Supplies` consumed. `Mulch` needs to be stored in a suitable container such as the Pioneer Module, otherwise it's purged as it's produced. `Mulch` can be immediately recycled back to `Supplies` using `ElectricCharge` and `fertilizer` in a Nom-O-Matic 5000 or 25000/25000-I Greenhouse Module.  Nom-O-Matics do not need to be staffed and does not benefit from _workload efficiency_ bonuses. 
 
