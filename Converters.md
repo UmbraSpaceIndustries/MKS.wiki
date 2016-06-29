@@ -61,7 +61,7 @@ MK-III Industrial Regolith Sifter|Fertilizer|-18|+0.25|||-2.5|||-0.000001||
 MK-III Industrial Regolith Sifter|Fertilizer|-18|+0.25||||||-0.000001|-2.5|
 MK-III Industrial Regolith Sifter|Water|-18||+0.25|||-2.5||-0.000001||
 MK-III Industrial Regolith Sifter|Sifter|-18|||Y|||-20|-0.000001||
-Stock Mini ISRU (Requires USI-LS)|Fertilizer|-30|+0.0025||||||||-2.5
+Stock Convert-O-Tron 125 (Requires USI-LS)|Fertilizer|-30|+0.0025||||||||-2.5
 \*=Provides resources based on planet average, if that resource is >2.5% globally  
 \*\*=Also produces equal amount of Recyclables.
 
