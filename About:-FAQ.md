@@ -1,5 +1,6 @@
 * [Current](#current)
  * [MK-V Ag Module won't load](#mkvag)
+ * [1.25m Nuclear Reactor won't load](#nuk125)
  * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
  * [How does efficiency work on disconnected bases?](#disconnectedefficiency)
  * [Can I use UKS without the other packaged mods like Firespitter?](#modrequirements)
@@ -12,6 +13,10 @@
 ## <a name="mkvag">The game won't load the MK-V Ag-Module and freezes
 
 You have outdated Kolonization Core, which is causing a compatibility issue with TAC-LS.  Download KSP-AVC, or just get the latest Kolonization Core from [here](https://github.com/BobPalmer/Kolonization/tree/master/FOR_RELEASE).
+
+##<a name="nuk125">The game won't load the 1.25m Nuclear Reactor and freezes
+
+This is caused by config files from USI mods and NFE. Delete the NFE config file in the ReactorPack folder found inside the UmbraSpaceIndustries folder to resolve this. USI to NFE compatibility is provided by a config in NFE itself, so USI's is redundant. 
 
 ## <a name="tutorialsoutdated">Tutorials are outdated, where do I start?
 
