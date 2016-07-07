@@ -5,6 +5,7 @@ Kerbals need to eat. You may be tempted to simply pack many tons of Supplies, bu
 
 Name            | Kerbals  |% Recycled 
 ----------------|----------|-----
+RT-500 Recycler |1         |60
 MK-V Habitation |2         |25
 MK-V 'Scout' Command Pod |2         |25
 MK-V  Agriculture |2         |25
