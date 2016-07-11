@@ -22,7 +22,7 @@ Kerbals eat `Supplies` and convert them into `Mulch`.  There are ways to produce
 
 ### Drill-Derived Life Support Precursors:  
 ###:droplet:`Water`|:earth_americas:`Dirt`|:snowflake:`Hydrate`|:chestnut:`Gypsum`  
-All of these can be produced by the appropriate MEU Drill (or Strip Miner for Dirt).  `Water` can also be made directly from `Hydrates`.  In addition to the uses of `Dirt` and `Water` with `Fertilizer` highlighted above, `Water` can also be used for a high-efficiency Life Support Recycler, detailed below.  `Hydrate` and `Gypsum`, on the other hand, are another way to get more `Water` and `Fertilizer`, respectively, and serve no other purpose.  For more info, check [Raw Materials](https://github.com/BobPalmer/MKS/wiki/Converters#raw-materials) and [Scanning/Extracting](https://github.com/BobPalmer/MKS/wiki/Resources:-Scaning-&-Extracting).
+All of these can be produced by the appropriate MEU Drill (or Strip Miner for Dirt).  `Water` can also be made directly from `Hydrates`.  In addition to the uses of `Dirt` and `Water` with `Fertilizer` highlighted above, `Water` can also be used for a high-efficiency Life Support Recycler, detailed below.  `Hydrate` and `Gypsum`, on the other hand, are another way to get more `Water` and `Fertilizer`, respectively, and serve no other purpose.  For more info, check [Raw Materials](https://github.com/BobPalmer/MKS/wiki/Converters#raw-materials) and [Scanning/Extracting](https://github.com/BobPalmer/MKS/wiki/Resources:-Scanning-&-Extracting).
 
 ### Drill-Derived Industrial Precursors:  
 ### :white_small_square:`MetallicOre`|:small_orange_diamond:`Minerals`|:black_small_square:`Substrate`  
