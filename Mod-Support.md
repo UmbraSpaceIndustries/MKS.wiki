@@ -61,3 +61,7 @@ UKS comes with a MM-config [file that adjusts all converters](http://forum.kerba
 However you will need to bring your own storage containers.  
 In order to store TAC-LS resources in UKS modules, you have to change them with [MM-configs](http://forum.kerbalspaceprogram.com/threads/55219).
 
+#Not Compatible
+
+## Kerbalism
+See here: http://forum.kerbalspaceprogram.com/index.php?/topic/72032-113-usi-kolonization-systems-mksoks-0404/&do=findComment&comment=2777658
