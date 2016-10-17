@@ -1,3 +1,5 @@
+**NOTE THIS PAGE MAY BE OUT OF DATE - INFO STILL FROM 0.40.4 - (KSP 1.1.3)**
+
 - [Distribution](#distribution)
   - [Logistics Consumer](#logistics-consumer)
   - [Power Transfer](#power-transfer)
