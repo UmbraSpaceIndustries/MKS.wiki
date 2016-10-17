@@ -193,8 +193,8 @@ Examples of recreation parts include things like cupolas and food preparation ar
 
 RoverDude’s guidance on habitation time:
 
-> For dedicated hab parts (no other generators, etc.):
->   Kerbal Months should equal mass * 5
+> For dedicated hab parts (no other generators, etc.):  
+>   Kerbal Months should equal mass * 5  
 >   ReplacementParts = 100 * crew capacity + 100 * Kerbal Months.
 
 Example (from the stock crewCabin):
