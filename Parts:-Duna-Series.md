@@ -2,12 +2,12 @@
 The Duna series represents the middle-sized units of the three series (Ranger, Duna, Tundra).  The Duna elements are designed to be augmented by the Ranger-series inflatables.  In appearance, they are equivalent to the old MK-III elements.
 
 There are seven modules in this series:  
-1. [Agriculture](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series#mks-duna-agriculture-module)  
+1. [Agriculture](#mks-duna-agriculture-module)  
 2. [Colonization](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series#mks-duna-colnization-module)  
-3. [Kerbitat](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series#mks-duna-kerbitat)  
-4. [Logistics Center](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series#mks-duna-logistics-center)  
-5. [Medical Bay](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series#mks-duna-medical-bay)  
-6. [Pioneer](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series#mks-duna-pioneer)  
+3. [Kerbitat](#mks-duna-kerbitat)  
+4. [Logistics Center](#mks-duna-logistics-center)  
+5. [Medical Bay](#mks-duna-medical-bay)  
+6. [Pioneer](#mks-duna-pioneer)  
 7. [Power Distribution Unit](#mks-duna-power-distribution-unit)  
 
 _Note that the following measurements are from the part configuration files and may differ from what is displayed in the VAB or SPH_
