@@ -33,14 +33,14 @@ There are two configuration files which control USI's settings, one for USI-LS a
         EnableRecyclers = true     //Use resource recyclers?  Not the same as resource converteres like greenhouses!
         VetNames = Jebediah,Valentina,Bill,Bob
      }
-//  SIDE EFFECTS:
-//
-//  0 = No Effect (The feature is effectively turned off
-//  1 = Grouchy (they become a Tourist until rescued)
-//  2 = Mutinous (A tourist, but destroys a part of a nearby vessel...)
-//  3 = Instantly 'wander' back to the KSC - don't ask us how!
-//  4 = M.I.A. (will eventually respawn)
-//  5 = K.I.A.
+     //  SIDE EFFECTS:
+     //
+     //  0 = No Effect (The feature is effectively turned off
+     //  1 = Grouchy (they become a Tourist until rescued)
+     //  2 = Mutinous (A tourist, but destroys a part of a nearby vessel...)
+     //  3 = Instantly 'wander' back to the KSC - don't ask us how!
+     //  4 = M.I.A. (will eventually respawn)
+     //  5 = K.I.A.
 
 Under these settings a Kerbal,  
 * can last 90 hours without `Supplies` (324,000 supplies per second / 3,600 seconds per hour)  
