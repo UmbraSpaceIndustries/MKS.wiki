@@ -26,7 +26,7 @@ Below is a list of many of the recent changes, sorted chronologically in descend
 In October 2016, KSP version 1.2 was released out of beta.  This release moved to the new Unity 5 engine and introduced multiple changes and enhancements tat broke most mods, UKS included.  On October 11, RoverDude released MKS 0.50.0 that significantly changed the MKS gameplay and parts.  Loading 0.50 is guaranteed to break any previous saves.
 
 Beginning with this release, the USI MKS/UKS mod in its entirety is called "MKS"; the UKS moniker is no longer used.  Also in this release, three primary series of parts are presented:
-* [Ranger](https://github.com/BobPalmer/MKS/wiki/Parts:-Ranger-Series
+* [Ranger](https://github.com/BobPalmer/MKS/wiki/Parts:-Ranger-Series)
 * [Duna](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series)
 * [Tundra](https://github.com/BobPalmer/MKS/wiki/Parts:-Tundra-Series)
 
