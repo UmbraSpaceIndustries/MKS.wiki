@@ -1,3 +1,4 @@
+*** THIS PAGE NEEDS TO BE UPDATED FOR 0.50 ***
 # Workload Efficiency and Load of UKS Modules
 
 This is based on source code for [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.2.
