@@ -28,6 +28,8 @@ The Ranger [crewed modules](#crewed-modules) are:
 4. MKS Ranger Smelt-O-Matic Portable Smelter  
 
 ## Crewed Modules
+Not all crewed modules can be crewed at launch.  Some must be deployed first and have the crew transferred from another part of the base.
+
 ### MKS Ranger Agricultural Module
 >An expandable greenhouse that can be configured as an algae-based farm and biological filter using either recycled waste (yuck!) or local resources (either substrate or dirt, plus water).  Requires fertilzer, and can be used to supplement larger greenhouse-type modules.  Ensure an experienced scientist is on board for optimal efficiency.
 
@@ -52,7 +54,7 @@ Fertilizer        | 0       | 100   |
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
 ------|----------|----------|--------------------|
-1,450 | 0.15     | 1       | None  |
+1,450 | 0.15     | 1        | None  |
 
 No resources are stored in this module.  
 
@@ -197,12 +199,14 @@ Cost  | Mass (T) |
 
 The following resources may be stored in this module:
 
-Resource          | Default | Max  |
-------------------|---------|------|
-Electric Charge   | 4000    | 4000 |
+Resource          | Default | Max   |
+------------------|---------|-------|
+Electric Charge   | 4,000   | 4,000 |
 
 
 ## Manufacturing Modules
+Manufacturing modules are designed to convert one or more resources into higher level resources.
+
 ### MKS Ranger Crush-O-Matic Portable Extractor  
 >A lightweight multi-resource extractor configured for agricultural use.  Can be set to convert either gypsum or raw minerals into fertilizer.  Ensure an experienced engineer is on board for optimal efficiency. 
 
