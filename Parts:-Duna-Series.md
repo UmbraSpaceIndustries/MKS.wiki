@@ -1,5 +1,5 @@
 # Parts: Duna Series
-The Duna series represents the middle-sized units of the three series (Ranger, Duna, Tundra).  The Duna elements are designed to be augmented by the Ranger-series inflatables.  In appearance, they are equivalent to the old MK-III elements.
+The Duna series represents the middle-sized units of the three series (Ranger, Duna, Tundra).  The Duna elements are designed to be augmented by the Ranger-series inflatables.  In appearance, they are equivalent to the old MK-II elements.
 
 There are seven modules in this series:  
 1. [Agriculture](#mks-duna-agriculture-module)  
