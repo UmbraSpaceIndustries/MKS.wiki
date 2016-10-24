@@ -1,3 +1,6 @@
+*** NEEDS TO BE UPDATED FOR MKS 0.50 ***
+---
+---
 #Converters
 
 Whenever a part changes one resource into another, it's using a converter.  Some have only one, while some have up to three.  This page will explain all the different converters, and help you understand their relationships.  For an at-a-glance mathematical reference, please see [this sheet](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing) maintained by SirReality off-site.
