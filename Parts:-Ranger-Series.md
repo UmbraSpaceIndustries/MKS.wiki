@@ -2,9 +2,10 @@
 
 The Ranger series is designed to be the simplest way to start a base.  Most of the components are compressed for shipping and are then expanded in situ.  They trade off ease of landing with the need to ship in large amounts of Material Kits to finsih them off, with the additional need of large amounts of Electric Charge for deployment.  The real world analogy is [Bigelow B.E.A.M.](https://bigelowaerospace.com/beam/).  While the B.E.A.M contains some equipment inside, most of the useful machinery, science equipment, and life support systems must be installed once the module is inflated.
 
-The Ranger series also includes a series of lower capability production systems such as sifters, smelters, and extractors.  All of these can be attached to the [Scout Landing Module](#scout-landing-module) or the [Duna modules](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series). These are intended to start a base on the path of self sufficiency, but have very low efficiencies compared to the larger production modules in the [Tundra series]
+The Ranger series also includes a series of lower capability production systems such as sifters, smelters, and extractors.  All of these can be attached to the [Scout Landing Module](#scout-landing-module) or the [Duna modules](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series). These are intended to start a base on the path of self sufficiency, but have very low efficiencies compared to the larger production modules in the [Tundra series](
+https://github.com/BobPalmer/MKS/wiki/Parts:-Tundra-Series).
 
-Most of the modules can be established as one of several different [Resource Converters] or [Capability Multiplier].  Before shipping the module, decide which converter or multiplier to use, as there is not only a cost to deploy the module, but also a cost to change the function of the multiplier.
+Most of the modules can be established as one of several different [Resource Converters](https://github.com/BobPalmer/MKS/wiki/Converters) or [Capability Multiplier](https://github.com/BobPalmer/MKS/wiki/Efficiency-and-Load).  Before shipping the module, decide which converter or multiplier to use, as there is not only a cost to deploy the module, but also a cost to change the function of the multiplier.
 
 The Ranger [crewed modules](#crewed-modules) are:  
 1. Agricultural  
