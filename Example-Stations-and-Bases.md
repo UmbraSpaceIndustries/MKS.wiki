@@ -1,3 +1,7 @@
+_**This page needs to be updated for 0.50**_
+
+---
+---
 # Example Stations and Bases
 
 Not sure how to get started? These example craft can help you get a handle on how things work.
