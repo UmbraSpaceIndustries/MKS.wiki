@@ -1,3 +1,6 @@
+_**This needs to be reconciled with USI-LS 0.5.4**_
+---
+---
 ## Life Support in USI Kolonization System (UKS)
 As of KSP 1.1 and UKS 0.30.0 [USI-LS] (https://github.com/BobPalmer/USI-LS/wiki) is the new default life support system for UKS. TAC-LS is still fully supported by UKS and any relevant parts automatically detect if TAC-LS is present and adjust accordingly. 
 
