@@ -1,7 +1,10 @@
+_**This page needs to be updated for 0.50**_
+---
+---
 No matter what kind of Kolony you're developing, they all need certain things.  This page will tell you how to design a Kolony to satisfy your Kerbal's basic needs to be satiated, comfortable, efficient, and happy.
 
 ##Supplies
-Kerbals need to eat. You may be tempted to simply pack many tons of Supplies, but this turns out to be suboptimal for longer missions. Instead, pack a small amount of supplies, and use the produced mulch in a greenhouse with fertilizer! Each unit of fertilizer is worth NINE supplies, as long as your greenhouses have enough throughput.  In this way, you only pack enough supplies to last until you can deploy the greenhouse, and use the rest of the mass for Fertilizer.  Check out [Life Support Converters](https://github.com/BobPalmer/MKS/wiki/Converters#life-support) to see what size of greenhouse is good for your Kolony, and [[Life Support]] for a general overview.  It's also a good idea to pack in a strong Life Support Recycler, as that will reduce the demand greatly. These recyclers also stack! 
+Kerbals need to eat. You may be tempted to simply pack many tons of `Supplies`, but this turns out to be suboptimal for longer missions. Instead, pack a small amount of supplies, and use the produced `Mulch` in a greenhouse with `Fertilizer`! Each unit of `Fertilizer` is worth NINE supplies, as long as your greenhouses have enough throughput.  In this way, you only pack enough `Supplies` to last until you can deploy the greenhouse, and use the rest of the mass for `Fertilizer`.  Check out [Life Support Converters](https://github.com/BobPalmer/MKS/wiki/Converters#life-support) to see what size of greenhouse is good for your Kolony, and [[Life Support]] for a general overview.  It's also a good idea to pack in a strong Life Support Recycler, as that will reduce the demand greatly. These recyclers also stack! 
 
 Name            | Kerbals  |% Recycled 
 ----------------|----------|-----
