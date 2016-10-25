@@ -1,3 +1,7 @@
+_**This needs to have the table of modules reconciled with MKS 0.50**_
+
+***
+
 An illustrated version of the below guide is [also available online](http://i.imgur.com/1SUCH9x.png) or as an [in-game help manual (requires KIS).](https://www.dropbox.com/s/ibr4rb4shr6ucer/LogisticsGuide.zip?dl=0)
 
 In MKS, Logistics is the process of moving things from one vessel (the Warehouse) to another (the Consumer).  This can happen via many different methods each with their own ranges and requirements, but all logistics use the same basic mechanism.  Regardless of the specific method's range, a few things must be true.  The Consumer must have the LogisticsConsumer module, the Warehouse must have the ResourceWarehouse module, and they must be within range.  **Consumers will also only request resources if they are below 50%**, will never request more than 10% of their capacity at a time, will never request Machinery, and will only request EC if they are hooked up into a proper Power Coupling/Distribution network.
