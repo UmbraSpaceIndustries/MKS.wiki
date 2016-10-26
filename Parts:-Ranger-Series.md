@@ -8,25 +8,28 @@ https://github.com/BobPalmer/MKS/wiki/Parts:-Tundra-Series).
 Most of the modules can be established as one of several different [Resource Converters](https://github.com/BobPalmer/MKS/wiki/Converters) or [Capability Multiplier](https://github.com/BobPalmer/MKS/wiki/Efficiency-and-Load).  Before shipping the module, decide which converter or multiplier to use, as there is not only a cost to deploy the module, but also a cost to change the function of the multiplier.
 
 The Ranger [crewed modules](#crewed-modules) are:  
-1. Agricultural  
-2. Airlock  
-3. Auxillary Control Module  
-4. Comm-Lab  
-5. Habitation  
-6. MKS Ranger Inflatable Workshop  
+1. [Agricultural](#mks-ranger-agricultural-module)  
+2. [Airlock](#mks-ranger-airlock)  
+3. [Auxillary Control Module](#mks-ranger-auxillary-control-module)  
+4. [Comm-Lab](#mks-ranger-comm-lab)  
+5. [Habitation](#mks-ranger-habitation)  
+6. [Inflatable Workshop](#mks-ranger-inflatable-workshop)  
 
 [Non-crewed modules](#non-crewed-modules) include:  
-1. Anchor Hub  
-2. Attachment Point  
-3. Ball Hub  
-4. Inflatable Storage Module  
-5. Scout 200-Power Pack  
-6. Scout Landing Module - Mk2  
+1. [Anchor Hub](#mks-ranger-anchor-hub)  
+2. [Attachment Point](#mks-ranger-attachment-point)  
+3. [Ball Hub](#mks-ranger-ball-hub)  
+4. [Battery Pack](#mks-ranger-battery-pack)  
+5. [Inflatable Storage Module](#mks-ranger-inflatable-storage-module)  
+6. [2.5m stack adapter](#mks-ranger-25m-stack-adapter)  
+7. [Thermal Control System](#mks-ranger-thermal-control-system)  
+8. [Scout 200-Power Pack](#scout-200-power-pack)  
+9. [Scout Landing Module - Mk2](#scout-landing-module)  
 
 [Manufacturing modules](#manufacturing-modules) include:  
-1. MKS Ranger Crush-O-Matic Portable Extractor  
-3. MKS Ranger Regolith Sifter  
-4. MKS Ranger Smelt-O-Matic Portable Smelter  
+1. [MKS Ranger Crush-O-Matic Portable Extractor](#mks-ranger-crush-o-matic-portable-extractor)  
+2. [MKS Ranger Regolith Sifter](#mks-ranger-regolith-sifter)    
+3. [MKS Ranger Smelt-O-Matic Portable Smelter](#mks-ranger-smelt-o-matic-portable-smelter)  
 
 ## Crewed Modules
 Not all crewed modules can be crewed at launch.  Some must be deployed first and have the crew transferred from another part of the base.
@@ -71,15 +74,6 @@ The following resources may be stored in this module:
 Resource          | Default | Max  |
 ------------------|---------|------|
 Electric Charge   | 500     | 500  |
-
-### MKS Ranger Ball Hub
->A small inflatable-style hub for connecting tubes
-
-Cost  | Mass (T) | Max Crew | Crew Requirements  |
-------|----------|----------|--------------------|
-500   | 0.25     | 0        | 0                  |
-
-No resources are stored in this module.
 
 ### MKS Ranger Comm-Lab
 >A small lab with integrated communication capabilities, suitable for initial planetary exploration and ongoing research.  While the capabilities are inferior to the MPL, its compact size and lower mass make this an attractive option.
@@ -130,7 +124,6 @@ Machinery         | 25      | 2,500 |
 Recyclables       | 0       | 2,500 |
 Specialized Parts | 0       | 200   |
 
-
 ## Non-Crewed Modules
 ### MKS Ranger Anchor Hub
 >A small inflatable-style hub for connecting tubes - this version features landing struts, and includes a small probe core making it ideal for the starting point of a base.
@@ -154,6 +147,28 @@ Resource          | Default | Max   |
 ------------------|---------|-------|
 Electric Charge   | 1,000   | 1,000 |
 
+### MKS Ranger Ball Hub
+>A small inflatable-style hub for connecting tubes
+
+Cost  | Mass (T) | Max Crew | Crew Requirements  |
+------|----------|----------|--------------------|
+500   | 0.25     | 0        | 0                  |
+
+No resources are stored in this module.
+
+### MKS Ranger Battery Pack
+>An external battery pack for your power hungry colony operations!
+
+Cost   | Mass (T) |
+-------|----------|
+1,000  | 0.30     |
+
+The following resources may be stored in this module:  
+
+Resource          | Default | Max   |
+------------------|---------|-------|
+Electric Charge   | 6,000   | 6,000 |
+
 ### MKS Ranger Inflatable Storage Module
 >A smaller version of the MKS ILM, suitable for storing smaller quantities of materials.
 
@@ -176,6 +191,25 @@ Raw Materials-2   | 0.75     | Ore (23.0)  Uraninite (23.0)                     
 Exotic Resources  | 0.75     | RareMetals (23.0)  ExoticMinerals (23.0)  RefinedExotics (23.0)     |
 Advanced Parts    | 0.75     | Silicates (23.0)  Silicon (23.0) SpecializedParts (23.0)            |
 Advanced Supplies | 0.75     | ColonySupplies (35.0)  Organics (35)                                |
+
+
+### MKS Ranger 2.5m Stack Adapter  
+>Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub.
+
+Cost   | Mass (T) |
+-------|----------|
+200    | 0.25     |
+
+This module does not store any resources.
+
+### MKS Ranger Thermal Control System  
+>This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles.  
+
+Cost   | Mass (T) |
+-------|----------|
+450    | 0.15     |
+
+This module does not store any resources.
 
 ### Scout 200-Power Pack
 >Using experimental technology, this self-contained power module can provide a steady power supply to your colony for several years, though its output will diminish over time.  Not refuelable.  Includes extension cords to power other nearby modules if an engineer is present.
