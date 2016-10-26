@@ -4,7 +4,7 @@ https://github.com/BobPalmer/MKS/wiki/Parts:-Tundra-Series)).  The Duna elements
 
 There are seven modules in this series:  
 1. [Agriculture](#mks-duna-agriculture-module)  
-2. [Colonization](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series#mks-duna-colnization-module)  
+2. [Colonization](#mks-duna-colonization)  
 3. [Kerbitat](#mks-duna-kerbitat)  
 4. [Logistics Center](#mks-duna-logistics-center)  
 5. [Medical Bay](#mks-duna-medical-bay)  
