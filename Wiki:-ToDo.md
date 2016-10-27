@@ -31,6 +31,6 @@ There should be an update to the home page that describes then links to three se
 * Habitation  
 * Science  
 
-Finally, someone with better understanding of the dynamics can tackle the Efficiencies, multipliers, and affect different skilled Kerbals have on different parts/processes.
+Finally, someone with better understanding of the dynamics can tackle the Efficiencies, multipliers, and effect different skilled Kerbals have on different parts/processes.
 
 In the meantime, a quick how-to for first base, both orbital and planetside/munside appears to be what most people are seeking.
