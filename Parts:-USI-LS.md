@@ -7,7 +7,7 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
 * [Nom-O-Matics](#nom-o-matics)
 * [Recyclers](#recyclers)
 
-![Representation of the four types of USI-LS parts](http://imgur.com/kaJo1uG)
+![Representation of the four types of USI-LS parts](http://i.imgur.com/4Tm4BUr.png)
 
 ## Overview
 USI Life Support parts are a relatively simple collection of storage parts and resources which form the foundation of being able to feed your Kerbals, and recycle their waste.  There are storage containers, Nom-O-Matics/greenhouses, recyclers, and habitat extenders that are used to manage three resources: `Supplies`, `Mulch`, and `Fertilizer`.   Players should review [[Life Support]] for more details on how these work.
