@@ -1,122 +1,60 @@
 # USI Life Support: To Feed and Grow!
-_This is accurate as of [USI Kolonization Systems (UKS)](http://forum.kerbalspaceprogram.com/threads/79588) version 0.40.4 and USI-LS 0.4.4  Please note that these parts are explicitly *NOT* bundled with UKS.  However, they are heavily used by UKS players, and thus are included here for completeness.  More details at the [USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)_
+_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0 and [USI-LS](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-12-usi-life-support-050/) 0.5.0.  Please note that these parts are explicitly *NOT* bundled with UKS.  However, they are heavily used by UKS players, and thus are included here for completeness.  More details at the [USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)_
 
 
 * [Overview](#overview)
-* [Life Support MiniPaks](#minipak)
-* [In-Line Tanks](#tank)
-* [Greenhouses](#greenhouse)
-* [Recycler](#recycler)
+* [Storage](#storage)
+* [Nom-O-Matics](#nom-o-matics)
+* [Recyclers](#recyclers)
 
-![](http://i.imgur.com/DDkD8m6.png)
+![Representation of the four types of USI-LS parts](http://imgur.com/kaJo1uG)
 
-## <a name="overview">Overview
-USI Life Support parts are a relatively simple collection of storage parts and two greenhouses, which form the foundation of being able to feed your Kerbals, and recycle their waste.  Players should review [[Life Support]] for more details on how these work.
-
----
-## <a name="minipak">Life Support MiniPak
-* Stock unlock: Survivability; CTT unlock: 
-* Storage: 100 of either Supplies, Mulch, or Fertilizer
-"While we firmly believe you can never have enough snacks, the engineers and load planners disagreed, and provided this smaller, more conveniently sized supply container."  These small packs are useful in the early game to keep missions within Kerbin's SOI well-fed.
+## Overview
+USI Life Support parts are a relatively simple collection of storage parts and resources which form the foundation of being able to feed your Kerbals, and recycle their waste.  There are storage containers, Nom-O-Matics/greenhouses, recyclers, and habitat extenders that are used to manage three resources: `Supplies`, `Mulch`, and `Fertilizer`.   Players should review [[Life Support]] for more details on how these work.
 
 ---
-## <a name="tank">Tanks
-* Stock unlock: Survivability; CTT unlock:  
+## Storage
+There are two types of LifeSupport storage: MiniPaks and Tanks.  The MiniPaks are designed to go on the outside of your ships or bases, while tanks are designed to be placed inline.
 
-Name |Supplies Max| Mulch Max| Fertilizer max  
----------------|----------------------------|-------------|------------  
-Life Support Tank (1.25) |500 |10 |0 
-Life Support Tank (2.50) |4,500 |150 |0 
-Life Support Tank (3.75) |15,000 |300 |0 
-Fertilizer Tank (1.25)| 0 |0 |500 
-Fertilizer Tank (2.5)| 0 |0 |4,500 
-Fertilizer Tank (3.75)| 0 |0 |15,000 
+MiniPaks come in three flavors, one each  for `Supplies`, `Mulch`, and `Fertilizer`, whereas tanks have two types: one for `Fertilizer` and one for both `Mulch` and `Supplies`.  (The fact that Kerbals use the same kontainer to store both their food and their waste shows just how brave they are!)
 
-Now coming with in-line version, these tanks can store much larger quantities of Supplies or Fertilizer for those long voyages!
-
----
-## <a name="greenhouse">Greenhouses
-###Nom-O-Matic 5000
-* Stock unlock: Survivability; CTT unlock:  
-The basic greenhouse, this part can not only store Supplies, Mulch, and Fertilizer, but will transform the latter two into the former! 
-
-**Agroponics Converter Production** (at 100% workload efficiency):
-
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 5          |
-Mulch         | 0.001125     |
-Fertilizer     | 0.00015      | 
-Supplies | |0.001275
-
-At nominal efficiency, one N.O.M. 5000 can process the waste from 1.5 Kerbals.
-
-**Storage**
-
-Resource       | Default    | Maximum
----------------|-------------|------------
-Mulch         | 0     |100
-Fertilizer     | 100      |100 
-Supplies |100|100
-
-
-###Nom-O-Matic 25000
-* Stock unlock: Survivability; CTT unlock:  
-The N.O.M. 5000's big brother, this part can chew through the mulch to make even more supplies!  Comes with 4x the processing throughput, and 5x the storage, at only 2.5x the electric cost!
-
-**Agroponics Converter Production** (at 100% workload efficiency):
-
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 20          |
-Mulch         | 0.0045     |
-Fertilizer     | 0.0006      | 
-Supplies | |0.0051
-
-At nominal efficiency, one N.O.M. 25000 can process the waste from 6 Kerbals.
-
-**Storage**
-
-Resource       | Default    | Maximum
----------------|-------------|------------
-Mulch         | 0     |500
-Fertilizer     | 100      |500 
-Supplies |500|500
-
-
-###Nom-O-Matic 25000-I
-* Stock unlock: Survivability; CTT unlock:  
-This is an inline variant to the regular Nom-O-Matic 25000
-
-**Agroponics Converter Production** (at 100% workload efficiency):
-
-Resource       | Consumes    | Produces
----------------|-------------|------------
-ElectricCharge | 20          |
-Mulch         | 0.0045     |
-Fertilizer     | 0.0006      | 
-Supplies | |0.0051
-
-As with the regular N.O.M 25000, at nominal efficiency, one N.O.M. 25000-I can process the waste from 6 Kerbals.
-
-**Storage**
-
-Resource       | Default    | Maximum
----------------|-------------|------------
-Mulch         | 0     |500
-Fertilizer     | 100      |500 
-Supplies |500|500
+Storage Name                      | Mass (T) | Max `Fertilizer` | Max `Mulch` | Max `Supplies` |
+----------------------------------|----------|--------------|---------|------------|
+Life Support MiniPak (Fertilizer) | 0.12     | 100.0        |         |            |
+Life Support MiniPak (Mulch)      | 0.02     |              | 100.0   |            |
+Life Support MiniPak (Supplies)   | 0.12     |              |         | 100.0      |
+Fertilizer Tank (1.25)            | 0.6      | 500.0        |         |            |
+Fertilizer Tank (2.5)             | 5.4      | 4500.0       |         |            |
+Fertilizer Tank (3.75)            | 18.0     | 15,000.0     |         |            |
+Life Support Tank (1.25)          | 0.6      |              | 10.0    | 50.0       | 
+Life Support Tank (2.5)           | 5.4      |              | 150.0   | 4,500.0    |
+Life Support Tank (3.75)          | 18.0     |              | 300.0   | 15,000.0   |
 
 ---
-## <a name="recycler">Recycler
-The RT-500 Recycling Module allows you to reduce the Supplies used by your kerbals. 
 
-**Life Support Recycling**
+## Nom-O-Matics
+Nom-O-Matics are essentially greenhouses that take `Mulch`, add `Fertilizer` and `ElectricCharge`, and produce `Supplies`.  There are three sizes:  
+* one designed to be placed inline  
+* one is designed to terminate with a cupola  
+* one that can be placed on any attachment point
 
-Attribute       | Value
-----------------|-------
-Crew Supported  | 1
-Recycle %       | 60
-EC Consumption  | 0.15
+_All conversion values are shown by day_  
+
+Nom-O-Matic         | Mass (T) | Max `Fertilizer` | Max `Mulch` | Max `ElectricCharge` | Max `Supplies`  | Conversion (F+M+E=S)|
+--------------------|----------|--------------|---------|------------------|-------------|-----------------------------|
+Nom-O-Matic 5000    | 0.154    | 0            | 0       | 0                | 0           |   0.26F +  10.32M +  22,464E =  11.52S |
+Nom-O-Matic 25000   | 0.708    | 100          | 100     | 200              | 100         |   1.30F +  51.84M + 114,048E =  57.12S |
+Nom-O-Matic 25000-I | 1.52     | 300          | 300     | 600              | 300         | 103.68F + 103.68M + 228,096E = 114.00S |
+
+---
+
+## Recyclers
+Recyclers allow you to reduce the `Supplies` used by your Kerbals.  There are two sizes. The smaller is designed to be added outside a vessel or base and the larger is designed to be placed inline with other modules.
+
+
+Recycler                 | `ElectricCharge` per day | Recycler % | Crew Afected |
+-------------------------|--------------------------|------------|--------------|
+RT-500 Recycling Module  | 43,200                   | 60%        | 1            |
+RT-5000 Recycling Module | 1,620,000                | 79%        | 3            |
 
 So one RT-500 will reduce the amount of supplies used by one kerbal by 60%, or reduce the amount of supplies used by 2 kerbals by 30%, etc.
