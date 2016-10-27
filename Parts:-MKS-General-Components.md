@@ -1,6 +1,6 @@
 # Parts: MKS General Components
 
-There are many modules that support MKS that are not part of the [Ranger], [Duna], or [Tundra] series, including
+There are many modules that support MKS that are not part of the [Ranger]([[Parts: Ranger Series]]), [Duna]([[Parts: Duna Series]]), or [Tundra]([[Parts: Tundra Series]]) series, including:
 
 * [Drills](#drills)  
 * [Construction bits](#construction-bits)  
@@ -19,7 +19,7 @@ Cost | Mass (T) |
 -----|----------|
 250  | 0.278    |
 
-The MEU-100 contains a single [converter] module.
+The MEU-100 contains a single [[Converters]] module.
 
 ### MEU-500 Pulse Drill
 The MEU-500 pulse drill can be used to excavate valuable resources from planetary surfaces.  Swappable drillheads and internal separator configurations allow the drill to focus on specific resources, or pull in all resources for later separation.
@@ -28,7 +28,7 @@ Cost   | Mass (T) |
 -------|----------|
 1,300  | 1.666    |
 
-The MEU-500 contains three [converter] modules.
+The MEU-500 contains three [[Converters]] modules.
 
 ### Industrial Strip Miner
 >This industrial strip miner can be used to excavate valuable resources from planetary surfaces.  Swappable drillheads and internal separator configurations allow the drill to focus on specific resources, or pull in all resources for later separation. through a variety of changeable drill bits.
@@ -37,15 +37,15 @@ Cost   | Mass (T) |
 -------|----------|
 6,000  | 8.332    |
 
-The Industrial Strip Miner contains five [converter] modules.
+The Industrial Strip Miner contains five [[Converters]] modules.
 
 ---
 
 ## Construction bits
-Several items have been provided to help with constructing bases.  In addition to the [Konstruction] mod, MKS provides the following.
+Several items have been provided to help with constructing bases.  In addition to the [Konstruction!](http://forum.kerbalspaceprogram.com/index.php?/topic/149233-12-konstruction-weldable-ports-servos-cranes-and-magnets-013/) mod, MKS provides the following.
 
 ### MKS Kerbitrail(tm) FlexOTube
->Expandable, Bendable, attachable tubes up to 50m long.  Requires KAS.
+>Expandable, Bendable, attachable tubes up to 50m long.  Requires [KAS](http://forum.kerbalspaceprogram.com/index.php?/topic/142594-12-kerbal-attachment-system-kas-v060/).
 
 Cost   | Mass (T) |
 -------|----------|
