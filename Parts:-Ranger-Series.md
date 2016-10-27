@@ -1,9 +1,9 @@
 # Parts: Ranger Series
+_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0_
 
-The Ranger series is designed to be the simplest way to start a base.  Most of the components are compressed for shipping and are then expanded in situ.  They trade off ease of landing with the need to ship in large amounts of Material Kits to finsih them off, with the additional need of large amounts of Electric Charge for deployment.  The real world analogy is [Bigelow B.E.A.M.](https://bigelowaerospace.com/beam/).  While the B.E.A.M contains some equipment inside, most of the useful machinery, science equipment, and life support systems must be installed once the module is inflated.
+The Ranger series is designed to be the simplest way to start a base.  Most of the components are compressed for shipping and are then expanded in situ.  They trade off ease of landing with the need to ship in large amounts of Material Kits to finish them off, with the additional need of large amounts of Electric Charge for deployment.  The real world analogy is the [Bigelow B.E.A.M.](https://bigelowaerospace.com/beam/).  While the B.E.A.M contains some equipment inside, most of the useful machinery, science equipment, and life support systems must be installed once the module is inflated.
 
-The Ranger series also includes a series of lower capability production systems such as sifters, smelters, and extractors.  All of these can be attached to the [Scout Landing Module](#scout-landing-module) or the [Duna modules](https://github.com/BobPalmer/MKS/wiki/Parts:-Duna-Series). These are intended to start a base on the path of self sufficiency, but have very low efficiencies compared to the larger production modules in the [Tundra series](
-https://github.com/BobPalmer/MKS/wiki/Parts:-Tundra-Series).
+The Ranger series also includes a series of lower capability production systems such as sifters, smelters, and extractors.  All of these can be attached to the [Scout Landing Module](#scout-landing-module) or the [Duna ](Parts: Duna Series) parts. These are intended to start a base on the path of self sufficiency, but have very low efficiencies compared to the larger production modules in the [Tundra](Parts: Tundra Series) series.
 
 Most of the modules can be established as one of several different [Resource Converters](https://github.com/BobPalmer/MKS/wiki/Converters) or [Capability Multiplier](https://github.com/BobPalmer/MKS/wiki/Efficiency-and-Load).  Before shipping the module, decide which converter or multiplier to use, as there is not only a cost to deploy the module, but also a cost to change the function of the multiplier.
 
@@ -37,27 +37,27 @@ Not all crewed modules can be crewed at launch.  Some must be deployed first and
 ### MKS Ranger Agricultural Module
 >An expandable greenhouse that can be configured as an algae-based farm and biological filter using either recycled waste (yuck!) or local resources (either substrate or dirt, plus water).  Requires fertilzer, and can be used to supplement larger greenhouse-type modules.  Ensure an experienced scientist is on board for optimal efficiency.
 
-Cost   | Mass (T) | Max Crew | Crew Requirements       |
--------|----------|----------|-------------------------|
-16,320 | 1.251    | 2        | Module must be deployed |
+Cost   | Mass (T) | Max Crew | Crew Requirements        |
+------:|:--------:|:--------:|:-------------------------|
+16,320 | 1.251    | 2        | Module must be deployed  |
 
 The following resources may be stored in this module:
 
-Resource          | Default | Max   |
-------------------|---------|-------|
-Replacement Parts | 200     | 200   |
-Construction      | 0       | 1,000 |
-Machinery         | 5       | 500   |
-Recyclables       | 0       | 500   |
-Mulch             | 0       | 100   |
-Supplies          | 0       | 250   |
-Fertilizer        | 0       | 100   | 
+Resource           | Default | Max   |
+-------------------|--------:|------:|
+`ReplacementParts` | 200     | 200   |
+`Construction`     | 0       | 1,000 |
+`Machinery`        | 5       | 500   |
+`Recyclables`      | 0       | 500   |
+`Mulch`            | 0       | 100   |
+`Supplies`         | 0       | 250   |
+`Fertilizer`       | 0       | 100   | 
 
 ### MKS Ranger Airlock
 >A small airlock suitable for attachment to MKS 'Ranger' or 'Duna' modules.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
-------|----------|----------|--------------------|
+-----:|:--------:|:--------:|:-------------------|
 1,450 | 0.15     | 1        | None  |
 
 No resources are stored in this module.  
@@ -66,70 +66,70 @@ No resources are stored in this module.
 >When you don't have space for a full command pod, this Auxiliary Control Module includes basic flight controls and instrumentation for a single kerbal.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
-------|----------|----------|--------------------|
+-----:|:--------:|:--------:|:-------------------|
 7500  | 0.75     | 1        | Must be a pilot    |
 
 The following resources may be stored in this module:
 
-Resource          | Default | Max  |
-------------------|---------|------|
-Electric Charge   | 500     | 500  |
+Resource           | Default | Max  |
+-------------------|--------:|-----:|
+`ElectricCharge`   | 500     | 500  |
 
 ### MKS Ranger Comm-Lab
 >A small lab with integrated communication capabilities, suitable for initial planetary exploration and ongoing research.  While the capabilities are inferior to the MPL, its compact size and lower mass make this an attractive option.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
-------|----------|----------|--------------------|
+-----:|:--------:|:--------:|:-------------------|
 7,500 | 0.75     | 1        | None               |
 
 The following resources may be stored in this module:
 
 Resource          | Default | Max  |
-------------------|---------|------|
-Electric charge   | 500     | 500  |
+------------------|--------:|-----:|
+`ElectricCharge`  | 500     | 500  |
 
 ### MKS Ranger Habitation
 >All of the comforts of home in a convenient, expandable package.  Can be configured as private living space (Habitation Extension) or outfitted as shared space (Habitation Multiplier).
 
 Cost  | Mass (T) | Max Crew | Crew Requirements       |
-------|----------|----------|-------------------------|
+-----:|:--------:|:--------:|:------------------------|
 8,000 | 1.9      | 4        | Module must be deployed |
 
 The following resources may be stored in this module:
 
-Resource          | Default | Max   |
-------------------|---------|-------|
-Replacement Parts | 8,760   | 8,760 |
-Construction      | 0       | 8,000 |
-Machinery         | 200     | 200   |
-Recyclables       | 0       | 200   |
-Supplies          | 0       | 200   |
-Mulch             | 0       | 200   |
+Resource           | Default | Max   |
+-------------------|--------:|------:|
+`ReplacementParts` | 8,760   | 8,760 |
+`Construction`     | 0       | 8,000 |
+`Machinery`        | 200     | 200   |
+`Recyclables`      | 0       | 200   |
+`Supplies`         | 0       | 200   |
+`Mulch`            | 0       | 200   |
 
 ### MKS Ranger Inflatable Workshop  
 >An inflatable workshop suitable for small-scale fabrication.  Can also help increase efficiency when combined with a larger MKS Fabrication module.
 
 Cost   | Mass (T) | Max Crew | Crew Requirements       |
--------|----------|----------|-------------------------|
+------:|:--------:|:--------:|:------------------------|
 27,360 | 1.832    | 2        | Module must be deployed |
 
 The following resources may be stored in this module:
 
-Resource          | Default | Max   |
-------------------|---------|-------|
-Construction      | 0       | 2,000 |
-Replacement Parts | 200     | 200   |
-Material Kits     | 0       | 200   |
-Machinery         | 25      | 2,500 |
-Recyclables       | 0       | 2,500 |
-Specialized Parts | 0       | 200   |
+Resource           | Default | Max   |
+-------------------|--------:|------:|
+`Construction`     | 0       | 2,000 |
+`ReplacementParts` | 200     | 200   |
+`MaterialKits`     | 0       | 200   |
+`Machinery`        | 25      | 2,500 |
+`Recyclables`      | 0       | 2,500 |
+`SpecializedParts` | 0       | 200   |
 
 ## Non-Crewed Modules
 ### MKS Ranger Anchor Hub
 >A small inflatable-style hub for connecting tubes - this version features landing struts, and includes a small probe core making it ideal for the starting point of a base.
 
 Cost  | Mass (T) |
-------|----------|
+-----:|:--------:|
 500   | 0.35     |
 
 No resources are stored in this module.  
@@ -138,20 +138,20 @@ No resources are stored in this module.
 >A handy attachment point for MKS 'Ranger' style parts.  Allows easy positioning of small surface-attached modules (such as science equipment, etc.).  Also includes supplemental battery power.
 
 Cost  | Mass (T) |
-------|----------|
+-----:|:--------:|
 450   | 0.15     |
 
 The following resources may be stored in this module:
 
-Resource          | Default | Max   |
-------------------|---------|-------|
-Electric Charge   | 1,000   | 1,000 |
+Resource         | Default | Max   |
+-----------------|--------:|------:|
+`ElectricCharge` | 1,000   | 1,000 |
 
 ### MKS Ranger Ball Hub
 >A small inflatable-style hub for connecting tubes
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
-------|----------|----------|--------------------|
+-----:|:--------:|:--------:|:-------------------|
 500   | 0.25     | 0        | 0                  |
 
 No resources are stored in this module.
@@ -160,44 +160,44 @@ No resources are stored in this module.
 >An external battery pack for your power hungry colony operations!
 
 Cost   | Mass (T) |
--------|----------|
+------:|:--------:|
 1,000  | 0.30     |
 
 The following resources may be stored in this module:  
 
 Resource          | Default | Max   |
-------------------|---------|-------|
-Electric Charge   | 6,000   | 6,000 |
+------------------|--------:|------:|
+`ElectricCharge`  | 6,000   | 6,000 |
 
 ### MKS Ranger Inflatable Storage Module
 >A smaller version of the MKS ILM, suitable for storing smaller quantities of materials.
 
 Cost   | Mass (T) |
--------|----------|
+------:|:--------:|
 1,500  | 0.75     |
 
 The resources stored in this module vary depending on the texture chosen:
 
-Cargo             | Dry Mass |  Available Resources                                                |
-------------------|----------|---------------------------------------------------------------------|
-Raw Materials 1   | 0.75     | MetallicOre (17.5)  Substrate (17.5)  Minerals (17.5)  Water (17.5) |
-Refined Goods     | 0.75     | Chemicals (23.0)  Polymers (23.0) Metals (23.0)                     |
-Equipment         | 0.75     | Machinery (23.0) Recyclables (23.0)  MaterialKits (23.0)            |
-Refueling-1       | 0.75     | LiquidFuel (4.6)  Oxidizer (4.6)  Karbonite (23.0)                  |
-Refueling-2       | 0.75     | MonoPropellant (4.6)  SolidFuel (4.6)  LqdHydrogen (23.0)           |
-Supplies          | 0.75     | Supplies (17.5)  Mulch (17.5)  Fertilizer (35.0)                    |
-Agriculture       | 0.75     | Gypsum (23.0)  Hydrates (230)  Dirt (23.0)                          |
-Raw Materials-2   | 0.75     | Ore (23.0)  Uraninite (23.0)                                        |
-Exotic Resources  | 0.75     | RareMetals (23.0)  ExoticMinerals (23.0)  RefinedExotics (23.0)     |
-Advanced Parts    | 0.75     | Silicates (23.0)  Silicon (23.0) SpecializedParts (23.0)            |
-Advanced Supplies | 0.75     | ColonySupplies (35.0)  Organics (35)                                |
+Cargo             | Dry Mass |  Available Resources                                                        |
+:-----------------|---------:|:----------------------------------------------------------------------------|
+Raw Materials 1   | 0.75     | `MetallicOre` (17.5)  `Substrate` (17.5)  `Minerals` (17.5)  `Water` (17.5) |
+Refined Goods     | 0.75     | `Chemicals` (23.0)  `Polymers` (23.0)  `Metals` (23.0)                      |
+Equipment         | 0.75     | `Machinery` (23.0)  `Recyclables` (23.0)  `MaterialKits` (23.0)             |
+Refueling-1       | 0.75     | `LiquidFuel` (4.6)  `Oxidizer` (4.6)  `Karbonite` (23.0)                    |
+Refueling-2       | 0.75     | `MonoPropellant` (4.6)  `SolidFuel` (4.6)  `LqdHydrogen` (23.0)             |
+Supplies          | 0.75     | `Supplies` (17.5)  `Mulch` (17.5)  `Fertilizer` (35.0)                      |
+Agriculture       | 0.75     | `Gypsum` (23.0)  `Hydrates` (230)  `Dirt` (23.0)                            |
+Raw Materials-2   | 0.75     | `Ore` (23.0)  `Uraninite` (23.0)                                            |
+Exotic Resources  | 0.75     | `RareMetals` (23.0)  `ExoticMinerals` (23.0)  `RefinedExotics` (23.0)       |
+Advanced Parts    | 0.75     | `Silicates` (23.0)  `Silicon` (23.0) `SpecializedParts` (23.0)              |
+Advanced Supplies | 0.75     | `ColonySupplies` (35.0)  `Organics` (35)                                    |
 
 
 ### MKS Ranger 2.5m Stack Adapter  
 >Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub.
 
 Cost   | Mass (T) |
--------|----------|
+------:|:--------:|
 200    | 0.25     |
 
 This module does not store any resources.
@@ -206,7 +206,7 @@ This module does not store any resources.
 >This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles.  
 
 Cost   | Mass (T) |
--------|----------|
+------:|:--------:|
 450    | 0.15     |
 
 This module does not store any resources.
@@ -215,13 +215,13 @@ This module does not store any resources.
 >Using experimental technology, this self-contained power module can provide a steady power supply to your colony for several years, though its output will diminish over time.  Not refuelable.  Includes extension cords to power other nearby modules if an engineer is present.
 
 Cost  | Mass (T) |
-------|----------|
+-----:|:--------:|
 7500  | 0.75     |
 
 The following resources may be stored in this module:
 
 Resource          | Default | Max   |
-------------------|---------|-------|
+------------------|--------:|------:|
 Electric Charge   | 1,000   | 1,000 |
 Plutonium-238     | 20      | 20    |
 
@@ -229,14 +229,14 @@ Plutonium-238     | 20      | 20    |
 >Light, with a wide landing stance, the Scout landing module is ideal for landing your first colony modules, even on rough terrain.
 
 Cost  | Mass (T) |
-------|----------|
+-----:|:--------:|
 200   | 1.5      |
 
 The following resources may be stored in this module:
 
 Resource          | Default | Max   |
-------------------|---------|-------|
-Electric Charge   | 4,000   | 4,000 |
+------------------|--------:|------:|
+`ElectricCharge`  | 4,000   | 4,000 |
 
 
 ## Manufacturing Modules
@@ -246,41 +246,41 @@ Manufacturing modules are designed to convert one or more resources into higher 
 >A lightweight multi-resource extractor configured for agricultural use.  Can be set to convert either gypsum or raw minerals into fertilizer.  Ensure an experienced engineer is on board for optimal efficiency. 
 
 Cost   | Mass (T) | Crew Requirements                     |
--------|----------|---------------------------------------|
+------:|:--------:|:--------------------------------------|
 10,660 | 0.08     | Needs engineer for optimal efficiency |
 
 The following resources may be stored in this module:
 
 Resource          | Default | Max  |
-------------------|---------|------|
-Machinery         | 30      | 30   |
-Recyclables       | 0       | 30   |
+------------------|--------:|-----:|
+`Machinery`       | 30      | 30   |
+`Recyclables`     | 0       | 30   |
 
 ### MKS Ranger Regolith Sifter  
 >Shovel in dirt, crank the handle, filter out useful stuff.  Useful during initial exploration due to it's light weight.  Limited to resources with a planetary abundance greater than 1%.
 
 Cost   | Mass (T) |
--------|----------|
+------:|:---------|
 10,660 | 0.09     |
 
 The following resources may be stored in this module:
 
 Resource          | Default | Max  |
-------------------|---------|------|
-Machinery         | 50      | 50   |
-Recyclables       | 0       | 50   |
+------------------|--------:|-----:|
+`Machinery`       | 50      | 50   |
+`Recyclables`     | 0       | 50   |
 
 ### MKS Ranger Smelt-O-Matic Portable Smelter  
 >A lightweight multi-resource smelter designed for industrial use.  Can convert minerals, metallic ore, and substrate into useful products.  Ensure an experienced engineer is on board for optimal efficiency.
 
 Cost   | Mass (T) | Crew Requirements                     |
--------|----------|---------------------------------------|
+------:|:--------:|:--------------------------------------|
 10,660 | 0.08     | Needs engineer for optimal efficiency |
 
 The following resources may be stored in this module:
 
 Resource          | Default | Max  |
-------------------|---------|------|
-Machinery         | 30      | 30   |
-Recyclables       | 0       | 30   |
+------------------|--------:|-----:|
+`Machinery`       | 30      | 30   |
+`Recyclables`     | 0       | 30   |
 
