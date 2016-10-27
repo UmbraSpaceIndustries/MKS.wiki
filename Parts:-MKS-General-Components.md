@@ -1,6 +1,6 @@
 # Parts: MKS General Components
 
-There are many modules that support MKS that are not part of the [Ranger]([[Parts: Ranger Series]]), [Duna]([[Parts: Duna Series]]), or [Tundra]([[Parts: Tundra Series]]) series, including:
+There are many modules that support MKS that are not part of the Ranger, Duna, or Tundra series, including:
 
 * [Drills](#drills)  
 * [Construction bits](#construction-bits)  
