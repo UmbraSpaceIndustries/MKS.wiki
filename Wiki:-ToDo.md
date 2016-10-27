@@ -19,6 +19,7 @@ I am first of all focusing on deprecating the previous Parts pages and then crea
 * Duna Series (Done)  
 * Tundra series (In work)  
 * MKS Others (Drills, construction help, landing assistance, EL (In Work)  
+* USI-LS (update for 0.5.0) (Done)
 
 The next focus would be on description of the converters that exist in the parts:  
 * Resource (e.g. EC to Dirt for drills)  
