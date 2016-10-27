@@ -12,3 +12,25 @@ This page serves to organize, assign, and prioritize the writing of the wiki its
 If you feel you can contribute to this wiki, please feel free to edit this page, and use it as a communication method.
 
 I ([Arne](https://github.com/ArnePeirs)) have graphical design experience, I made all the previous flowcharts for the wiki but I couldn't update them because I had an internship of 3 months. After I catch up with all the USI changes I'll make some new charts. **@wiki-editors**, can they keep the same design or do you prefer a new one?
+
+## October 2016 - notthebobo updates
+I am first of all focusing on deprecating the previous Parts pages and then creating the new parts pages, divided into:  
+* Ranger Series (Done)  
+* Duna Series (Done)  
+* Tundra series (In work)  
+* MKS Others (Drills, construction help, landing assistance, EL (In Work)  
+
+The next focus would be on description of the converters that exist in the parts:  
+* Resource (e.g. EC to Dirt for drills)  
+* Energy (e.g. Plutonium-238 to EC)  
+* Supplies (e.g., Mulch + Fertilizer = Supplies)  
+* Colony Supplies (not sure how this works yet, may be part of the Supplies section)  
+
+There should be an update to the home page that describes then links to three separate pages on the three strategy goals:  
+* Life Supply  
+* Habitation  
+* Science  
+
+Finally, someone with better understanding of the dynamics can tackle the Efficiencies, multipliers, and affect different skilled Kerbals have on different parts/processes.
+
+In the meantime, a quick how-to for first base, both orbital and planetside/munside appears to be what most people are seeking.
