@@ -9,6 +9,7 @@ There are two configuration files which control USI's settings, one for USI-LS a
 
 ##Example Life Support Config File
 
+```
      LIFE_SUPPORT_SETTINGS
      {
         SupplyTime = 324000        //How many seconds before Kerbals are affected by no supplies
@@ -41,12 +42,12 @@ There are two configuration files which control USI's settings, one for USI-LS a
      //  3 = Instantly 'wander' back to the KSC - don't ask us how!
      //  4 = M.I.A. (will eventually respawn)
      //  5 = K.I.A.
-
+```
 Under these settings a Kerbal,  
-* can last 90 hours without `Supplies` (324,000 supplies per second / 3,600 seconds per hour)  
-* can last 6 hours on EVA (21,600 seconds / 3,600 seconds per hour)  
-* consumes 1.8 Supplies` per hour (0.0005 Supplies per second * 3,600 seconds per hour), producing the same as `Mulch` (Waste)  
-Vets or regular Kerbals will turn into Tourists if not taken care of, at least until below 25 km altitude on Kerbin and Habs and Life Support equipment do not wear out (ReplacementParts=0).
+* can last 90 hours without `Supplies` (`SupplyTime`=324,000 supplies per second / 3,600 seconds per hour)  
+* can last 6 hours on EVA (`EVATime`=21,600 seconds / 3,600 seconds per hour)  
+* consumes 1.8 `Supplies` per hour (`SupplyAmount`=0.0005 `Supplies` per second * 3,600 seconds per hour), producing the same as `Mulch` (Waste)  
+Vets or regular Kerbals will turn into Tourists if not taken care of, at least until below 25 km altitude on Kerbin and Habs and Life Support equipment do not wear out (`ReplacementParts`=0).
 
 ## Common Configuration Changes
 
@@ -61,7 +62,7 @@ Note: If your Veteran has already been affected by any of these conditions, swit
 The easiest way of disabling Habitation, is to simply make it so that there are no downsides to being homesick and tired of the vessel your kerbal is in.  Set both NoHomeEffect and NoHomeEffectVets to 0.
 
 ## Example Kolonization Config File
-
+```
      KOLONIZATION_SETTINGS
      {
      	OrbitMultiplier = .1          \\ Relative rate for research aboard orbital kolonies compared to surface
@@ -72,3 +73,4 @@ The easiest way of disabling Habitation, is to simply make it so that there are 
      	RepMultiplier =  0.00001      \\ Kolonization researched per second per Pilot, yields Reputation
      	FundsMultiplier = 0.25        \\ Geology researched per second per Engineer, yields Funds
      }
+```
