@@ -21,7 +21,7 @@ I ([Arne](https://github.com/ArnePeirs)) have graphical design experience, I mad
 * MKS Others (Drills, construction help, landing assistance, EL (Done)  
 * USI-LS (update for 0.5.0) (Done)
 
-(TBD) The next focus would be on description of the converters that exist in the parts:  
+(In work based on this [slide](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/edit?usp=sharing)) The next focus would be on description of the converters that exist in the parts:  
 * Resource (e.g. EC to Dirt for drills)  
 * Energy (e.g. Plutonium-238 to EC)  
 * Supplies (e.g., Mulch + Fertilizer = Supplies)  
