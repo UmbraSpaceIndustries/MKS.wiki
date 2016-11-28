@@ -23,7 +23,8 @@ Cost | Mass (T) |
 The MEU-100 contains a single [[Converters]] module.
 
 ### MEU-500 Pulse Drill
-The MEU-500 pulse drill can be used to excavate valuable resources from planetary surfaces.  Swappable drillheads and internal separator configurations allow the drill to focus on specific resources, or pull in all resources for later separation.
+![MEU-500 Pulse Drill](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/mining%20parts/drill2.png)
+>The MEU-500 pulse drill can be used to excavate valuable resources from planetary surfaces.  Swappable drillheads and internal separator configurations allow the drill to focus on specific resources, or pull in all resources for later separation.
 
 Cost   | Mass (T) |
 -------|----------|
@@ -32,6 +33,7 @@ Cost   | Mass (T) |
 The MEU-500 contains three [[Converters]] modules.
 
 ### Industrial Strip Miner
+![Industrial Strip Miner](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/mining%20parts/drill3.png)
 >This industrial strip miner can be used to excavate valuable resources from planetary surfaces.  Swappable drillheads and internal separator configurations allow the drill to focus on specific resources, or pull in all resources for later separation. through a variety of changeable drill bits.
 
 Cost   | Mass (T) |
@@ -46,6 +48,7 @@ The Industrial Strip Miner contains five [[Converters]] modules.
 Several items have been provided to help with constructing bases.  In addition to the [Konstruction!](http://forum.kerbalspaceprogram.com/index.php?/topic/149233-12-konstruction-weldable-ports-servos-cranes-and-magnets-013/) mod, MKS provides the following.
 
 ### MKS Kerbitrail(tm) FlexOTube
+![Flex-O-Tube](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/flexotube.png)
 >Expandable, Bendable, attachable tubes up to 50m long.  Requires [KAS](http://forum.kerbalspaceprogram.com/index.php?/topic/142594-12-kerbal-attachment-system-kas-v060/).
 
 Cost   | Mass (T) |
@@ -126,6 +129,7 @@ Oxidizer          | 0       | 385  |
 
 
 ### Landing Stabilizer
+![Landing Stabilizer](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/landingleg.png)
 >A large stabilizer, great for landing your payload or base component when you can't find a level place to land!
 
 Cost    | Mass (T) |
@@ -133,6 +137,7 @@ Cost    | Mass (T) |
 100     | 0.053    |
 
 ### Landing Modular Wheel
+![Landing Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/landingwheels.png)
 >A small trolley wheel for moving base components around
 
 Cost    | Mass (T) |
@@ -140,6 +145,7 @@ Cost    | Mass (T) |
 100     | 0.05     |
 
 ### SkyCrane
+![SkyCrane](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/skycrane.png)
 >A sky crane with four deployable engines
 
 Cost    | Mass (T) |
@@ -153,6 +159,7 @@ Resource          | Default | Max  |
 Electric Charge   | 1000    | 1000 |
 
 ### Wide landing leg
+![Wide Landing Leg](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/landing%20parts/wideleg.png)
 > A wide landing leg with a built in rotator suitable for compact payloads
 
 Cost    | Mass (T) |
