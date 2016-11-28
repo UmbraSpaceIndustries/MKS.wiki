@@ -117,3 +117,37 @@ A raw material that can be mined, or produced from Hydrates. Used to grow Suppli
 ## Flowchart
 
 ![](http://i.imgur.com/YYDXetX.png)
+
+## Mass & Value Reference
+
+| Resource          | Mass     | Value  |
+|-------------------|----------|-------:|
+| Chemicals         | 0.002500 | 16.00  |
+| ColonySupplies    | 0.001556 | 15.00  |
+| DepletedFuel      | 0.010970 | 0.00   |
+| Dirt              | 0.001600 | 0.30   |
+| EnrichedUranium   | 0.010970 | 865.00 |
+| ExoticMinerals    | 0.002500 | 160.00 |
+| Fertilizer        | 0.001000 | 5.00   |
+| Gypsum            | 0.005500 | 0.01   |
+| Hydrates          | 0.001500 | 0.50   |
+| Karbonite         | 0.002500 | 0.32   |
+| LqdHydrogen       | 0.000071 | 0.04   |
+| Machinery         | 0.003780 | 15.80  |
+| Material Kits     | 0.001000 | 2.00   |
+| Metallic Ore      | 0.005500 | 1.76   |
+| Metals            | 0.007800 | 14.24  |
+| Minerals          | 0.002700 | 0.80   |
+| Mulch             | 0.001000 | 2.50   |
+| Organics          | 0.001000 | 0.50   |
+| Polymers          | 0.001040 | 8.00   |
+| RareMetals        | 0.007800 | 140.00 |
+| Recyclables       | 0.003780 | 7.00   |
+| RefinedExotics    | 0.005200 | 250.00 |
+| Silicates         | 0.000250 | 0.01   |
+| Silicon           | 0.000233 | 0.02   |
+| Specialized Parts | 0.003780 | 32.00  |
+| Substrate         | 0.001600 | 0.30   |
+| Supplies          | 0.001000 | 15.00  |
+| Uraninite         | 0.007500 | 0.70   |
+| Water             | 0.001000 | 0.00   |
