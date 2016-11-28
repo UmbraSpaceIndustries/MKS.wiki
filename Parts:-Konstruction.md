@@ -1,0 +1,71 @@
+# Parts: Konstruction
+_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0_
+
+Umbra Space Industries introduces it's yellowest venture yet Konstruction! Konstruction adds new parts and game mechanics to KSP centered around base and orbital construction!
+
+Weldable, configurable construction ports, with auto-rotation and configurable parameters on the fly. Once connected, these can be removed, resulting in a permanent joint between the parent parts of the two ports.
+
+Design your assembly in the VAB, cut it up and add construction ports, reassemble in-situ.
+
+Great for large bases and stations, or building larger vessels in orbit!
+
+### Clamp-O-Tron Construction Port Jr.
+![Clamp-O-Tron Construction Port Jr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)  
+>Variants of the popular Clamp-O-Tron Docking Ports Jr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports.
+
+### Clamp-O-Tron Construction Port
+![Clamp-O-Tron Construction Port](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port2.png) 
+>Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports.
+
+### Clamp-O-Tron Construction Port Sr.
+![Clamp-O-Tron Construction Port sr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port3.png) 
+>Variants of the popular Clamp-O-Tron Docking Ports Sr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports.
+See 'Konstruction Ports' for more info . . .
+
+### PAL Manipulator Claw
+![PAL Manipulator Claw](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Grabber.png) 
+>A fully articulated manipulator suitable for grasping and moving parts or holding parts in place.  Not for use in retrieving Kerbals. See 'Konstruction Ports' for more info . . .
+
+### PAL Forklift
+![PAL Forklift](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/fork.png) 
+>An articulated forklift useful for transporting large parts.See Servos & Magnets for more info . . 
+PAL Crane - A mobile crane with integrated magnet for getting stuff from here to there! See Servos & Magnets for more info . . .
+
+### PAL Counterweight
+![PAL Counterweight](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/counter.png)
+>An inline counterweight for your konstruction vehicles.  Can be loaded and unloaded in-situ with local material (i.e. space rocks and space dirt!)
+
+### PAL Humpback truss
+![PAL Humpback truss](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/humpback.png)
+>An open-frame elevated short truss segment to allow higher mounting points for winches, couplers, etc.
+
+### PAL Magnetic Coupler
+![PAL Magnetic Coupler](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/magnet.png)
+>This module features a powerful electromagent in its undercarriage, useful for securing and transporting large or bulky parts. See Servos & Magnets for more info . . .
+
+### PAL Multi-Mount Truss Segment
+>A short truss segment with both upper and lower side mounting points for more konstruction goodness!
+
+### PAL Truss
+>This large, structural truss can be used to attach various konstruction parts.
+
+### PAL Magno-Pad
+>A specialized pad used when you want your magnets to target a specific point on a vessel. See Servos & Magnets for more info . . .
+
+### PAL Ladder
+>An extra long ladder suitable for climbing onto PAL-based konstruction vehicles.
+
+### PAL Stabilizer
+>A deployable stabilizer that can be raised and lowered, as well as extended for horizontal stability. See Servos & Magnets for more info . . .
+
+### Cradle (2.5m & 3.75m)
+>A platform suitable for horizontally deploying 2.5m & 3.75 modules.  Includes independently adjustable stabilizers.
+
+### PAL Adjustable Wheel (Inline)
+
+### PAL Adjustable Wheel (Lateral)
+
+### PAL Wheel
+
+### PAL Mini Wheel
+>Ruggedized all terrain wheels, can be stowed when not in use. See Servos & Magnets for more info . . .
