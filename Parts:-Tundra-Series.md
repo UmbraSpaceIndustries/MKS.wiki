@@ -20,7 +20,7 @@ The vairous constrution parts allow you to connect the other pieces to each othe
 ### MKS Tundra Adapters
 ![2.5m End Cap](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/250cap.png)
 ![3.75m End Cap](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/375cap.png)
-Two endcap adapters are provided for merging modules of different sizes.  These are used for aesthethic purposes, not functional.
+>Two endcap adapters are provided for merging modules of different sizes.  These are used for aesthethic purposes, not functional.
 
 
 Size  | Cost | Mass (T) |
@@ -32,7 +32,7 @@ Size  | Cost | Mass (T) |
 ### MKS Tundra Airlocks
 ![Mini Airlock](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/miniairlock.png)
 !['Tundra' Airlock](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/airlock.png)
-There are two airlocks provided:  The larger can be thought of as a separate docking module, complete with waiting area for four Kerbals.  The smaller (mini) version is a simple in-and-out affair for one Kerbal at a time.
+>There are two airlocks provided:  The larger can be thought of as a separate docking module, complete with waiting area for four Kerbals.  The smaller (mini) version is a simple in-and-out affair for one Kerbal at a time.
 
 
 Variant        | Cost  | Mass (T) | Reqd EC | Max Crew |
