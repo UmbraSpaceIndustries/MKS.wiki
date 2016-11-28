@@ -4,8 +4,8 @@ This page serves to organize, assign, and prioritize the writing of the wiki its
 * Pages To Create
     * Wear, Tear, & Repair
     * Parts: Kolony Equipment (parts in the USI/Kolonization folder)
-    * Parts: Kontainers (in USI/Kontainers)
-    * Parts: Reactors (in USI/ReactorPack)
+    * Parts: Kontainers (in USI/Kontainers) [dboi88 - i've got images and basic layout to add, more detailed stats would be appreciated]
+    * Parts: Reactors (in USI/ReactorPack)[dboi88 - i've got images and basic layout to add, more detailed stats would be appreciated]
 * Things to create
     * Resource converter flowcharts (anybody have graphic design skills?)
 
