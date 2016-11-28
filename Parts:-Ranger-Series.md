@@ -1,7 +1,7 @@
 # Parts: Ranger Series
 _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0_
 
-The Ranger series is designed to be the simplest way to start a base.  Most of the components are compressed for shipping and are then expanded in situ.  They trade off ease of landing with the need to ship in large amounts of Material Kits to finish them off, with the additional need of large amounts of Electric Charge for deployment.  The real world analogy is the [Bigelow B.E.A.M.](https://bigelowaerospace.com/beam/).  While the B.E.A.M contains some equipment inside, most of the useful machinery, science equipment, and life support systems must be installed once the module is inflated.
+The Ranger series is designed to be the simplest way to start a base.  Most of the components are compressed for shipping and are then expanded in situ.  They trade-off ease of landing with the need to ship in large amounts of 'MaterialKits' to finish them off, with the additional need of large amounts of Electric Charge for deployment.  The real world analogy is the [Bigelow B.E.A.M.](https://bigelowaerospace.com/beam/).  While the B.E.A.M contains some equipment inside, most of the useful machinery, science equipment, and life support systems must be installed once the module is inflated.
 
 The Ranger series also includes a series of lower capability production systems such as sifters, smelters, and extractors.  All of these can be attached to the [Scout Landing Module](#scout-landing-module) or the [[Duna | Parts: Duna Series]] parts. These are intended to start a base on the path of self sufficiency, but have very low efficiencies compared to the larger production modules in the [[Tundra Series | Parts: Tundra Series]] series.
 
@@ -35,7 +35,8 @@ The Ranger [crewed modules](#crewed-modules) are:
 Not all crewed modules can be crewed at launch.  Some must be deployed first and have the crew transferred from another part of the base.
 
 ### MKS Ranger Agricultural Module
->An expandable greenhouse that can be configured as an algae-based farm and biological filter using either recycled waste (yuck!) or local resources (either substrate or dirt, plus water).  Requires fertilzer, and can be used to supplement larger greenhouse-type modules.  Ensure an experienced scientist is on board for optimal efficiency.
+![Expanded Ranger agriculture module](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20AG%20Expanded.png)  
+>An expandable greenhouse that can be configured as an algae-based farm and biological filter using either recycled waste (yuck!) or local resources (either substrate or dirt, plus water).  Requires fertilizer, and can be used to supplement larger greenhouse-type modules.  Ensure an experienced scientist is on board for optimal efficiency.
 
 Cost   | Mass (T) | Max Crew | Crew Requirements        |
 ------:|:--------:|:--------:|:-------------------------|
@@ -89,6 +90,7 @@ Resource          | Default | Max  |
 `ElectricCharge`  | 500     | 500  |
 
 ### MKS Ranger Habitation
+![Expanded Ranger habitation unit](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png)  
 >All of the comforts of home in a convenient, expandable package.  Can be configured as private living space (Habitation Extension) or outfitted as shared space (Habitation Multiplier).
 
 Cost  | Mass (T) | Max Crew | Crew Requirements       |
@@ -107,6 +109,7 @@ Resource           | Default | Max   |
 `Mulch`            | 0       | 200   |
 
 ### MKS Ranger Inflatable Workshop  
+![Expanded Ranger inflatable workshop](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Workshop%20Inflated.png)  
 >An inflatable workshop suitable for small-scale fabrication.  Can also help increase efficiency when combined with a larger MKS Fabrication module.
 
 Cost   | Mass (T) | Max Crew | Crew Requirements       |
@@ -170,6 +173,7 @@ Resource          | Default | Max   |
 `ElectricCharge`  | 6,000   | 6,000 |
 
 ### MKS Ranger Inflatable Storage Module
+![Expanded Ranger inflatable Supply module](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20ISM%20Inflated.png)  
 >A smaller version of the MKS ILM, suitable for storing smaller quantities of materials.
 
 Cost   | Mass (T) |
@@ -243,6 +247,7 @@ Resource          | Default | Max   |
 Manufacturing modules are designed to convert one or more resources into higher level resources.
 
 ### MKS Ranger Crush-O-Matic Portable Extractor  
+![Ranger portable extractor](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/crusher.png)  
 >A lightweight multi-resource extractor configured for agricultural use.  Can be set to convert either gypsum or raw minerals into fertilizer.  Ensure an experienced engineer is on board for optimal efficiency. 
 
 Cost   | Mass (T) | Crew Requirements                     |
@@ -257,6 +262,7 @@ Resource          | Default | Max  |
 `Recyclables`     | 0       | 30   |
 
 ### MKS Ranger Regolith Sifter  
+![Ranger regolith sifter](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/sifter.png)  
 >Shovel in dirt, crank the handle, filter out useful stuff.  Useful during initial exploration due to it's light weight.  Limited to resources with a planetary abundance greater than 1%.
 
 Cost   | Mass (T) |
@@ -271,6 +277,7 @@ Resource          | Default | Max  |
 `Recyclables`     | 0       | 50   |
 
 ### MKS Ranger Smelt-O-Matic Portable Smelter  
+![Ranger portable smelter](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/smelter.png)  
 >A lightweight multi-resource smelter designed for industrial use.  Can convert minerals, metallic ore, and substrate into useful products.  Ensure an experienced engineer is on board for optimal efficiency.
 
 Cost   | Mass (T) | Crew Requirements                     |
