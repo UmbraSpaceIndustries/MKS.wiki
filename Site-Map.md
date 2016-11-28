@@ -1,13 +1,15 @@
 # Site Map  
-This page captures the planned/in-progress re-do of the site to align with patch 0.50 and later.
-* [[Home]]  
-* [[Kolony Design]]
- * [[Design Goals]]  
+This page captures the planned/in-progress re-do of the site to align with patch 0.50 and later.  
+
+
+* [[Home]]
+* [[Kore Design]]
+ * [[Design Goals]]
  * Supplies
  * Habitation
  * [[Core Conversions]]
  * Part Series
- * Base Strategies 
+ * Base Strategies
   * Resource Consumption (Supplies/Mulch,  Machinery/Recyclables, EnrichedUranium/DepletedFuel)
   * Shipping-in vs producing supplies (Manufacturing)
   * Agroponics vs Agriculture
