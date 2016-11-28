@@ -85,6 +85,7 @@ Resource         | Default | Max  |
 :----------------|--------:|-----:|
 `ElectricCharge` | 100     | 100  |
 
+Here are some examples in use.
 ![Tundra - Duna Example](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/multihub%20duna-2.5.png)
 ![2.5 - 3.75 example](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/multitruss2.5-3.75.png)
 
