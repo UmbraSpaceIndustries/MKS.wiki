@@ -28,8 +28,8 @@
    * Gives Botany Research bonus  
    * Gives Science bonus  
    * Gives an efficiency bonus to all Ag modules and Greenhouses<sup>[•](#note1)</sup>
-   * Gives efficiency bonus to Ranger Smelter and Crusher<sup>[•](#note1)</sup>
-   * Gives bonus to [Workshop] efficiency module<sup>[•](#note1)</sup>
+   * Gives efficiency bonus to Ranger [Smelter](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-smelt-o-matic-portable-smelter) and [Crusher](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-crush-o-matic-portable-extractor)<sup>[•](#note1)</sup>
+   * Gives bonus to [Workshop](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-inflatable-workshop) efficiency module<sup>[•](#note1)</sup>
 
 ##### Note1
 _• These bonuses are scaled by the ScienceSkill and DrillSkill attributes and thus increase with kerbal experience._
