@@ -1,4 +1,6 @@
-* [Current](#current)
+**Note: This page has not been updated for 0.50  **  
+
+ * [Current](#current)
  * [MK-V Ag Module won't load](#mkvag)
  * [1.25m Nuclear Reactor won't load](#nuk125)
  * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
