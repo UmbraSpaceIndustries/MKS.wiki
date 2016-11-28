@@ -43,6 +43,7 @@ Airlock (Mini) | 1,500 | 0.05     | 0.0/min | 1        |
 
 ### MKS Tundra 2.5m Hub
 !['Tundra' Hub](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/hub250.png)
+![ShortHub](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/Shorthub.png)
 >When you have to branch your base out, use this hub to link trusses and other modules.  Suitable for Tundra-250 modules and other base components.
 
 There are two hub variants: the full one with endcaps; and the short one without endcaps, which works better for inline connections.
