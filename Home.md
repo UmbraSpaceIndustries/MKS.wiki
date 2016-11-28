@@ -18,6 +18,7 @@ You've made the right choice in coming here for information!  This wiki will hel
     * [[Converters]]
     * [[Life Support]]
     * [[Efficiency and Load]]
+    * [[Crew Skills Impact On Parts]]
     * [[Logistics]]
     * Wear, Tear, & Repair
     * Resources
