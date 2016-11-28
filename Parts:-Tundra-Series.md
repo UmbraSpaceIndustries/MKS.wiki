@@ -209,6 +209,8 @@ Resource           | Default | Max   |
 Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are will ing to stay off-world.
 
 ### MKS Tundra Expandible Habitats
+![TundraExpanded2.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png)
+![TundraExpanded3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png)
 > An expandable module that can be configured as agricultural space or living space.
 
 There are two sizes of the Expanible Habitats, 2.75m and4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively.
