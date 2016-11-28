@@ -8,17 +8,23 @@ In MKS, Logistics is the process of moving things from one vessel (the Warehouse
 
 ## Scavenging (150m)
 
+![ScavangeDiag](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/diagrams/scavanging.png)
+
 When a vessel is short on stuff, the Kerbals can grab what they need from nearby vessels and debris.
 
 Example: If your base is running out of life support, just drop a box of stuff nearby, and it will automatically be transferred into your ship as necessary!
 
 ## Resource Distribution (2 km)
 
+![ResouceDist](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/diagrams/resource%20dist.png)
+
 Sometimes you need stuff from far away. Even without dedicated storage of their own, these vessels can relay resources between parts within range so long as they are piloted. Qualifying rover parts include the Karibou Expedition Rover cockpit, and the surface Pioneer Module. 
 
 Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in range of both, and resources will flow automatically to the ship that needs them.
 
 ## Distribution Warehouses (2 km)
+
+![DistroWarehouse](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/diagrams/Distribution%20Warehouses.png)
 
 Sometimes you want to share resources across a lot of bases or vessels in an area. Distribution Warehouses are special parts that automatically "level" resources between themselves and other Distribution Warehouses every 10 seconds.  Note that the Distribution Warehouses function best when attached to a vessel with active converter to refill the resources that are distributed.
 
@@ -27,6 +33,8 @@ Example: You have a mining base next to a farming base, and want to make sure yo
 Qualifying Parts: everything with a ModuleDistributedWarehouse, so the MK-V Inflatable Storage Module and the bigger MKS Inflatable Logistics Module, as well as 3.75m-5m Kontainers & Cylindrical Tanks, but not the spherical tanks. Note that some parts may have an 'Enable Warehouse' ui action, but are not self leveling warehouses, only those parts listed above can do self leveling.
 
 ## Planetary Logistics (Surface-Wide)
+
+![PlanetaryDiag](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/diagrams/Planetary%20Logistics.png)
 
 Sometimes the stuff you want is on the other side of the planet. And sometimes you make so much stuff that you run out of a place to put it. Planetary Logistics is like a giant warehouse shared by every vessel on the planet, and uses special warehouses that can tap into planetary storage (which is infinite!).
 
@@ -71,6 +79,8 @@ Logistics Consumers are listed below.  These are the only parts which can initia
 
 
 ## Power Distribution (500m or 2 km)
+
+![PDUDiag](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/diagrams/PDU.png)
 
 Power is important too! Power distribution lets you send power from a "power distributor" (crewed by an engineer) to lots of vessels within range. Just like you need outlets in your hours to plug your power cords into, vessels will need a power coupler to tap into your power distribution network.  Example: rather than having separate power sources (RTGs, solar, etc.) for your smaller vessels around the base, just wire them into one giant power source (like a nuclear reactor) and save on part count!
 
