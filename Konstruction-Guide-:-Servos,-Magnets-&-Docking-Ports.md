@@ -43,6 +43,4 @@ The Constructions Ports have adjustable settings to assist with building station
 
 ![magnetdiagram](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/magnet%20diagram.png)
 
-## PAL Crane 
-A mobile crane with integrated magnet for getting stuff from here to there! The crane cane be rotated, the boom length adjusted, the upper and lower pivots can be adjusted. Be careful not to set the magnet strength too high.
 
