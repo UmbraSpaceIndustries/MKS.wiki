@@ -3,7 +3,7 @@ This page covers the key design decisions that you'll encounter with MKS.
 * [Life Support](#ls)
 * [Core Conversions](#conversions)
 * [Part Series](#parts)
-* Base Strategies
+* [Base Strategies](#strategies)
 * Resource Consumption (Supplies/Mulch, Machinery/Recyclables, EnrichedUranium/DepletedFuel)
 * Shipping-in vs producing supplies (Manufacturing)
 * Agroponics vs Agriculture
@@ -54,7 +54,9 @@ For more information, see the [[Parts]] page.
 
 **THESE SECTIONS NEED TO BE COMPLETED**
 
-##Base Strategies
+## <a name="strategies">Base Strategies
+There are many trade-offs when designing a base.  Here are several of the main ones.
+
 ###Resource Consumption (Supplies/Mulch, Machinery/Recyclables, EnrichedUranium/DepletedFuel)
 ###Shipping-in vs producing supplies (Manufacturing)
 ###Agroponics vs Agriculture
