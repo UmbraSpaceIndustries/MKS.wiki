@@ -19,7 +19,7 @@ _Note that the following measurements are from the part configuration files and 
 
 Cost   | Mass (T) | Reqd EC  | Size Class | Part # | Max Crew | Crew Requirements |
 -------|:--------:|:--------:|:----------:|:------:|:--------:|:-----------------:|
-62,100 | 0.663    | 1.7/min  | 2.5m       | 07     | 2        | Pilot required    |
+62,100 | 0.663    | 1.7/min  | 2.5m       | 07     | 2        | Scientist required    |
 
 The following resources may be stored in this module:  
 
@@ -36,7 +36,7 @@ Resource           | Default | Max  |
 
 Cost   | Mass (T) | Reqd EC  | Size Class | Part # | Max Crew | Crew Requirements |
 -------|:--------:|:--------:|:----------:|:------:|:--------:|:-----------------:|
-62,100 | 2.0      | 1.7/min  | 2.5m       | 06     | 1        | Pilot required    |
+62,100 | 2.0      | 1.7/min  | 2.5m       | 06     | 1        | n/a   |
 
 The following resources may be stored in this module:  
 
@@ -50,7 +50,7 @@ Resource           | Default | Max  |
 
 Cost   | Mass (T) | Reqd EC  | Size Class | Part # | Max Crew | Crew Requirements |
 -------|:--------:|:--------:|:----------:|:------:|:--------:|:-----------------:|
-62,100 | 4.45     | 1.7/min  | 2.5m       | 03     | 2        | Pilot required    |
+62,100 | 4.45     | 1.7/min  | 2.5m       | 03     | 2        | n/a    |
 
 The following resources may be stored in this module:  
 
@@ -78,7 +78,7 @@ Resource           | Default | Max  |
 
 Cost   | Mass (T) | Reqd EC  | Size Class | Part # | Max Crew | Crew Requirements |
 -------|:--------:|:--------:|:----------:|:------:|:--------:|:-----------------:|
-62,100 | 2.5      | 1.7/min  | 2.5m       | 04     | 2        | Pilot required    |
+62,100 | 2.5      | 1.7/min  | 2.5m       | 04     | 2        | Scientist required    |
 
 The following resources may be stored in this module:  
 
@@ -92,7 +92,7 @@ Resource           | Default | Max  |
 
 Cost   | Mass (T) | Reqd EC  | Size Class | Part # | Max Crew | Crew Requirements |
 -------|:--------:|:--------:|:----------:|:------:|:--------:|:-----------------:|
-62,100 | 0.8      | 1.7/min  | 2.5m       | 02     | 2        | Pilot required    |
+62,100 | 0.8      | 1.7/min  | 2.5m       | 02     | 2        | Multi    |
 
 The following resources may be stored in this module:  
 
@@ -108,7 +108,7 @@ Resource           | Default | Max  |
 
 Cost   | Mass (T) | Reqd EC  | Size Class | Part # | Max Crew | Crew Requirements |
 -------|:--------:|:--------:|:----------:|:------:|:--------:|:-----------------:|
-62,100 | 4.325    | 1.7/min  | 2.5m       | 08     | 2        | Pilot required    |
+62,100 | 4.325    | 1.7/min  | 2.5m       | 08     | 2        | Engineer required    |
 
 The following resources may be stored in this module:  
 
