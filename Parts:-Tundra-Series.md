@@ -103,8 +103,6 @@ Cost  | Mass (T) |
 Life Support modules work the the USI-LS mod to provide `Supplies`.
 
 ### MKS Tundra Agriculture Module
-![AG250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/AG2.5.png)
-![AG375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/ag3.75.png)
 >The MKS Kerbitat crew support module can be configured as a life support recycler, crew quarters, or outfitted with comfort and exercise features to make your Kerbal more comfortable.
 
 There are two sizes of the Agriculture module: 2.5m and 3.75m.
@@ -123,6 +121,7 @@ Size  | `ElectricCharge` | `ReplacementParts` | `Machinery` | `Recyclables` | `O
 
 
 ### MKS Tundra Agriculture Support Module
+![ASM375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/ASM3.75.png)
 >The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -139,6 +138,8 @@ Resource           | Default | Max  |
 
 
 ### MKS Tundra Kerbitat
+![Kerb250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
+![Kerb375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
 >The MKS Kerbitat crew support module can be configured as a life support recycler, crew quarters, or outfitted with comfort and exercise features to make your Kerbal more comfortable.
 
 There are two sizes of the Kerbitat module: 2.5m and 3.75m.
@@ -156,6 +157,8 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 3.75m | 1000/1000        | 200/200            |
 
 ### MKS Tundra Colonization Module
+![colon250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/colon2.5.png)
+![colon250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/colon3.75.png)
 > Designed for longer term settlements, this advanced Colonization Module provides ample room and ammenities for long term habitation.
 
 There are two sizes of the Colonization module: 2.5m and 3.75m.
@@ -173,6 +176,7 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 3.75m |                  | 600/600            |
 
 ### MKS Tundra Pioneer - Logistics Module
+![Pioneer250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/pioneer2.5.png)
 > Designed to be one of the first parts of a long term colony, the Pioneer module features local logistics capabilities, basic training facilities, recycling facilities for life support, KerbNet access, and survey station capabilities for off-world construction.  Includes Logistics functionality that allows the vessel (and the resource warehouses attached directly to it) to participate in planetary logistics, taking or storing resources in platetary stockpiles.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -190,6 +194,7 @@ Resource           | Default | Max   |
 
 
 ### MKS Tundra Recycling Module
+![Recycle375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/recy3.75.png)
 > A large, mobile recycling plant that can take broken parts and othe recyclables, and reclaim a portion of their raw materials.
 
 
@@ -208,6 +213,8 @@ Resource           | Default | Max   |
 ---
 
 ## Habitation
+![Kerbitat250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
+![kerbitat375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
 Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are will ing to stay off-world.
 
 ### MKS Tundra Expandible Habitats
@@ -267,6 +274,7 @@ Resource         | Required Amount (T) |
 Manufacturing modules are used to convert one or more resources into other resources.  These are typically used later-on in the game, after smaller bases have been established.
 
 ### MKS Tundra Assembly Plant
+![Assem375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/assem3.75.png)
 >An off-world manufacturing facility, capable of creating a variety of finished goods.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -282,6 +290,7 @@ Resource           | Default | Max   |
 `Recyclables`      | 0       | 2000  |
 
 ### MKS Tundra Industrial Refinery
+![IndRef375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/indref3.75.png)
 > A large refinery designed to support off-world resource exploitation on an industrial scale, with three configurable bays that can be set up to refine a variety of resources into useful products.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -297,6 +306,7 @@ Resource           | Default | Max   |
 `Recyclables`      | 0       | 2000  |
 
 ### MKS Tundra Industrial Regolith Sifter
+![RegSift375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/regsift3.75.png)
 > Designed to take in vast amounts of dirt and extract it's useful contents, this industrial sifter redefines the meaning of 'Resource Exploitation'
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -319,6 +329,7 @@ There are two types of career modules:
 * The Medical Bays heal tourists of homesickness  
 
 ### MKS Tundra Training Akademy
+![Trainakad375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/akad3.75.png)
 >A field training center for training your Kerbonauts.  When training is conducted, attendees will gain experience based on the instructors present, and in their chosen field.  Up to one star when used on Kerbin, two stars while in orbit, and three stars if training takes place landed on another planet or moon.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -332,6 +343,7 @@ Resource           | Default | Max   |
 `ReplacementParts` | 1200    | 1200  |
 
 ### MKS Tundra Medical Bay
+![MedBay375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/medbay3.75.png)
 >When mishaps befall your Kerbals, or when Kerbals become homesick, simply transfer them into the medical bay, and any scientist on your crew can help them become happy and healthy again.  Only works on Kerbals inside of the module, consumes ColonySupplies.
 
 There are two sizes of the Medical Bays: 2.5m and 3.75m.
@@ -354,6 +366,7 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 Power modules produce `ElectricCharge` by converted `EnrichedUranium` into `DepletedFuel`.  One of these modules produces the pwer on an industrial scale while the other re-processes the spent fuel so it can be used again.  The Power Distribution Unit (PDU) is typically later in a colony's development when a large amount of power is required.  The Nuclear Fuel Plant is then deployed towards the end of a colony's development to allow the colony to be power independent.
 
 ### MKS Tundra Nuclear Fuel Plant
+![nuke375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/nuck3.75.png)
 > Processing plant for nuclear fuel production and refinement.  The centrifuge processes Uraninite using machines spinning really fast and produces EnrichedUranium.  DepletedFuel can also be reprocessed with USI Breeder technology, coaxing out every bit of EnrichedUranium left in the fuel. Sutible for interplanetary operations, spacecraft, stations, and surface bases (radiators not included.) Centrifuge not suitable for Kerbal entertainment purposes.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -371,6 +384,7 @@ Resource           | Default | Max   |
 `DepletedFuel`     | 0       | 250   |
 
 ### MKS Tundra Power Distribution Unit
+![PDU250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/PDU2.5.png)
 > This module is outfitted to provide long range power distribution, including large battery stores, and a small nuclear power plant.  Radiators not included.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
