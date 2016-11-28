@@ -55,9 +55,9 @@ For more information, see the [[Parts]] page.
 **THESE SECTIONS NEED TO BE COMPLETED**
 
 ##Base Strategies
-##Resource Consumption (Supplies/Mulch, Machinery/Recyclables, EnrichedUranium/DepletedFuel)
-##Shipping-in vs producing supplies (Manufacturing)
-##Agroponics vs Agriculture
-##Logistics and Planetary Resources
-##Landed vs Orbital
+###Resource Consumption (Supplies/Mulch, Machinery/Recyclables, EnrichedUranium/DepletedFuel)
+###Shipping-in vs producing supplies (Manufacturing)
+###Agroponics vs Agriculture
+###Logistics and Planetary Resources
+###Landed vs Orbital
 
