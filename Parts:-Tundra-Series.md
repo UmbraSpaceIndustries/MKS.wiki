@@ -103,6 +103,8 @@ Cost  | Mass (T) |
 Life Support modules work the the USI-LS mod to provide `Supplies`.
 
 ### MKS Tundra Agriculture Module
+![AG250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/AG2.5.png)
+![AG375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/ag3.75.png)
 >The MKS Kerbitat crew support module can be configured as a life support recycler, crew quarters, or outfitted with comfort and exercise features to make your Kerbal more comfortable.
 
 There are two sizes of the Agriculture module: 2.5m and 3.75m.
