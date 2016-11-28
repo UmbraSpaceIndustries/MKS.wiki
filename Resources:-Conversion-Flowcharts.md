@@ -9,7 +9,7 @@ This is accurate as of USI Kolonization Systems (MKS) version 0.50.0  A mathemat
 
 ---
 ## <a name="conversion" />Resource Conversion Flowcharts
-Resource conversion is accomplished through a variety of [[MK-II|Parts: MK II]], [[MK-III|Parts: MK-III]], and [[MK-V|Parts: MK-V]] modules. Details of each module can be found on the respective pages. 
+Resource conversion is accomplished through a variety of modules. Details of each module can be found on the respective pages. 
 
 ![](http://i.imgur.com/YYDXetX.png)
 _[click here for full size chart](http://i.imgur.com/YYDXetX.png)_
