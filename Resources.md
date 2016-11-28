@@ -116,4 +116,4 @@ A raw material that can be mined, or produced from Hydrates. Used to grow Suppli
 
 ## Flowchart
 
-![Flowchart](http://imgur.com/YYDXetX)
+![](http://i.imgur.com/YYDXetX.png)
