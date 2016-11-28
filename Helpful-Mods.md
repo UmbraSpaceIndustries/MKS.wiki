@@ -25,6 +25,10 @@ The Kontainers mod is actually included with MKS and resides in its own tab in t
 
 The [Konstruction](http://forum.kerbalspaceprogram.com/index.php?/topic/149233-12-konstruction-weldable-ports-servos-cranes-and-magnets-013) mod provides cranes, magnets, and lift to help move nodules around.  It's indispensable especially for setting up the Tundra modules.
 
+* [Parts: Konstruction](https://github.com/BobPalmer/MKS/wiki/Parts:-Konstruction)
+* [Konstruction Guide : Servos, Magnets & Docking Ports](https://github.com/BobPalmer/MKS/wiki/Konstruction-Guide-:-Servos,-Magnets-&-Docking-Ports)
+* [Konstruction Guide : Vehicle Examples](https://github.com/BobPalmer/MKS/wiki/Konstruction-Guide-:-Vehicle-Examples)
+
 ##<a name="rovers">Rovers
 RoverDude has three rover series:
 * the smallest Akita is part of the [Konstruction](http://forum.kerbalspaceprogram.com/index.php?/topic/149233-12-konstruction-weldable-ports-servos-cranes-and-magnets-013/) mod
