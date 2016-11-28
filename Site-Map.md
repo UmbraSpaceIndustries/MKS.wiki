@@ -4,10 +4,9 @@ This page captures the planned/in-progress re-do of the site to align with patch
 
 * [[Home]]
 * [[Kore Design]] **(started by notthebobo)**
- * [[Design Goals]]
- * Supplies
- * Habitation
- * [[Core Conversions]]
+ * Design Goals
+ * Life Support (Supplies, Habitation)
+ * Core Conversions
  * Part Series
  * Base Strategies
   * Resource Consumption (Supplies/Mulch,  Machinery/Recyclables, EnrichedUranium/DepletedFuel)
