@@ -22,7 +22,7 @@ You've made the right choice in coming here for information!  This wiki will hel
     * [[Logistics]]
     * Wear, Tear, & Repair
     * Resources
-         * [[Resources: Guide | Resources]]
+         * [[Resources: Guide]]
          * [[Resources: Stats]]
          * [[Resources: Scanning & Extracting]]
          * [[Resources: Conversion Flowcharts]]
