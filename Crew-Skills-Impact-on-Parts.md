@@ -1,5 +1,5 @@
 ## Pilot
-![PilotKerbal](https://lh4.ggpht.com/4yaJ_3oNmrmqHt4UTDGtK9MrgSz1gs0BnTPF5XkCIz3PvVuvttLwJ6A97l8SPWPRxwI=w150)
+![PilotKerbal](https://danrpaulsen.files.wordpress.com/2013/02/workc.gif)
 
    **Required** for planetary logistics (within 500 m of Logistics Centre)  
    **Required** for Resource Distribution (extends logistics range to 2 km)  
