@@ -18,6 +18,8 @@ The vairous constrution parts allow you to connect the other pieces to each othe
 
 
 ### MKS Tundra Adapters
+![2.5m End Cap](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/250cap.png)
+![3.75m End Cap](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/375cap.png)
 Two endcap adapters are provided for merging modules of different sizes.  These are used for aesthethic purposes, not functional.
 
 
@@ -28,6 +30,8 @@ Size  | Cost | Mass (T) |
 
 
 ### MKS Tundra Airlocks
+![Mini Airlock](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/miniairlock.png)
+!['Tundra' Airlock](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/airlock.png)
 There are two airlocks provided:  The larger can be thought of as a separate docking module, complete with waiting area for four Kerbals.  The smaller (mini) version is a simple in-and-out affair for one Kerbal at a time.
 
 
@@ -38,6 +42,7 @@ Airlock (Mini) | 1,500 | 0.05     | 0.0/min | 1        |
 
 
 ### MKS Tundra 2.5m Hub
+!['Tundra' Hub](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/hub250.png)
 >When you have to branch your base out, use this hub to link trusses and other modules.  Suitable for Tundra-250 modules and other base components.
 
 There are two hub variants: the full one with endcaps; and the short one without endcaps, which works better for inline connections.
@@ -55,6 +60,8 @@ Resource         | Default | Max  |
 
 
 ### MKS Tundra Trusses
+![MiniTruss](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/minitruss.png)
+![MultiTruss](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multitruss.png)
 > A tube suitable for connecting various MKS modules.  Attachment styles include 'Ranger' style doughnut connectors, standard 1.25m nodes, and flush mounts suitable for linking trusses together, or attaching to larger surfaces.
 
 Two variants of the truss are provided: the larger MultiTruss and the smaller MinTruss, which is half as long as the MultiTruss.
@@ -65,7 +72,8 @@ MultiTruss | 500   | 0.05     |
 MiniTruss  | 500   | 0.03     |
 
 ### MKS Tundra MultiHub
-> The Multi-Hub features attachment points at heights suitable at MKS 'Ranger' and 'Tundra' (both 250 and 375) product lines.
+![MultiHub](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multihub.png)
+> The Multi-Hub features attachment points at heights suitable at MKS 'Ranger', 'Tundra' (both 250 and 375) &'Duna' product lines.
 
 Cost  | Mass (T) | Max Crew |
 -----:|:--------:|:--------:|
@@ -77,6 +85,8 @@ Resource         | Default | Max  |
 :----------------|--------:|-----:|
 `ElectricCharge` | 100     | 100  |
 
+![Tundra - Duna Example](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/multihub%20duna-2.5.png)
+![2.5 - 3.75 example](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/multitruss2.5-3.75.png)
 
 ### MKS Tundra NodeHelper
 > When working with parts that have dynamic nodes, such as the MKS Tundra model, use this node to 'block' nodes that may be improperly selected during construction.  Remove once done.
@@ -221,6 +231,7 @@ Size  | `MaterialKits` | `ElectricCharge` |
 4.25m | 8,000          | 500              |
 
 ### MKS Tundra Habitation Ring
+![Hab Ring](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHabRingExt.png)
 >All of the comforts of home in a convenient, expandable package.  Not for use as a bouncy castle.  Can be configured as agricultural space or living space.
 
 Cost  | Mass (T) | 
