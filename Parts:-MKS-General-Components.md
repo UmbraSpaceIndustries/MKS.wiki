@@ -13,6 +13,7 @@ There are many modules that support MKS that are not part of the Ranger, Duna, o
 Drills are tools used to extract resources from a planetary body (planet, moon, or asteroid) for storage or processing.  They come in multiple sizes and support extraction of different resources.
 
 ### MEU-100 Pulse Drill
+![MEU-100 Pulse Drill](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/mining%20parts/drill1.png) 
 >The MEU-100 pulse drill can be used to excavate valuable resources from planetary surfaces.  Swappable drillheads and internal separator configurations allow the drill to focus on specific resources, or pull in all resources for later separation.
 
 Cost | Mass (T) |
