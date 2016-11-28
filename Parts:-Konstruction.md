@@ -44,28 +44,38 @@ PAL Crane - A mobile crane with integrated magnet for getting stuff from here to
 >This module features a powerful electromagent in its undercarriage, useful for securing and transporting large or bulky parts. See Servos & Magnets for more info . . .
 
 ### PAL Multi-Mount Truss Segment
+![PAL Multi-Mount Truss Segment](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/multimount.png)
 >A short truss segment with both upper and lower side mounting points for more konstruction goodness!
 
 ### PAL Truss
+![PAL Truss Segment](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/truss.png)
 >This large, structural truss can be used to attach various konstruction parts.
 
 ### PAL Magno-Pad
+![PAL Magno-Pad](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/magpad.png)
 >A specialized pad used when you want your magnets to target a specific point on a vessel. See Servos & Magnets for more info . . .
 
 ### PAL Ladder
+![PAL Ladder](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/ladders.png)
 >An extra long ladder suitable for climbing onto PAL-based konstruction vehicles.
 
 ### PAL Stabilizer
+![PAL Stabilizer](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/stabalizer.png)
 >A deployable stabilizer that can be raised and lowered, as well as extended for horizontal stability. See Servos & Magnets for more info . . .
 
 ### Cradle (2.5m & 3.75m)
+![Cradle (2.5m & 3.75m)](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/cradle.png)
 >A platform suitable for horizontally deploying 2.5m & 3.75 modules.  Includes independently adjustable stabilizers.
 
 ### PAL Adjustable Wheel (Inline)
+![PAL Adjustable Wheel In](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustin.png)
 
 ### PAL Adjustable Wheel (Lateral)
+![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/adjustlat.png)
 
 ### PAL Wheel
+![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheelret.png)
 
 ### PAL Mini Wheel
+![PAL Adjustable Wheel](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/wheel.png)
 >Ruggedized all terrain wheels, can be stowed when not in use. See Servos & Magnets for more info . . .
