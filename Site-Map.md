@@ -30,7 +30,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * Colony Supplies
  * Specialty Parts
  * Electric Charge (Enriched Uranium / Depleted Fuel / Xenon)
-* [[Crew Skills Impact on ]]
+* [[Crew Skills Impact on Parts]]
 * [[Parts]]
  * [[Parts: Ranger Series]]
  * [[Parts: Duna Series]]
