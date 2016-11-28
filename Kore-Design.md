@@ -4,11 +4,7 @@ This page covers the key design decisions that you'll encounter with MKS.
 * [Core Conversions](#conversions)
 * [Part Series](#parts)
 * [Base Strategies](#strategies)
-* Resource Consumption (Supplies/Mulch, Machinery/Recyclables, EnrichedUranium/DepletedFuel)
-* Shipping-in vs producing supplies (Manufacturing)
-* Agroponics vs Agriculture
-* Logistics and Planetary Resources
-* Landed vs Orbital
+
 
 ---
 
