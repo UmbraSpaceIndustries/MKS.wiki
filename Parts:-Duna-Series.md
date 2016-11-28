@@ -12,6 +12,8 @@ There are seven modules in this series:
 6. [Pioneer](#mks-duna-pioneer)  
 7. [Power Distribution Unit](#mks-duna-power-distribution-unit)  
 
+![DunaModule](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/duna%20parts/Duna%20Module%20Cutout.png)
+
 _Note that the following measurements are from the part configuration files and may differ from what is displayed in the VAB or SPH_
 
 ## MKS Duna Agriculture Module
