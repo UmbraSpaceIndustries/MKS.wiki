@@ -47,6 +47,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
   * Akita
   * Karibou
   * Malemute
+* [[Mod Support]]
 * [[FAQ]]  
 * [[Changelog]]  
 * [[Glossary]]
