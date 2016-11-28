@@ -26,7 +26,7 @@ You've made the right choice in coming here for information!  This wiki will hel
          * [[Resources: Stats]]
          * [[Resources: Scanning & Extracting]]
          * [[Resources: Conversion Flowcharts]]
-    * Resources
+    * Konstruction
          * [[Konstruction Guide : Servos, Magnets & Docking Ports]]
          * [[Konstruction Guide : Vehicle Examples]]
 * [[Configuration]]: Tailor your experience!
