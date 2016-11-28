@@ -35,6 +35,7 @@ You've made the right choice in coming here for information!  This wiki will hel
     * [[General Parts | Parts: MKS General Components]]
     * [Kontainers](https://github.com/BobPalmer/MKS/wiki/Parts:-Kontainers)
     * [Life Support](https://github.com/BobPalmer/MKS/wiki/Parts:-USI-LS)
+    * [[Konstruction Series | Parts: Konstruction]]
 
 
 
