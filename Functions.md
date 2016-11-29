@@ -4,7 +4,7 @@ Each section below links to a more detailed page that defines the converters ava
 
 The various functions include:
 * Logistics - (TBD - Discuss how parts can be attached or use logistics and planetary logistics). For more information, look at [[Logistics]].
-* Life Support Supplies production - (TBD - Discuss which modules and converters produce `Supplies`.) For more information, look at [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support)
+* Life Support production - (TBD - Discuss recyclers, converters) For more information, look at [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support)
 * Mining - (TBD - Discuss Drills, Sifters, Smelters, Crushers). For more information, look at [[Functions: Mining]].
 * Agriculture - (TBD - Discuss which modules and converters produce `Supplies`.) For more information, look at [[Functions: Agriculture]].
 * Manufacturing - (TBD - Discuss Machinery, Material Kits, Colony Supplies, Specialty Parts, Electric Charge (Enriched Uranium / Depleted Fuel / Xenon).) For more information, look at [[Functions: Manufacturing]]
