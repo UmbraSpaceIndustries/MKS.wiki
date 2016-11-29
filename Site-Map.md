@@ -3,10 +3,9 @@ This page captures the planned/in-progress re-do of the site to align with patch
 
 
 * [[Home]]
-* [[Kore Design]] **(started by notthebobo)**
+* [[Kore Design]] **(DONE)**
  * Design Goals
  * Life Support (Supplies, Habitation)
- * Core Conversions
  * Part Series
  * Base Strategies
   * Resource Consumption (Supplies/Mulch,  Machinery/Recyclables, EnrichedUranium/DepletedFuel)
@@ -14,9 +13,8 @@ This page captures the planned/in-progress re-do of the site to align with patch
   * Agroponics vs Agriculture
   * Logistics and Planetary Resources
   * Landed vs Orbital
-* [[Life Support]]
- * [[Supplies]] - including recyclers and modifiers
- * [[Habitation]]
+* [[What's in MKS | MKS Contents]]
+* [[Life Support]] **(Needs to be reconciled with USI-LS 0.5.4)**
 * [[Mining]]
  * Drills
  * Sifters
@@ -42,7 +40,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * Kontainers  (done for 0.50)
  * Konstruction  (done for 0.50)
  * Rovers (Akita, Karibou, Malemute)  (done for 0.50)
-* [[Mod Support]]
-* [[FAQ]]  
-* [[Changelog]]  
-* [[Glossary]]
+* [[Mod Support]] **(NEEDS UPDATE)**
+* [[FAQ | About: FAQ]] **(NEEDS UPDATE)**
+* [[Changelog]] **(NEEDS UPDATE)**
+* [[Glossary]] **(DONE)**
