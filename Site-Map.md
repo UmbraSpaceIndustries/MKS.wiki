@@ -7,8 +7,8 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Parts: Ranger Series]]  **(DONE)**
  * [[Parts: Duna Series]]    **(DONE)**
  * [[Parts: Tundra Series]]  **(DONE)**
- * [[Parts: Konstruction]]   **(Needs to be updated)**
- * [[Parts: Kontainers]]     **(DONE)**
+ * [[Parts: Konstruction]]   **(Done?)**
+ * [[Parts: Kontainers]]     **(Needs to be updated)**
  * [[Parts: MKS General Components]] **(done?)**
 * [[Functions]] - Use this to find information on specific capabilities
  * [[Logistics]] **(In work by dboi88)**
