@@ -17,6 +17,7 @@ You've made the right choice in coming here for information!  This wiki will hel
     * [[Kolony Design]]
     * [[Converters]]
     * [[Life Support]]
+    * [[Habitation]]
     * [[Efficiency and Load]]
     * [[Crew Skills Impact On Parts]]
     * [[Logistics]]
@@ -40,6 +41,7 @@ You've made the right choice in coming here for information!  This wiki will hel
     * [Kontainers](https://github.com/BobPalmer/MKS/wiki/Parts:-Kontainers)
     * [Life Support](https://github.com/BobPalmer/MKS/wiki/Parts:-USI-LS)
     * [[Konstruction Series | Parts: Konstruction]]
+    * [[Habitation | Parts: Habitation]]
 
 
 
