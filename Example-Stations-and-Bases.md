@@ -22,6 +22,14 @@ Craft Files (as a .rar archive): [Link](https://drive.google.com/file/d/0B4Rt7Cy
 ![Starter Orbital Base: Space](http://i.imgur.com/jKp1XJb.jpg)
 
 
+### 'Ranger Base' Example
 
+![RangerBaseExample](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/Rangerbase.png)
 
+### 'Duna' Base Supplemented By Ranger Parts
 
+![Duna Base Example](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/duna%20example.png)
+
+### 'Tundra' Base Example Supplemented By Ranger Parts
+
+![Tundra Base Example](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/tundrabase.png)
