@@ -12,6 +12,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Parts: MKS General Components]] **(done?)**
 * [[Functions]] - Use this to find information on specific capabilities
  * [[Logistics]] **(In work by dboi88)**
+ * [[Resources]] **(Merged from dboi88's multiple pages)**
  * [[Life Support]] **(Needs Purifier description)**
  * [[Functions: Mining]] (Drills, Sifters, Smelters, Crushers) **(NEEDS TO BE CREATED)**
  * [[Functions: Manufacturing]] (Machinery, Material Kits, Colony Supplies, Specialty Parts, Electric Charge (Enriched Uranium / Depleted Fuel / Xenon)  **(NEEDS TO BE CREATED)**  
