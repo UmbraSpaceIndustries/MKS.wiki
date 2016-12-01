@@ -89,7 +89,7 @@ MKS Recyclers
 
 MKS Purifiers
 
-**Need a good description of what a purifier does. **
+Purifiers are recyclers that consumer `Water` to provide a higher efficiency.
 
 | Part                         | Recycler % | Crew Affected |
 |:-----------------------------|:----------:|:-------------:|
