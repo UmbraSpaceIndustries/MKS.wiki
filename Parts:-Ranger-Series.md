@@ -55,6 +55,7 @@ Resource           | Default | Max   |
 `Fertilizer`       | 0       | 100   | 
 
 ### MKS Ranger Airlock
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/airlock.png)
 >A small airlock suitable for attachment to MKS 'Ranger' or 'Duna' modules.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
@@ -64,6 +65,7 @@ Cost  | Mass (T) | Max Crew | Crew Requirements  |
 No resources are stored in this module.  
 
 ### MKS Ranger Auxillary Control Module
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/auxcontrol.png)
 >When you don't have space for a full command pod, this Auxiliary Control Module includes basic flight controls and instrumentation for a single kerbal.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
@@ -77,6 +79,7 @@ Resource           | Default | Max  |
 `ElectricCharge`   | 500     | 500  |
 
 ### MKS Ranger Comm-Lab
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/commpack.png)
 >A small lab with integrated communication capabilities, suitable for initial planetary exploration and ongoing research.  While the capabilities are inferior to the MPL, its compact size and lower mass make this an attractive option.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
@@ -129,6 +132,7 @@ Resource           | Default | Max   |
 
 ## Non-Crewed Modules
 ### MKS Ranger Anchor Hub
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/anchorhub.png)
 >A small inflatable-style hub for connecting tubes - this version features landing struts, and includes a small probe core making it ideal for the starting point of a base.
 
 Cost  | Mass (T) |
@@ -138,6 +142,7 @@ Cost  | Mass (T) |
 No resources are stored in this module.  
 
 ### MKS Ranger Attachment Point
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/mountpoint.png)
 >A handy attachment point for MKS 'Ranger' style parts.  Allows easy positioning of small surface-attached modules (such as science equipment, etc.).  Also includes supplemental battery power.
 
 Cost  | Mass (T) |
@@ -151,6 +156,7 @@ Resource         | Default | Max   |
 `ElectricCharge` | 1,000   | 1,000 |
 
 ### MKS Ranger Ball Hub
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/BallHub.png)
 >A small inflatable-style hub for connecting tubes
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
@@ -160,6 +166,7 @@ Cost  | Mass (T) | Max Crew | Crew Requirements  |
 No resources are stored in this module.
 
 ### MKS Ranger Battery Pack
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/batpack.png)
 >An external battery pack for your power hungry colony operations!
 
 Cost   | Mass (T) |
@@ -198,6 +205,7 @@ Advanced Supplies | 0.75     | `ColonySupplies` (35.0)  `Organics` (35)         
 
 
 ### MKS Ranger 2.5m Stack Adapter  
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/vbracket.png)
 >Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub.
 
 Cost   | Mass (T) |
@@ -207,6 +215,7 @@ Cost   | Mass (T) |
 This module does not store any resources.
 
 ### MKS Ranger Thermal Control System  
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/heatpump.png)
 >This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles.  
 
 Cost   | Mass (T) |
@@ -216,6 +225,7 @@ Cost   | Mass (T) |
 This module does not store any resources.
 
 ### Scout 200-Power Pack
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/powerpack.png)
 >Using experimental technology, this self-contained power module can provide a steady power supply to your colony for several years, though its output will diminish over time.  Not refuelable.  Includes extension cords to power other nearby modules if an engineer is present.
 
 Cost  | Mass (T) |
@@ -230,6 +240,7 @@ Electric Charge   | 1,000   | 1,000 |
 Plutonium-238     | 20      | 20    |
 
 ### Scout Landing Module
+![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/scoutlander.png)
 >Light, with a wide landing stance, the Scout landing module is ideal for landing your first colony modules, even on rough terrain.
 
 Cost  | Mass (T) |
