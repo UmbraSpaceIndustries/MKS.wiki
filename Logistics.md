@@ -45,16 +45,12 @@ A chart is provided below listing all Resource Warehouses currently implemented,
 
 Part|Planetary Logistics|Distribution Warehouse  
 ----------------|-------------------------------|------------------------------  
-MKS ILM (Inflatable Logistics Module)|X|X|X  
-MK-V ISM (Inflatable Storage Module) | |X|X  
-MK-V Saddle Tank|||X  
+Ranger ISM (Inflatable Storage Module) | |X|X  
+Ranger Saddle Tank|||X  
 MK-V Supply Redi-Pak|||X  
-Mk-III Nuclear Fuel Processor*|||X |X  
+Tundra Nuclear Fuel Processor*|||X |X  
 Nuclear Fuel Container|||X  
 Nuclear Waste Container|||X  
-UKS Octagonal Landing Module|||X  
-UKS Integrated Mobile/Module Base|||X  
-UKS Power Distribution Unit*|||X |X  
 Kontainer Tank (01.25m) | | |X  
 Kontainer Tank (02.5m) | | |X  
 Kontainer Tank (03.75m) | |X |X  
@@ -68,6 +64,7 @@ Kontainer (05m) |X |X |X
 Kontainer - Flat (all sizes) |||X
 *=Logistics Consumer
 
+### BELOW NEEDS UPDATING
 Logistics Consumers are listed below.  These are the only parts which can initiate a pull request. 
 * MK-V: 'Scout" Colony Pod, 'Koala' Colony Hub, Power-Pack, Sifter, Smelter, Workshop, Agriculture, Crusher, 
 * OKS: Aeroponics, Pioneer, Habitation Ring, Kerbitat, Workshop, Workspace
