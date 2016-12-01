@@ -16,7 +16,7 @@ For more information, see [[Parts: Reactors]]
 
 ##MKS
 This is the main component of the mod and includes multiple modules.  These include 
-* [[Parts: Ranger Sieries]]
+* [[Parts: Ranger Series]]
 * [[Parts: Duna Series]]
 * [[Parts: Tundra Series]]
 * [[Parts: MKS General Components]]
