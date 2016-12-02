@@ -1,6 +1,7 @@
-**Note: This page has not been updated for 0.50  **  
 
- * [Current](#current)
+* [Current](#current)
+ * [Inflating Ranger Modules](#inflating-ranger-modules)
+* [Legacy](#legacy)
  * [MK-V Ag Module won't load](#mkvag)
  * [1.25m Nuclear Reactor won't load](#nuk125)
  * [Tutorials are outdated, where do I start?](#tutorialsoutdated)
@@ -10,7 +11,20 @@
  * [Is there a possibility to temporarily (or in a config file) disable the "Scrap part" and the "Salvage part" buttons on the action menus for every part when a Kerbal is on EVA?](#scrapParts)
  * [How to do I connect these modules together?](#connectingmodules)
 
+---
+
 # <a name="current">Current
+_These questions apply to releases after and including MKS 0.50_
+## Inflating Ranger Modules
+
+_Q: I have Ranger module "x" attached to my base, but I don't see a way to inflate it._
+
+A: See [[Parts: Ranger Series]].  Inflatable Ranger modules have to be opened by a Kerbal on EVA.  They also require a specific amount of `MaterialKits`, `ElectricCharge`, and possibly `SpecializedParts`.  The specific resources and amonts are shown in the VAB or SPH in the part description in the "USIAnimation" section.
+
+---
+
+# Legacy
+_These questions related to the releases prior to MKS 0.50.  They may no longer be applicable._
 
 ## <a name="mkvag">The game won't load the MK-V Ag-Module and freezes
 
