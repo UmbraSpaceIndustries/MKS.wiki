@@ -19,16 +19,16 @@ There are two types of LifeSupport storage: MiniPaks and Tanks.  The MiniPaks ar
 MiniPaks come in three flavors, one each  for `Supplies`, `Mulch`, and `Fertilizer`, whereas tanks have two types: one for `Fertilizer` and one for both `Mulch` and `Supplies`.  (The fact that Kerbals use the same kontainer to store both their food and their waste shows just how brave they are!)
 
 Storage Name                      | Mass (T) | Max `Fertilizer` | Max `Mulch` | Max `Supplies` |
-----------------------------------|----------|--------------|---------|------------|
-Life Support MiniPak (Fertilizer) | 0.12     | 100.0        |         |            |
-Life Support MiniPak (Mulch)      | 0.02     |              | 100.0   |            |
-Life Support MiniPak (Supplies)   | 0.12     |              |         | 100.0      |
-Fertilizer Tank (1.25)            | 0.6      | 500.0        |         |            |
-Fertilizer Tank (2.5)             | 5.4      | 4500.0       |         |            |
-Fertilizer Tank (3.75)            | 18.0     | 15,000.0     |         |            |
-Life Support Tank (1.25)          | 0.6      |              | 10.0    | 50.0       | 
-Life Support Tank (2.5)           | 5.4      |              | 150.0   | 4,500.0    |
-Life Support Tank (3.75)          | 18.0     |              | 300.0   | 15,000.0   |
+----------------------------------|---------:|-----------------:|------------:|---------------:|
+Life Support MiniPak (Fertilizer) | 0.02     | 100.0            |             |                |
+Life Support MiniPak (Mulch)      | 0.02     |                  | 100.0       |                |
+Life Support MiniPak (Supplies)   | 0.02     |                  |             | 100.0          |
+Fertilizer Tank (1.25)            | 0.60     | 500.0            |             |                |
+Fertilizer Tank (2.5)             | 5.40     | 4500.0           |             |                |
+Fertilizer Tank (3.75)            | 18.0     | 15,000.0         |             |                |
+Life Support Tank (1.25)          | 0.60     |                  | 10.0        | 50.0           | 
+Life Support Tank (2.5)           | 5.40     |                  | 150.0       | 4,500.0        |
+Life Support Tank (3.75)          | 18.0     |                  | 300.0       | 15,000.0       |
 
 ---
 
@@ -42,15 +42,16 @@ _All conversion values are shown by day_
 
 Nom-O-Matic         | Mass (T) | Max `Fertilizer` | Max `Mulch` | Max `ElectricCharge` | Max `Supplies`  | Conversion (F+M+E=S)|
 --------------------|----------|--------------|---------|------------------|-------------|-----------------------------|
-Nom-O-Matic 5000    | 0.154    | 0            | 0       | 0                | 0           |   0.26F +  10.32M +  22,464E =  11.52S |
-Nom-O-Matic 25000   | 0.708    | 100          | 100     | 200              | 100         |   1.30F +  51.84M + 114,048E =  57.12S |
-Nom-O-Matic 25000-I | 1.52     | 300          | 300     | 600              | 300         | 103.68F + 103.68M + 228,096E = 114.00S |
+Nom-O-Matic 5000    | 0.154    | 0            | 0       | 0                | 0           |   2.592F +  2.592M +  5,616E =>  2.8512S |
+Nom-O-Matic 25000   | 0.708    | 100          | 100     | 200              | 100         |  12.96F +  12.96M + 28,512E =>  14.256S |
+Nom-O-Matic 25000-I | 1.52     | 300          | 300     | 600              | 300         | 25.92F + 25.92M + 57,024E => 28.512S |
 
 ---
 
 ## Recyclers
 Recyclers allow you to reduce the `Supplies` used by your Kerbals.  There are two sizes. The smaller is designed to be added outside a vessel or base and the larger is designed to be placed inline with other modules.
 
+_Note this section may need to be updated for the latest 0.50 numbers_
 
 Recycler                 | `ElectricCharge` per day | Recycler % | Crew Afected |
 -------------------------|--------------------------|------------|--------------|
