@@ -9,9 +9,9 @@ You've made the right choice in coming here for information!  This wiki will hel
 * [[Home]]: You are here!  :triangular_flag_on_post:
 * About
      * [[About: Design Goals]] For a completely qualitative look at the mod.
-     * [[About: FAQ]]: Frequently Asked Questions
-     * [[About: Glossary]]: Need to look up an abbreviation or word?  Go here!
-     * [[About: Changelog]]: A history of what's new with the mod
+     * [[FAQ]]: Frequently Asked Questions
+     * [[Glossary]]: Need to look up an abbreviation or word?  Go here!
+     * [[Changelog]]: A history of what's new with the mod
 * **[Crabman's 0.50 Tutorial](http://forum.kerbalspaceprogram.com/index.php?/topic/150396-wip-mks-tutorial-291016/)** This is a great source for understanding the post 0.50 design philosphy, including Crabman's recommendations on design strategy.
 * Detailed Mechanical Explanation
     * [[Kolony Design]]
