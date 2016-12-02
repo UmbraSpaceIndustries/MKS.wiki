@@ -7,7 +7,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Parts: Ranger Series]]  **(DONE)**
  * [[Parts: Duna Series]]    **(DONE)**
  * [[Parts: Tundra Series]]  **(DONE)**
- * [[Parts: Konstruction]]   **(Done?)**
+ * [[Parts: Konstruction]]   **(DONE)**
  * [[Parts: Kontainers]]     **(Needs to be updated)**
  * [[Parts: MKS General Components]] **(done?)**
 * [[Functions]] - Use this to find information on specific capabilities
@@ -17,7 +17,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Functions: Mining]] (Drills, Sifters, Smelters, Crushers) **(NEEDS TO BE CREATED)**
  * [[Functions: Manufacturing]] (Machinery, Material Kits, Colony Supplies, Specialty Parts, Electric Charge (Enriched Uranium / Depleted Fuel / Xenon)  **(NEEDS TO BE CREATED)**  
  * [[Functions: Extraplanetary Launchpads]] - EL works slightly different for MKS so this has some pointers (**NEEDS TO BE CREATED)**  
- * [[Konstruction | Konstruction Guide : Overview]] - Konstruction parts introduce some new interfaces and design strategies of their own
+ * [[Konstruction | Functions: Konstruction]] - Konstruction parts introduce some new interfaces and design strategies of their own
 * [[Crew Skills Impact on Parts]] **(DONE)**
 * [[Base Construction]] (Inflatables, MaterialKits, and EVA; KIS vs integrated; Power options) **(NEEDS TO BE CREATED)**
 * [[Tutorials]] - Links to tutorials created by different players, showing their strategies **(STARTED, NEEDS MORE INFO)**
