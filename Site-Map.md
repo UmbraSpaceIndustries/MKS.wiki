@@ -10,6 +10,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Parts: Tundra Series]]  **(DONE)**
  * [[Parts: Konstruction]]   **(DONE)**
  * [[Parts: Kontainers]]     **(DONE)**
+ * [[Parts: Reactors]]       **(Needs to be redone)**
  * [[Parts: MKS General Components]] **(done?)**
 * [[Functions]] - Use this to find information on specific capabilities
  * [[Logistics]] **(In work by dboi88)**
