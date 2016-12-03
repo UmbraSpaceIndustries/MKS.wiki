@@ -16,7 +16,11 @@ For more information, see [[Parts: Reactors]]
 
 ##MKS
 This is the main component of the mod and includes multiple modules.  These include 
+* [[Parts: USI LS]]
 * [[Parts: Ranger Series]]
 * [[Parts: Duna Series]]
 * [[Parts: Tundra Series]]
+* [[Parts: Konstruction]]
+* [[Parts: Kontainers]]
+* [[Parts: Reactors]]
 * [[Parts: MKS General Components]]
