@@ -14,7 +14,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Parts: MKS General Components]] (DONE)
 * [[Functions]] - Use this to find information on specific capabilities
  * [[Logistics]] **(In work by dboi88)**
- * [[Habitation | Parts: Habitation]] (Done)
+ * [[Habitation]] (Done)
  * [[Resources]] **(Merged from dboi88's multiple pages)**
  * [[Life Support]] (Done)
  * [[Med Bay & Colony Supplies]] **(NEEDS TO BE CREATED; get information from KSPedia page )**
