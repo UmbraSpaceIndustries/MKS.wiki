@@ -25,7 +25,7 @@ A: See [[Parts: Ranger Series]].  Inflatable Ranger modules have to be opened by
 ##Adding the MKS KSPedia
 _Q. I hear there is a way to see more about MKS in the KSPedia.  How do I get that?_
 
-A. (answer coming)
+A. For now, drop the [asset file](https://github.com/dboi88/USI-MKS-KSPedia/tree/master/MKS KSPedia/AssetBundles) anywhere in the Gamedata folder.  It should be included in the next MKS release.
 
 ---
 
