@@ -13,20 +13,20 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Parts: Reactors]]                     (DONE)
  * [[Parts: MKS General Components]]       (DONE)
 * [[Functions]]                            (DONE)
- * [[Logistics | Functions: Logistics]]                     **(Needs update to Power Distribution section at the end)**
+ * [[Logistics | Functions: Logistics]]    **(Needs update to Power Distribution section at the end)**
  * [[Habitation | Functions: Habitation]]  (DONE)
- * [[Resources]] **(Merged from dboi88's multiple pages)**
+ * [[Resources]]                           (DONE)
  * [[Life Support]]                        (DONE)
- * [[Med Bay & Colony Supplies]]     **(NEEDS TO BE FILLED IN; get info from KSPedia Med Bay & Colony Supplies page )**
- * [[Functions: Mining]]             **(NEEDS TO BE FILLED IN; get info from KSPedia Resource Extraction page)**
- * [[Functions: Manufacturing]]      **(NEEDS TO BE FILLED IN; get info from KSPedia Parts & Supplies Manufacturing and Resource Processing pages)**  
+ * [[Med Bay & Colony Supplies]]           **(NEEDS TO BE FILLED IN with info from KSPedia Med Bay & Colony Supplies page )**
+ * [[Functions: Mining]]                   **(NEEDS TO BE FILLED IN with info from KSPedia Resource Extraction page)**
+ * [[Functions: Manufacturing]]            **(NEEDS TO BE FILLED IN with info from KSPedia Parts & Supplies Manufacturing and Resource Processing pages)**  
  * [[Functions: Extraplanetary Launchpads]] - EL works slightly different for MKS so this has some pointers (**NEEDS TO BE CREATED)**  
  * [[Konstruction | Functions: Konstruction]] - Konstruction parts introduce some new interfaces and design strategies of their own
 * [[Crew Skills Impact on Parts]]          (DONE)
 * [[Base Construction]] (Inflatables, MaterialKits, and EVA; KIS vs integrated; Power options) **(NEEDS TO BE CREATED)**
 * [[Tutorials]] - Links to tutorials created by different players, showing their strategies **(STARTED, NEEDS MORE INFO)**
 * [[Helpful Mods]]                         (DONE)
-* [[Mod Support]]                    **(NEEDS UPDATE)**
+* [[Mod Support]]                          **(NEEDS UPDATE)**
 * [[FAQ | FAQ]]                            (DONE)
-* [[Changelog]]                      **(NEEDS UPDATE)**
+* [[Changelog]]                            **(NEEDS UPDATE)**
 * [[Glossary]]                             (DONE)
