@@ -9,9 +9,9 @@ You've made the right choice in coming here for information!  This wiki will hel
 * [[Home]]: You are here!  :triangular_flag_on_post:
 * About
      * [[About: Design Goals]] For a completely qualitative look at the mod.
-     * [[About: FAQ]]: Frequently Asked Questions
-     * [[About: Glossary]]: Need to look up an abbreviation or word?  Go here!
-     * [[About: Changelog]]: A history of what's new with the mod
+     * [[FAQ]]: Frequently Asked Questions
+     * [[Glossary]]: Need to look up an abbreviation or word?  Go here!
+     * [[Changelog]]: A history of what's new with the mod
 * **[Crabman's 0.50 Tutorial](http://forum.kerbalspaceprogram.com/index.php?/topic/150396-wip-mks-tutorial-291016/)** This is a great source for understanding the post 0.50 design philosphy, including Crabman's recommendations on design strategy.
 * Detailed Mechanical Explanation
     * [[Kolony Design]]
@@ -28,8 +28,8 @@ You've made the right choice in coming here for information!  This wiki will hel
          * [[Resources: Scanning & Extracting]]
          * [[Resources: Conversion Flowcharts]]
     * Konstruction
-         * [[Konstruction Guide : Servos, Magnets & Docking Ports]]
-         * [[Konstruction Guide : Vehicle Examples]]
+         * [[Konstruction Guide : Servos, Magnets & Docking Ports | Functions: Konstruction]]
+         * [[Konstruction Guide : Vehicle Examples | Konstruction Vehicle Examples]]
 * [[Configuration]]: Tailor your experience!
 * [[Mod Support]]
     * [[Supporting MKS in your mod]]
@@ -41,8 +41,6 @@ You've made the right choice in coming here for information!  This wiki will hel
     * [Kontainers](https://github.com/BobPalmer/MKS/wiki/Parts:-Kontainers)
     * [Life Support](https://github.com/BobPalmer/MKS/wiki/Parts:-USI-LS)
     * [[Konstruction Series | Parts: Konstruction]]
-    * [[Habitation | Parts: Habitation]]
-
 
 
 ---
