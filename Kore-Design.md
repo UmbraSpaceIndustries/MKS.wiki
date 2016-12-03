@@ -39,8 +39,6 @@ For more information, see the [[Parts]] page.
 
 ---
 
-**THESE SECTIONS NEED TO BE COMPLETED**
-
 ## <a name="strategies">Base Strategies
 There are many trade-offs when designing a base.  Here are several of the main ones.
 
