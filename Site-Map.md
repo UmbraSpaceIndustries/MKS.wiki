@@ -4,6 +4,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
 * [[Home]] **(Last to be updated, including adding this site map)**
 * [[Kore Design]] - this covers the main topics players will need to consider **(Sections at the end need work)** 
 * [[Parts]] - Use this to find information on specific parts
+ * [[Parts: USI LS]]         **(DONE)**
  * [[Parts: Ranger Series]]  **(DONE)**
  * [[Parts: Duna Series]]    **(DONE)**
  * [[Parts: Tundra Series]]  **(DONE)**
