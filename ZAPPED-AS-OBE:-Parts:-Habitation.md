@@ -1,3 +1,5 @@
+**THE INFORMATION ON THIS PAGE HAS BEEN MERGED WITH THE [[Habitation]] page**
+
 For the tables below: ‘Months’ is habitation months added by the part in that mode. ‘Multiplier’ is the habitation multiplier applied by the part in that mode. ‘Affects’ is the number of Kerbals affected by the multiplier in that mode.
 
 For further information on these mechanics, see the [Habitation](https://github.com/BobPalmer/MKS/wiki/Habitation) page.
