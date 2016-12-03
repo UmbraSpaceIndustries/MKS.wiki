@@ -1,6 +1,53 @@
-**TBD - Discuss how drills and sifters work**
+Many resources can be harvested directly from the planetary object you're sitting on.  The difference between the parts is what is extracted, how its extracted, and how much is extracted.
 
-**TBD - Discuss how the converters in the drills work; how they can be switched in situ, at a `MaterialKits` and `SpecializedParts` cost, by a kerbal on EVA; how larger drills have multiple modules and they divide the efficiency amoung them**
+* Sifters take in `Dirt` and sift out any resources for which you have storage.  They find a lot, but at very low rates compared to drills.
+* Drills are built for specific resources and produce higher yields than sifters.  Drills come in three sizes, with each larger size having more available separators.  
 
+These will allow you to excavate resources from the body's surface at a speed dependent on concentration at that location. These resources can then be used to make more useful products. All three drills come equipped with multiple separators that can be switched between resources in situ, but doing so requires `SpecializedParts`, `MaterialKits`, and `ElectricCharge`.  The separator slots in drills can all be confgured for a single resource or multiple resources.  The total efficiency of the drill is divided equally across the separators.
 
+## Sifters
+The 'Ranger' Regolith sifter process 9.0 `Dirt` per hour using 9,180 `ElectricCharge` per hour.  Output is set at 0.18 unit per hour per resource.
+
+The Tundra Industrial Refinery produces 3,420 `Dirt` per hour using 348,840 `ElectricCharge` per hour.  Output is set at 3600 units per hour per resource.
+
+## Drills
+Drills output is determined on a percentage of the planetary efficiency, which is a constant 3,600 units per hour.  The percentage varies by drill and by resource, as shown below
+
+| Separator Type | MEU-100 Pulse Drill | MEU-500 Pulse Drill | Industrial Strip Miner |
+|:---------------|--------------------:|--------------------:|-----------------------:|
+Dirt	         | 500% | 1000% | 3000% |
+ExoticMinerals	 | 100% | 200% | 600% |
+Gypsum	         | 100% | 200% | 600% |
+Hydrates	 | 100% | 200% | 600% |
+MetallicOre	 | 100% | 200% | 600% |
+Minerals	 | 100% | 200% | 600% |
+RareMetals	 | 100% | 200% | 600% |
+Silicates	 | 100% | 200% | 600% |
+Substrate	 | 100% | 200% | 600% |
+Uraninite	 | 100% | 200% | 600% |
+Water	         | 100% | 200% | 600% |
+
+To produce these resources, the drills need `ElectricCharge` (shown per hour)
+
+| Separator Type | MEU-100 Pulse Drill | MEU-500 Pulse Drill | Industrial Strip Miner |
+|:---------------|--------------------:|--------------------:|-----------------------:|
+| Dirt         	 | 180,000.0 | 720,000.0 | 6,480,000.0 |
+| ExoticMinerals |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Gypsum	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Hydrates	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| MetallicOre	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Minerals	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| RareMetals	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Silicates	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Substrate	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Uraninite	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Water	         |  36,000.0 | 144,000.0 | 1,296,000.0 |
+
+Swapping the separators for the drills canbe done after they deploy but requires the following resources
+
+| Drill | `SpecializedParts` | `MaterialKits` | `ElectricCharge` |
+|:------|:-----------------:|:--------------:|:----------------:|
+| MEU-100 Pulse Drill | 1 | 5  | 5 |
+| MEU-500 Pulse Drill | 3 | 15 | 15 |
+| Industrial Strip Miner | 8  | 40 | 40 |
 
