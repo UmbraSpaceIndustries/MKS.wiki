@@ -30,9 +30,10 @@ You've made the right choice in coming here for information!  This wiki will hel
 * [[Crew Skills Impact on Parts]]
 * [[Base Construction]]
 * [[Tutorials]]
-* [[Helpful Mods]]
-* [[Mod Support]]
-* [[FAQ | FAQ]]
+* [[Configuration]] - An explanation of the USI-LS and MKS configuration files
+* [[Helpful Mods]] - Other mods that are helpful for using MKS
+* [[Mod Support]] - How to integrate other mods with MKS
+* [[FAQ | FAQ]] - Frequently asked questions
 * [[Changelog]]
 * [[Glossary]]
 
