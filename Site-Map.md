@@ -26,6 +26,6 @@ This page captures the planned/in-progress re-do of the site to align with patch
 * [[Tutorials]] - Links to tutorials created by different players, showing their strategies **(STARTED, NEEDS MORE INFO)**
 * [[Helpful Mods]]      (DONE)
 * [[Mod Support]]       **(NEEDS UPDATE)**
-* [[FAQ | About: FAQ]]  (Done)
+* [[FAQ | FAQ]]  (Done)
 * [[Changelog]]         **(NEEDS UPDATE)**
 * [[Glossary]]          (DONE)
