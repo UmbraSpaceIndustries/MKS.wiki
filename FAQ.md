@@ -1,6 +1,7 @@
 
 * [Current](#current)
  * [Inflating Ranger Modules](#inflating-ranger-modules)
+ * [Adding the MKS KSPedia](#adding-the-mks-kspedia)
 * [Legacy](#legacy)
  * [MK-V Ag Module won't load](#mkvag)
  * [1.25m Nuclear Reactor won't load](#nuk125)
@@ -20,6 +21,11 @@ _These questions apply to releases after and including MKS 0.50_
 _Q: I have Ranger module "x" attached to my base, but I don't see a way to inflate it._
 
 A: See [[Parts: Ranger Series]].  Inflatable Ranger modules have to be opened by a Kerbal on EVA.  They also require a specific amount of `MaterialKits`, `ElectricCharge`, and possibly `SpecializedParts`.  The specific resources and amounts are shown in the VAB or SPH in the part description in the "USIAnimation" section.
+
+##Adding the MKS KSPedia
+_Q. I hear there is a way to see more about MKS in the KSPedia.  How do I get that?_
+
+A. (answer coming)
 
 ---
 
