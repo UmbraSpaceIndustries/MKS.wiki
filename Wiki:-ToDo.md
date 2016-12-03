@@ -12,4 +12,4 @@ This page serves to organize, assign, and prioritize the writing of the wiki its
 If you feel you can contribute to this wiki, please feel free to edit this page, and use it as a communication method.
 
 ## notthebobo updates (as of December 3, 2016)
-The process of these updating the site to 0.50 is being captured on the [[Site Map]] page.
+The process of updating the site to 0.50 is being captured on the [[Site Map]] page.
