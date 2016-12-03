@@ -19,7 +19,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Life Support]]                  (DONE)
  * [[Med Bay & Colony Supplies]]     **(NEEDS TO BE CREATED; get information from KSPedia page )**
  * [[Functions: Mining]]             **(NEEDS TO BE FILLED IN; get info from KSPedia Resource Extraction page)**
- * [[Functions: Manufacturing]]      **(NEEDS TO BE CREATED)**  
+ * [[Functions: Manufacturing]]      **(NEEDS TO BE FILLED IN; get info from KSPedia Parts & Supplies Manufacturing and Resource Processing pages)**  
  * [[Functions: Extraplanetary Launchpads]] - EL works slightly different for MKS so this has some pointers (**NEEDS TO BE CREATED)**  
  * [[Konstruction | Functions: Konstruction]] - Konstruction parts introduce some new interfaces and design strategies of their own
 * [[Crew Skills Impact on Parts]]    (DONE)
