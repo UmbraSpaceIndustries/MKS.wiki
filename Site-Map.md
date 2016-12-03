@@ -17,7 +17,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Habitation | Functions: Habitation]]  (DONE)
  * [[Resources]]                           (DONE)
  * [[Life Support]]                        (DONE)
- * [[Med Bay & Colony Supplies]]           **(NEEDS TO BE FILLED IN with info from KSPedia Med Bay & Colony Supplies page )**
+ * [[Med Bay & Colony Supplies | Functions: Med Bay & Colony Supplies]]           **(NEEDS TO BE FILLED IN with info from KSPedia Med Bay & Colony Supplies page )**
  * [[Functions: Mining]]                   **(NEEDS TO BE FILLED IN with info from KSPedia Resource Extraction page)**
  * [[Functions: Manufacturing]]            **(NEEDS TO BE FILLED IN with info from KSPedia Parts & Supplies Manufacturing and Resource Processing pages)**  
  * [[Functions: Extraplanetary Launchpads]] - EL works slightly different for MKS so this has some pointers (**NEEDS TO BE CREATED)**  
