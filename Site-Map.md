@@ -25,6 +25,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
 * [[Crew Skills Impact on Parts]]             (DONE)
 * [[Base Construction]] (Inflatables, MaterialKits, and EVA; KIS vs integrated; Power options) **(NEEDS TO BE CREATED)**
 * [[Tutorials]] - Links to tutorials created by different players, showing their strategies **(STARTED, NEEDS MORE INFO)**
+* [[Configuration]] - An explanation of the USI-LS and MKS configuration files
 * [[Helpful Mods]]                            (DONE)
 * [[Mod Support]]                             **(NEEDS UPDATE)**
 * [[FAQ | FAQ]]                               (DONE)
