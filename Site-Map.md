@@ -16,7 +16,8 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Logistics]] **(In work by dboi88)**
  * [[Habitation | Parts: Habitation]] **(notthebobo will add to dstalls work)**
  * [[Resources]] **(Merged from dboi88's multiple pages)**
- * [[Life Support]] **(Done)**
+ * [[Life Support]] (Done)
+ * [[Med Bay & Colony Supplies]] **(NEEDS TO BE CREATED; get information from KSPedia page )**
  * [[Functions: Mining]] (Drills, Sifters, Smelters, Crushers) **(NEEDS TO BE CREATED)**
  * [[Functions: Manufacturing]] (Machinery, Material Kits, Colony Supplies, Specialty Parts, Electric Charge (Enriched Uranium / Depleted Fuel / Xenon)  **(NEEDS TO BE CREATED)**  
  * [[Functions: Extraplanetary Launchpads]] - EL works slightly different for MKS so this has some pointers (**NEEDS TO BE CREATED)**  
