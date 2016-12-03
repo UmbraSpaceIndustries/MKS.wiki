@@ -19,7 +19,7 @@ _These questions apply to releases after and including MKS 0.50_
 
 _Q: I have Ranger module "x" attached to my base, but I don't see a way to inflate it._
 
-A: See [[Parts: Ranger Series]].  Inflatable Ranger modules have to be opened by a Kerbal on EVA.  They also require a specific amount of `MaterialKits`, `ElectricCharge`, and possibly `SpecializedParts`.  The specific resources and amonts are shown in the VAB or SPH in the part description in the "USIAnimation" section.
+A: See [[Parts: Ranger Series]].  Inflatable Ranger modules have to be opened by a Kerbal on EVA.  They also require a specific amount of `MaterialKits`, `ElectricCharge`, and possibly `SpecializedParts`.  The specific resources and amounts are shown in the VAB or SPH in the part description in the "USIAnimation" section.
 
 ---
 
