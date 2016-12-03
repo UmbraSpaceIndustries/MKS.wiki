@@ -1,5 +1,5 @@
 #**MKS: USI Modular Kolonization Systems**
-**_(Note: This page is under construction.  The contents below, while partly relevant, refer to parts that are obsolete as of release 0.50 of MKS)_**
+_This page reflects changes implemented in 0.50_
 
 Welcome to the wide and wonderful worlds of Umbra Space Industries' latest venture.  A world leader in corrugated paper products, Umbra Space Industries is now applying their formidable boxing and packaging skills to their latest product - USI Kolonization Systems! UKS introduces a series of orbital and surface parts for habitation, resource exploitation, and construction.  While the parts can be used purely for aesthetics, it is designed to provide a richer gameplay experience through the extension of existing mods, and/or enhancement of career mode.
 This mod is part of USI [catalog of products](http://bobpalmer.github.io/UmbraSpaceIndustries/), all of which support and build on each other.
