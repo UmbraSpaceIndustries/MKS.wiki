@@ -65,7 +65,7 @@ This choice is often made based on what local resources you can find.  If you fi
 ![USI Agriculture Options](https://camo.githubusercontent.com/815cde47f07a8d142a710eb411229bd87ed70f0d/687474703a2f2f692e696d6775722e636f6d2f456a6f7237396e2e706e67)
 
 ###Logistics and Planetary Resources
-MKS provides a means of transporting resources around without having to have parts physically connected.  Parts that are within 2000m of each other can be pulled from one part into another. In addition, [[ISM | About: Glossary#ism]] or Logistics module, resources can be moved into "Planetary Logistics" where they can be retrieved from any other ISM or Logistics module.
+MKS provides a means of transporting resources around without having to have parts physically connected.  Parts that are within 2000m of each other can be pulled from one part into another. In addition, [[ISM | Glossary#ism]] or Logistics module, resources can be moved into "Planetary Logistics" where they can be retrieved from any other ISM or Logistics module.
 
 Resources are only pulled when necessary by a part that is performing an operation.  The resources are pulled in bulk when required, instead of of trickling in.
 
