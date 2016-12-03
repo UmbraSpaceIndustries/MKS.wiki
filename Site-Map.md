@@ -11,7 +11,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Parts: Konstruction]]   (DONE)
  * [[Parts: Kontainers]]     (DONE)
  * [[Parts: Reactors]]       (DONE)
- * [[Parts: MKS General Components]] **(done?)**
+ * [[Parts: MKS General Components]] (DONE)
 * [[Functions]] - Use this to find information on specific capabilities
  * [[Logistics]] **(In work by dboi88)**
  * [[Habitation | Parts: Habitation]] **(notthebobo will add to dstalls work)**
