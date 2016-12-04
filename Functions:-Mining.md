@@ -11,7 +11,13 @@ The 'Ranger' Regolith sifter process 9.0 `Dirt` per hour using 9,180 `ElectricCh
 The Tundra Industrial Refinery produces 3,420 `Dirt` per hour using 348,840 `ElectricCharge` per hour.  Output is set at 3600 units per hour per resource.
 
 ## Drills
-Drills output is determined on a percentage of the planetary efficiency, which is a constant 3,600 units per hour.  The percentage varies by drill and by resource, as shown below
+Drills output is determined on a percentage of the planetary efficiency multiplied by the local planetary percentge of that resource, multiplied by one per second, or 3600 per hour.  
+
+> For example, if a MEU-100 Pulse Drill is configured for Gypsum in a biome with 2.5%, it will produce
+
+> 100% * 3600 units per hour * 0.025 = 90 units of Gypsum per hour
+
+The percentage varies by drill and by resource, as shown below
 
 | Separator Type | MEU-100 Pulse Drill | MEU-500 Pulse Drill | Industrial Strip Miner |
 |:---------------|--------------------:|--------------------:|-----------------------:|
