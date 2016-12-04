@@ -5,10 +5,10 @@ Many resources can be harvested directly from the planetary object you're sittin
 
 These will allow you to excavate resources from the body's surface at a speed dependent on concentration at that location. These resources can then be used to make more useful products. All three drills come equipped with multiple separators that can be switched between resources in situ, but doing so requires `SpecializedParts`, `MaterialKits`, and `ElectricCharge`.  The separator slots in drills can all be confgured for a single resource or multiple resources.  The total efficiency of the drill is divided equally across the separators.
 
-## Sifters
+## Sifter and Refinery
 The 'Ranger' Regolith sifter process 9.0 `Dirt` per hour using 9,180 `ElectricCharge` per hour.  Output is set at 0.18 unit per hour per resource.
 
-The Tundra Industrial Refinery produces 3,420 `Dirt` per hour using 348,840 `ElectricCharge` per hour.  Output is set at 3600 units per hour per resource.
+The Tundra Industrial Refinery processes 3,420 `Dirt` per hour using 348,840 `ElectricCharge` per hour.  Output is set at 3600 units per hour per resource.
 
 ## Drills
 Drills output is determined on a percentage of the planetary efficiency multiplied by the local planetary percentge of that resource, multiplied by one per second, or 3600 per hour.  
