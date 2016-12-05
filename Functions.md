@@ -1,12 +1,12 @@
-The MKS modules provide varying functions to accomplish different game goals.  Typically, these are performed by resource converters.  For example, the Tundra Agriculture Module provides five Resource Converters: Agroponics, Agriculture(S), Agriculture(D), Cultivate(S), and Cultivate(D).
-
-Each section below links to a more detailed page that defines the converters available for each function.
+The MKS modules provide varying functions to accomplish different game goals.  The following pages grooup information about the various parts based on the functions they provide.
 
 The various functions include:
-* Logistics - (TBD - Discuss how parts can be attached or use logistics and planetary logistics). For more information, look at [[Logistics]].
-* Life Support production - (TBD - Discuss recyclers, converters) For more information, look at [Life Support](https://github.com/BobPalmer/MKS/wiki/Life-Support)
-* Mining - (TBD - Discuss Drills, Sifters, Smelters, Crushers). For more information, look at [[Functions: Mining]].
-* Manufacturing - (TBD - Discuss Machinery, Material Kits, Colony Supplies, Specialty Parts, Electric Charge (Enriched Uranium / Depleted Fuel / Xenon).) For more information, look at [[Functions: Manufacturing]]
-* Efficiency - (TBD - Discuss how modules can improve the efficiency of other modules, e.g.Ranger Greenhouse and Duna Agriculture Module.) For more information, look at [[Functions: Efficiency]]
-* Extraplanetary Launchpads (EL) - Extraplanetry Launchpads is a separate mod, but parts of it are encompassed in MKS.  However, a different resource chain is used, and installing MKS will change how EL works. For more information, look at [[Functions: Extraplanetary Launchpads]]
-* Konstruction - The Konstruction parts introduce some new interfaces and design strategies of their own.  Look at [[Konstruction Guide : Servos, Magnets & Docking Ports]] for instructionson how to use Konstruction parts and [[Konstruction Guide : Vehicle Examples]] for some sample vehicles
+* [[Logistics | Functions: Logistics]] - MKS introduces a means for moving resources within and between bases without them necessarily being attached to each other.
+* [[Habitation | Functions: Habitation]] - USI-LS introduces a game system where kerbals need to stretch their legs after awhile and, unless they have a lot of creature comforts, eventually need to return to Kerbin.
+* [[Resources]] - MKS introduces several new resources through the integrated [Community Resources Pack (CRT)](http://forum.kerbalspaceprogram.com/index.php?/topic/83007-12-community-resource-pack-060-new-resources/) that are used to produce key items rather than shipping them in.
+* [[Life Support]] - MKS extends USI-LS to provide parts that produce `Supplies` as well as reducing the consumption rates (called recyclers and purifiers).
+* [[Mining | Functions: Mining]] - There are several ways to retrieve resources in addition to the stock drills.  MKS provides its own expandable drills and sifters that work with `Ore` as well as its own resources.
+* [[Manufacturing | Functions: Manufacturing]] - in order to convert the mined resources, you need to use the MKS refiners, smelters, and crushers.
+* [[Efficiency | Functions: Efficiency]]- _TBD - Create a page to discuss how modules can improve the efficiency of other modules, e.g.Ranger Greenhouse and Duna Agriculture Module.)_
+* [[Extraplanetary Launchpads (EL) | Functions: Extraplanetary Launchpads]] - Extraplanetry Launchpads is a separate mod, but parts of it are encompassed in MKS.  However, a different resource chain is used, and installing MKS will change how EL works.
+* [[Konstruction | Functions: Konstruction ]]- The Konstruction parts introduce some new interfaces and design strategies of their own.  Ther are also [[sample Konstruction vehicles | Konstruction Vehicle Examples]] available.
