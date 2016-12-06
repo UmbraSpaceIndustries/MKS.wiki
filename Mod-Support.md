@@ -61,6 +61,17 @@ UKS comes with a MM-config [file that adjusts all converters](http://forum.kerba
 However you will need to bring your own storage containers.  
 In order to store TAC-LS resources in UKS modules, you have to change them with [MM-configs](http://forum.kerbalspaceprogram.com/threads/55219).
 
+###TAC-USI support (alpha) for 0.50.0
+
+Created by forum user [Paul23](http://forum.kerbalspaceprogram.com/index.php?/profile/120544-paul23/)
+The patch is still quite barebones: many usi parts become quite useless together with TAC (kerbitat etc). I have chosen to not do a 1-on-1 conversion of supplies -> (food/water/oxygen) with the argoponics. Rather the argoponics provides food and a small amount of oxygen. Actually the food/(co2 -> o2) distribution depends on the way you create the food (cultivate etc). I've done this to keep a bit in the spirit of both USI and TAC: different resources and a tree to produce those.
+
+I've also updated all containers, the non liquid containers contain food & waste. The liquid containers contain water/wastewater/oxygen/carbondioxide. To keep the same number of days/container for resources I had to "nerf" the amount of water by a huge amount. (Otherwise MKS would overshine any of the TAC water containers by a magnitude of 100) - however i might change this back if it interferes too much with USI itself.
+
+[Download](https://dl.dropboxusercontent.com/u/61559928/USI_TAC.7z)
+
+Please contact forum user [Paul23](http://forum.kerbalspaceprogram.com/index.php?/profile/120544-paul23/) with any feedback or issues.
+
 #Not Compatible
 
 ## Kerbalism
