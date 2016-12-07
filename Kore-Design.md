@@ -58,7 +58,7 @@ When evaluating how you'll produce Supplies, there are three paths:
 * Use `Water`, `Fertilizer`, and `Substrate` with the Cultivate(S) converter in an Agriculture module
 * Use `Water`, `Fertilizer`, and `Dirt` with the Cultivate(D) converter in an Agriculture module
 
-This choice is often made based on what local resources you can find.  If you find a go location with a good supply of `Water` and either `Substrate` or `Dirt`, the Cultivate converters make more sense as they're more efficient.  If not, you can use the Agroponics converter.
+This choice is often made based on what local resources you can find.  If you find a good location with a good supply of `Water` and either `Substrate` or `Dirt`, the Cultivate converters make more sense as they're more efficient.  If not, you can use the Agroponics converter.
 
 ![USI Agriculture Options](https://camo.githubusercontent.com/815cde47f07a8d142a710eb411229bd87ed70f0d/687474703a2f2f692e696d6775722e636f6d2f456a6f7237396e2e706e67)
 
