@@ -20,7 +20,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * ✅ [[Med Bay & Colony Supplies | Functions: Med Bay & Colony Supplies]]
  * ⭕️  [[Functions: Mining]]                      **(Populated but need a check of the numbers)**
  * ✅ [[Functions: Manufacturing]]
- * ⭕️ [[Extraplanetary Launchpads | Functions: Extraplanetary Launchpads]] **(NEEDS TO BE FILLED IN with info from KSPedia Ship Biulding - EL and EL Parts pages)**
+ * ✅  [[Extraplanetary Launchpads | Functions: Extraplanetary Launchpads]] **(NEEDS TO BE FILLED IN with info from KSPedia Ship Biulding - EL and EL Parts pages)**
  * ✅ [[Konstruction | Functions: Konstruction]]
 * ✅ [[Crew Skills Impact on Parts]]
 * ❌ [[Base Construction]] (Inflatables, MaterialKits, and EVA; KIS vs integrated; Power options) **(NEEDS TO BE CREATED)**
