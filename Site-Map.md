@@ -19,7 +19,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * [[Life Support]]                           (DONE)
  * [[Med Bay & Colony Supplies | Functions: Med Bay & Colony Supplies]]           (DONE)
  * [[Functions: Mining]]                      **(Populated but need a check of the numbers)**
- * [[Functions: Manufacturing]]               **(NEEDS TO BE FILLED IN with info from KSPedia Parts & Supplies Manufacturing and Resource Processing pages)**  
+ * [[Functions: Manufacturing]]               (DONE)  
  * [[Extraplanetary Launchpads | Functions: Extraplanetary Launchpads]] **(NEEDS TO BE FILLED IN with info from KSPedia Ship Biulding - EL and EL Parts pages)**
  * [[Konstruction | Functions: Konstruction]] (DONE)
 * [[Crew Skills Impact on Parts]]             (DONE)
