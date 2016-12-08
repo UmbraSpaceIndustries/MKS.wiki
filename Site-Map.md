@@ -13,7 +13,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
  * ✅ [[Parts: Reactors]]
  * ✅ [[Parts: MKS General Components]]
 * ✅ [[Functions]]
- * ⭕️ [[Logistics | Functions: Logistics]]       **(Needs update to Power Distribution section at the end)**
+ * ⭕️ [[Logistics | Functions: Logistics]] **(Needs update to Power Distribution section at the end)**
  * ✅ [[Habitation | Functions: Habitation]]
  * ✅ [[Resources]]
  * ✅ [[Life Support]]
@@ -25,7 +25,7 @@ This page captures the planned/in-progress re-do of the site to align with patch
 * ✅ [[Crew Skills Impact on Parts]]
 * ⭕️ [[Base Construction]] **(STARTED, NEEDS MORE INFORMATION)**
 * ⭕️ [[Tutorials]] **(STARTED, NEEDS MORE INFO)**
-* ✅ [[Configuration]] - An explanation of the USI-LS and MKS configuration files
+* ✅ [[Configuration]]
 * ✅ [[Helpful Mods]]
 * ⭕️ [[Mod Support]] **(NEEDS UPDATE)**
 * ✅ [[FAQ | FAQ]]
