@@ -1,6 +1,20 @@
-## Resources Description
+KSP includes a number of stock resources that MKS utilizes and that players should already be familiar with: `ElectricCharge`, `LiquidFuel`, `Oxidizer`, `Monopropellant`, `XenonGas`. MKS relies on the [Community Resource Pack (CRP)](http://forum.kerbalspaceprogram.com/index.php?/topic/83007-12-community-resource-pack-060-new-resources) to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types.
 
-KSP includes a number of stock resources that MKS utilizes and that players should already be familiar with: `ElectricCharge`, `LiquidFuel`, `Oxidizer`, `Monopropellant`, `XenonGas`. MKS relies on the [Community Resource Pack (CRP)](http://forum.kerbalspaceprogram.com/index.php?/topic/83007-12-community-resource-pack-060-new-resources) to define a set of shared resources with common properties allowing additional KSP mods to extend play without having to introduce incompatible resource types.  The resources are listed below
+This section shows a high-level conversion chart and a list of all the used resources
+
+* [Conversion Flowchart](#conversion)
+* [All Resources](#resource-description)
+
+## <a name="conversion" />Resource Conversion Flowcharts
+Resource conversion is accomplished through a variety of modules. Details of each module can be found on the respective pages. 
+
+A mathematical representation of all converters is currently maintained off-site [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing).
+
+_[click here for full size chart](http://i.imgur.com/YYDXetX.png)_
+
+![](http://i.imgur.com/YYDXetX.png)
+
+## Resources Description
 
 | Resource          | Mass     | Value  | Description
 |-------------------|----------|-------:|:-----------------
@@ -33,10 +47,3 @@ KSP includes a number of stock resources that MKS utilizes and that players shou
 | `Supplies`          | 0.001000 | 15.00  | Represents the food, water, and oxygen that Kerbals require. If USI Life Support is installed, Kerbals will consume `Supplies` and produce `Mulch` as waste. Produced from `Mulch` and `Fertilizer`; or from `Fertilizer`, `Water`, and either `Dirt` or `Substrate`.
 | `Uraninite`         | 0.007500 | 0.70   | A raw material that can be mined. Centrifuged into `EnrichedUranium`.
 | `Water`             | 0.001000 | 0.00   | A raw material that can be mined, or produced from `Hydrates`. Used to grow `Supplies` and `Organics`. Can also be used in high-efficiency recyclers to greatly reduce the `Supplies` that Kerbals consume. Can be split in the ISRU into `LqdHydrogen` and `Oxidizer`.
-
-## <a name="conversion" />Resource Conversion Flowcharts
-Resource conversion is accomplished through a variety of modules. Details of each module can be found on the respective pages. 
-
-_[click here for full size chart](http://i.imgur.com/YYDXetX.png)_
-
-![](http://i.imgur.com/YYDXetX.png)
