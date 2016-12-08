@@ -4,4 +4,4 @@ This page is designed to capture runthroughs and tutorials from different player
 
 * The **[[Konstruction Vehicle Examples]]** provides sample of how the [Konstruction](http://forum.kerbalspaceprogram.com/index.php?/topic/149233-12-konstruction-weldable-ports-servos-cranes-and-magnets-013/) parts can be assembled to move the large pieces of your base.
 
-* [[Example Stations and Bases]] contains some older samples but also images of some newer bases
+* **[[Example Stations and Bases]]** contains some older samples but also images of some newer bases
