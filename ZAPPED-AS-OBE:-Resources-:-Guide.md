@@ -1,3 +1,4 @@
+**_The information on this page was merged into [[Resources]]_**
 #### Chemicals
 
 Produced from Minerals. A component of MaterialKits and RefinedExotics.
