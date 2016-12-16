@@ -34,7 +34,7 @@ A. For now, drop the [asset file](https://github.com/dboi88/USI-MKS-KSPedia/tree
 
 _Q. Is there a chart that shows the processes for converting resources?_
 
-A. The [[Resources]] page has the [Resources Flowcharts](https://github.com/BobPalmer/MKS/wiki/Resources#resource-conversion-flowcharts) which includes a [graphical flow chart](http://i.imgur.com/YYDXetX.png) showing all conversions as well as a link to a [slide show](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/edit?usp=sharing) showing the individual conversion processes and parts that are involved.
+A. The [[Resources]] page has the [Resources Flowcharts](https://github.com/BobPalmer/MKS/wiki/Resources#resource-conversion-flowcharts) which includes a [graphical flow chart](https://github.com/BobPalmer/MKS/wiki/Resources#resource-conversion-flowcharts) showing all conversions as well as a link to a [slide show](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/edit?usp=sharing) showing the individual conversion processes and parts that are involved.
 
 ---
 
