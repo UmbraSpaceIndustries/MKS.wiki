@@ -3,6 +3,7 @@ This page covers the key design decisions that you'll encounter with MKS.
 * [Life Support](#ls)
 * [Part Series](#parts)
 * [Base Strategies](#strategies)
+* [Synopsis](#synopsis)
 
 ---
 
@@ -50,7 +51,7 @@ MKS introduces two other primary resource conversions.  First, everything that d
 
 Beginning bases can normally service for quite some time on shipped in resources.  Each Kerbal requires 16.2 `Supplies` per 6-hour Kerbin-day. A single Mini-Pak will hold over 6 days worth of Supplies, and a single 1.25 flat tank hold enough for over 30 days.  However, as you move further out and shipping becomes less convenient, you'll need to start producing your consumables.
 
-For more information, see [[Manufacturing]].
+For more information, see [[Functions: Manufacturing]].
 
 ###Agroponics vs Agriculture
 When evaluating how you'll produce Supplies, there are three paths:
@@ -67,7 +68,7 @@ MKS provides a means of transporting resources around without having to have par
 
 Resources are only pulled when necessary by a part that is performing an operation.  The resources are pulled in bulk when required, instead of of trickling in.
 
-See [[Logistics]] for more information.
+See [[Functions: Logistics]] for more information.
 
 ###Landed vs Orbital
 Orbital stations can be created from any of the MKS parts, but the Tundra parts are especially designed for that task, as well as the Expandable Habitats.  By design, orbital stations can never be 100% self sufficient as they have source of resources.  They also cannot participate in Planetary Logistics, at least not yet.
@@ -78,3 +79,18 @@ See [[Base Construction]] for more information.
 Particular Kerbals provide increases in the efficiencies of particular operations.  Also, their experience level impacts the part efficiencies.  Initially, you may be able to get by with just Jeb and Bill, but eventually, you'll need to bring additional, less experienced scientists, engineers, and pilots.  You can use the Tundra Training Akademy to raise their experience, or train them in the traditional way.
 
 For more information, see [[Crew Skills Impact on Parts]]
+
+###Synopsis
+RoverDude provided the following synopsis on the [forum](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&page=789):
+
+>Supplies are not just food.  Food is in fact a very small amount of that mass (less than 10%).  Supplies are 'everything a Kerbal needs to keep alive and reasonably healthy'.  90% of that mass is water.  For drinking, as well as sanitation and food prep.  These are based on NASA numbers.
+
+>'Mulch' is just a nice way of saying waste water / grey water / candy bar wrappers / kerbal poo.  The two are mass neutral - i.e. there is no mass loss in any of the processes.
+
+>Your simplest conversion is a basic reclamation system / biological filter / algae tank.  Take your waste output, recycle it with a bit of fertilizer to grow new stuff.  Easy peasy.  (that is, 10kg of supplies become 10kg of mulch.  10kg of mulch plus 1kg of Fertilizer becomes 11t of supplies.  So as long as you have fertilizer to feed back into the equation, you can keep the algae tanks filled indefinitely.
+
+>Cultivation (i.e. making a much larger growth of simple foods - algae, etc.).  Takes some medium (Substrate or Dirt), Water, and Fertizer to make more supplies than you could make purely by recycling mulch.
+
+>The next step up beyond that would be complex plants and simple edible animals (fish, etc.).  NASA has toyed with this as well.  This is covered under Organics in MKS.  And for this you need everything for cultivation (just a lot more of it) plus a starting stock of Organics.  There are more steps to prepare them (i.e. having a pig is nice, but it takes more work to turn it into wrapped packages of bacon and pork chops), but that's the basics.
+
+>Recyclables and Machinery are like 'life support for stuff'.  Kerbals consume supplies and produce mulch.  Mechanical processes and conversions consume machinery and produce recyclables.  So same concept in parallel.
