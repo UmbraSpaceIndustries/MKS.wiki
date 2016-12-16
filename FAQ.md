@@ -2,6 +2,8 @@
 * [Current](#current)
  * [Inflating Ranger Modules](#inflating-ranger-modules)
  * [Adding the MKS KSPedia](#adding-the-mks-kspedia)
+ * [Resource Conversion Charts](#resource-conversion-charts)
+
 * [Legacy](#legacy)
  * [MK-V Ag Module won't load](#mkvag)
  * [1.25m Nuclear Reactor won't load](#nuk125)
@@ -23,9 +25,16 @@ _Q: I have Ranger module "x" attached to my base, but I don't see a way to infla
 A: See [[Parts: Ranger Series]].  Inflatable Ranger modules have to be opened by a Kerbal on EVA.  They also require a specific amount of `MaterialKits`, `ElectricCharge`, and possibly `SpecializedParts`.  The specific resources and amounts are shown in the VAB or SPH in the part description in the "USIAnimation" section.
 
 ##Adding the MKS KSPedia
+
 _Q. I hear there is a way to see more about MKS in the KSPedia.  How do I get that?_
 
 A. For now, drop the [asset file](https://github.com/dboi88/USI-MKS-KSPedia/tree/master/MKS KSPedia/AssetBundles) anywhere in the Gamedata folder.  It should be included in the next MKS release.
+
+##Resource Conversion Charts
+
+_Q. Is there a chart that shows the processes for converting resources?_
+
+A. The [[Resources]] page has the [Resources Flowcharts](https://github.com/BobPalmer/MKS/wiki/Resources#resource-conversion-flowcharts) which includes a [graphical flow chart](http://i.imgur.com/YYDXetX.png) showing all conversions as well as a link to a [slide show](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/edit?usp=sharing) showing the individual conversion processes and parts that are involved.
 
 ---
 
