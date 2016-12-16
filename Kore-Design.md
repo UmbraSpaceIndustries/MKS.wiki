@@ -80,7 +80,7 @@ Particular Kerbals provide increases in the efficiencies of particular operation
 
 For more information, see [[Crew Skills Impact on Parts]]
 
-###Synopsis
+## Synopsis
 RoverDude provided the following synopsis on the [forum](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&page=789):
 
 >Supplies are not just food.  Food is in fact a very small amount of that mass (less than 10%).  Supplies are 'everything a Kerbal needs to keep alive and reasonably healthy'.  90% of that mass is water.  For drinking, as well as sanitation and food prep.  These are based on NASA numbers.
