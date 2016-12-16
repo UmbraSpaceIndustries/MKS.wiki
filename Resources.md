@@ -14,6 +14,8 @@ _[click here for full size chart](http://i.imgur.com/YYDXetX.png)_
 
 ![](http://i.imgur.com/YYDXetX.png)
 
+A break out of all the resource conversions is also available as a set of [Google Slides](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/edit?usp=sharing).
+
 ## Resources Description
 
 | Resource          | Mass     | Value  | Description
