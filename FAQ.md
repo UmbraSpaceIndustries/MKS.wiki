@@ -136,14 +136,14 @@ If you're trying to scrap things to be reused on an inflatable workshop and get 
 
 Remember you can't produce specialized parts, so it may be worth the effort.
 
-## How do I use EPL?
-Install EPL as usual, then remove all parts except the stakes and the mallet, there's no equivalent for them. 
+## How do I use Extraplanatary Launchpads (EL)?
+Install EL as usual, then remove all parts except the stakes and the mallet, there's no equivalent for them. 
 
-The Pioneer can replace the survey station, and you have bigger versions dedicated for producing new ships: the mobile launchpad or orbital shipyard. Although they're made available from MKS mod, you'll still need to install EPL in order to access the building menu.
+The Pioneer can replace the survey station, and you have bigger versions dedicated for producing new ships: the mobile launchpad or orbital shipyard. Although they're made available from MKS mod, you'll still need to install EL in order to access the building menu.
 
-The mobile launchpad and orbital shipyard can be built but will only start working after you install EPL. Until then you won't be able to see the needed actions from the right click menu.
+The mobile launchpad and orbital shipyard can be built but will only start working after you install EL. Until then you won't be able to see the needed actions from the right click menu.
 
-EPL efficiencies are still per connected vessel, and EPL converters are not able to pull resources using the Rover since they're not MKS (not sure about EC, but I bet they won't get transferred as well). So the simplest approach would be to have a Fabricator directly attached to it, so you benefit from their rocket parts storage as well as their efficiency bonus.
+EL efficiencies are still per connected vessel, and EL converters are not able to pull resources using the Rover since they're not MKS (not sure about EC, but I bet they won't get transferred as well). So the simplest approach would be to have a Fabricator directly attached to it, so you benefit from their rocket parts storage as well as their efficiency bonus.
 
 Also there's no equivalent of a recycle bin.
 
