@@ -1,3 +1,18 @@
+MKS uses the three stock skills to enhance the KS parts.  In addition, it introduces nine new skills.  Altogehter, there are twelve available skills for astronauts:
+
+* [Pilot](#pilot)
+* [Engineer](#engineer)
+* [Scientist](#scientist)
+* [Kolonist](#kolonist)
+* [Miner](#miner)
+* [Technician](#technician)
+* [Mechanic](#mechanic)
+* [Biologist](#biologist)
+* [Geologist](#geologist)
+* [Farmer](#farmer)
+* [Medic](#medic)
+* [Quartermaster](#quartermaster)
+
 ## Pilot
 ![PilotKerbal](https://danrpaulsen.files.wordpress.com/2013/02/workc.gif)
 
@@ -16,7 +31,7 @@
    * Can perform parts maintenance on EVA  
    * Gives Geology Research bonus  
    * Gives Funds bonus  
-   * Gives efficiency bonus to Drills (and Convert-O-Trons and same as Stock and Karbonite)<sup>[•](#note1)</sup> 
+   * Gives efficiency bonus to Drills (and Convert-O-Trons and same as Stock and Karbonite)<sup>[1](#note1)</sup> 
 
 ## Scientist
 ![ScientistKerbal](https://danrpaulsen.files.wordpress.com/2012/07/scigif01.gif)
@@ -27,9 +42,63 @@
    * **Require** a Scientist in Pioneer modules to enable KerbNet access  
    * Gives Botany Research bonus  
    * Gives Science bonus  
-   * Gives an efficiency bonus to all Ag modules and Greenhouses<sup>[•](#note1)</sup>
-   * Gives efficiency bonus to Ranger [Smelter](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-smelt-o-matic-portable-smelter) and [Crusher](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-crush-o-matic-portable-extractor)<sup>[•](#note1)</sup>
-   * Gives bonus to [Workshop](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-inflatable-workshop) efficiency module<sup>[•](#note1)</sup>
+   * Gives an efficiency bonus to all Ag modules and Greenhouses<sup>[1](#note1)</sup>
+   * Gives efficiency bonus to Ranger [Smelter](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-smelt-o-matic-portable-smelter) and [Crusher](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-crush-o-matic-portable-extractor)<sup>[1](#note1)</sup>
+   * Gives bonus to [Workshop](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-inflatable-workshop) efficiency module<sup>[1](#note1)</sup>
 
-##### Note1
-_• These bonuses are scaled by the ScienceSkill and DrillSkill attributes and thus increase with kerbal experience._
+## Kolonist
+
+>Kolonists lack the specific technical skills of specialists, but make up for this by being able to boost all Kolonization stats simultaneously.
+
+Additional Effects: FundsBoost, ScienceBoost, RepBoost
+
+## Miner
+
+>Miners specialize in drill operation and also perform geology research.
+
+Additional Effects: DrillSkill, FundsBoost
+
+## Technician
+
+>Technicians can operate industrial colony equipment as well as perform geology research.
+
+Additional Effects: ConverterSkill, FundsBoost
+
+## Mechanic
+
+>Mechanics can repair broken equipment as well as perform geology research.
+
+Additional Effects: RepairSkill, FundsBoost
+
+## Biologist
+
+>Biologists are essential for operating basic agriculture and cultivation modules.  They can also perform scientific research.
+
+Additional Effects: BotanySkill, ScienceBoost
+
+## Geologist
+
+>Geologists are able to operate bulk harvesters such as regolith sifters to extract valuable resources.  They can also perform Geology research.
+
+Additional Effects: GeologySkill, FundsBoost
+
+## Farmer
+
+>More than just a botanist, farmers specialize in the more advances, diversified food production required by advanced agriculture modules.  They contribute to science research, as well as colonization.
+
+Additional Effects: AgronomySkill, ScienceBoost, RepBoost
+
+## Medic
+
+>Medical specialists can help keep your Kerbals healty and happy, as well as perform scientific and colony research.
+
+Additional Effects: MedicalSkill, ScienceBoost, RepBoost
+
+## Quartermaster
+
+>Quartermasters specialize in planet-wide logistics, and also contribute to Kolinization research.
+
+Additional Effects: LogisticsSkill, RepBoost
+
+##### Notes
+_<a name="note1"><sup>1</sup> These bonuses are scaled by the ScienceSkill and DrillSkill attributes and thus increase with kerbal experience._
