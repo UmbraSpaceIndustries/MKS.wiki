@@ -49,6 +49,10 @@ Under these settings a Kerbal,
 * consumes 1.8 `Supplies` per hour (`SupplyAmount`=0.0005 `Supplies` per second * 3,600 seconds per hour), producing the same as `Mulch` (Waste)  
 Vets or regular Kerbals will turn into Tourists if not taken care of, at least until below 25 km altitude on Kerbin and Habs and Life Support equipment do not wear out (`ReplacementParts`=0).
 
+The Life Support settings can be configured from within the game by clicking green box icon from the Launch Complex map screen.
+
+![Imgur](http://i.imgur.com/bNdadFl.png) 
+
 ## Common Configuration Changes
 
 ### Making your Orange Shirts (Veterans) immune to the dangers of Life Support
