@@ -27,5 +27,5 @@ RoverDude has three rover series:
 
 ##Easy Vessel Switch
 
-Stock game doesn't offer consistent model of the camera positioning when active vessel is switched. [Easy Vessel Switch (EVS)](http://forum.kerbalspaceprogram.com/index.php?/topic/141180-12-easy-vessel-switch-evs-v120/&page=1) does. Now, your camera won't jump randomly as you switch between the vessels.
+Stock game doesn't offer consistent model of the camera positioning when active vessel is switched. [Easy Vessel Switch (EVS)](http://forum.kerbalspaceprogram.com/index.php?/topic/141180-12-easy-vessel-switch-evs-v120/&page=1) does. Now, your camera won't jump randomly as you switch between the vessels and you can switch to any vessel in your view by Alt + clicking on it.
 
