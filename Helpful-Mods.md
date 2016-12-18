@@ -20,11 +20,10 @@ As a result of the changes made by MKS to the EPL resource chain, you should onl
 UKS supports [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-11-ose-workshop-kis-addon-v0130-20160426/), which uses Kerbal Inventory System (KIS) to make new parts off-world.
 
 ##<a name="rovers">Rovers
-RoverDude has two additional rover series:
+RoverDude has three rover series:
 * the smallest Akita is part of the [[Konstruction | Parts: Konstruction]] mod
-* the large [Karibou](http://forum.kerbalspaceprogram.com/index.php?/topic/119907-12-karibou-expedition-rover-030/) provides a large vehicle that can be easily converted into mining and exploration vehicles.  It also includes engines to help land it on other planets.
-
-*Note that the [[Malemute | Parts: Malemute]] is now included in MKS as of 0.50.8*
+* The mid size [Malemute](http://forum.kerbalspaceprogram.com/index.php?/topic/139668-12-the-malemute-rover-020/) provides a readily shipable, enclosed vehicle that can carry several Kerbals and supplies.
+* The largest [Karibou](http://forum.kerbalspaceprogram.com/index.php?/topic/119907-12-karibou-expedition-rover-030/) provides a large vehicle that can be easily converted into mining and exploration vehicles.  It also includes engines to help land it on other planets.
 
 ##Easy Vessel Switch
 
