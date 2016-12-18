@@ -4,6 +4,7 @@ This page lists the other mods used by MKS and those that are very helpful in bu
 * [Kontainers](#kontainers)
 * [Konstruction](#konstruction)
 * [Various Rovers](#rovers)
+* [Easy Vessel Switch](#easy-vessel-switch)
 
 
 ##<a name="el">Extraplanetary Launchpads
@@ -23,3 +24,8 @@ RoverDude has three rover series:
 * the smallest Akita is part of the [[Konstruction | Parts: Konstruction]] mod
 * The mid size [Malemute](http://forum.kerbalspaceprogram.com/index.php?/topic/139668-12-the-malemute-rover-020/) provides a readily shipable, enclosed vehicle that can carry several Kerbals and supplies.
 * The largest [Karibou](http://forum.kerbalspaceprogram.com/index.php?/topic/119907-12-karibou-expedition-rover-030/) provides a large vehicle that can be easily converted into mining and exploration vehicles.  It also includes engines to help land it on other planets.
+
+##Easy Vessel Switch
+
+Stock game doesn't offer consistent model of the camera positioning when active vessel is switched. [Easy Vessel Switch (EVS)](http://forum.kerbalspaceprogram.com/index.php?/topic/141180-12-easy-vessel-switch-evs-v120/&page=1) does. Now, your camera won't jump randomly as you switch between the vessels.
+
