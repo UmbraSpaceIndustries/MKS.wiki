@@ -13,6 +13,7 @@ You've made the right choice in coming here for information!  This wiki will hel
  * [[Parts: Ranger Series]]
  * [[Parts: Duna Series]]
  * [[Parts: Tundra Series]]
+ * [[Parts: Karibou]]
  * [[Parts: Konstruction]]
  * [[Parts: Kontainers]]
  * [[Parts: Reactors]]
