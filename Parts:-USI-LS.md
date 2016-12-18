@@ -33,7 +33,7 @@ Life Support Tank (3.75)          | 18.0     |                  | 300.0       | 
 ---
 
 ## Nom-O-Matics
-Nom-O-Matics are essentially greenhouses that take `Mulch`, add `Fertilizer` and `ElectricCharge`, and produce `Supplies`.  There are three sizes:  
+Nom-O-Matics are essentially greenhouses that take `Mulch`, add `Fertilizer` and `ElectricCharge`, and produce `Supplies`. Each unit of `Fertilizer` will produce more than 10 units of `Supplies`.  There are three sizes:  
 * one designed to be placed inline  
 * one is designed to terminate with a cupola  
 * one that can be placed on any attachment point
@@ -42,9 +42,9 @@ _All conversion values are shown by day_
 
 Nom-O-Matic         | Mass (T) | Max `Fertilizer` | Max `Mulch` | Max `ElectricCharge` | Max `Supplies`  | Conversion (F+M+E=S)|
 --------------------|----------|--------------|---------|------------------|-------------|-----------------------------|
-Nom-O-Matic 5000    | 0.154    | 0            | 0       | 0                | 0           |   2.592F +  2.592M +  5,616E =>  2.8512S |
-Nom-O-Matic 25000   | 0.708    | 100          | 100     | 200              | 100         |  12.96F +  12.96M + 28,512E =>  14.256S |
-Nom-O-Matic 25000-I | 1.52     | 300          | 300     | 600              | 300         | 25.92F + 25.92M + 57,024E => 28.512S |
+Nom-O-Matic 5000    | 0.154    | 0            | 0       | 0                | 0           |   0.2592F +  2.592M +  5,616E =>  2.8512S |
+Nom-O-Matic 25000   | 0.708    | 100          | 100     | 200              | 100         |  1.296F +  12.96M + 28,512E =>  14.256S |
+Nom-O-Matic 25000-I | 1.52     | 300          | 300     | 600              | 300         | 2.592F + 25.92M + 57,024E => 28.512S |
 
 ---
 
