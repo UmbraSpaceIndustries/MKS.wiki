@@ -16,6 +16,7 @@ MKS uses the three stock skills to enhance the KS parts.  In addition, it introd
 This table relates the skills to the different functions as [spelled out by RoverDude](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&do=findComment&comment=2892238)
 
 <a name="skills-to-function-table">
+
 Function | Pilot | Engineer | Scientist | Miner | Technician | Mechanic | Biologist | Geologist | Farmer | Medic | Quartermaster |
 :--------|:-----:|:--------:|:---------:|:-----:|:----------:|:--------:|:---------:|:---------:|:------:|:-----:|:-------------:|
 Warehousing          | X |   |   |   |   |   |   |   |   |   | X |
