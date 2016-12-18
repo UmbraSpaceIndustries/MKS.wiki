@@ -1,4 +1,4 @@
-MKS uses the three stock skills to enhance the KS parts.  In addition, it introduces nine new skills.  Altogehter, there are twelve available skills for astronauts:
+MKS uses the three stock skills to enhance the KS parts.  In addition, it introduces nine new skills.  Altogether, there are twelve available skills for astronauts:
 
 * [Pilot](#pilot)
 * [Engineer](#engineer)
