@@ -13,6 +13,25 @@ MKS uses the three stock skills to enhance the KS parts.  In addition, it introd
 * [Medic](#medic)
 * [Quartermaster](#quartermaster)
 
+This table relates the skills to the different functions as [spelled out by RoverDude](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&do=findComment&comment=2892238)
+
+<a name="skills-to-function-table">
+Function | Pilot | Engineer | Scientist | Miner | Technician | Mechanic | Biologist | Geologist | Farmer | Medic | Quartermaster |
+:--------|:-----:|:--------:|:---------:|:-----:|:----------:|:--------:|:---------:|:---------:|:------:|:-----:|:-------------:|
+Warehousing          | X |   |   |   |   |   |   |   |   |   | X |
+Planetary Logistics  | X |   |   |   |   |   |   |   |   |   | X |
+Drilling             |   | X |   | X |   |   |   |   |   |   |   |
+Sifters              |   | X |   |   |   |   |   | X |   |   |   |
+Non-life support converters<sup>[2](#note2)</sup>|   | X |   |   | X |   |   |   |   |   |   |
+Greenhouses<sup>[3](#note3)</sup>|   |   | X |   |   |   |  | X |   |   |   |
+Agriculture modules <sup>[4](#note4)</sup> |   |   | X |   |   |   |   |   | X |   |   |
+Repair stuff and attach stuff with KAS |   |   |   |   |   | X |   |   |   |   |   |
+Disassembly and EVA refueling |   | X |   |   |   |   |   |   |   |   |   |
+Med Bays |   |   | X |   |   |   |   |   |   | X |   |
+
+>Anyone can do EVA assembly (it's like IKEA).
+
+>Kolonists are cheerleaders... they have no specific skills, but they do give you all three kolonizatoin boosts at once (Funds, Rep, Science).  Use them when you want to fill seats with helpers to boost efficiency and rewards over time.
 ## Pilot
 ![PilotKerbal](https://danrpaulsen.files.wordpress.com/2013/02/workc.gif)
 
@@ -102,3 +121,9 @@ Additional Effects: LogisticsSkill, RepBoost
 
 ##### Notes
 _<a name="note1"><sup>1</sup> These bonuses are scaled by the ScienceSkill and DrillSkill attributes and thus increase with kerbal experience._
+
+_<a name="note2"><sup>2</sup>Including fabricators, refineries, nuclear fuel processors, etc._
+
+_<a name="note3"><sup>3</sup>Agroponics and Cultivation_
+
+_<a name="note4"><sup>4</sup>Tthe high end organics stuff_
