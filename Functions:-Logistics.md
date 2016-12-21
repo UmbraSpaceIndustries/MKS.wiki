@@ -22,16 +22,6 @@ Sometimes you need stuff from far away. Even without dedicated storage of their 
 
 Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in range of both, and resources will flow automatically to the ship that needs them.
 
-## Distribution Warehouses (2 km)
-
-![DistroWarehouse](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/diagrams/Distribution%20Warehouses.png)
-
-Sometimes you want to share resources across a lot of bases or vessels in an area. Distribution Warehouses are special parts that automatically "level" resources between themselves and other Distribution Warehouses every 10 seconds.  Note that the Distribution Warehouses function best when attached to a vessel with active converter to refill the resources that are distributed.
-
-Example: You have a mining base next to a farming base, and want to make sure your miners always have life support supplies. Just connect a warehouse with Supplies storage on each using docking ports or KAS, and as your farm's warehouse fills up, it will automatically transfer a bunch of its stuff to the warehouse on your mining base (where the supplies are consumed).
-
-Qualifying Parts: everything with a ModuleDistributedWarehouse, so the MK-V Inflatable Storage Module and the bigger MKS Inflatable Logistics Module, as well as 3.75m-5m Kontainers & Cylindrical Tanks, but not the spherical tanks. Note that some parts may have an 'Enable Warehouse' ui action, but are not self leveling warehouses, only those parts listed above can do self leveling.
-
 ## Planetary Logistics (Surface-Wide)
 
 ![PlanetaryDiag](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/diagrams/Planetary%20Logistics.png)
