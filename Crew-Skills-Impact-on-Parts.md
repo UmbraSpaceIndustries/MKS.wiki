@@ -26,7 +26,7 @@ Sifters              |   | X |   |   |   |   |   | X |   |   |   |
 Non-life support converters<sup>[2](#note2)</sup>|   | X |   |   | X |   |   |   |   |   |   |
 Greenhouses<sup>[3](#note3)</sup>|   |   | X |   |   |   | X |   |   |   |   |
 Agriculture modules <sup>[4](#note4)</sup> |   |   | X |   |   |   |   |   | X |   |   |
-Repair stuff and attach stuff with KAS |   |   |   |   |   | X |   |   |   |   |   |
+Repair stuff and attach stuff with KAS |   | X |   |   |   | X |   |   |   |   |   |
 Disassembly and EVA refueling |   | X |   |   |   |   |   |   |   |   |   |
 Med Bays |   |   | X |   |   |   |   |   |   | X |   |
 
