@@ -33,25 +33,25 @@ If the warehouse has too much stuff, it puts it in storage. If it has too little
 ##Summary
 A chart is provided below listing all Resource Warehouses currently implemented, as well as if they possess additional functionality. 
 
-Part|Planetary Logistics|Distribution Warehouse  
-----------------|-------------------------------|------------------------------  
-Ranger ISM (Inflatable Storage Module) | |X|X  
-Ranger Saddle Tank|||X  
-MK-V Supply Redi-Pak|||X  
-Tundra Nuclear Fuel Processor*|||X |X  
-Nuclear Fuel Container|||X  
-Nuclear Waste Container|||X  
-Kontainer Tank (01.25m) | | |X  
-Kontainer Tank (02.5m) | | |X  
-Kontainer Tank (03.75m) | |X |X  
-Kontainer Tank (05m) |X |X |X   
-Kontainer Tank - Round (all sizes)|||X  
-Kontainer Tank - Cluster (all sizes)||X|X
-Kontainer (01.25m) | | |X  
-Kontainer (02.5m) | | |X  
-Kontainer (03.75m) |X |X |X  
-Kontainer (05m) |X |X |X   
-Kontainer - Flat (all sizes) |||X
+Part|Planetary Logistics 
+----------------|------------------------------- 
+Ranger ISM (Inflatable Storage Module) |X |X
+Ranger Saddle Tank|X|
+MK-V Supply Redi-Pak|X|
+Tundra Nuclear Fuel Processor*|X||X 
+Nuclear Fuel Container|X|
+Nuclear Waste Container|X|
+Kontainer Tank (01.25m) |X|
+Kontainer Tank (02.5m) |X| 
+Kontainer Tank (03.75m) |X| 
+Kontainer Tank (05m) |X|  
+Kontainer Tank - Round (all sizes)|X| 
+Kontainer Tank - Cluster (all sizes)|X|
+Kontainer (01.25m) |X| 
+Kontainer (02.5m) |X|  
+Kontainer (03.75m) |X| 
+Kontainer (05m) |X| 
+Kontainer - Flat (all sizes) |X|
 *=Logistics Consumer
 
 ### BELOW NEEDS UPDATING
