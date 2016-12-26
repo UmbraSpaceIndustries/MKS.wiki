@@ -8,7 +8,7 @@ You've made the right choice in coming here for information!  This wiki will hel
 
 * [[Home]] You are here!  :triangular_flag_on_post:
 * [[Kore Design]] - An overview of the design goals and key considerations when using this mod
-* [[Parts]] - A breakdown of all the MSS parts
+* [[Parts]] - A breakdown of all the MKS parts
  * [[Parts: USI LS]]
  * [[Parts: Ranger Series]]
  * [[Parts: Duna Series]]
