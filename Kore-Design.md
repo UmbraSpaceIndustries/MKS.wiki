@@ -71,7 +71,7 @@ Resources are only pulled when necessary by a part that is performing an operati
 See [[Functions: Logistics]] for more information.
 
 ###Landed vs Orbital
-Orbital stations can be created from any of the MKS parts, but the Tundra parts are especially designed for that task, as well as the Expandable Habitats.  By design, orbital stations can never be 100% self sufficient as they have source of resources.  They also cannot participate in Planetary Logistics, at least not yet.
+Orbital stations can be created from any of the MKS parts, but the Tundra parts are especially designed for that task, as well as the Expandable Habitats.  By design, orbital stations can never be 100% self sufficient as they have no source of resources.  They also cannot participate in Planetary Logistics, at least not yet.
 
 See [[Base Construction]] for more information.
 
