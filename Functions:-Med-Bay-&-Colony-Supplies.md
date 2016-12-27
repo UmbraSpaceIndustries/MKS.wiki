@@ -9,9 +9,7 @@ When a kerbal's Habitation and/or Home time run out, they become homesick and st
 
 ## Colonization 
 
-Colonization Modules are designed for longer term settlements.  The advanced Colonization Module provides ample room and amenities for long term habitation. Checking for Colony Rewards is not automatic, and is a function of the Pioneer Module. Rewards are accumulated with any MKS module, but can only be collected once a Pioneer Module is present. 
-
-The Colonist Module consumes ColonySupplies, and in return, increases both the Hab and Home timers for your Kerbals. Once your Hab timers reach the same level as the highest Habitat they've been in, the Colonization Module will freeze the Hab Timers at their maximum amount. 
+Colonization Modules are designed for longer term settlements.  The advanced Colonization Module provides ample room and amenities for long term habitation. The Colonist Module consumes ColonySupplies, and in return, increases both the Hab and Home timers for your Kerbals. Once your Hab timers reach the same level as the highest Habitat they've been in, the Colonization Module will freeze the Hab Timers at their maximum amount. 
 
 ## Parts
 Several MKS modules are used to produce and consume `ColonySupplies`
