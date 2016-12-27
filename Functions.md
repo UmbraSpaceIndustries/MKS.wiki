@@ -3,7 +3,7 @@ The MKS modules provide varying functions to accomplish different game goals.  T
 The various functions include:
 * [[Logistics | Functions: Logistics]] - MKS introduces a means for moving resources within and between bases without them necessarily being attached to each other.
 * [[Habitation | Functions: Habitation]] - USI-LS introduces a game system where kerbals need to stretch their legs after awhile and, unless they have a lot of creature comforts, eventually need to return to Kerbin.
-* [[Resources]] - MKS introduces several new resources through the integrated [Community Resources Pack (CRT)](http://forum.kerbalspaceprogram.com/index.php?/topic/83007-12-community-resource-pack-060-new-resources/) that are used to produce key items rather than shipping them in.
+* [[Resources]] - MKS introduces several new resources through the integrated [Community Resources Pack (CRP)](http://forum.kerbalspaceprogram.com/index.php?/topic/83007-12-community-resource-pack-060-new-resources/) that are used to produce key items rather than shipping them in.
 * [[Life Support]] - MKS extends USI-LS to provide parts that produce `Supplies` as well as reducing the consumption rates (called recyclers and purifiers).
 * [[Med Bay & Colony Supplies | Functions: Med Bay & Colony Supplies]] - To support the Habitation system, medidcal bays are provided to help kerbals that have stayed to long "in the black".  Colony Supplies also provide a way for kerbals to stay out longer without going back to Kerbin.
 * [[Mining | Functions: Mining]] - There are several ways to retrieve resources in addition to the stock drills.  MKS provides its own expandable drills and sifters that work with `Ore` as well as its own resources.
