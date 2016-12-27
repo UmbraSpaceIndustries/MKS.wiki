@@ -49,7 +49,7 @@ MKS introduces two other primary resource conversions.  First, everything that d
 
 ###Shipping-in vs producing supplies (Manufacturing)
 
-Beginning bases can normally service for quite some time on shipped in resources.  Each Kerbal requires 16.2 `Supplies` per 6-hour Kerbin-day. A single Mini-Pak will hold over 6 days worth of Supplies, and a single 1.25 flat tank hold enough for over 30 days.  However, as you move further out and shipping becomes less convenient, you'll need to start producing your consumables.
+Beginning bases can normally service for quite some time on shipped in resources.  Each Kerbal requires 10.8 `Supplies` per 6-hour Kerbin-day. A single Mini-Pak will hold over 9 days worth of Supplies (100 / 10.8), and a single 1.25 flat tank hold enough for over 46 (500 / 10.8) days.  However, as you move further out and shipping becomes less convenient, you'll need to start producing your consumables.
 
 For more information, see [[Functions: Manufacturing]].
 
