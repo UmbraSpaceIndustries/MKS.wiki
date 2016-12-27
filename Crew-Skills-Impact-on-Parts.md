@@ -127,4 +127,4 @@ _<a name="note2"><sup>2</sup>Including fabricators, refineries, nuclear fuel pro
 
 _<a name="note3"><sup>3</sup>Agroponics and Cultivation_
 
-_<a name="note4"><sup>4</sup>Tthe high end organics stuff_
+_<a name="note4"><sup>4</sup>The high end organics stuff_
