@@ -12,7 +12,7 @@ See [[Konstruction Vehicle Examples]] for some examples of how the parts can be 
 
 The adjustable Konstruction parts listed below can all be controlled from the Servo GUI. You can access it by pressing the servo icon.
 
-This will open the following window. From here you can control every joint individually. You can also set parts into groups so they can all be controlled together. You set one to master ad the rest of the group to slave, then the whole group will follow the master. All parts have two modes, 'Free' and 'Goal'. In free mode they will move at the set speed until they reach their limit. In goal mode they will move at the set speed towards their set 'Goal'. See the key below for more information.
+This will open the following window. From here you can control every joint individually. You can also set parts into groups so they can all be controlled together. You set one to master and the rest of the group to slave, then the whole group will follow the master. All parts have two modes, 'Free' and 'Goal'. In free mode they will move at the set speed until they reach their limit. In goal mode they will move at the set speed towards their set 'Goal'. See the key below for more information.
 
 ![servogui](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/Servocontrol.jpg)
 
