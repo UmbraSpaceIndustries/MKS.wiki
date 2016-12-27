@@ -5,7 +5,7 @@
 
 ## MedBays 
 
-When mishaps Home time counter grun out, they become homesick and stop working.  To fix this simply transfer them into the medical bay, and any scientist on your crew can help them become happy and healthy again. This only works on Kerbals that are inside the module and only works on kerbals who have aready turned into 'Tourists'.  Curing the kerbals consumes ColonySupplies.
+When a kerbal's Habitation and/or Home time run out, they become homesick and stop working.  To fix this simply transfer them into the medical bay, and any scientist on your crew can help them become happy and healthy again. This only works on Kerbals that are inside the module and only works on kerbals who have already turned into 'Tourists'.  Curing the kerbals consumes ColonySupplies.
 
 ## Colonization 
 
@@ -14,7 +14,7 @@ Colonization Modules are designed for longer term settlements.  The advanced Col
 The Colonist Module consumes ColonySupplies, and in return, increases both the Hab and Home timers for your Kerbals. Once your Hab timers reach the same level as the highest Habitat they've been in, the Colonization Module will freeze the Hab Timers at their maximum amount. 
 
 ## Parts
-Several MKS modules are used to rpoduce and consumer `ColonySupplies`
+Several MKS modules are used to produce and consume `ColonySupplies`
 
 ### Tundra Assembly Plant
 The Tundra Assembly Plant's ColonySupplies converter produces 29.7 ColonySupplies per hour by using 
@@ -26,7 +26,7 @@ The Tundra Assembly Plant's ColonySupplies converter produces 29.7 ColonySupplie
 
 It requires a minimum of 2000 Machinery to operate.
 
-###Tundra Medical BAy
+###Tundra Medical Bay
 There are two Medical bays, a  2.5m and 3.75m module.  They both have Life Support Extender modules that use `ColonySupplies` and `ElectricCharge` to increase your Hab timers.
 
 | Module Size | `ColonySupplies` per hour |`ElectricCharge` per hour |
