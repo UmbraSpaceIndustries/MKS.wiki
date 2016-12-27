@@ -1,4 +1,4 @@
-The USI Kolonization Systems mod introduces many new terms and abbreviations can be daunting at first.  This page will help you decipher all those three-letter initials, and more!  If you don't know what a term or phrase means, and it isn't here, please add it when able!
+The USI Kolonization Systems mod introduces many new terms and abbreviations that can be daunting at first.  This page will help you decipher all those three-letter initials, and more!  If you don't know what a term or phrase means, and it isn't here, please add it when able!
 
 **Converter**: Any system on a part which has input and/or output, and can usually be turned on/off.  Examples include the PDU's Reactor or the Agriculture Module's Agroponics.  Part files have a `ModuleResourceConverter` that tell the game how to handle specific converters.
 
@@ -8,7 +8,7 @@ The USI Kolonization Systems mod introduces many new terms and abbreviations can
 
 **MKS**: Modular Kolonization Systems. This mod!  
 
-**OKS**: Orbital Kolonization Systems.  
+**OKS**: Orbital Kolonization Systems. This once referred to MKS (then UKS) parts that were designed for orbital use. The name was retired with the introduction of the Tundra series of parts (which replaced the OKS ones).  
 
 **Recycler**: In USI-LS, a part which can reduce the rate at which Kerbals consume supplies.
 
@@ -16,4 +16,4 @@ The USI Kolonization Systems mod introduces many new terms and abbreviations can
 
 **USI-LS**: Umbra Space Industries Life Support.  The default life support mod to use with UKS (although others are supported).
 
-**UKS**: USI Kolonization Systems. This former name for this mod!  
+**UKS**: USI Kolonization Systems. The former name for this mod!  
