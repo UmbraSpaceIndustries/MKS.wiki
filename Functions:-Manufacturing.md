@@ -28,6 +28,7 @@ The resources that can be manufactured are:
 * [MaterialKits](#materialkits)
 * [Organics](#organics)
 * [Polymers](#polymers)
+* [RefinedExotics](#refinedexotics)
 * [Silicon](#silicon)
 * [SpecializedParts](#specializedparts)
 * [Water](#water)
