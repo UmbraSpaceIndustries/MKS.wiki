@@ -39,9 +39,9 @@ The resources that can be manufactured are:
 
 | Part                                    | Module    | :zap:   | :gear:  | Input            | Output           | Ratio  | 
 |:----------------------------------------|:----------|:-------:|:-------:|:----------------:|:----------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Chemicals | 6,732   | 0.00167 | 6.48 `Minerals`  | 0.26 `Chemicals` | 4.0% | 
-| 'Tundra' Industrial Refinery            | Chemicals | 114,192 | 0.14333 | 108 `Minerals`   | 4.39 `Chemicals` | 4.1% |
-| 'Tundra' Recycling Module               | Recycling | 221,760 | 0.14333 | 144 `Recyclables`| 27.72 `Chemicals`| 19.3%<sup>[1](#footnote-1)</sup> |
+| 'Ranger' Smelt-O-Matic Portable Smelter | Chemicals | 6,732   | 0.00167 | 6.48 `Minerals`  | 0.2592 `Chemicals` | 4% | 
+| 'Tundra' Industrial Refinery            | Chemicals | 114,192 | 0.14333 | 109.8 `Minerals`   | 4.392 `Chemicals` | 4% |
+| 'Tundra' Recycling Module               | Recycling | 221,760 | 0.14333 | 138.6 `Recyclables`| 27.72 `Chemicals`| 20%<sup>[1](#footnote-1)</sup> |
 
 ---
 
@@ -92,9 +92,9 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                                    | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
 |:----------------------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | 'Metals'   |   6,732| 0.00167 | 6.48 `MetallicOre`| 0.26 `Metal` | 4.0% |
-| 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 108 `MetallicOre`| 4.39 `Metal` | 4.1% |
-| 'Tundra' Recycling Module               | 'Recycling'| 221,760| 0.14333 | 144 `Recyclables` | 27.72 `Metal`| 19.3%<sup>[1](#footnote-1)</sup> |
+| 'Ranger' Smelt-O-Matic Portable Smelter | 'Metals'   |   6,732| 0.00167 | 6.48 `MetallicOre`| 0.2592 `Metal` | 4% |
+| 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 109.8 `MetallicOre`| 4.392 `Metal` | 4% |
+| 'Tundra' Recycling Module               | 'Recycling'| 221,760| 0.14333 | 138.6 `Recyclables` | 27.72 `Metal`| 20%<sup>[1](#footnote-1)</sup> |
 
 ---
 
@@ -114,9 +114,9 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ##Polymers
 | Part                                    | Module   | :zap:  | :gear:  | Input            | Output          | Ratio  | 
 |:----------------------------------------|:---------|:------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer  |  6,732 | 0.00167 | 6.48 `Substrate` | 0.26 `Polymers` | 4.0%   |
-| 'Tundra' Industrial Refinery            | Polymers |114,192 | 0.1433  | 108 `Substrate`  | 4.39 `Polymers` | 4.1%   |
-| 'Tundra' Recycling Module               | Recycling|221,760 | 0.1433  |144 `Recyclables` | 27.72 `Polymers`| 19.3%<sup>[1](#footnote-1)</sup>  |
+| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer  |  6,732 | 0.00167 | 6.48 `Substrate` | 0.2592 `Polymers` | 4%   |
+| 'Tundra' Industrial Refinery            | Polymers |114,192 | 0.1433  | 109.8 `Substrate`  | 4.392 `Polymers` | 4%   |
+| 'Tundra' Recycling Module               | Recycling|221,760 | 0.1433  |138.6 `Recyclables` | 27.72 `Polymers`| 20%<sup>[1](#footnote-1)</sup>  |
 
 ---
 
@@ -132,7 +132,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                         | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
 |:-----------------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Tundra' Industrial Refinery |  Silicon | 114,192 | 0.1433  | 1,080 `Silicate` | 4.39 `Silicon`  | 0.4% |
+| 'Tundra' Industrial Refinery |  Silicon | 114,192 | 0.1433  | 109.8 `Silicate` | 4.392 `Silicon`  | 4% |
 
 ---
 
@@ -140,14 +140,14 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                   | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
 |:-----------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
-|'Tundra' Assembly Plant | SpecializedParts | 81,792 | 0.1433 | 5.11 `RefinedExotics` + 36 `Silicon` | 25.56 `SpecializedParts` | 62.2% |
+|'Tundra' Assembly Plant | SpecializedParts | 81,792 | 0.1433 | 5.112 `RefinedExotics` + 51.12 `Silicon` | 25.56 `SpecializedParts` | 45.45% |
 
 ---
 
 ##Water
 | Part                                | Module     | :zap:   | :gear:  | Input            | Output          | Ratio  | 
 |:------------------------------------|:-----------|:-------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Tundra' Agriculture Support Module | Water(Hyd) | 107,712 | 0.1433  | 97.92 `Hydrates`   | 9.79 `Water` | 10% |
+| 'Tundra' Agriculture Support Module | Water(Hyd) | 107,712 | 0.1433  | 97.92 `Hydrates`   | 9.792 `Water` | 10% |
 | 'Tundra' Agriculture Support Module | Water(Kar) | 114,192 | 0.1433  | 109.8 `Karbonite`  | 4.392 `Water`    | 4% |
 | 'Tundra' Agriculture Support Module | Water(Ore) | 114,192 | 0.1433  | 109.8 `Ore`        | 4.392 `Water`    | 4% |
 
