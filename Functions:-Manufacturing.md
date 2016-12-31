@@ -147,9 +147,9 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ##Water
 | Part                                | Module     | :zap:   | :gear:  | Input            | Output          | Ratio  | 
 |:------------------------------------|:-----------|:-------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Tundra' Agriculture Support Module | Water(Hyd) | 107,712 | 0.1433  | 108 `Hydrates`   | 1.63167 `Water` | 1.5% |
-| 'Tundra' Agriculture Support Module | Water(Kar) | 114,192 | 0.1433  | 108 `Karbonite`  | 4.39 `Water`    | 4.1% |
-| 'Tundra' Agriculture Support Module | Water(Ore) | 114,192 | 0.1433  | 108 `Ore`        | 4.39 `Water`    | 4.1% |
+| 'Tundra' Agriculture Support Module | Water(Hyd) | 107,712 | 0.1433  | 97.92 `Hydrates`   | 9.79 `Water` | 10% |
+| 'Tundra' Agriculture Support Module | Water(Kar) | 114,192 | 0.1433  | 109.8 `Karbonite`  | 4.392 `Water`    | 4% |
+| 'Tundra' Agriculture Support Module | Water(Ore) | 114,192 | 0.1433  | 109.8 `Ore`        | 4.392 `Water`    | 4% |
 
 ===
 
