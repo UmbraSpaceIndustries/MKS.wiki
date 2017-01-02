@@ -31,6 +31,7 @@ The resources that can be manufactured are:
 * [RefinedExotics](#refinedexotics)
 * [Silicon](#silicon)
 * [SpecializedParts](#specializedparts)
+* [Supplies](#supplies)
 * [Water](#water)
 
 ---
@@ -141,6 +142,11 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 | Part                   | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
 |:-----------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
 |'Tundra' Assembly Plant | SpecializedParts | 81,792 | 0.1433 | 5.112 `RefinedExotics` + 51.12 `Silicon` | 25.56 `SpecializedParts` | 45.45% |
+
+---
+##Supplies
+
+See [Agriponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agroponics) and [Cultivate](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#cultivate) in USI-LS
 
 ---
 
