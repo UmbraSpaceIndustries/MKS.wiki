@@ -78,6 +78,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 | Part                        | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
 |:----------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
 | MKS 'Tundra' Assembly Plant | Machinery | 59,400| 0.14333 | 5.94 `SpecializedParts` + 23.76 `MaterialKits` | 29.7 `Machinery` | 100% |
+| MKS 'Ranger' Workshop       | Machinery | 201,600| 0.18   | 20.16 `SpecializedParts` + 80.64 `MaterialKits` | 100.8 `Machinery` | 100% |
 
 ---
 
@@ -86,6 +87,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 | Part                     | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
 |:-------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
 | 'Tundra' Assembly Plant  |MaterialKits| 59,400 | 0.14333 | 11.88 `Metal` + 11.88 `Polymers` + 5.94 `Chemicals` | 29.7 `MaterialKits` | 100% |
+| 'Ranger' Workshop        |MaterialKits| 201,600 | 0.18   | 40.32 `Metal` + 40.32 `Polymers` + 20.16 `Chemicals` | 100.8 `MaterialKits` | 100% |
 
 ---
 
