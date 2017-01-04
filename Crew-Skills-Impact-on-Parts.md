@@ -32,7 +32,7 @@ Med Bays |   |   | X |   |   |   |   |   |   | X |   |
 
 >Anyone can do EVA assembly (it's like IKEA).
 
->Kolonists are cheerleaders... they have no specific skills, but they do give you all three kolonizatoin boosts at once (Funds, Rep, Science).  Use them when you want to fill seats with helpers to boost efficiency and rewards over time.
+>Kolonists are cheerleaders... they have no specific skills, but they do give you all three kolonization boosts at once (Funds, Rep, Science).  Use them when you want to fill seats with helpers to boost efficiency and rewards over time.
 ## Pilot
 ![PilotKerbal](https://danrpaulsen.files.wordpress.com/2013/02/workc.gif)
 
@@ -116,7 +116,7 @@ Additional Effects: MedicalSkill, ScienceBoost, RepBoost
 
 ## Quartermaster
 
->Quartermasters specialize in planet-wide logistics, and also contribute to Kolinization research.
+>Quartermasters specialize in planet-wide logistics, and also contribute to Kolonization research.
 
 Additional Effects: LogisticsSkill, RepBoost
 
