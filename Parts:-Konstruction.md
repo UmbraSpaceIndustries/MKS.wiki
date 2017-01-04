@@ -81,6 +81,6 @@ See [[Functions: Konstruction]] for more information.
 | Part | Description | Cost | Mass |
 |------|:------------|-----:|-----:| 
 | ![Cradle (2.5m & 3.75m)](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/cradle.png) | **Cradle (2.5m)** - A platform suitable for horizontally deploying 2.5m & 3.75 modules. Includes independently adjustable stabilizers. | 200 | 1.00 |
-| ![Cradle (2.5m & 3.75m)](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/cradle.png) | **Cradle (3.5m)** - A platform suitable for horizontally deploying 2.5m & 3.75 modules. Includes independently adjustable stabilizers. | 200 | 2.50 |
+| ![Cradle (2.5m & 3.75m)](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/cradle.png) | **Cradle (3.75m)** - A platform suitable for horizontally deploying 2.5m & 3.75 modules. Includes independently adjustable stabilizers. | 200 | 2.50 |
 
 [servo-mag]: https://github.com/BobPalmer/MKS/wiki/Konstruction-Guide-:-Servos,-Magnets-&-Docking-Ports
