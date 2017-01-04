@@ -215,7 +215,7 @@ Resource           | Default | Max   |
 ## Habitation
 ![Kerbitat250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
 ![kerbitat375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
-Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are willing to stay off-world.
+>Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are willing to stay off-world.
 
 ### MKS Tundra Expandible Habitats
 ![TundraExpanded2.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png)
