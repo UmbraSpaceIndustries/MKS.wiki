@@ -177,7 +177,7 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 
 ### MKS Tundra Pioneer - Logistics Module
 ![Pioneer250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/pioneer2.5.png)
-> Designed to be one of the first parts of a long term colony, the Pioneer module features local logistics capabilities, basic training facilities, recycling facilities for life support, KerbNet access, and survey station capabilities for off-world construction.  Includes Logistics functionality that allows the vessel (and the resource warehouses attached directly to it) to participate in planetary logistics, taking or storing resources in platetary stockpiles.
+> Designed to be one of the first parts of a long term colony, the Pioneer module features local logistics capabilities, basic training facilities, recycling facilities for life support, KerbNet access, and survey station capabilities for off-world construction.  Includes Logistics functionality that allows the vessel (and the resource warehouses attached directly to it) to participate in planetary logistics, taking or storing resources in planetary stockpiles.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
 -----:|-------:|---------:|--------:|:------:|:--------:|
@@ -215,14 +215,14 @@ Resource           | Default | Max   |
 ## Habitation
 ![Kerbitat250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
 ![kerbitat375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
-Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are will ing to stay off-world.
+Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are willing to stay off-world.
 
 ### MKS Tundra Expandible Habitats
 ![TundraExpanded2.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png)
 ![TundraExpanded3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png)
 > An expandable module that can be configured as agricultural space or living space.
 
-There are two sizes of the Expanible Habitats, 2.75m and4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively.
+There are two sizes of the Expandible Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively.
 
 Size  | Cost  | Mass (T) | Reqd EC |
 -----:|------:|:--------:|--------:|
@@ -363,11 +363,11 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 ---
 
 ## Power
-Power modules produce `ElectricCharge` by converted `EnrichedUranium` into `DepletedFuel`.  One of these modules produces the pwer on an industrial scale while the other re-processes the spent fuel so it can be used again.  The Power Distribution Unit (PDU) is typically later in a colony's development when a large amount of power is required.  The Nuclear Fuel Plant is then deployed towards the end of a colony's development to allow the colony to be power independent.
+Power modules produce `ElectricCharge` by converted `EnrichedUranium` into `DepletedFuel`.  One of these modules produces the power on an industrial scale while the other re-processes the spent fuel so it can be used again.  The Power Distribution Unit (PDU) is typically later in a colony's development when a large amount of power is required.  The Nuclear Fuel Plant is then deployed towards the end of a colony's development to allow the colony to be power independent.
 
 ### MKS Tundra Nuclear Fuel Plant
 ![nuke375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/nuck3.75.png)
-> Processing plant for nuclear fuel production and refinement.  The centrifuge processes Uraninite using machines spinning really fast and produces EnrichedUranium.  DepletedFuel can also be reprocessed with USI Breeder technology, coaxing out every bit of EnrichedUranium left in the fuel. Sutible for interplanetary operations, spacecraft, stations, and surface bases (radiators not included.) Centrifuge not suitable for Kerbal entertainment purposes.
+> Processing plant for nuclear fuel production and refinement.  The centrifuge processes Uraninite using machines spinning really fast and produces EnrichedUranium.  DepletedFuel can also be reprocessed with USI Breeder technology, coaxing out every bit of EnrichedUranium left in the fuel. Suitible for interplanetary operations, spacecraft, stations, and surface bases (radiators not included.) Centrifuge not suitable for Kerbal entertainment purposes.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
 -----:|-------:|---------:|--------:|:------:|:--------:|
