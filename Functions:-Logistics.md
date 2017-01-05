@@ -28,7 +28,7 @@ Example: Your mining rig is over a kilometer away from your processing plant. Ju
 
 Sometimes the stuff you want is on the other side of the planet. And sometimes you make so much stuff that you run out of a place to put it. Planetary Logistics is like a giant warehouse shared by every vessel on the planet, and uses special warehouses that can tap into planetary storage (which is infinite!).
 
-If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse. Requires a piloted Logistics Module for the craft to take part.
+If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse. A piloted Logistics Module is required for the craft to take part.
 
 ##Summary
 A chart is provided below listing all Resource Warehouses currently implemented, as well as if they possess additional functionality. 
@@ -71,7 +71,7 @@ Logistics Consumers are listed below.  These are the only parts which can initia
 
 Power is important too! Power distribution lets you send power from a "power distributor" (crewed by an engineer) to lots of vessels within range. Just like you need outlets in your house to plug your power cords into, vessels will need a power coupler to tap into your power distribution network.  Example: rather than having separate power sources (RTGs, solar, etc.) for your smaller vessels around the base, just wire them into one giant power source (like a nuclear reactor) and save on part count!
 
-The small Power Pack and Power Coupler will distribute (and receive) power within 500 meters, while the larger Power Distribution Unit and ad-hoc Microwave Power Tranceiver will distribute (and receive) power within 2000 meters. 
+The small Power Pack and Power Coupler will distribute (and receive) power within 500 meters, while the larger Power Distribution Unit and ad-hoc Microwave Power Transceiver will distribute (and receive) power within 2000 meters. 
 
 Power couplers are included in the following, which use the Power Distributor for their range unless noted:
 * MkV: 'Scout' Command Pod & Power-Pack (500m)
