@@ -21,7 +21,7 @@ This is the thing that makes most mods possible, and allows you to dynamically m
 ## Umbra Space Industries [Catalog](http://bobpalmer.github.io/UmbraSpaceIndustries/)
 All other USI mods are explicitly supported and encouraged as they extend the UKS design space considerably and are built from the ground up to work with each other.  Specifically: 
 * USI-LS is heavily used by UKS players for their [[life support]], and UKS parts are designed with USI-LS in mind
-* Karibou and Malemute rovers provide Resource Distribution [[Logistics]]
+* Karibou and Malemute rovers provide Resource Distribution [[Logistics|Functions:-Logistics]]
 * Karbonite and Karbonite+ have supported Kontainer options
 * Asteroid Recycling Technologies provide tools for asteroidal bases
 * All USI parts have a unified design philosophy and aesthetic
