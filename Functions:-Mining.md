@@ -1,17 +1,17 @@
-Many resources can be harvested directly from the planetary object you're sitting on.  The difference between the parts is what is extracted, how its extracted, and how much is extracted.
+Many resources can be harvested directly from the planetary object you're sitting on.  The difference between the parts is what is extracted, how it's extracted, and how much is extracted.
 
 * Sifters take in `Dirt` and sift out any resources for which you have storage.  They find a lot, but at very low rates compared to drills.
 * Drills are built for specific resources and produce higher yields than sifters.  Drills come in three sizes, with each larger size having more available separators.  
 
-These will allow you to excavate resources from the body's surface at a speed dependent on concentration at that location. These resources can then be used to make more useful products. All three drills come equipped with multiple separators that can be switched between resources in situ, but doing so requires `SpecializedParts`, `MaterialKits`, and `ElectricCharge`.  The separator slots in drills can all be confgured for a single resource or multiple resources.  The total efficiency of the drill is divided equally across the separators.
+These will allow you to excavate resources from the body's surface at a speed dependent on concentration at that location. These resources can then be used to make more useful products. All three drills come equipped with multiple separators that can be switched between resources in situ, but doing so requires `SpecializedParts`, `MaterialKits`, and `ElectricCharge`.  The separator slots in drills can all be configured for a single resource or multiple resources.  The total efficiency of the drill is divided equally across the separators.
 
 ## Sifter and Refinery
-The 'Ranger' Regolith sifter processes 9.0 `Dirt` per hour using 9,180 `ElectricCharge` per hour.  Output is set at 0.18 unit per hour per resource.
+The 'Ranger' Regolith sifter processes 9.0 `Dirt` per hour using 9,180 `ElectricCharge` per hour.  Output is set at 0.18 units per hour per resource.
 
 The Tundra Industrial Refinery processes 3,420 `Dirt` per hour using 348,840 `ElectricCharge` per hour.  Output is set at 3600 units per hour per resource.
 
 ## Drills
-Drill output is determined by taking the percentage of the planetary efficiency multiplied by the local planetary percentge of that resource, multiplied by one per second, or 3600 per hour.  
+Drill output is determined by taking the percentage of the planetary efficiency multiplied by the local planetary percentage of that resource, multiplied by one per second, or 3600 per hour.  
 
 > For example, if a MEU-100 Pulse Drill is configured for Gypsum in a biome with 2.5%, it will produce
 
