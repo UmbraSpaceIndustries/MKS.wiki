@@ -12,11 +12,11 @@ See [[Konstruction Vehicle Examples]] for some examples of how the parts can be 
 
 The adjustable Konstruction parts listed below can all be controlled from the Servo GUI. You can access it by pressing the servo icon.
 
-This will open the following window. From here you can control every joint individually. You can also set parts into groups so they can all be controlled together. You set one to master and the rest of the group to slave, then the whole group will follow the master. All parts have two modes, 'Free' and 'Goal'. In free mode they will move at the set speed until they reach their limit. In goal mode they will move at the set speed towards their set 'Goal'. See the key below for more information.
+This will open the following window. From here you can control every joint individually. You can also set parts into groups so they can all be controlled together. You set one to master and the rest of the group to slave, and then the whole group will follow the master. All parts have two modes, 'Free' and 'Goal'. In free mode they will move at the set speed until they reach their limit. In goal mode they will move at the set speed towards their set 'Goal'. See the key below for more information.
 
 ![servogui](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/Servocontrol.jpg)
 
-1. Minimises Part Settings
+1. Minimizes Part Settings
 2. Highlight Part
 3. Set Master/Slave
 4. Set Group Number
@@ -34,7 +34,7 @@ This will open the following window. From here you can control every joint indiv
 16. Change Speed Positive Direction
 
 ## Construction Ports
-The three variants of construction ports (Jr., Regular, and Sr.) behave like the stock ports except that they have a "Compress Parts" option that removes the docks and welds the parts together.  This is extremely handy for orbital ship building.  You can design your large final ship in the VAB, then break off parts with construction docks to ship into orbit.  Once there, compress the parts and you'll have the ship as if it had been constructed in the VAB as a single piece.
+The three variants of construction ports (Jr., Regular, and Sr.) behave like the stock ports except that they have a "Compress Parts" option that removes the docks and welds the parts together.  This is extremely handy for orbital ship building.  You can design your large final ship in the VAB, and then break off parts with construction docks to ship into orbit.  Once there, compress the parts and you'll have the ship as if it had been constructed in the VAB as a single piece.
 
 **Note that stock ports and construction ports are _not_ compatible.**
 
