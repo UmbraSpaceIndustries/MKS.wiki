@@ -26,7 +26,7 @@ A break out of all the resource conversions is also available as a set of [Googl
 | `Dirt`              | 0.001600 | 0.30   | Miscellaneous junk mined from the ground. Used to grow `Supplies` or `Organics`; or sifted to extract low quantities of all other mineable resources, based on planetary average availability.
 | `EnrichedUranium`   | 0.010970 | 865.00 | Nuclear fuel ready for use. Consumed by reactors to produce `ElectricCharge` and `DepletedFuel` (and very small quantities of `XenonGas`). Centrifuged from raw `Uraninite`, or bred from `DepletedFuel` at a loss.
 | `ExoticMinerals`    | 0.002500 | 160.00 | A raw material that can be mined. A component of `RefinedExotics`.
-| `Fertilizer`        | 0.001000 | 5.00   | Food for plants. Produced from `Gypsum` or `Minerals`. A component of `Supplies` and `Organics`.
+| `Fertilizer`        | 0.001000 | 2.00   | Food for plants. Produced from `Gypsum` or `Minerals`. A component of `Supplies` and `Organics`.
 | `Gypsum`            | 0.005500 | 0.01   | A raw material that can be mined. Crushed to produce `Fertilizer`.
 | `Hydrates`          | 0.001500 | 0.50   | A raw material that can be mined. Processed into `Water`.
 | `Karbonite`         | 0.002500 | 0.32   | A raw material that can be mined. Primarily used in the Karbonite mod to produce fuel. Can also be processed into `Water`.
@@ -36,7 +36,7 @@ A break out of all the resource conversions is also available as a set of [Googl
 | `Metallic Ore`      | 0.005500 | 1.76   | A raw material mined from the ground. Used to produce `Metals`.
 | `Metals`            | 0.007800 | 14.24  | Produced from `MetallicOre`. A component of `MaterialKits`.
 | `Minerals`          | 0.002700 | 0.80   | A raw material mined from the ground. Used to produce `Chemicals`.
-| `Mulch`             | 0.001000 | 2.50   | Produced by Kerbals as waste when they consume `Supplies`. Combined with `Fertilizer` to grow more `Supplies`.
+| `Mulch`             | 0.001000 | 0.00   | Produced by Kerbals as waste when they consume `Supplies`. Combined with `Fertilizer` to grow more `Supplies`.
 | `Organics`          | 0.001000 | 0.50   | Advanced crops. Produced from `Fertilizer`, `Water`, and either `Substrate` or `Dirt`; note that a small amount of `Organics` is required as a "seed crop." A component of `ColonySupplies`.
 | `Polymers`          | 0.001040 | 8.00   | Produced from Substrate. Used to produce `MaterialKits`.
 | `RareMetals`        | 0.007800 | 140.00 | A raw material that can be mined. A component of `RefinedExotics`.
@@ -46,6 +46,6 @@ A break out of all the resource conversions is also available as a set of [Googl
 | `Silicon`           | 0.000233 | 0.02   | Produced from Silicates. A component of `SpecializedParts`.
 | `SpecializedParts` | 0.003780 | 32.00  | Advanced electronics. Produced from `RefinedExotics` and `Silicon`. A component of `ColonySupplies` and `Machinery`. If Extraplanetary Launchpads is installed with MKS, `SpecializedParts` are a secondary component of vessels constructed off-world.
 | `Substrate`         | 0.001600 | 0.30   | A raw material that can be mined. Used to produce `Polymers`, or as a component of `Supplies` and `Organics`.
-| `Supplies`          | 0.001000 | 15.00  | Represents the food, water, and oxygen that Kerbals require. If USI Life Support is installed, Kerbals will consume `Supplies` and produce `Mulch` as waste. Produced from `Mulch` and `Fertilizer`; or from `Fertilizer`, `Water`, and either `Dirt` or `Substrate`.
+| `Supplies`          | 0.001556 | 15.00  | Represents the food, water, and oxygen that Kerbals require. If USI Life Support is installed, Kerbals will consume `Supplies` and produce `Mulch` as waste. Produced from `Mulch` and `Fertilizer`; or from `Fertilizer`, `Water`, and either `Dirt` or `Substrate`.
 | `Uraninite`         | 0.007500 | 0.70   | A raw material that can be mined. Centrifuged into `EnrichedUranium`.
 | `Water`             | 0.001000 | 0.00   | A raw material that can be mined, or produced from `Hydrates`. Used to grow `Supplies` and `Organics`. Can also be used in high-efficiency recyclers to greatly reduce the `Supplies` that Kerbals consume. Can be split in the ISRU into `LqdHydrogen` and `Oxidizer`.
