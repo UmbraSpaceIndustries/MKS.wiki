@@ -1,8 +1,8 @@
 **[This article has been updated for MKS 0.50.0]**
 
-MKS has a tremendous amount of depth.  A lot of this centers around the various conversions and resources that it supports.  While this can be daunting, the conversions themselves are fairly small, and when taken one step at a time, are easy to understand and grasp.
+MKS has a tremendous amount of depth.  A lot of this depth centers around the various conversions and resources that it supports.  While this can be daunting, the conversions themselves are fairly small, and when taken one step at a time, are easy to understand and grasp.
 
-The most common reason for failure in MKS is when players attempt to do everything in a single go.  If you are new to MKS, start with the most basic conversions (if any!), and over time, you will be able to decide better how far down the processing chain rabbit hole you wish to go. 
+The most common reason for failure in MKS is when players attempt to do everything in a single go.  If you are new to MKS, start with the most basic conversions (if any!). Over time, you will better be able to decide how far down the processing chain rabbit hole you wish to go. 
 
 The resource conversions are covered below in order of progression - that is, you should be able to build a successful base using each of these before moving onto ones further down the list.  It also assumes you use USI-LS, since USI-LS has very tight integration with the rest of the USI mods, and many of the later chains are only relevant if you are using USI-LS mechanics.
 
