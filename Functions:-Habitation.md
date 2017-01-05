@@ -1,6 +1,6 @@
 Habitation is measured in "Kerbal-Months" (30 six-hour Kerbin-Days). All parts that have crew capacity provide 1/4 of a Kerbal-Month of habitation per seat (For example, the Mk1 Command Pod provides 7.5 six-hour days of Habitation). Habitation time is divided equally by all kerbals on board. For example, a Mk1-2 Command Pod has 21.5 kerbal days of Habitation time for one kerbal (7.5 days x 3 seats / 1 kerbal). When that pod is full, each kerbal only has 7.5 kerbal-days of hab time available (7.5 days x 3 seats / 3 kerbals). More specialized parts may provide additional Habitation. 
 
->For example, the Hitchhiker Can provides 660 kerbal-days of Habitation (in addition to the 28 kerbal-days provided by its 4 seats).
+>For example: the Hitchhiker Can provides 660 kerbal-days of Habitation (in addition to the 28 kerbal-days provided by its 4 seats).
 
 This page covers the key concepts for habitation.
 * [Habitat Multipliers](#habitat-multipliers)
@@ -11,9 +11,9 @@ This page covers the key concepts for habitation.
 
 ### Habitat Multipliers
 
-The kerbal-months provided by your habitat space is multiplied by the vessel's total Hab Multiplier value. Every vessel has a base Hab Multiplier of 1. Any additional multipliers provided by parts are added to that to get the vessel's final Hab Multiplier. 
+The kerbal-months provided by your habitat space are multiplied by the vessel's total Hab Multiplier value. Every vessel has a base Hab Multiplier of 1. Any additional multipliers provided by parts are added to that to get the vessel's final Hab Multiplier. 
 
-> For example, a Cupola has a Hab Multiplier of 1.76. If a vessel has two Cupola, its final Hab Multiplier is 1 + (1.76 * 2) = 4.52. If the vessel provides a base Habitation of 100 kerbal-months, the Hab Multiplier increases the ship's total Habitation to 452 kerbal-months.
+> For example: a Cupola has a Hab Multiplier of 1.76. If a vessel has two Cupola, its final Hab Multiplier is 1 + (1.76 * 2) = 4.52. If the vessel provides a base Habitation of 100 kerbal-months, the Hab Multiplier increases the ship's total Habitation to 452 kerbal-months.
 
 ### Habitation and Homesickness
 
@@ -24,7 +24,7 @@ Kerbals can only stay in a confined space away from home for so long before bad 
 
 Hab time is reset every time a kerbal enters a new vessel. It begins with the vessel's provided Habitation time, divided by the number of kerbals present, and counts down to zero. The concept of Hab time is how comfortable your kerbal is with his current vessel. He can't live in tight spaces for long, and he gets tired of staying in the same place.
 
-Home time never resets of it's own accord and starts counting down from the moment of launch. However, it is increased by the highest amount of Habitation ever experienced by the kerbal. The concept of Home time is how homesick the kerbal is. Spacious vessels will help him stay positive for a longer time, but eventually he's going to miss home. However, this timer can be reversed if there is a functioning colonization module present. See [[Functions: Med Bay & Colony Supplies]] for more info. 
+Home time never resets of its own accord and starts counting down from the moment of launch. However, it is increased by the highest amount of Habitation ever experienced by the kerbal. The concept of Home time is how homesick the kerbal is. Spacious vessels will help him stay positive for a longer time, but eventually he's going to miss home. However, this timer can be reversed if there is a functioning colonization module present. See [[Functions: Med Bay & Colony Supplies]] for more info. 
 
 > For example, imagine we have a rocket (Habitation = 30 days) with an attached lander (Habitation = 5 days) and a space station (Habitation = 1000 days). When Jebediah launches (alone) his Hab time and Home time both start at 30 days and begin counting down. He arrives at the Mun 5 days later with a Hab time and Home time of 25 days each. 
 
