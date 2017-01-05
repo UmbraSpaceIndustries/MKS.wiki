@@ -30,13 +30,13 @@ All other USI mods are explicitly supported and encouraged as they extend the UK
 UKS provides CLS-configs for its parts, so Kerbals can move about according to those rules.
 
 ## [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/threads/59545)  
-UKS has parts contained within it, in its own style, that provides EPL functionality.  These parts require EPL be installed to function in this way.  However, all EPL parts other than the survey stake and mallet are nonessential to UKS, and can be deleted if the player does not wish to use them.  
+UKS has parts contained within it, in its own style, which provide EPL functionality.  These parts require EPL be installed to function in this way.  However, all EPL parts other than the survey stake and mallet are nonessential to UKS, and can be deleted if the player does not wish to use them.  
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2070167&viewfull=1#post2070167): "you can kill all parts other than the survey stake and mallet"
 
 ##Kerbal Attachment System [(KAS)](http://forum.kerbalspaceprogram.com/index.php?/topic/83468-112-kerbal-attachment-system-kas-057/), Kerbal Inventory System [(KIS)](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/), & [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-11-ose-workshop-kis-addon-v0130-20160426/)
-Three mods that build off of each other in order.  All UKS parts are encouraged to be used with KAS to assemble a base on-site, and you can't use Kerbitrail FlexOTube without it.  KIS allows you to pack those parts into shipping Kontainers provided with UKS, and even move MK-V modules around!  Finally, OSE Workshop allows you to build parts on-site with UKS workshops and resource chains.  All three are highly recommended for a full base-building experience! 
+These are three mods that build off of each other in order.  All UKS parts are encouraged to be used with KAS to assemble a base on-site, and you can't use Kerbitrail FlexOTube without it.  KIS allows you to pack those parts into shipping Kontainers provided with UKS, and even move MK-V modules around!  Finally, OSE Workshop allows you to build parts on-site with UKS workshops and resource chains.  All three are highly recommended for a full base-building experience! 
 
-##[Infernal Robotitcs](http://forum.kerbalspaceprogram.com/index.php?/topic/104535-112-magic-smoke-industries-infernal-robotics-202/)
+##[Infernal Robotics](http://forum.kerbalspaceprogram.com/index.php?/topic/104535-112-magic-smoke-industries-infernal-robotics-202/)
 "This mod introduces robotics parts to the game, letting you create moving or spinning contraptions that just aren't possible under stock KSP."  This can make off-world Kolony building easier, not to mention opening up design space previously not possible, like walking Kolonies.
 
 # Compatible
@@ -64,7 +64,7 @@ In order to store TAC-LS resources in UKS modules, you have to change them with 
 ###TAC-USI support (alpha) for 0.50.0
 
 Created by forum user [Paul23](http://forum.kerbalspaceprogram.com/index.php?/profile/120544-paul23/)
-The patch is still quite barebones: many usi parts become quite useless together with TAC (kerbitat etc). I have chosen to not do a 1-on-1 conversion of supplies -> (food/water/oxygen) with the argoponics. Rather the argoponics provides food and a small amount of oxygen. Actually the food/(co2 -> o2) distribution depends on the way you create the food (cultivate etc). I've done this to keep a bit in the spirit of both USI and TAC: different resources and a tree to produce those.
+The patch is still quite barebones: many USI parts become quite useless together with TAC (kerbitat etc). I have chosen to not do a 1-on-1 conversion of supplies -> (food/water/oxygen) with the agroponics. Rather the agroponics provides food and a small amount of oxygen. Actually the food/(co2 -> o2) distribution depends on the way you create the food (cultivate etc). I've done this to keep a bit in the spirit of both USI and TAC: different resources and a tree to produce those.
 
 I've also updated all containers, the non liquid containers contain food & waste. The liquid containers contain water/wastewater/oxygen/carbondioxide. To keep the same number of days/container for resources I had to "nerf" the amount of water by a huge amount. (Otherwise MKS would overshine any of the TAC water containers by a magnitude of 100) - however i might change this back if it interferes too much with USI itself.
 
