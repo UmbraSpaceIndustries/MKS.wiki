@@ -41,7 +41,7 @@ You've made the right choice in coming here for information!  This wiki will hel
 ---
 
 This page serves as a source of information about the wiki itself and its organization. For details on the mod, please see individual pages.  Because this is a community maintained documentation of USI Kolonization Systems, every bit of help is welcome.  If you would like to join in the conversation, make a post on the 
-[MKS thread](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&page=1) or join the [Wiki modification thread](http://forum.kerbalspaceprogram.com/index.php?/topic/152672-mks-documentation-development/).  The sttus for this site update is being tracked onthe [[Site Map]] page.
+[MKS thread](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&page=1) or join the [Wiki modification thread](http://forum.kerbalspaceprogram.com/index.php?/topic/152672-mks-documentation-development/).  The status for this site update is being tracked onthe [[Site Map]] page.
 
 ### License:
 As stated here: https://github.com/BobPalmer/MKS#license
