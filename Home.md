@@ -29,6 +29,7 @@ You've made the right choice in coming here for information!  This wiki will hel
  * [[Med Bay & Colony Supplies | Functions: Med Bay & Colony Supplies]]
  * [[Functions: Mining]]
  * [[Functions: Manufacturing]]
+ * [[Functions: Efficiency]]
  * [[Extraplanetary Launchpads | Functions: Extraplanetary Launchpads]]
  * [[Konstruction | Functions: Konstruction]]
 * [[Crew Skills Impact on Parts]]
