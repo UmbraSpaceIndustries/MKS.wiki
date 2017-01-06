@@ -3,6 +3,7 @@
  * [Inflating Ranger Modules](#inflating-ranger-modules)
  * [Adding the MKS KSPedia](#adding-the-mks-kspedia)
  * [Resource Conversion Charts](#resource-conversion-charts)
+ * [Changing Converters](#changing-converters)
 
 * [Legacy](#legacy)
  * [MK-V Ag Module won't load](#mkvag)
@@ -35,6 +36,12 @@ A. For now, drop the [asset file](https://github.com/dboi88/USI-MKS-KSPedia/raw/
 _Q. Is there a chart that shows the processes for converting resources?_
 
 A. The [[Resources]] page has the [Resources Flowcharts](https://github.com/BobPalmer/MKS/wiki/Resources#resource-conversion-flowcharts) which includes a [graphical flow chart](https://github.com/BobPalmer/MKS/wiki/Resources#resource-conversion-flowcharts) showing all conversions as well as a link to a [slide show](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/pub?start=false&loop=true&delayms=3000) showing the individual conversion processes and parts that are involved.
+
+##Changing Converters
+
+_Q. I see an option to change a converter for a module that says "B1 Cultivate(S)=>Cultivate(D)". What exactly does that mean?_
+
+A. Most ranger parts can only be one kind of a converter at a time. If you want to change from one kind of converter to another, you have to "re-tool" all of the machines inside. So, the part before the arrow ("=>") is showing what mode the part is currently in (in this example, a substrate-based cultivator) and part after the arrow shows what the next option is (in your example, a dirt-based cultivator). Clicking on the previous and next B1 buttons will change the second part based on the available options. When you have the desired new second part, click the first button.  Note that in the VAB/SPH, clicking this button changes it for free, but any changes made after it has been launched will cost material kits.
 
 ---
 
