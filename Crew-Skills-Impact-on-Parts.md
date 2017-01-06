@@ -1,3 +1,5 @@
+_Last updated for of MKS 0.50.9_
+
 MKS uses the three stock skills to enhance the KS parts.  In addition, it introduces nine new skills.  Altogether, there are twelve available skills for astronauts:
 
 * [Pilot](#pilot)
@@ -33,6 +35,25 @@ Med Bays |   |   | X |   |   |   |   |   |   | X |   |
 >Anyone can do EVA assembly (it's like IKEA).
 
 >Kolonists are cheerleaders... they have no specific skills, but they do give you all three kolonization boosts at once (Funds, Rep, Science).  Use them when you want to fill seats with helpers to boost efficiency and rewards over time.
+
+This table shows which effect each Skill has:
+
+Function |  Biologist |  Farmer |  Geologist |  Kolonist |  Mechanic |  Medic |  Miner |  Quartermaster |  Technician | Engineer | Pilot | Scientist |  
+:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+AgronomySkill | | X | | | | | | | | | | X | |
+BotanySkill | X | | | | | | | | | | | X | |
+ConverterSkill | | | | | | | | | X | | | | |
+DrillSkill | | | | | | | X | | | | | | |
+FundsBoost | | | X | X | X | | X | | X | X | | | |
+GeeForceTolerance | X | X | X | X | X | X | X | X | X | | | | |
+GeologySkill | | | X | | | | | | | X | | | |
+LogisticsSkill | | | | | | | | X | | | X | | |
+MedicalSkill | | | | | | X | | | | | | X | |
+RepairSkill | | | | | X | | | | | | | | |
+RepBoost | | X | | X | | X | | X | | | X | | |
+ScienceBoost | X | X | | X | | X | | | | | | X | |
+The following descriptions are provided for each skill
+
 ## Pilot
 ![PilotKerbal](https://danrpaulsen.files.wordpress.com/2013/02/workc.gif)
 
@@ -70,55 +91,37 @@ Med Bays |   |   | X |   |   |   |   |   |   | X |   |
 
 >Kolonists lack the specific technical skills of specialists, but make up for this by being able to boost all Kolonization stats simultaneously.
 
-Additional Effects: FundsBoost, ScienceBoost, RepBoost
-
 ## Miner
 
 >Miners specialize in drill operation and also perform geology research.
-
-Additional Effects: DrillSkill, FundsBoost
 
 ## Technician
 
 >Technicians can operate industrial colony equipment as well as perform geology research.
 
-Additional Effects: ConverterSkill, FundsBoost
-
 ## Mechanic
 
 >Mechanics can repair broken equipment as well as perform geology research.
-
-Additional Effects: RepairSkill, FundsBoost
 
 ## Biologist
 
 >Biologists are essential for operating basic agriculture and cultivation modules.  They can also perform scientific research.
 
-Additional Effects: BotanySkill, ScienceBoost
-
 ## Geologist
 
 >Geologists are able to operate bulk harvesters such as regolith sifters to extract valuable resources.  They can also perform Geology research.
-
-Additional Effects: GeologySkill, FundsBoost
 
 ## Farmer
 
 >More than just a botanist, farmers specialize in the more advances, diversified food production required by advanced agriculture modules.  They contribute to science research, as well as colonization.
 
-Additional Effects: AgronomySkill, ScienceBoost, RepBoost
-
 ## Medic
 
 >Medical specialists can help keep your Kerbals healty and happy, as well as perform scientific and colony research.
 
-Additional Effects: MedicalSkill, ScienceBoost, RepBoost
-
 ## Quartermaster
 
 >Quartermasters specialize in planet-wide logistics, and also contribute to Kolonization research.
-
-Additional Effects: LogisticsSkill, RepBoost
 
 ##### Notes
 _<a name="note1"><sup>1</sup> These bonuses are scaled by the ScienceSkill and DrillSkill attributes and thus increase with kerbal experience._
