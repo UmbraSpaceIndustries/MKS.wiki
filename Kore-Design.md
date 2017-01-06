@@ -4,6 +4,7 @@ This page covers the key design decisions that you'll encounter with MKS.
 * [Part Series](#parts)
 * [Base Strategies](#strategies)
 * [Synopsis](#synopsis)
+* [Bonus Pointers](#bonus-pointers)
 
 ---
 
@@ -94,3 +95,55 @@ RoverDude provided the following synopsis on the [forum](http://forum.kerbalspac
 >The next step up beyond that would be complex plants and simple edible animals (fish, etc.).  NASA has toyed with this as well.  This is covered under Organics in MKS.  And for this you need everything for cultivation (just a lot more of it) plus a starting stock of Organics.  There are more steps to prepare them (i.e. having a pig is nice, but it takes more work to turn it into wrapped packages of bacon and pork chops), but that's the basics.
 
 >Recyclables and Machinery are like 'life support for stuff'.  Kerbals consume supplies and produce mulch.  Mechanical processes and conversions consume machinery and produce recyclables.  So same concept in parallel.
+
+##Bonus Pointers
+
+RoverDude provided the following clarification before releasing 0.50.9.  It gives a great insight into how he thinks when playing with KSP, so it gives some insight into how he designed this mod.  Note that the referenced ratios and amounts are for 0.50.9.  They may not be exact for other releases.
+
+>There are four types of conversions in the chains.  Working backwards:
+
+>Assembly is just taking some stuff and turning it into other stuff.  Machinery and ColonySupplies do this in a lossless way (that is, toss in five tons of raw materials, you get five tons of stuff).  Think of this as (literally) people doing simple construction with generic pre-fab parts, or packaging things up in the case of ColonySupplies.   This is space efficient, and no real space to improve the process as it is already lossless.
+
+>Fabrication is where we take raw materials (sheets of metal and polymers, bins of chemicals, etc.) and make a finished good.  These are also lossless (we assume any scrap is recycled), with the exception of SpecializedParts, where we lose some of our silicon.  And even in that wors-case, the 50% loss is taken by the silicon (the rares/exotics are reclaimed).
+
+>Since this process as well is also pretty lossless except for SpecParts, but that's a small percentage of our used mass downstream in assembly anyway.
+
+>So going one step down... we get to refining.  Since this is the step where we're taking rock and getting valuable stuff out of it, the lossiness is significant (to the point where you'd never want to ship around raw ore).  The standard here is 25:1 for everything other than dirt, which is 50:1.  Resource Lodes (coming in the next update) are the exception, in that they represent almost pure deposits (i.e. you are actively seeking and retrieving these vastly superior chunks vs. passively pulling stuff out of rocks).
+
+>Optimisticaly, this could drop to 10:1 or even 5:1, though below that would get a little sketchy.  But you are never going to realistically live in a world where your refinery is the same size as your fabricator with 100% efficiency and throughput on both ends as that would just not make sense.
+
+>In real world terms, this number is reasonable.  While you can get really good yields out of high quality iron ore (say, a 3:1 ratio), copper ore would be more like a 100:1 ratio.  So the refinery to make that iron ingot will be significantly larger than the machine shop that shapes it into rivets and panels if you want said machine shop to operate non-stop at 100% capacity.
+
+>In gameplay terms, there are a couple of goals.  First, to discourage the whole 'pokemon' base approach where you just include one of each module (and expect it to work with 100% efficiency).  Second, to give a valid reason why you would want to shuffle around shipments of refined materials vs ores.  
+
+>That being said, we've always had the issue of folks picking lousy spots to mine on, then getting upset when they have to drill spam.  Active harvesting sorts some of this, but prospecting remains the best approach.  But even with that, I can see a yield change from 25:1 to 5:1 being a reasonable tweak.  
+
+>Let's run through some examples (and science!).
+
+>First... the current system. 
+
+>A refinery, fully tuned for mineral processing and with a level 5 engineer, would take in 0.114375 minerals per second.
+
+>On my save, I found a mineral deposit of just over 9% (not enourmous, but pretty respectable).  Using a drill completely tuned for mineral extraction and with a level 5 engineer on board, it was able to pull enough minerals to oversaturate the refinery with ease (0.180735 per second)
+
+>So let's extrapolate this out.
+
+>Assume I have a smallish industrial base with reasonable output levels.  I have a level 5 engineer, two refineries and two drills.  Based on the numbers above, I can conservatively expect to kick out 0.2 tons of harvested materials per second from the drills, which translates to 0.008 of refined materials per second.  
+
+>At that low of a volume, I can get away with a single workshop (it can handle up to 0.028 per second).  
+
+>That lets me crank out a ton of material kits every 34 hours.
+
+>Now, let us scale things up a bit (and optimize).
+
+>Unless we're on lousy deposits, I can feed a single refinery with a single drill.  Worst case I need two.  So let's go with five refineries total to match the 2/1/2 ratio of inputs for MaterialKits.
+
+>That gives me an effective rate of 0.571875 per second in raw materials, or 0.022875 in refined materials (and material kits!) or, 1 ton of material kits in 12 hours.  And still in the range of using the workshop.
+
+>So if we extrapolate this out and assume that drills are not the bottleneck (i.e. their function is more about base selection and actually prospecting...) and we assume dedicated refinery/drill pairs per resource, then I should be able to kick out about 15 tons per kerbal month.  For perspective, that's the earth equivalent of extracting and refining all of the materials to build a Toyota Camry in a week.
+
+>Probably the most I'd go is a 500% boost (i.e. move yield from 4% to 20%).  If we did that, then we go from 15 tons per Kerbal Month to 75 tons per month (or to extrapolate our real-world example, we're mining and kicking out Camrys almost every day...) 
+
+>The only downside is that I will need to deploy more workshops/fabricators but I expect folks can live with that ￼
+
+>TL;DR:  Balance reasons and tweaks above.  Refineries get a boost.  Now onto other stuff!
