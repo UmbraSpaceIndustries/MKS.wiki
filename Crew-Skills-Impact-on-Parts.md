@@ -15,6 +15,7 @@ MKS uses the three stock skills to enhance the KS parts.  In addition, it introd
 * [Medic](#medic)
 * [Quartermaster](#quartermaster)
 
+###Crew Skills To Function Table
 This table relates the skills to the different functions as [spelled out by RoverDude](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&do=findComment&comment=2892238)
 
 <a name="skills-to-function-table">
@@ -36,6 +37,7 @@ Med Bays |   |   | X |   |   |   |   |   |   | X |   |
 
 >Kolonists are cheerleaders... they have no specific skills, but they do give you all three kolonization boosts at once (Funds, Rep, Science).  Use them when you want to fill seats with helpers to boost efficiency and rewards over time.
 
+###Crew Skills Breakout Table
 This table shows which effect each Skill has:
 
 Function |  Biologist |  Farmer |  Geologist |  Kolonist |  Mechanic |  Medic |  Miner |  Quartermaster |  Technician | Engineer | Pilot | Scientist |  
