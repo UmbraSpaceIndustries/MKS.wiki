@@ -13,26 +13,26 @@ There are two configuration files which control USI's settings, one for USI-LS a
 
 LIFE_SUPPORT_SETTINGS
 {
-	SupplyTime = 324000              //How many seconds before Kerbals are affected by no supplies
-	ECTime = 324000                  //How many seconds before Kerbals are affected by no EC
-	EVATime = 21600                  //How many seconds before ill effects on EVA
-	ECAmount = 0.01                  //EC per Kerbal per second						
-	SupplyAmount = 0.0005            //Supplies consumed per Kerbal per second
-	WasteAmount = 0.0005             //Mulch produced per Kerbal per second
-	NoSupplyEffect = 1               //Effect if a Kerbal has no supplies
-	NoSupplyEffectVets = 1           //Effect if a Kerbal is a vet and has no supplies
-	NoECEffect = 1                   //Effect if a Kerbal has no EC
-	NoECEffectVets = 1               //Effect if a Kerbal is a vet and has no EC
-	EVAEffect = 1                    //Effect if a Kerbal exceeds EVA time		
-	EVAEffectVets = 1                //Effect if a Kerbal is a vet and exceeds EVA time
-	NoHomeEffect = 1                 //Effect if a Kerbal becomes homesick
-	NoHomeEffectVets = 1             //Effect if a Kerbal is a vet and becomes homesick
-	HabMultiplier = 1                //Bonus to hab values (1 = default = 100% of the part's rated value)
-	HomeWorldAltitude = 25000        //Altitude on Kerbin that negative effects are removed
-	BaseHabTime = 0.25               //How long can 1 crew capacity support 1 Kerbal, expressed in Kerbal Months
-	ReplacementPartAmount = 0.000001 //How fast life support equipment and habs 'wears out'
-	HabRange = 150                   //How close we need to be to use other vessel's habitation modules and recyclers.
-	EnableRecyclers = true           //Use resource recyclers?  Not the same as resource converteres like greenhouses!
+	SupplyTime = 324000			//How many seconds before Kerbals are affected by no supplies
+	ECTime = 324000				//How many seconds before Kerbals are affected by no EC
+	EVATime = 21600				//How many seconds before ill effects on EVA
+	ECAmount = 0.01				//EC per Kerbal per second						
+	SupplyAmount = 0.0005		//Supplies consumed per Kerbal per second
+	WasteAmount = 0.0005		//Mulch produced per Kerbal per second
+	NoSupplyEffect = 1			//Effect if a Kerbal has no supplies
+	NoSupplyEffectVets = 1		//Effect if a Kerbal is a vet and has no supplies
+	NoECEffect = 1				//Effect if a Kerbal has no EC
+	NoECEffectVets = 1			//Effect if a Kerbal is a vet and has no EC
+	EVAEffect = 1				//Effect if a Kerbal exceeds EVA time		
+	EVAEffectVets = 1			//Effect if a Kerbal is a vet and exceeds EVA time
+	NoHomeEffect = 0			//Effect if a Kerbal becomes homesick
+	NoHomeEffectVets = 0		//Effect if a Kerbal is a vet and becomes homesick
+	HabMultiplier = 1			//Bonus to hab values (1 = default = 100% of the part's rated value)
+	HomeWorldAltitude = 25000	//Altitude on Kerbin that negative effects are removed
+	BaseHabTime = 0.25	//How long can 1 crew capacity support 1 Kerbal, expressed in Kerbal Months
+	ReplacementPartAmount = 0	//How fast life support equipment and habs 'wears out'
+	HabRange = 150				//How close we need to be to use other vessel's habitation modules and recyclers.
+	EnableRecyclers = true		//Use resource recyclers?  Not the same as resource converteres like greenhouses!
 	VetNames = Jebediah,Valentina,Bill,Bob	
 }
 
@@ -51,7 +51,7 @@ Under these settings a Kerbal,
 * can last 6 hours on EVA (`EVATime`=21,600 seconds / 3,600 seconds per hour)			
 * consumes 1.8 `Supplies` per hour (`SupplyAmount`=. `Supplies` per second * 3,600 seconds per hour), producing the same as `Mulch` (Waste)
 
-Vets or regular Kerbals will turn into Tourists if not taken care of, at least until below 25 km altitude on Kerbin and Habs and Life Support equipment now **do** wear out (`ReplacementParts`=0.000001).
+Vets or regular Kerbals will turn into Tourists if not taken care of, at least until below 25 km altitude on Kerbin and Habs and Life Support equipment does not wear out (`ReplacementParts`=0).
 
 The Life Support settings can be configured from within the game by clicking green box icon from the Launch Complex map screen.
 
