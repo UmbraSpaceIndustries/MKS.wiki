@@ -38,112 +38,112 @@ The resources that can be manufactured are:
 
 ##Chemicals
 
-| Part                                    | Module    | :zap:   | :gear:  | Input            | Output           | Ratio  | 
-|:----------------------------------------|:----------|:-------:|:-------:|:----------------:|:----------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Chemicals | 6,732   | 0.00167 | 6.48 `Minerals`  | 0.2592 `Chemicals` | 4% | 
-| 'Tundra' Industrial Refinery            | Chemicals | 114,192 | 0.14333 | 109.8 `Minerals`   | 4.392 `Chemicals` | 4% |
-| 'Tundra' Recycling Module               | Recycling | 221,760 | 0.14333 | 138.6 `Recyclables`| 27.72 `Chemicals`| 20%<sup>[1](#footnote-1)</sup> |
+| Part                                  | Module  | :zap:        |:gear: | Input            | Output         |Ratio| 
+|:--------------------------------------|:--------|:------------:|:-----:|:----------------:|:--------------:|:---:|
+|'Ranger' Smelt-O-Matic Portable Smelter|Chemicals|6,732 (1.872)  |0.00167|6.48(1.8E-3) `Minerals`    |1.296(3.6E-4) `Chemicals`| 20% | 
+|'Tundra' Industrial Refinery           |Chemicals|114,192 (31.72)|0.14333|109.8(0.0305) `Minerals`   |21.96(6.1E-3) `Chemicals`| 20% |
+|'Tundra' Recycling Module              |Recycling|221,760 (61.60)|0.14333|138.6(0.0385) `Recyclables`|27.72(7.7E-3) `Chemicals`| 20%<sup>[1](#footnote-1)</sup> |
 
 ---
 
 ##ColonySupplies
 | Part                    | Module         | :zap: | :gear:  | Input            | Output           | Ratio  | 
 |:------------------------|:---------------|:-----:|:-------:|:----------------:|:----------------:|:------:|
-| 'Tundra' Assembly Plant | ColonySupplies | 59,400| 0.14333 | 17.82 `Organics` + 5.94 `SpecializedParts` + 5.94 `MaterialKits` | 29.7 `ColonySupplies` | 100% |
+| 'Tundra' Assembly Plant | ColonySupplies |59,400 (16.5)| 0.14333 | 17.82(4.95E-3) `Organics` + 5.94(1.65E-3) `SpecializedParts` + 5.94(1.65E-3) `MaterialKits` | 29.7(8.25E-3) `ColonySupplies` | 100% |
 
 ---
 
 ##ElectricCharge
-| Part                        | Module     | :zap:   | :gear:  | Input              | Output                 | Ratio  | 
-|:----------------------------|:-----------|:-------:|:-------:|:------------------:|:----------------------:|:------:|
-| 'Tundra' Nuclear Fuel Plant | Breeder    | 161,280 | 0.1433  | 144 `DepletedFuel` | 29.7 `EnrichedUranium` | 20.6%  |
-| 'Tundra' Nuclear Fuel Plant | Centrifuge | 161,280 | 0.1433  | 144 `Uraninite`    | 29.7 `EnrichedUranium` | 20.6%  |
+| Part                      | Module   | :zap:         |:gear:| Input                        | Output       | Ratio|
+|:--------------------------|:---------|:-------------:|:----:|:----------------------------:|:------------:|:----:|
+|'Tundra' Nuclear Fuel Plant|Breeder   |161,280 (44.88)|0.144 |146.88(0.0408) `DepletedFuel` |29.7(8.25E-3) `EnrichedUranium` | 20.2%|
+|'Tundra' Nuclear Fuel Plant|Centrifuge|161,280 (44.88)|0.144 |146.88(0.0408) `Uraninite`    |29.7(8.25E-3) `EnrichedUranium` | 20.2%  |
 ---
 
 ## Fertilizer
 
 Intended for initial, small bases as the output is low.  Units are shown per hour.
 
-| Part                                    | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
-|:----------------------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
-| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(G) | 6,336 | 0.00167 | 5.76 `Gypsum`   | 0.58 `Fertilizer` | 10.1% |  
-| 'Ranger' Crush-O-Matic Portable Extractor | Fertilizer(M) | 6,732 | 0.00167 | 6.48 `Minerals` | 0.26 `Fertilizer` | 4.0% |  
-|'Tundra' Agriculture Support Module | Fertilizer(G) | 107,712 | 0.1433 | 108 `Gypsum`   | 9.79 `Fertilizer` | 9.1% |
-|'Tundra' Agriculture Support Module | Fertilizer(G) | 114,192 | 0.1433 | 108 `Minerals` | 4.39 `Fertilizer` | 4.1% |
+| Part                                    | Module      | :zap:         | :gear:| Input           | Output | Ratio |
+|:----------------------------------------|:------------|:-------------:|:-----:|:---------------:|:------:|:-----:|
+|'Ranger' Crush-O-Matic Portable Extractor|Fertilizer(G)|6,336 (1.76)   |2.16E-3|5.76(1.6E-3) `Gypsum`  |2.88(8E-4) `Fertilizer` | 50.% |  
+|'Ranger' Crush-O-Matic Portable Extractor|Fertilizer(M)|6,739 (1.872)  |2.16E-3|6.48(1.8E-3) `Minerals`| 1.296(3.6E-4) `Fertilizer` | 20% |  
+|'Tundra' Agriculture Support Module      |Fertilizer(G)|107,712 (29.92)|0.144  |97.92(0.0272) `Gypsum` | 48.96(0.0136) `Fertilizer` | 50% |
+|'Tundra' Agriculture Support Module      |Fertilizer(M)|114,192 (31.72)|0.144  |109.8(0.0305) `Minerals` | 21.96(6.1E-3) `Fertilizer` | 20% |
 
 ---
 
 ##Machinery
 
-| Part                        | Module    | :zap: | :gear:  | Input            | Output           | Ratio  | 
-|:----------------------------|:----------|:-----:|:-------:|:----------------:|:----------------:|:------:|
-| MKS 'Tundra' Assembly Plant | Machinery | 59,400| 0.14333 | 5.94 `SpecializedParts` + 23.76 `MaterialKits` | 29.7 `Machinery` | 100% |
-| MKS 'Ranger' Workshop       | Machinery | 201,600| 0.18   | 20.16 `SpecializedParts` + 80.64 `MaterialKits` | 100.8 `Machinery` | 100% |
+| Part                  | Module  | :zap:       | :gear:| Input                          | Output           | Ratio | 
+|:----------------------|:--------|:-----------:|:-----:|:------------------------------:|:----------------:|:-----:|
+|'Tundra' Assembly Plant|Machinery|59,400 (16.5)|0.14333| 5.94(1.65E-3) `SpecializedParts` + 23.76(6.6E-3) `MaterialKits` | 29.7(8.25E-3) `Machinery` | 100% |
+|'Ranger' Workshop      |Machinery| 201,600 (56)|0.18   |20.16(5.6E-3) `SpecializedParts` + 80.64(0.0224) `MaterialKits` | 100.8(0.028) `Machinery` | 100% |
 
 ---
 
 ##MaterialKits
 
-| Part                     | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
-|:-------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
-| 'Tundra' Assembly Plant  |MaterialKits| 59,400 | 0.14333 | 11.88 `Metal` + 11.88 `Polymers` + 5.94 `Chemicals` | 29.7 `MaterialKits` | 100% |
-| 'Ranger' Workshop        |MaterialKits| 201,600 | 0.18   | 40.32 `Metal` + 40.32 `Polymers` + 20.16 `Chemicals` | 100.8 `MaterialKits` | 100% |
+| Part                  | Module     | :zap:       | :gear:| Input             | Output           | Ratio  | 
+|:----------------------|:-----------|:-----------:|:-----:|:-----------------:|:----------------:|:------:|
+|'Tundra' Assembly Plant|MaterialKits|59,400 (16.5)|0.14333|11.88(3.3E-3) `Metal` + 11.88(3.3E-3) `Polymers` + 5.94(1.65E-3) `Chemicals` | 29.7(8.25E-3) `MaterialKits` | 100% |
+|'Ranger' Workshop      |MaterialKits|201,600 (56) |0.18   |40.32(0.0112) `Metal` + 40.32(0.0112) `Polymers` + 20.16(5.6E-3) `Chemicals` | 100.8(0.028) `MaterialKits` | 100% |
 
 ---
 
 ##Metal
 
-| Part                                    | Module     | :zap:  | :gear:  | Input             | Output           | Ratio  | 
-|:----------------------------------------|:-----------|:------:|:-------:|:-----------------:|:----------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | 'Metals'   |   6,732| 0.00167 | 6.48 `MetallicOre`| 0.2592 `Metal` | 4% |
-| 'Tundra' Industrial Refinery            | 'Metals'   | 114,192| 0.14333 | 109.8 `MetallicOre`| 4.392 `Metal` | 4% |
-| 'Tundra' Recycling Module               | 'Recycling'| 221,760| 0.14333 | 138.6 `Recyclables` | 27.72 `Metal`| 20%<sup>[1](#footnote-1)</sup> |
+| Part                                   | Module    | :zap:        |:gear: | Input        | Output | Ratio | 
+|:---------------------------------------|:----------|:------------:|:-----:|:-----------------:|:----------------:|:------:|
+| 'Ranger' Smelt-O-Matic Portable Smelter|'Metals'   |6,732 (1.872)  |0.00167|6.48(1.8E-3) `MetallicOre`| 1.296(3.6E-4) `Metal` | 20% |
+| 'Tundra' Industrial Refinery           |'Metals'   |114,192 (31.72)|0.14333|109.8(0.0305) `MetallicOre`| 21.96(6.1E-3) `Metal` | 20% |
+| 'Tundra' Recycling Module              |'Recycling'|221,760 (61.60)|0.14333|138.6(0.0385) `Recyclables` | 27.72(7.7E-3) `Metal`| 20%<sup>[1](#footnote-1)</sup> |
 
 ---
 
 ##Organics
 
-| Part                        | Module         | :zap:  | :gear:  | Input       | Output              | Ratio  | 
-|:----------------------------|:---------------|:------:|:-------:|:-----------:|:-------------------:|:------:|
-|'Duna' Agricultural          | Agriculture(D) | 19,656 | 0.00667 |  9.0 `Dirt` + 9.0 `Water` + 0.72 `Organics` + 0.01833 `Fertilizer` | 0.90 `Organics` | 4.8% |
-|'Duna' Agricultural          | Agriculture(S) | 18,504 | 0.00667 |  8.1 `Substrate` + 8.1 `Water` 0.65 `Organics` + 0.03167 `Fertilizer` | 1.62 `Organics` | 9.6% |
-|'Tundra' Agriculture (2.5m)  | Agriculture(D) | 32,616 | 0.00667 | 14.94 `Dirt` + 14.94 `Water` 1.2 `Organics` + 0.03 `Fertilizer` | 1.94 `Organics` | 6.2% |
-|'Tundra' Agriculture (2.5m)  | Agriculture(S) | 30,852 | 0.00667 | 13.5 `Substrate` + 13.5 `Water` + 1.08 `Organics` + 0.0533 `Fertilizer` | 2.7 `Organics`| 9.6% |
-|'Tundra' Agriculture (3.75m) | Agriculture(D) | 56,556 | 0.02833 | 25.92 `Dirt` + 25.92 `Water` + 2.07 `Organics` + 0.05167 `Fertilizer` | 2.59 `Organics` | 4.8% | 
-|'Tundra' Agriculture (3.75m) | Agriculture(S) | 53,856 | 0.02833 | 23.58 `Substrate` + 23.58 `Water` + 1.89 `Organics` + 0.095 `Fertilizer`  | 4.72 `Organics` | 9.6% |
+| Part                       | Module       | :zap:       |:gear:| Input       | Output              | Ratio  | 
+|:---------------------------|:-------------|:-----------:|:----:|:-----------:|:-------------------:|:------:|
+|'Duna' Agricultural         |Agriculture(S)|18,504 (5.14)|7.2E-3|8.1(2.25E-3) `Substrate` + 8.1(2.25E-3) `Water` 0.648(1.8E-4) `Organics` + 0.0324(9E-6) `Fertilizer` | 1.62(4.5E-4) `Organics` | 9.6% |
+|'Duna' Agricultural         |Agriculture(D)|19,656 (5.46)|7.2E-3|9(2.5E-3) `Dirt` + 9(2.5E-3) `Water` + 0.72(2E-4) `Organics` + 0.018(5E-6) `Fertilizer` | 0.9(2.5E-4) `Organics` | 4.8% |
+|'Tundra' Agriculture (2.5m) |Agriculture(S)|30,852 (8.57)|7.2E-3|13.5(3.75E-3) `Substrate` + 13.5(3.75E-3) `Water` + 1.08(3E-4) `Organics` + 0.054(1.5E-5) `Fertilizer` | 2.7(7.5E-4) `Organics`| 9.6% |
+|'Tundra' Agriculture (2.5m) |Agriculture(D)|32,616 (9.06)|7.2E-3|14.94(4.15E-3) `Dirt` + 14.94(4.15E-3) `Water` 1.2(3.32E-4) `Organics` + 0.03(8.3E-6) `Fertilizer` | 1.494(4.15E-4) `Organics` | 4.8% |
+|'Tundra' Agriculture (3.75m)|Agriculture(S)|53,856 (14.96)|0.0288|23.58(6.55E-3) `Substrate` + 23.58(6.55E-3) `Water` + 1.89(1.31E-3) `Organics` + 0.094(2.62E-5) `Fertilizer`  | 4.72(1.31E-3) `Organics` | 9.6% |
+|'Tundra' Agriculture (3.75m)|Agriculture(D)|56,556 (15.71)|0.0288|25.92(7.2E-3) `Dirt` + 25.92(7.2E-3) `Water` + 2.07(5.76E-4) `Organics` + 0.05167(1.44E-5) `Fertilizer` | 2.59(7.2E-4) `Organics` | 4.8% | 
 
 ---
 
 ##Polymers
-| Part                                    | Module   | :zap:  | :gear:  | Input            | Output          | Ratio  | 
-|:----------------------------------------|:---------|:------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter | Polymer  |  6,732 | 0.00167 | 6.48 `Substrate` | 0.2592 `Polymers` | 4%   |
-| 'Tundra' Industrial Refinery            | Polymers |114,192 | 0.1433  | 109.8 `Substrate`  | 4.392 `Polymers` | 4%   |
-| 'Tundra' Recycling Module               | Recycling|221,760 | 0.1433  |138.6 `Recyclables` | 27.72 `Polymers`| 20%<sup>[1](#footnote-1)</sup>  |
+| Part                                  |Module   | :zap:         |:gear: | Input            | Output       |Ratio| 
+|:--------------------------------------|:--------|:-------------:|:-----:|:----------------:|:------------:|:---:|
+|'Ranger' Smelt-O-Matic Portable Smelter|Polymer  |  6,732 (1.872)|0.00167|6.48(1.8E-3) `Substrate`   |1.296(3.6E-4) `Polymers` | 20%   |
+|'Tundra' Industrial Refinery           |Polymers |114,192 (31.72)|0.1433 |109.8(0.0305) `Substrate`  |21.96(6.1E-3) `Polymers` | 20%   |
+|'Tundra' Recycling Module              |Recycling|221,760 (61.60)|0.1433 |138.6(0.0385) `Recyclables`|27.72(7.7E-3) `Polymers`| 20%<sup>[1](#footnote-1)</sup>  |
 
 ---
 
 ##RefinedExotics
 
-| Part                         | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
-|:-----------------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Tundra' Industrial Refinery |  RefinedExotics | 98,928 | 0.1433  | 16.488 `ExoticMinerals` + 16.488 `RareMetals` + 49.464 `Chemicals` | 16.488 `RefinedExotics`  | 20% |
+| Part                       | Module       | :zap:        |:gear:| Input            | Output                | Ratio |
+|:---------------------------|:-------------|:------------:|:----:|:----------------:|:---------------------:|:-----:|
+|'Tundra' Industrial Refinery|RefinedExotics|98,928 (27.48)|0.1433|16.488(4.58E-3) `ExoticMinerals` + 16.488(4.58E-3) `RareMetals` + 49.464(0.01374) `Chemicals` | 49.464(4.58E-3) `RefinedExotics`  | 20% |
 
 ---
 
 ##Silicon
 
-| Part                         | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
-|:-----------------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Tundra' Industrial Refinery |  Silicon | 114,192 | 0.1433  | 109.8 `Silicate` | 4.392 `Silicon`  | 4% |
+| Part                       | Module| :zap:         |:gear:| Input                  | Output                | Ratio|
+|:---------------------------|:------|:-------------:|:----:|:----------------------:|:---------------------:|:----:|
+|'Tundra' Industrial Refinery|Silicon|114,192 (31.72)|0.1433|109.8(0.0305) `Silicate`|21.96(6.1E-3) `Silicon`| 20%  |
 
 ---
 
 ##SpecializedParts
 
-| Part                   | Module   | :zap:   | :gear:  | Input            | Output          | Ratio  | 
-|:-----------------------|:---------|:-------:|:-------:|:----------------:|:---------------:|:------:|
-|'Tundra' Assembly Plant | SpecializedParts | 81,792 | 0.1433 | 5.112 `RefinedExotics` + 51.12 `Silicon` | 25.56 `SpecializedParts` | 45.45% |
+| Part                  | Module         | :zap:        |:gear:| Input            | Output          | Ratio  | 
+|:----------------------|:---------------|:------------:|:----:|:----------------:|:---------------:|:------:|
+|'Tundra' Assembly Plant|SpecializedParts|81,792 (22.72)|0.1433|5.112(1.42E-3) `RefinedExotics` + 51.12(0.0142) `Silicon` | 25.56(7.1E-3) `SpecializedParts` | 45.45% |
 
 ---
 ##Supplies
@@ -153,11 +153,11 @@ See [Agriponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agro
 ---
 
 ##Water
-| Part                                | Module     | :zap:   | :gear:  | Input            | Output          | Ratio  | 
-|:------------------------------------|:-----------|:-------:|:-------:|:----------------:|:---------------:|:------:|
-| 'Tundra' Agriculture Support Module | Water(Hyd) | 107,712 | 0.1433  | 97.92 `Hydrates`   | 9.792 `Water` | 10% |
-| 'Tundra' Agriculture Support Module | Water(Kar) | 114,192 | 0.1433  | 109.8 `Karbonite`  | 4.392 `Water`    | 4% |
-| 'Tundra' Agriculture Support Module | Water(Ore) | 114,192 | 0.1433  | 109.8 `Ore`        | 4.392 `Water`    | 4% |
+| Part                              | Module   | :zap:         |:gear:| Input                   | Output    | Ratio  |
+|:----------------------------------|:---------|:-------------:|:----:|:-----------------------:|:---------:|:------:|
+|'Tundra' Agriculture Support Module|Water(Hyd)|107,712 (29.92)|0.1433|97.92(0.0272) `Hydrates` |48.96(0.0136) `Water`| 50% |
+|'Tundra' Agriculture Support Module|Water(Kar)|114,192 (31.72)|0.1433|109.8(0.0305) `Karbonite`|21.96(6.1E-3) `Water`| 20% |
+|'Tundra' Agriculture Support Module|Water(Ore)|114,192 (31.72)|0.1433|109.8(0.0305) `Ore`      |21.96(6.1E-3) `Water`| 20% |
 
 ===
 
