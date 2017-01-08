@@ -40,20 +40,22 @@ Med Bays |   |   | X |   |   |   |   |   |   | X |   |
 ###Crew Skills Breakout Table
 This table shows which effect each Skill has:
 
-Function |  Biologist |  Farmer |  Geologist |  Kolonist |  Mechanic |  Medic |  Miner |  Quartermaster |  Technician | Engineer | Pilot | Scientist |  
-:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-AgronomySkill | | X | | | | | | | | | | X | |
-BotanySkill | X | | | | | | | | | | | X | |
-ConverterSkill | | | | | | | | | X | | | | |
+Function |  Biologist |  Farmer |  Geologist |  Kolonist |  Mechanic |  Medic |  Miner |  Quartermaster |  Scout |  Technician | Engineer | Pilot |Scientist |
+:--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
+AgronomySkill | | X | | | | | | | | | | | X |
+BotanySkill | X | | | | | | | | | | | | X |
+ConverterSkill | | | | | | | | | | X | | | |
 DrillSkill | | | | | | | X | | | | | | |
-FundsBoost | | | X | X | X | | X | | X | X | | | |
-GeeForceTolerance | X | X | X | X | X | X | X | X | X | | | | |
-GeologySkill | | | X | | | | | | | X | | | |
-LogisticsSkill | | | | | | | | X | | | X | | |
-MedicalSkill | | | | | | X | | | | | | X | |
+ExplorerSkill | | | | | | | | | X | | | X | |
+FundsBoost | | | X | X | X | | X | | | X | X | | |
+GeeForceTolerance | X | X | X | X | X | X | X | X | X | X | | | |
+GeologySkill | | | X | | | | | | | | X | | |
+LogisticsSkill | | | | | | | | X | | | | X | |
+MedicalSkill | | | | | | X | | | | | | | X |
 RepairSkill | | | | | X | | | | | | | | |
-RepBoost | | X | | X | | X | | X | | | X | | |
-ScienceBoost | X | X | | X | | X | | | | | | X | |
+RepBoost | | X | | X | | X | | X | | | | X | |
+ScienceBoost | X | X | | X | | X | | | | | | | X |
+
 The following descriptions are provided for each skill
 
 ## Pilot
