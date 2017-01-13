@@ -33,6 +33,9 @@ MKS provides CLS-configs for its parts, so Kerbals can move about according to t
 MKS has parts contained within it, in its own style, which provide EPL functionality.  These parts require EPL be installed to function in this way.  However, all EPL parts other than the survey stake and mallet are nonessential to MKS, and can be deleted if the player does not wish to use them.  
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2070167&viewfull=1#post2070167): "you can kill all parts other than the survey stake and mallet"
 
+## [Community Tech Tree](http://forum.kerbalspaceprogram.com/index.php?/topic/90530-122-community-tech-tree-dec-31-122-update/)
+All the parts in the USI catalog have .cfg's for placement in advanced nodes on the CTT. Community Tech Tree expands the stock tech tree to provide more of a challenge in career games, making it take thousands more science points to "max out". This mod is recommended for more dedicated players as it'll put a lot of the parts a little further out of reach in the early stages of a new career.
+
 ##Kerbal Attachment System [(KAS)](http://forum.kerbalspaceprogram.com/index.php?/topic/83468-112-kerbal-attachment-system-kas-057/), Kerbal Inventory System [(KIS)](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/), & [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-11-ose-workshop-kis-addon-v0130-20160426/)
 These are three mods that build off of each other in order.  All MKS parts are encouraged to be used with KAS to assemble a base on-site, and you can't use Kerbitrail FlexOTube without it.  KIS allows you to pack those parts into shipping Kontainers provided with MKS, and even move MKS modules around!  Finally, OSE Workshop allows you to build parts on-site with MKS workshops and resource chains.  All three are highly recommended for a full base-building experience! 
 
