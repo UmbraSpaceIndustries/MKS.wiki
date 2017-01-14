@@ -8,7 +8,7 @@ This section shows a high-level conversion chart and a list of all the used reso
 ## <a name="conversion" />Resource Conversion Flowcharts
 Resource conversion is accomplished through a variety of modules. Details of each module can be found on the respective pages. 
 
-A mathematical representation of all converters is currently maintained off-site [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing).
+A mathematical representation of all converters is currently maintained off-site [here](https://docs.google.com/spreadsheets/d/1CBh6OPvjKjI6SW3rmLt14mUWgv9FEbdCsMQ7PTXK7XU/edit?usp=sharing), with an updated version [here](https://docs.google.com/spreadsheets/d/1KghfmfgIc2bURmkQ9DLpgGml84yyWuO3eDQZRqb8YHY/edit?usp=sharing).
 
 _[click here for full size chart](http://i.imgur.com/YYDXetX.png)_
 
