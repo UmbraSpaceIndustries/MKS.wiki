@@ -2,7 +2,7 @@
 
 ## Duna-Class Dropship
 
-[Craft File](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/CraftFiles/Duna%20Drop-Ship.craft)
+[Craft File](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/MKSWikiPics/CraftFiles/Duna%20Drop-Ship.zip)
 
 ### As Landed
 
