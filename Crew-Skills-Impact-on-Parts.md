@@ -1,6 +1,6 @@
 _Last updated for of MKS 0.50.9_
 
-MKS uses the three stock skills to enhance the KS parts.  In addition, it introduces nine new skills.  Altogether, there are twelve available skills for astronauts:
+MKS uses the three stock skills to enhance the KS parts.  In addition, it introduces ten new skills.  Altogether, there are thirteen available skills for astronauts:
 
 * [Pilot](#pilot)
 * [Engineer](#engineer)
@@ -14,24 +14,26 @@ MKS uses the three stock skills to enhance the KS parts.  In addition, it introd
 * [Farmer](#farmer)
 * [Medic](#medic)
 * [Quartermaster](#quartermaster)
+* [Scout](#scout)
 
 ###Crew Skills To Function Table
 This table relates the skills to the different functions as [spelled out by RoverDude](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&do=findComment&comment=2892238)
 
 <a name="skills-to-function-table">
 
-Function | Pilot | Engineer | Scientist | Miner | Technician | Mechanic | Biologist | Geologist | Farmer | Medic | Quartermaster |
-:--------|:-----:|:--------:|:---------:|:-----:|:----------:|:--------:|:---------:|:---------:|:------:|:-----:|:-------------:|
-Warehousing          | X |   |   |   |   |   |   |   |   |   | X |
-Planetary Logistics  | X |   |   |   |   |   |   |   |   |   | X |
-Drilling             |   | X |   | X |   |   |   |   |   |   |   |
-Sifters              |   | X |   |   |   |   |   | X |   |   |   |
-Non-life support converters<sup>[2](#note2)</sup>|   | X |   |   | X |   |   |   |   |   |   |
-Greenhouses<sup>[3](#note3)</sup>|   |   | X |   |   |   | X |   |   |   |   |
-Agriculture modules <sup>[4](#note4)</sup> |   |   | X |   |   |   |   |   | X |   |   |
-Repair stuff and attach stuff with KAS |   | X |   |   |   | X |   |   |   |   |   |
-Disassembly and EVA refueling |   | X |   |   |   |   |   |   |   |   |   |
-Med Bays |   |   | X |   |   |   |   |   |   | X |   |
+Function | Pilot | Engineer | Scientist | Miner | Technician | Mechanic | Biologist | Geologist | Farmer | Medic | Quartermaster | Scout |
+:--------|:-----:|:--------:|:---------:|:-----:|:----------:|:--------:|:---------:|:---------:|:------:|:-----:|:-------------:|:-----:|
+Warehousing          | X |   |   |   |   |   |   |   |   |   | X |   |
+Planetary Logistics  | X |   |   |   |   |   |   |   |   |   | X |   |
+Drilling             |   | X |   | X |   |   |   |   |   |   |   |   |
+Sifters              |   | X |   |   |   |   |   | X |   |   |   |   |
+Non-life support converters<sup>[2](#note2)</sup>|   | X |   |   | X |   |   |   |   |   |   |   |
+Greenhouses<sup>[3](#note3)</sup>|   |   | X |   |   |   | X |   |   |   |   |   |
+Agriculture modules <sup>[4](#note4)</sup> |   |   | X |   |   |   |   |   | X |   |   |   |
+Repair stuff and attach stuff with KAS |   | X |   |   |   | X |   |   |   |   |   |   |
+Disassembly and EVA refueling |   | X |   |   |   |   |   |   |   |   |   |   |
+Med Bays |   |   | X |   |   |   |   |   |   | X |   |   |
+Hab/Home Timer Immunity | X |   |   |   |   |   |   |   |   |   |   | X |
 
 >Anyone can do EVA assembly (it's like IKEA).
 
@@ -126,6 +128,10 @@ The following descriptions are provided for each skill
 ## Quartermaster
 
 >Quartermasters specialize in planet-wide logistics, and also contribute to Kolonization research.
+
+## Scout
+
+>Scouts do not get homesick and are immune to habitation effects. Good for long-range missions in cramped environments.
 
 ##### Notes
 _<a name="note1"><sup>1</sup> These bonuses are scaled by the ScienceSkill and DrillSkill attributes and thus increase with kerbal experience._
