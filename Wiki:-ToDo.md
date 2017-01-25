@@ -1,4 +1,4 @@
-#Wiki: To-Do Page
+#Wiki (To-Do Page)
 This page serves to organize, assign, and prioritize the writing of the wiki itself.  If you came here for info on the mod, turn away and look elsewhere!
 
 * Pages To Create
