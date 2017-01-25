@@ -3,6 +3,16 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
 
 <!-- Note to editors: Links may be defined as 'references', with the full URL elsewhere - in this case at the end of the article. -->
 
+# Parts (Konstruction)
+
+Umbra Space Industries introduces it's yellowest venture yet Konstruction! Konstruction adds new parts and game mechanics to KSP centered around base and orbital construction!
+
+Weldable, configurable construction ports, with auto-rotation and configurable parameters on the fly. Once connected, these can be removed, resulting in a permanent joint between the parent parts of the two ports.
+
+Design your assembly in the VAB, cut it up and add construction ports, reassemble in-situ.
+
+Great for large bases and stations, or building larger vessels in orbit!
+
    * [Construction Ports](#clamp-o-tron-construction-ports)
       * [Construction Port Jr.](#construction-port-jr)
       * [Construction Port](#construction-port-regular)
@@ -27,16 +37,6 @@ _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspac
       * [Mini Wheel](#pal-mini-wheel)
    * [Cradles](#cradle-25m--375m)
 
-# Parts: Konstruction
-
-Umbra Space Industries introduces it's yellowest venture yet Konstruction! Konstruction adds new parts and game mechanics to KSP centered around base and orbital construction!
-
-Weldable, configurable construction ports, with auto-rotation and configurable parameters on the fly. Once connected, these can be removed, resulting in a permanent joint between the parent parts of the two ports.
-
-Design your assembly in the VAB, cut it up and add construction ports, reassemble in-situ.
-
-Great for large bases and stations, or building larger vessels in orbit!
-
 ## Clamp-O-Tron Construction Ports
 
 | Part | Description | Cost | Mass |
@@ -45,7 +45,7 @@ Great for large bases and stations, or building larger vessels in orbit!
 | <a name="construction-port-regular"> ![Clamp-O-Tron Construction Port](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port2.png)  | **Clamp-O-Tron Construction Port** - Variants of the popular Clamp-O-Tron Docking Ports that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 280 | 0.05 |
 | <a name="construction-port-sr"> ![Clamp-O-Tron Construction Port sr.](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port3.png)  | **Clamp-O-Tron Construction Port Sr.** - Variants of the popular Clamp-O-Tron Docking Ports Sr. that can be compressed for construction, and will snap to 90 degree angles. Dock cannot engage with regular Clamp-O-Tron Docking Ports. | 980 | 0.2 |
 
-See [[Functions: Konstruction]] for more information.
+See [[Functions (Konstruction)]] for more information.
 
 ## PAL Part Movers
 
