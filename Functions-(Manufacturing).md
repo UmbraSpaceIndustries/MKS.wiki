@@ -148,7 +148,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ---
 ##Supplies
 
-See [Agriponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agroponics) and [Cultivate](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#cultivate) in USI-LS
+See [Agroponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agroponics) and [Cultivate](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#cultivate) in USI-LS
 
 ---
 
