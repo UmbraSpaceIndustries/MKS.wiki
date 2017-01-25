@@ -33,9 +33,9 @@ For more information, see [Life Support](https://github.com/BobPalmer/USI-LS/wik
 ## <a name="parts">Part Series
 
 There are three classes of kolonization parts.  Each has its purpose in the building of your kolony.
-* The smaller [[Ranger series | Parts: Ranger Series]] is intended as the simplest way to deploy the basic modules.  They sacrfice small size with the need to deploy large Material Kits.  The parts also have a lower efficiency rate than the other two classes.
-* The middle [[Duna series | Parts: Duna Series]] offers better performance based on standardized lander configurations.  They can use the Ranger modules either as direct support or as enhancers.
-* The [[Tundra series | Parts: Tundra series]], the largest of the three, has both 2.5 and 3.75 form factor that serves well as either a landed or orbital base.
+* The smaller [[Ranger series | Parts (Ranger Series)]] is intended as the simplest way to deploy the basic modules.  They sacrfice small size with the need to deploy large Material Kits.  The parts also have a lower efficiency rate than the other two classes.
+* The middle [[Duna series | Parts (Duna Series)]] offers better performance based on standardized lander configurations.  They can use the Ranger modules either as direct support or as enhancers.
+* The [[Tundra series | Parts (Tundra series)]], the largest of the three, has both 2.5 and 3.75 form factor that serves well as either a landed or orbital base.
 
 For more information, see the [[Parts]] page.
 
@@ -52,7 +52,7 @@ MKS introduces two other primary resource conversions.  First, everything that d
 
 Beginning bases can normally service for quite some time on shipped in resources.  Each Kerbal requires 10.8 `Supplies` per 6-hour Kerbin-day. A single Mini-Pak will hold over 9 days worth of Supplies (100 / 10.8), and a single 1.25 flat tank hold enough for over 46 (500 / 10.8) days.  However, as you move further out and shipping becomes less convenient, you'll need to start producing your consumables.
 
-For more information, see [[Functions: Manufacturing]].
+For more information, see [[Functions (Manufacturing)]].
 
 ###Agroponics vs Agriculture
 When evaluating how you'll produce Supplies, there are three paths:
@@ -69,7 +69,7 @@ MKS provides a means of transporting resources around without having to have par
 
 Resources are only pulled when necessary by a part that is performing an operation.  The resources are pulled in bulk when required, instead of of trickling in.
 
-See [[Functions: Logistics]] for more information.
+See [[Functions (Logistics)]] for more information.
 
 ###Landed vs Orbital
 Orbital stations can be created from any of the MKS parts, but the Tundra parts are especially designed for that task, as well as the Expandable Habitats.  By design, orbital stations can never be 100% self sufficient as they have no source of resources.  They also cannot participate in Planetary Logistics, at least not yet.
@@ -90,7 +90,7 @@ RoverDude provided the following synopsis on the [forum](http://forum.kerbalspac
 
 >Your simplest conversion is a basic reclamation system / biological filter / algae tank.  Take your waste output, recycle it with a bit of fertilizer to grow new stuff.  Easy peasy.  (that is, 10kg of supplies become 10kg of mulch.  10kg of mulch plus 1kg of Fertilizer becomes 11t of supplies.  So as long as you have fertilizer to feed back into the equation, you can keep the algae tanks filled indefinitely.
 
->Cultivation (i.e. making a much larger growth of simple foods - algae, etc.).  Takes some medium (Substrate or Dirt), Water, and Fertizer to make more supplies than you could make purely by recycling mulch.
+>Cultivation (i.e. making a much larger growth of simple foods - algae, etc.).  Takes some medium (Substrate or Dirt), Water, and Fertilizer to make more supplies than you could make purely by recycling mulch.
 
 >The next step up beyond that would be complex plants and simple edible animals (fish, etc.).  NASA has toyed with this as well.  This is covered under Organics in MKS.  And for this you need everything for cultivation (just a lot more of it) plus a starting stock of Organics.  There are more steps to prepare them (i.e. having a pig is nice, but it takes more work to turn it into wrapped packages of bacon and pork chops), but that's the basics.
 
