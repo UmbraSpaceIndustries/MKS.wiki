@@ -1,9 +1,7 @@
-_**This data is as of USI-LS 0.5.4**_
----
+_This data is as of USI-LS 0.5.4_
 ---
 ## Life Support in USI Kolonization System (UKS)
 As of KSP 1.1 and UKS 0.30.0 [USI-LS] (https://github.com/BobPalmer/USI-LS/wiki) is the new default life support system for UKS.  TAC-LS is not yet fully supported by UKS; contributions to creating the TAC-LS configurations would be appreciated.
-
 
 * [USI Life Support](#usi-ls)
     * [LS Parts](#ls-parts)
@@ -53,9 +51,9 @@ Kerbals can go 90 hours without :green_apple:`Supplies` without incident. After 
 * Fertilizer Tank (3.75): 15,000 :pouch:`Fertilizer`, inline mount
 
 There are three Nom-O-Matic Greenhouses that use the recipe: :green_apple:`Supplies` = :poop:`Mulch` + :zap:`ElectricCharge` + :pouch:`Fertilizer`.
-* [[Nom-O-Matic 5000 Greenhouse|Parts: USI LS#greenhouse]]
-* [[Nom-O-Matic 25000 Greenhouse|Parts: USI LS#greenhouse]]
-* [[Nom-O-Matic 25000-I Greenhouse (Inline)|Parts: USI LS#greenhouse]]
+* [[Nom-O-Matic 5000 Greenhouse|Parts (USI LS)#greenhouse]]
+* [[Nom-O-Matic 25000 Greenhouse|Parts (USI LS)#greenhouse]]
+* [[Nom-O-Matic 25000-I Greenhouse (Inline)|Parts (USI LS)#greenhouse]]
 
 **Quick Reference for how many days supplies will support a single Kerbal**
 
@@ -71,10 +69,10 @@ Recyclers reduce the need for supplies by assuming that your Kerbals will use th
 
 USI-LS Recyclers
 
-| Part                                                      | Recycler % | Crew Affected |
-|:----------------------------------------------------------|:----------:|:-------------:|
-| [[USI-LS RT-500 Recycling Module|Parts: USI LS#recycler]] | 60%        | 1             |
-| USI-LS RT-5000 Recycling Module                           | 79%        | 3             | 
+| Part                                                       | Recycler % | Crew Affected |
+|:-----------------------------------------------------------|:----------:|:-------------:|
+| [[USI-LS RT-500 Recycling Module|Parts (USI LS)#recycler]] | 60%        | 1             |
+| USI-LS RT-5000 Recycling Module                            | 79%        | 3             | 
 
 MKS Recyclers
 
