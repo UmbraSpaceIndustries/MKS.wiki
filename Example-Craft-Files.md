@@ -28,7 +28,7 @@ Remember to retract the landing stabilizers *before* you deploy the Ranger modul
 
 You will definitely want a hab module, a workshop, or some other airlock module at ground level, so there is a hatch to enter from.  Note that the Agricultural module does *not* have a hatch!
 
-The Emergency Shelter can be easily swapped for a [Ranger Habitation](https://github.com/BobPalmer/MKS/wiki/Parts%3A-Ranger-Series#mks-ranger-habitation) unit - but this will require additional MaterialKits to deploy; more than can easily be landed with this design, so you’ll have to remember to send them down separately.  (But note the trick with the flex-o-tube won't work with the ranger habitation module.)
+The Emergency Shelter can be easily swapped for a [[Ranger Habitation | Parts (Ranger Series)#mks-ranger-habitation]] unit - but this will require additional MaterialKits to deploy; more than can easily be landed with this design, so you’ll have to remember to send them down separately.  (But note the trick with the flex-o-tube won't work with the ranger habitation module.)
 
 If you aren’t using the design to *start* a colony, consider using the Scout Landing Pod instead of the Karibou Multi-hub - it’ll simplify the landing leg setup, and fit slightly better, at the expense of not having as much storage space.  Or just land the Duna module directly.  It's also possible to use one of the Tundra hubs as a landing module, if you want.
 
