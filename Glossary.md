@@ -8,8 +8,6 @@ The USI Kolonization Systems mod introduces many new terms and abbreviations tha
 
 **MKS**: Modular Kolonization Systems. This mod!  
 
-**OKS**: Orbital Kolonization Systems. This once referred to MKS (then UKS) parts that were designed for orbital use. The name was retired with the introduction of the Tundra series of parts (which replaced the OKS ones).  
-
 **Recycler**: In USI-LS, a part which can reduce the rate at which Kerbals consume supplies.
 
 **USI**: Umbra Space Industries. the corporation under which RoverDude publishes many of his mods.  
