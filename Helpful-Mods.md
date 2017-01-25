@@ -21,12 +21,11 @@ UKS supports [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic
 
 ##<a name="rovers">Rovers
 RoverDude has two rover series:
-* the smallest Akita is part of the [[Konstruction | Parts: Konstruction]] mod
-* the mid size [Malemute](http://forum.kerbalspaceprogram.com/index.php?/topic/139668-12-the-malemute-rover-020/) provides a readily shipable, enclosed vehicle that can carry several Kerbals and supplies.
+* the smallest Akita is part of the [[Konstruction | Parts (Konstruction)]] mod
+* the mid size [Malemute](http://forum.kerbalspaceprogram.com/index.php?/topic/139668-12-the-malemute-rover-020/) provides a readily shippable, enclosed vehicle that can carry several Kerbals and supplies.
 
-_**Note that as of 0.50.8, the [[Karibou | Parts: Karibou]] is included with MKS and not a separate mod.**_
+_**Note that as of 0.50.8, the [[Karibou | Parts (Karibou)]] is included with MKS and not a separate mod.**_
 
 ##Easy Vessel Switch
 
 Stock game doesn't offer consistent model of the camera positioning when active vessel is switched. [Easy Vessel Switch (EVS)](http://forum.kerbalspaceprogram.com/index.php?/topic/141180-12-easy-vessel-switch-evs-v120/&page=1) does. Now, your camera won't jump randomly as you switch between the vessels and you can switch to any vessel in your view by Alt + clicking on it.
-
