@@ -1,7 +1,6 @@
 # USI Life Support: To Feed and Grow!
 _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0 and [USI-LS](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-12-usi-life-support-050/) 0.5.0.  Please note that these parts are explicitly *NOT* bundled with UKS.  However, they are heavily used by UKS players, and thus are included here for completeness.  More details at the [USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)_
 
-
 * [Overview](#overview)
 * [Storage](#storage)
 * [Nom-O-Matics](#nom-o-matics)
