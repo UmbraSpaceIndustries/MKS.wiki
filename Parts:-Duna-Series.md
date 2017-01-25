@@ -1,7 +1,7 @@
-# Parts: Duna Series
+# Parts (Duna Series)
 _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0_
 
-The Duna series represents the middle-sized units of the three series.  The Duna elements are designed to be augmented by the [[Ranger Series | Parts: Ranger Series]] inflatables.  In appearance, they are equivalent to the old MK-II elements.
+The Duna series represents the middle-sized units of the three series.  The Duna elements are designed to be augmented by the [[Ranger Series | Parts (Ranger Series)]] inflatables.  In appearance, they are equivalent to the old MK-II elements.
 
 There are seven modules in this series:  
 1. [Agriculture](#mks-duna-agriculture-module)  
