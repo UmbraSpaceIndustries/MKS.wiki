@@ -1,6 +1,6 @@
 # Konstruction
 
-The Konstruction mod adds several pieces that facilitate moving the larger MKS parts around.  A list of all the parts can be found [[here | Parts: Konstruction]].
+The Konstruction mod adds several pieces that facilitate moving the larger MKS parts around.  A list of all the parts can be found [[here | Parts (Konstruction)]].
 
 Konstruction introduces some key components:
 * [Servos & Magnets](#servos--magnets) are similar to items provided by [Infernal Robotics](https://github.com/MagicSmokeIndustries/InfernalRobotics) but are solely implemented in MKS.  They have their own interface that allows very detailed configuration and manipulation.
