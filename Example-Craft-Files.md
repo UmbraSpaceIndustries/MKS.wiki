@@ -85,3 +85,26 @@ There are several places where there are options on which Ranger module to insta
 ### Parts
 
 Stock, KAS, and MKS for the main rover, the Akita uses some parts from USI's Sounding Rockets, though they could be removed or replaced with Stock versions.  (Notably there is a probe core on the side of the Akita - this allows remote control, but also causes battery drain.  Removing it would allow the Akita to be parked without needing a charge cord.)
+
+### Active Resource Harvester
+
+[Craft File](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/MKSWikiPics/CraftFiles/Active%20Resource%20Harvester.zip)
+
+![harvest](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/CraftImages/ActiveResourceHarvester.png)
+
+### Deployment Notes
+
+Karibou configurable Kontainers so that we can choose from any of the MKS resources to sift from the resource lode. We can also use ‘Local Logistics’ to push resources to a nearby base up to 2km.
+The microwave power receiver to provide wireless power transfer from nearby bases up to 2km.
+The Karibou VTOL engines allow us to ‘bunny hop’ between lodes.
+The Karibou Rover Cab extends our Logistics range to 2km.
+The ‘Ranger’ Sifter allows us to convert the resource lode.
+The Docking Claw on the rear to allow us to grapple the lode. You can also use KIS pipes or FlexOTubes.
+
+### Lode Mover
+
+[Craft File](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/MKSWikiPics/CraftFiles/Lode%20Collector.zip)
+
+![lodemover](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/CraftImages/LodeMover.png)
+
+Here is an example of a craft to move far away lodes closer to a base.
