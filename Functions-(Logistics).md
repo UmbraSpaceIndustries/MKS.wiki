@@ -7,12 +7,11 @@ An illustrated version of the below guide is [also available online](http://i.im
 In MKS, Logistics is the process of moving things from one vessel (the Warehouse) to another (the Consumer).  This can happen via many different methods each with their own ranges and requirements, but all logistics use the same basic mechanism.  Regardless of the specific method's range, a few things must be true.  The Consumer must have the LogisticsConsumer module, the Warehouse must have the ResourceWarehouse module, and they must be within range.  **Consumers will also only request resources if they are below 50%**, will never request more than 10% of their capacity at a time, will never request Machinery, and will only request EC if they are hooked up into a proper Power Coupling/Distribution network.
 
 ## Scavenging (150m)
-
-![ScavangeDiag](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/diagrams/scavanging.png)
-
-When a vessel is short on stuff, the Kerbals can grab what they need from nearby vessels and debris.
-
-Example: If your base is running out of life support, just drop a box of stuff nearby, and it will automatically be transferred into your ship as necessary!
+![](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/Scavenging%201.png)
+![](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/Scavenging%202.png)
+![](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/Scavenging%203.png)
+![](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/Scavenging%204.png)
+![](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/Scavenging%205.png)
 
 ## Resource Distribution (2 km)
 
