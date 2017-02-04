@@ -121,3 +121,5 @@ The Docking Claw on the rear to allow us to grapple the lode. You can also use K
 ![lodemover](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/CraftImages/LodeMover.png)
 
 Here is an example of a craft to move far away lodes closer to a base.
+
+Note: To grab a lode in a way that you're able to lift it off ground, you can raise the rear wheels before the klaw connects (using the Gear action group; it is only set up for the rear wheels), and then lift it back up by lowering the wheels again. Alternatively you can try lowering the legs after grabbing it, unlock the klaw pivot and try to move the pivot, and then lock it again so that the lode can be lifted by the wheels.
