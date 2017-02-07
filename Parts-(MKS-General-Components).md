@@ -10,7 +10,7 @@ There are many modules that support MKS that are not part of the Ranger, Duna, o
 ===
 
 ## Drills
-Drills are tools used to extract resources from a planetary body (planet, moon, or asteroid) for storage or processing.  They come in multiple sizes and support extraction of different resources.  Drills also support one or more [[Converters]] modules.  These can be configured so the frill processes a single resource at full efficiency or distributes the efficiency across multiple resources.
+Drills are tools used to extract resources from a planetary body (planet, moon, or asteroid) for storage or processing.  They come in multiple sizes and support extraction of different resources.  Drills also support one or more [[Converters]] modules.  These can be configured so the drill processes a single resource at full efficiency or distributes the efficiency across multiple resources.
 
 | Part | Cost | Mass (T) | Modules | Description |
 |:----:|:----:|:--------:|:-------:|:------------|
