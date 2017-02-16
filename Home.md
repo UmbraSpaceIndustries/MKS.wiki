@@ -34,6 +34,7 @@ You've made the right choice in coming here for information!  This wiki will hel
  * [[Konstruction | Functions (Konstruction)]]
 * [[Crew Skills Impact on Parts]]
 * [[Base Construction]]
+* [[The Kolonization Dashboard]]
 * [[Tutorials]]
 * [[Configuration]] - An explanation of the USI-LS and MKS configuration files
 * [[Helpful Mods]] - Other mods that are helpful for using MKS
