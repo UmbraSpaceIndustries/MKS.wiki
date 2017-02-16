@@ -1,4 +1,4 @@
-You can access the Kolonization Dashboard by pressing either ![Kolony Button](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/kolonybutton.png)
+You can access the Kolonization Dashboard by pressing either the ![Kolony Button](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/kolonybutton.png) button on the stock tool bar or ??? if you use Blizzy's Toolbar.
 
 From here you can monitor your Kolony Statistics, Local Logistics, Planetary Logistics & Recruit Kolonists.
 
