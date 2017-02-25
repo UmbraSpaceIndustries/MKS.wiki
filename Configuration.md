@@ -73,12 +73,12 @@ The easiest way of disabling Habitation, is to simply make it so that there are 
 ```
      KOLONIZATION_SETTINGS
      {
-     	OrbitMultiplier = .1          \\ Relative rate for research aboard orbital kolonies compared to surface
+     	OrbitMultiplier = 0.0         \\ Relative rate for research aboard orbital kolonies compared to surface
      	EfficiencyMultiplier = 10000  \\ The square root of how much research must be done to provide a 100% boost
      	MinBaseBonus = 0.0            \\ Safeguard to make sure you don't harm yourself
      	StartingBaseBonus = 1.0       \\ A new base on a newly kolonized planet has this
      	ScienceMultiplier =  0.000005 \\ Botany researched per second per scientist, yields Science
      	RepMultiplier =  0.00001      \\ Kolonization researched per second per Pilot, yields Reputation
-     	FundsMultiplier = 0.25        \\ Geology researched per second per Engineer, yields Funds
+     	FundsMultiplier = 0.15        \\ Geology researched per second per Engineer, yields Funds
      }
 ```
