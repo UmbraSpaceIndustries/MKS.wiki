@@ -1,4 +1,4 @@
-# Configuration (Updated for 0.50.9.0)
+# Configuration (As of 0.50.17.0)
 
 There are two configuration files which control USI's settings, one for USI-LS and one for MKS Kolonization.  If you have both a Life Support Mod and the full MKS installed you will have two configuration files.
 
