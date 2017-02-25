@@ -1,4 +1,4 @@
-_Last updated for of MKS 0.50.9_
+_Current for MKS 0.50.17.0_
 
 MKS uses the three stock skills to enhance the KS parts.  In addition, it introduces ten new skills.  Altogether, there are thirteen available skills for astronauts:
 
