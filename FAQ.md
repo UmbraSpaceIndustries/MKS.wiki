@@ -32,6 +32,8 @@ _Q. Is there a chart that shows the processes for converting resources?_
 
 A. The [[Resources]] page has the [Resources Flowcharts | Resources#resource-conversion-flowcharts]] which includes a [graphical flow chart](https://github.com/BobPalmer/MKS/wiki/Resources#resource-conversion-flowcharts) showing all conversions as well as a link to a [slide show](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/pub?start=false&loop=true&delayms=3000) showing the individual conversion processes and parts that are involved.
 
+For tables showing which resources are required to make another one, look at [[Functions (Manufacturing)]].
+
 ##Changing Converters
 
 _Q. I see an option to change a converter for a module that says "B1 Cultivate(S)=>Cultivate(D)". What exactly does that mean?_
