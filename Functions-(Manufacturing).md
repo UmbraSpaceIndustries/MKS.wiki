@@ -89,9 +89,9 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                           | Module         | :zap:       |:gear:| Input             | Output     | Ratio | 
 |:-------------------------------|:---------------|:-----------:|:----:|:-----------------:|:----------:|:-----:|
-|Material Processing Unit (1.25m)|'LiquidFuel'|5,616 (1.56) |1.8E-6|4.68(1.3E-3) `Ore` |9.36(2.6E-3) `LiquidFuel`|200%<sup>[2](#footnote-2)</sup>|
-|Material Processing Unit (2.5m) |'LiquidFuel'|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `LiquidFuel`|200%<sup>[2](#footnote-2)</sup>|
-|Material Processing Unit (3.75m)|'LiquidFuel'|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `LiquidFuel`|200%<sup>[1](#footnote-2)</sup>2|
+|Material Processing Unit (1.25m)|LiquidFuel|5,616 (1.56) |1.8E-6|4.68(1.3E-3) `Ore` |9.36(2.6E-3) `LiquidFuel`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (2.5m) |LiquidFuel|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `LiquidFuel`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (3.75m)|LiquidFuel|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `LiquidFuel`|200%<sup>[1](#footnote-2)</sup>2|
 
 ---
 
@@ -115,14 +115,14 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 ##Metal
 
-| Part                                   | Module    | :zap:        |:gear: | Input        | Output | Ratio | 
-|:---------------------------------------|:----------|:------------:|:-----:|:-----------------:|:----------------:|:------:|
-| 'Ranger' Smelt-O-Matic Portable Smelter|'Metals'   |6,732 (1.872)  |0.00167|6.48(1.8E-3) `MetallicOre`| 1.296(3.6E-4) `Metal` | 20% |
-| 'Tundra' Industrial Refinery           |'Metals'   |114,192 (31.72)|0.14333|109.8(0.0305) `MetallicOre`| 21.96(6.1E-3) `Metal` | 20% |
-| 'Tundra' Recycling Module              |'Recycling'|221,760 (61.60)|0.14333|138.6(0.0385) `Recyclables` | 27.72(7.7E-3) `Metal`| 20%<sup>[1](#footnote-1)</sup> |
-|Material Processing Unit (1.25m)        |'Metals'|5,616 (1.56)   |1.8E-6|4.68(1.3E-3) `MetallicOre`   |0.936(2.6E-4) `Metal`| 20% |
-|Material Processing Unit (2.5m)         |'Metals'|20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `MetallicOre`  |3.384(9.4E-4) `Metal`| 20% |
-|Material Processing Unit (3.75m)        |'Metals'|43,200 (12)    |4E-5|36(0.01) `MetallicOre`  |7.2(2E-3) `Metal`| 20% |
+| Part                                   | Module  | :zap:        |:gear: | Input        | Output | Ratio | 
+|:---------------------------------------|:--------|:------------:|:-----:|:-----------------:|:----------------:|:------:|
+| 'Ranger' Smelt-O-Matic Portable Smelter|Metals   |6,732 (1.872) |0.00167|6.48(1.8E-3) `MetallicOre`| 1.296(3.6E-4) `Metal` | 20% |
+| 'Tundra' Industrial Refinery           |Metals   |114,192 (31.72)|0.14333|109.8(0.0305) `MetallicOre`| 21.96(6.1E-3) `Metal` | 20% |
+| 'Tundra' Recycling Module              |Recycling|221,760 (61.60)|0.14333|138.6(0.0385) `Recyclables` | 27.72(7.7E-3) `Metal`| 20%<sup>[1](#footnote-1)</sup> |
+|Material Processing Unit (1.25m)        |Metals   |5,616 (1.56)   |1.8E-6|4.68(1.3E-3) `MetallicOre`   |0.936(2.6E-4) `Metal`| 20% |
+|Material Processing Unit (2.5m)         |Metals   |20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `MetallicOre`  |3.384(9.4E-4) `Metal`| 20% |
+|Material Processing Unit (3.75m)        |Metals   |43,200 (12)    |4E-5|36(0.01) `MetallicOre`  |7.2(2E-3) `Metal`| 20% |
 
 ---
 
@@ -130,9 +130,9 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                           | Module         | :zap:       |:gear:| Input             | Output     | Ratio | 
 |:-------------------------------|:---------------|:-----------:|:----:|:-----------------:|:----------:|:-----:|
-|Material Processing Unit (1.25m)|'MonoPropellant'|5,616 (1.56) |1.8E-6|4.68(1.3E-3) `Ore` |9.36(2.6E-3) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
-|Material Processing Unit (2.5m) |'MonoPropellant'|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
-|Material Processing Unit (3.75m)|'MonoPropellant'|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (1.25m)|MonoPropellant|5,616 (1.56) |1.8E-6|4.68(1.3E-3) `Ore` |9.36(2.6E-3) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (2.5m) |MonoPropellant|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (3.75m)|MonoPropellant|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
 
 ---
 
@@ -210,5 +210,7 @@ See [Agroponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agro
 
 ###Footnotes
 <a name="footnote-1"><sup>1</sup> The output efficiency is actually 60% as the Recycling Module  produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time 
-<a name="footnote-2"><sup>2</sup> Weight wise the output efficiency is actually 100% as Ore weighs twice as much as LiquidFuuel, Monoprop and Oxidizer 
+
+<a name="footnote-2"><sup>2</sup> Weight wise the output efficiency is actually 100% as Ore weighs twice as much as LiquidFuel, Monoprop or Oxidizer 
+
 <a name="footnote-3"><sup>3</sup> This will probably be fixed in the next release 
