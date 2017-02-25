@@ -23,10 +23,13 @@ The resources that can be manufactured are:
 * [ColonySupplies](#colonysupplies)
 * [ElectricCharge](#electriccharge)
 * [Fertilizer](#fertilizer)
+* [LiquidFuel](#liquidfuel)
 * [Machinery](#machinery)
-* [Metal](#metal)
 * [MaterialKits](#materialkits)
+* [Metal](#metal)
+* [MonoPropellant](#monopropellant)
 * [Organics](#organics)
+* [Oxidizer](#oxidizer)
 * [Polymers](#polymers)
 * [RefinedExotics](#refinedexotics)
 * [Silicon](#silicon)
@@ -43,6 +46,9 @@ The resources that can be manufactured are:
 |'Ranger' Smelt-O-Matic Portable Smelter|Chemicals|6,732 (1.872)  |0.00167|6.48(1.8E-3) `Minerals`    |1.296(3.6E-4) `Chemicals`| 20% | 
 |'Tundra' Industrial Refinery           |Chemicals|114,192 (31.72)|0.14333|109.8(0.0305) `Minerals`   |21.96(6.1E-3) `Chemicals`| 20% |
 |'Tundra' Recycling Module              |Recycling|221,760 (61.60)|0.14333|138.6(0.0385) `Recyclables`|27.72(7.7E-3) `Chemicals`| 20%<sup>[1](#footnote-1)</sup> |
+|Material Processing Unit (1.25m)       |Chemicals|5,616 (1.56)   |1.8E-6|4.68(1.3E-3) `Minerals`   |0.936(2.6E-4) `Chemicals`| 20% |
+|Material Processing Unit (2.5m)        |Chemicals|20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `Minerals`  |3.384(9.4E-4) `Chemicals`| 20% |
+|Material Processing Unit (3.75m)       |Chemicals|43,200 (12)    |4E-5|36(0.01) `Minerals`  |7.2(2E-3) `Chemicals`| 20% |
 
 ---
 
@@ -70,6 +76,22 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |'Ranger' Crush-O-Matic Portable Extractor|Fertilizer(M)|6,739 (1.872)  |2.16E-3|6.48(1.8E-3) `Minerals`| 1.296(3.6E-4) `Fertilizer` | 20% |  
 |'Tundra' Agriculture Support Module      |Fertilizer(G)|107,712 (29.92)|0.144  |97.92(0.0272) `Gypsum` | 48.96(0.0136) `Fertilizer` | 50% |
 |'Tundra' Agriculture Support Module      |Fertilizer(M)|114,192 (31.72)|0.144  |109.8(0.0305) `Minerals` | 21.96(6.1E-3) `Fertilizer` | 20% |
+|Material Processing Unit (1.25m)       |Fertilizer(G)|4,428 (1.23)   |1.8E-6|2.952(8.2E-4) `Gypsum`   |1.476(4.1E-4) `Fertilizer`| 50% |
+|Material Processing Unit (1.25m)       |Fertilizer(M)|5,616 (1.56)   |1.8E-6|4.68(1.3E-3) `Minerals`   |0.936(2.6E-4) `Fertilizer`| 20% |
+|Material Processing Unit (2.5m)        |Fertilizer(G)|16,200 (4.5)  |1.3E-5|10.8(3E-3) `Gypsum`  |21.6(6E-3) `Chemicals`<sup>[3](#footnote-1)</sup>| 200%<sup>[3](#footnote-1)</sup> |
+|Material Processing Unit (2.5m)        |Fertilizer(M)|20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `Minerals`  |3.384(9.4E-4) `Fertilizer`| 20% |
+|Material Processing Unit (3.75m)       |Fertilizer(G)|43,200 (12)    |4E-5|21.6(6E-3) `Gypsum`  |10.8(3E-3) `Chemicals`<sup>[3](#footnote-1)</sup>| 50% |
+|Material Processing Unit (3.75m)       |Fertilizer(M)|43,200 (12)    |4E-5|36(0.01) `Minerals`  |7.2(2E-3) `Fertilizer`| 20% |
+
+---
+
+##LiquidFuel
+
+| Part                           | Module         | :zap:       |:gear:| Input             | Output     | Ratio | 
+|:-------------------------------|:---------------|:-----------:|:----:|:-----------------:|:----------:|:-----:|
+|Material Processing Unit (1.25m)|'LiquidFuel'|5,616 (1.56) |1.8E-6|4.68(1.3E-3) `Ore` |9.36(2.6E-3) `LiquidFuel`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (2.5m) |'LiquidFuel'|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `LiquidFuel`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (3.75m)|'LiquidFuel'|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `LiquidFuel`|200%<sup>[1](#footnote-2)</sup>2|
 
 ---
 
@@ -98,6 +120,19 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 | 'Ranger' Smelt-O-Matic Portable Smelter|'Metals'   |6,732 (1.872)  |0.00167|6.48(1.8E-3) `MetallicOre`| 1.296(3.6E-4) `Metal` | 20% |
 | 'Tundra' Industrial Refinery           |'Metals'   |114,192 (31.72)|0.14333|109.8(0.0305) `MetallicOre`| 21.96(6.1E-3) `Metal` | 20% |
 | 'Tundra' Recycling Module              |'Recycling'|221,760 (61.60)|0.14333|138.6(0.0385) `Recyclables` | 27.72(7.7E-3) `Metal`| 20%<sup>[1](#footnote-1)</sup> |
+|Material Processing Unit (1.25m)        |'Metals'|5,616 (1.56)   |1.8E-6|4.68(1.3E-3) `MetallicOre`   |0.936(2.6E-4) `Metal`| 20% |
+|Material Processing Unit (2.5m)         |'Metals'|20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `MetallicOre`  |3.384(9.4E-4) `Metal`| 20% |
+|Material Processing Unit (3.75m)        |'Metals'|43,200 (12)    |4E-5|36(0.01) `MetallicOre`  |7.2(2E-3) `Metal`| 20% |
+
+---
+
+##MonoPropellant
+
+| Part                           | Module         | :zap:       |:gear:| Input             | Output     | Ratio | 
+|:-------------------------------|:---------------|:-----------:|:----:|:-----------------:|:----------:|:-----:|
+|Material Processing Unit (1.25m)|'MonoPropellant'|5,616 (1.56) |1.8E-6|4.68(1.3E-3) `Ore` |9.36(2.6E-3) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (2.5m) |'MonoPropellant'|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (3.75m)|'MonoPropellant'|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
 
 ---
 
@@ -114,12 +149,25 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 ---
 
+##Oxidizer
+
+| Part                           | Module   | :zap:       |:gear:| Input             | Output     | Ratio | 
+|:-------------------------------|:---------|:-----------:|:----:|:-----------------:|:----------:|:-----:|
+|Material Processing Unit (1.25m)|'Oxidizer'|5,616 (1.56) |1.8E-6|4.68(1.3E-3) `Ore` |9.36(2.6E-3) `Oxidizer`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (2.5m) |'Oxidizer'|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `Oxidizer`|200%<sup>[2](#footnote-2)</sup>|
+|Material Processing Unit (3.75m)|'Oxidizer'|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `Oxidizer`|200%<sup>[2](#footnote-2)</sup>|
+
+---
+
 ##Polymers
 | Part                                  |Module   | :zap:         |:gear: | Input            | Output       |Ratio| 
 |:--------------------------------------|:--------|:-------------:|:-----:|:----------------:|:------------:|:---:|
 |'Ranger' Smelt-O-Matic Portable Smelter|Polymer  |  6,732 (1.872)|0.00167|6.48(1.8E-3) `Substrate`   |1.296(3.6E-4) `Polymers` | 20%   |
 |'Tundra' Industrial Refinery           |Polymers |114,192 (31.72)|0.1433 |109.8(0.0305) `Substrate`  |21.96(6.1E-3) `Polymers` | 20%   |
 |'Tundra' Recycling Module              |Recycling|221,760 (61.60)|0.1433 |138.6(0.0385) `Recyclables`|27.72(7.7E-3) `Polymers`| 20%<sup>[1](#footnote-1)</sup>  |
+|Material Processing Unit (1.25m)        |Polymers |5,616 (1.56)   |1.8E-6|4.68(1.3E-3) `Substrate`   |0.936(2.6E-4) `Polymers`| 20% |
+|Material Processing Unit (2.5m)         |Polymers |20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `Substrate`  |3.384(9.4E-4) `Polymers`| 20% |
+|Material Processing Unit (3.75m)        |Polymers |43,200 (12)    |4E-5|36(0.01) `Substrate`  |7.2(2E-3) `Polymers`| 20% |
 
 ---
 
@@ -140,7 +188,6 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 ---
 
 ##SpecializedParts
-
 | Part                  | Module         | :zap:        |:gear:| Input            | Output          | Ratio  | 
 |:----------------------|:---------------|:------------:|:----:|:----------------:|:---------------:|:------:|
 |'Tundra' Assembly Plant|SpecializedParts|81,792 (22.72)|0.1433|5.112(1.42E-3) `RefinedExotics` + 51.12(0.0142) `Silicon` | 25.56(7.1E-3) `SpecializedParts` | 45.45% |
@@ -162,4 +209,6 @@ See [Agroponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agro
 ===
 
 ###Footnotes
-<a name="footnote-1"><sup>1</sup> The output efficiency is actually 57.7% as the Recycling Module  produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
+<a name="footnote-1"><sup>1</sup> The output efficiency is actually 60% as the Recycling Module  produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time 
+<a name="footnote-2"><sup>2</sup> Weight wise the output efficiency is actually 100% as Ore weighs twice as much as LiquidFuuel, Monoprop and Oxidizer 
+<a name="footnote-3"><sup>3</sup> This will probably be fixed in the next release 
