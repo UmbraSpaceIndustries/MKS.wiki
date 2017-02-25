@@ -1,3 +1,6 @@
+_Note that as of 0.50.17.0, Ground Construction is the primary supported means of pre-building systems and deploying them off world._
+_Extraplanatery Launchpads is still supported, but the parts below are marked as deprecated and will be removed at a later date._
+
 _The following is taken from the MKS KSPedia.  If you make mods here, please change the KSPedia as well_
 
 Ship building requires Extraplanatery Launchpads (EL). To build, you need three things
