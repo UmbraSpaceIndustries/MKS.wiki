@@ -1,2 +1,11 @@
 # Ground Construction
 As of release 0.50.70, the core capabilities of the [Ground Construction (GC)](http://forum.kerbalspaceprogram.com/index.php?/topic/154167-122-ground-construction/) mod have been integrated with MKS.  There are several new parts to support building off world.
+
+| Part | Description | Cost | Mass |
+|------|:------------|-----:|-----:| 
+|      | **DIY Kit Container** - DIY Kit is a pack of all the tools, blueprints, and hightech components needed to build a vessel offworld. Provided that you have enough raw materials, a workshop, and a powersupply already in place. | 100 | 0.5 |
+|      | **[[MKS 'Ranger' Inflatable Workshop | Parts (Ranger Series)#mks-ranger-inflatable-workshop]]** - An inflatable workshop suitable for small-scale fabrication. Can also help increase efficiency when combined with a larger MKS Fabrication module. | 90,870 | 1.9265 |
+|      | **[[MKS 'Tundra' Assembly Plant | Parts (Tundra Series)#mks-tundra-assembly-plant]]** - An off-world manufacturing facility, capable of creating a variety of finished goods | 55,620  | 3.853 |
+|      | **[[MKS 'Tundra' Mobile Workshop (2.5m) | Parts (Tundra Series)#mks-tundra-mobile-workshop]]** - This workshop module is suitable for small-scale fabrication.  Can also help increase efficiency when combined with a larger MKS Fabrication Module. | 790 | 1.599 |
+
+See [[Functions (Ground Construction)]] for more information.
