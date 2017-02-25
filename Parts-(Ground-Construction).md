@@ -1,0 +1,2 @@
+# Ground Construction
+As of release 0.50.70, the core capabilities of the [Ground Construction (GC)](http://forum.kerbalspaceprogram.com/index.php?/topic/154167-122-ground-construction/) mod have been integrated with MKS.  There are several new parts to support building off world.
