@@ -10,9 +10,14 @@ This mod contains several tanks and kontainers of various shapes and sizes.  The
 For more information, see [[Parts (Kontainers)]]
 
 ##ReactorPack
-TO help power your colonies, four additional nuclear reactors have been provided.  These run on EnrichedUranium and can be refueled. 
+To help power your colonies, four additional nuclear reactors have been provided.  These run on EnrichedUranium and can be refueled. 
 
 For more information, see [[Parts (Reactors)]]
+
+##Ground Construction
+This mod allows you to build complete ships and bases on Kerbin, then deploy a single package to be opened off-world.
+
+For more information, see [[Parts (Ground Construction)]]
 
 ##MKS
 This is the main component of the mod and includes multiple modules.  These include 
