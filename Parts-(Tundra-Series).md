@@ -321,6 +321,26 @@ Resource           | Default | Max   |
 `Machinery`        | 50      | 2000  |
 `Recyclables`      | 0       | 2000  |
 
+### MKS Tundra Mobile Workshop
+_Need Picture_
+
+>This workshop module is suitable for small-scale fabrication. Can also help increase efficiency when combined with a larger MKS Fabrication Module.'
+
+Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
+-----:|-------:|---------:|--------:|:------:|:--------:|
+2.5m  | 790    | 1.599    | 0.6/min | 22     | 2        |
+
+The following resources may be stored in this module:
+
+Resource           | Default | Max   |
+:------------------|--------:|------:|
+'ElectricCharge`   | 1000    | 1000  |
+`Machinery`        | 50      | 500   |
+`MaterialKite`     | 0       | 200   |
+`Recyclables`      | 0       | 500   |
+`ReplacementParts` | 0       | 200   |
+`SpecializedParts` | 0       | 200   |
+
 ---
 
 ## Career
