@@ -132,7 +132,7 @@ Cost  | Mass (T) |
 Life Support modules work the the USI-LS mod to provide `Supplies`.
 
 ### MKS Tundra Agriculture Module
-_Need Pictures_
+![Agricultural Module](https://github.com/dboi88/USI-MKS-KSPedia/tree/master/MKS KSPedia/MKSWikiPics/TundraModules/AG2.5.png)
 
 >The MKS Tundra Agriculture module can be configured as an Agroponics Unit, Cultivator, or Agricultural unit, allowing a variety of configurations to produce supplies and/or organics.
 
