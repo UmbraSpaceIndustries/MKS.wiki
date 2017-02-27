@@ -1,20 +1,49 @@
 #Parts: Tundra Series
 _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0_
 
-The Tundra series contains larger, more permanent parts, that can be used for planeteary or orbital statons.  Many of the components come in both a 2.5m and 3.75m configuration.  
+The Tundra series contains larger, more permanent parts, that can be used for planetary or orbital stations.  Many of the components come in both a 2.5m and 3.75m configuration.  
 
 The parts can be divided into several general categories:
-* [Construction](#construction)
-* [Life Support](#life-support)
-* [Habitation](#habitation)
-* [Manufacturing](#manufacturing)
-* [Career](#career)
-* [Power](#power)
+
+[Construction](#construction) contains parts for connecting other parts together, including:  
+1. [Adapters](#mks-tundra-adapters)  
+2. [Airlocks](#mks-tundra-airlocks)  
+3. [Hubs](#mks-tundra-25m-hub)  
+4. [Trusses](#mks-tundra-trusses)  
+5. [Multihub](#mks-tundra-multihub)  
+
+The [Life Support](#life-support) modules work the the USI-LS mod to provide `Supplies`, create the components used to produce `Supplies`, or recycle resource to lower the need for new `Supplies`or recycle.  They include:  
+1. [Agriculture Module](#mks-tundra-agriculture-module)  
+2. [Agriculture Support Module](#mks-tundra-agriculture-support-module)  
+3. [Kerbitat](#mks-tundra-kerbitat)  
+4. [Colonization Module](#mks-tundra-colonization-module)  
+5. [Pioneer Logistics Module](#mks-tundra-pioneer---logistics-module)  
+6. [Recycling Module](#mks-tundra-recycling-module)  
+
+[Habitation](#habitation) modules expand the time Kerbals can stay away from Kerbin  
+1. [Kerbitat Modules](#kerbitat-modules)  
+2. [Expandable Habitats](#mks-tundra-expandable-habitats)  
+3. [Habitation Ring](#mks-tundra-habitation-ring)  
+
+[Manufacturing](#manufacturing) modules are used to convert one or more resources into another one.  
+1. [Assembly Plant](#mks-tundra-assembly-plant)  
+2. [Industrial Refinery](#mks-tundra-industrial-refinery)  
+3. [Industrial Regolith Sifter](#mks-tundra-industrial-regolith-sifter)  
+4. [Mobile Workshop](#mks-tundra-mobile-workshop)  
+5. [Inflatable Storage Module (ISM)](#mks-tundra-inflatable-storage-module-ism)
+
+The two [Career](#career) modules are associated with the status of our Kerbals  
+1. [Training Akademy](#mks-tundra-training-akademy)  
+2. [MedicalBay](#mks-tundra-medical-bay)  
+
+[Power](#power) modules produce `ElectricCharge` or the materials required to produce it.  
+1. [Nuclear Fuel Plant](#mks-tundra-nuclear-fuel-plant)  
+2. [Power Distribution Unit](#mks-tundra-power-distribution-unit)  
 
 ---
 
 ## Construction
-The vairous constrution parts allow you to connect the other pieces to each other or other KSP parts.
+The various construction parts allow you to connect the other pieces to each other or other KSP parts.
 
 
 ### MKS Tundra Adapters
@@ -103,6 +132,8 @@ Cost  | Mass (T) |
 Life Support modules work the the USI-LS mod to provide `Supplies`.
 
 ### MKS Tundra Agriculture Module
+_Need Pictures_
+
 >The MKS Tundra Agriculture module can be configured as an Agroponics Unit, Cultivator, or Agricultural unit, allowing a variety of configurations to produce supplies and/or organics.
 
 There are two sizes of the Agriculture module: 2.5m and 3.75m.
@@ -213,16 +244,21 @@ Resource           | Default | Max   |
 ---
 
 ## Habitation
+Habitation modules increase the time a Kerbal can stay away from Kerbin without dire effects.
+
+### Kerbitat Modules
 ![Kerbitat250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
 ![kerbitat375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
 >Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are willing to stay off-world.
 
-### MKS Tundra Expandible Habitats
+In addition to providing [Life Support](##mks-tundra-kerbitat) capabilities, Kerbitats provide a living space.
+
+### MKS Tundra Expandable Habitats
 ![TundraExpanded2.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png)
 ![TundraExpanded3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png)
 > An expandable module that can be configured as agricultural space or living space.
 
-There are two sizes of the Expandible Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively.
+There are two sizes of the Expandable Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively.
 
 Size  | Cost  | Mass (T) | Reqd EC |
 -----:|------:|:--------:|--------:|
@@ -340,6 +376,31 @@ Resource           | Default | Max   |
 `Recyclables`      | 0       | 500   |
 `ReplacementParts` | 0       | 200   |
 `SpecializedParts` | 0       | 200   |
+
+### MKS Tundra Inflatable Storage Module (ISM)
+_Need Picture_
+
+>An expandable module that can be configured to store a variety of resources.  
+
+ Cost   | Mass (T) |
+-------:|---------:|
+ 10,000 | 0.75     |
+
+The following resources may be stored in this module:
+
+Resource           | Deflated Max | Inflated Max   |
+:------------------|--------:|------:|
+Raw Materials-1 (`MetallicOre`, `Substrate`, `Minerals`, `Water`) | 17.5 each | 1750 each |
+Refined Goods (`Chemicals`, `Polymers`, `Metals`) | 23 each | 2300 each |
+Equipment (`Machinery`, `Recyclables`, `Material Kits`) | 23 each | 2300 each |
+Refueling-1 (`LiquidFuel`, `Oxidizer`, `Karbonite` ) | 4.6, 4.6, 23 | 460, 460, 2300 |
+Refueling-2 (`Monopropellant`, `SolidFuel`, `LqdHydrogen` | 4.6, 4.6, 23 | 460, 460, 2300 |
+Supplies (`Supplies`, `Mulch`, `Fertilizer`) | 17.5, 17.5, 35 | 1750, 1750, 3500 |
+Agriculture (`Gypsum`, `Hydrates`, `Dirt`) | 23 each | 2300 each |
+Raw Materials-2 (`Ore`, `Uraninite`)  | 35 each | 3500 each |
+Exotic Resources (`RareMetals`, `ExoticMinerals`, `RefinedExotics`) | 23 each | 2300 each |
+Advanced Parts (`Silicates`, `Silicon`, `SpecializedParts`) | 23 each | 2300 each |
+Advanced Supplies (`ColonySupplies`, `Organics`) | 35 each | 3500 each |
 
 ---
 
