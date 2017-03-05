@@ -8,7 +8,7 @@ This page lists the other mods used by MKS and those that are very helpful in bu
 
 
 ##<a name="el">Extraplanetary Launchpads
-Roverdude has built some MKS specific parts that are designed to match the MKS look and integrate the functions of Taniwha's [EPL mod](http://forum.kerbalspaceprogram.com/threads/59545).  These parts introduce an enhanced Extraplanetary Launchpads production chain, beyond simple RocketParts. This provides for players wishing to perform outpost construction or build ships off-Kerbin.  The MKS-Extraplanetary Launchpad integration does two things:
+Roverdude has built some MKS specific parts that are designed to match the MKS look and integrate the functions of Taniwha's [EL mod](http://forum.kerbalspaceprogram.com/threads/59545).  These parts introduce an enhanced Extraplanetary Launchpads production chain, beyond simple RocketParts. This provides for players wishing to perform outpost construction or build ships off-Kerbin.  The MKS-Extraplanetary Launchpad integration does two things:
 * Adds and enhances MKS parts to support EPL functionality
 * Dramatically changes the production chain, requiring multiple resources and intermediary goods
 
