@@ -17,7 +17,7 @@ Using EL with MKS requires players to download and install the EL mod separately
 As a result of the changes made by MKS to the EL resource chain, you should only ask questions in the EL thread about how to build vessels, and the UI. Any questions about the MKS specific resource chain should be directed to the [MKS thread](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/&page=1).
 
 ##<a name="ose">OSE Workshop
-UKS supports [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-11-ose-workshop-kis-addon-v0130-20160426/), which uses Kerbal Inventory System (KIS) to make new parts off-world.
+MKS supports [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-11-ose-workshop-kis-addon-v0130-20160426/), which uses Kerbal Inventory System (KIS) to make new parts off-world.
 
 ##<a name="rovers">Rovers
 RoverDude has two rover series:
