@@ -43,6 +43,6 @@ A. Most ranger parts can only be one kind of a converter at a time. If you want 
 
 ##Kolony Growth
 
-_Q. I see a 'Kolony Growth' button on the 3.75m Colonization Module, what does this do?
+Q. I see a 'Kolony Growth' button on the 3.75m Colonization Module, what does this do?
 
 A. If you enable this and the Living module, then after 450 days your colony will get a new Kerbal if you have the Crew Capacity to hold it, along with at least one male and one female Kerbal.
