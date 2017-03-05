@@ -191,6 +191,7 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 ![colon250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/colon2.5.png)
 ![colon250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/colon3.75.png)
 > Designed for longer term settlements, this advanced Colonization Module provides ample room and ammenities for long term habitation.
+> The 3.75m Module can enable 'Kolony Growth'.  This will generate a new Kerbal every 450 days so long as the module is active, you have crew capacity, and have at least one male and one female kerbal in your base.
 
 There are two sizes of the Colonization module: 2.5m and 3.75m.
 
