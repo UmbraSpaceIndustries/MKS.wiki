@@ -6,6 +6,7 @@ _These questions apply to releases after and including MKS 0.50_
  * [Adding the MKS KSPedia](#adding-the-mks-kspedia)
  * [Resource Conversion Charts](#resource-conversion-charts)
  * [Changing Converters](#changing-converters)
+ * [Kolony Growth](#kolony-growth)
 
 ---
 
@@ -39,3 +40,9 @@ For tables showing which resources are required to make another one, look at [[F
 _Q. I see an option to change a converter for a module that says "B1 Cultivate(S)=>Cultivate(D)". What exactly does that mean?_
 
 A. Most ranger parts can only be one kind of a converter at a time. If you want to change from one kind of converter to another, you have to "re-tool" all of the machines inside. So, the part before the arrow ("=>") is showing what mode the part is currently in (in this example, a substrate-based cultivator) and part after the arrow shows what the next option is (in your example, a dirt-based cultivator). Clicking on the previous and next B1 buttons will change the second part based on the available options. When you have the desired new second part, click the first button.  Note that in the VAB/SPH, clicking this button changes it for free, but any changes made after it has been launched will cost material kits.
+
+##Kolony Growth
+
+_Q. I see a 'Kolony Growth' button on the 3.75m Colonization Module, what does this do?
+
+A. If you enable this and the Living module, then after 450 days your colony will get a new Kerbal if you have the Crew Capacity to hold it, along with at least one male and one female Kerbal.
