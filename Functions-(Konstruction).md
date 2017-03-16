@@ -59,7 +59,7 @@ For that, it is best to understand that during Docking and Construction, the Por
 
 1. Ready: This is how your docking ports start out, before they have seen any of their friends. They are ready to mate.
 2. Acquire: Starts when your docking ports move into close proximity. The actual distance when the ports start acquiring is configurable with the "Port Range" setting (see below), and is 0.5m by default. In this state, the ports apply magnetic forces to each other, such as pulling closer, aligning the axes and rolling to the correct snap (if enabled).
-3. Docked: once the ports start touching each other and are aligned, they become docked. In this state, the two vessels are connected, but the docking port parts are still there. From this state, you can "compress" the parts, to make them disappear and create a new connection.
+3. Docked: once the ports start touching each other and are aligned, they become docked. In this state, the two vessels are connected, but the docking port parts are still there. From this state, you can "compress" the parts, to make them disappear and create a new connection. Note that when "Angle Snap" is turned on, the ports will not dock until they are aligned at a certain angle to each other (see below), even if they are kissing.
 4. Disengage: After undocking, your ports go into this state to signal that they want to stop being docked now. In this state, they do not apply forces to each other, and they can not be docked. Ports in this state should revert back to the "Ready" state after you moved away a little bit (about 1m, according to tests). Alternatively, you can click the "Reset Acquire" button, to manually jump them into the Ready state, even if they are still within close proximity to each other.
 
 ### Angle Snap
