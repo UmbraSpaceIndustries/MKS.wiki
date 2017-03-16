@@ -88,7 +88,14 @@ A possible workaround for this restriction is to either Set the Angle to 180°, 
 
 ### Compress Parts (Rotate)
 
-Todo: it would be nice if someone could help out here and describe what this does :)
+This function is intended to take the whole rolling/angle snapping business off your hands. However, some caveats are involved.
+
+Basically, this function combines the compression of ports (see above) with an invisible roll. The crafts halves end up as if the ports were connected at 0°, regardless of the roll angle they were actually connected to. This comes in handy if you dock the crafts and don't care about the roll angle, but want the final craft to be aligned.
+
+But **BEWARE THE KRAKEN!**
+Even though the position after Compress Parts (Rotate) relative to *each other* is fixed at 0°, the position of the whole craft to another reference point is somewhat unpredictable. It appears to be the average of the angles. For example, if one port is at 90° relative to the "up" direction (relative to the ground), the other one is at 30° relative to "up", then the final craft will be at a 60°. Since this transition is "instant", any resulting collision with the ground (or nearby vessels) will generate enormous forces and almost certainly tear your base to pieces, or at the very least send it hurling into the sky.
+
+Unfortunately, even **RAPID UNPLANNED DISASSEMBLY** can occur, if the original roll angles between the ports are too high! For example, if the roll angles are at 180°, your craft might disassemble and send spinning parts all over the rest of your base!
 
 ### Settings
 
