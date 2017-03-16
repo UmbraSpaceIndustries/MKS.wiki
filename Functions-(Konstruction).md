@@ -58,11 +58,33 @@ There are several options and tricks that you can use to make construct your bas
 For that, it is best to understand that during Docking and Construction, the Ports undergo several stages:
 
 1. Ready: This is how your docking ports start out, before they have seen any of their friends. They are ready to mate.
-2. Acquire: Starts when your docking ports move into close proximity. The actual distance when the ports start acquiring is configurable with the "Port Range" setting (see below), and is 0.5m by default. In this state, the ports apply magnetic forces to each other, such as pulling closer, aligning the axes and rolling to the correct snap (if enabled).
-3. Docked: once the ports start touching each other and are aligned, they become docked. In this state, the two vessels are connected, but the docking port parts are still there. From this state, you can "compress" the parts, to make them disappear and create a new connection. Note that when "Angle Snap" is turned on, the ports will not dock until they are aligned at a certain angle to each other (see below), even if they are kissing.
+2. Acquire: Starts when your docking ports move into close proximity. The actual distance when the ports start acquiring is configurable with the "Port Range" setting (see [below](#range)), and is 0.5m by default. In this state, the ports apply magnetic forces to each other, such as pulling closer, aligning the axes and rolling to the correct snap (if enabled).
+3. Docked: once the ports start touching each other and are aligned, they become docked. In this state, the two vessels are connected, but the docking port parts are still there. From this state, you can "compress" the parts, to make them disappear and create a new connection. Note that when "Angle Snap" is turned on, the ports will not dock until they are aligned at a certain angle to each other (see [below](#angle-snap)), even if they are kissing.
 4. Disengage: After undocking, your ports go into this state to signal that they want to stop being docked now. In this state, they do not apply forces to each other, and they can not be docked. Ports in this state should revert back to the "Ready" state after you moved away a little bit (about 1m, according to tests). Alternatively, you can click the "Reset Acquire" button, to manually jump them into the Ready state, even if they are still within close proximity to each other.
 
 ### Angle Snap
+
+Regular Stock Docking ports and the MKS Konstruction Ports with Default settings are "isometric": they don't care about rotation around an axis. That would mean, that you dock crafts tilted to the right by 90° or 40°, or 17° to the left ... While this comes in somewhat handy in regular docking where you don't care so much about a crafts rotation - this kind of "freedom" is sometimes undesired when constructing stations or bases. Imagine how silly a base would look, if all modules were askew!
+
+This is where "Angle Snap" comes in. Angle Snap prevents the docking at random angles, and instead only allows docking when ports are at very specific roll position to each other.
+In order for Angle Snap to work, **both** ports must have it enabled, and the Angle on **both** ports must be the same. If that is not the case, the ports will not even acquire.
+
+Angle Snap works by allowing the vessels to dock if and only if their respective roll angle is an integer multiple of the angle set in the "Angle" setting (see [below](#angle-snap)).
+Huh? :confused: What does that mean?
+
+Look at the picture of the Konstruction port above. You are looking onto it along the "docking axis". The Port itself has a preferred orientation: the black rectangle is what we call the "top". What I mean when I say "respective roll angle" is the angle between the UP direction of one port and the UP direction of another port. So at 0° roll angle, the black rectangles of the Konstruction ports are above each other, at 180° roll angle they are on opposite sides.
+
+The angle set in the "Angle" setting is the *interval* of the allowed roll positions. For example, if the Angle is set to 180, there are only 2 allowed positions: 0° and 180°. If the Angle is set to 90, there are 4: 0°, 90°, 180° and 270°.
+If the Angle is set to 30, there can be : 0°, 30°, 60°, 90°, 120°, 150°, 180°, 210°, 240°, 270°, 300° and 330°.
+An exception is the special Angle 0: it means that there is only one allowed position (not infinite), namely 0°.
+
+
+#### Roll Force
+
+The Konstruction ports can be set manually (by using the "Port Roll" setting) to exert a roll force, and help with alignment. Unfortunately due to a stock game restriction, the roll force (which should really be called Torque) will always try to orient the ports towards the 180° position, so basicall "upside down" to each other.
+
+Note that if your Angle setting is 0°, this means that the ports will roll towards a position where docking will not happen.
+A possible workaround for this restriction is to either Set the Angle to 180°, which allows ports to be in either 0° or 180° position to each other.
 
 ### Compress Parts (Rotate)
 
@@ -72,23 +94,31 @@ Todo: it would be nice if someone could help out here and describe what this doe
 
 #### Torque
 
-The torque setting is how strong the force will twist the whole ship that's being docked into alignment laterally.
+The Port Torque setting is how strong the force will twist the whole ship that's being docked into alignment laterally.
+
+If the "docking axis" is coming out of a port, then the Port Torque setting is the force that will align the docking axes of both ports so that they coincide.
+
+Note that this force only occurs during the "Acquire" state.
 
 #### Roll
 
 The roll setting is how strong the force will roll a ship into the correct docking orientation, i.e. make up match up on both ports.
 
+If the "docking axis" is coming out of a port, then the Port Roll setting is the force that rotate the port (and the attached ship) *around* this axis. Currently, this force will drive the ports to opposite positions (180°).
+
+The force only exists in the "Acquire" state, and only if both ports have "Angle Snap" enabled and the same Angle is set.
+
 #### Range 
 
-The range setting is how far away the magnet engages.
+The range setting is the distance between the ports when the ports start "Acquiring" and exerting forces and torques on each other.
 
 #### Force
 
-The force setting is the overall magnet strength.
+If the "docking axis" is coming out of a port, then the Port Force setting is the force *along* the docking axis that pulls two ships together.
 
 #### Angle
 
-The Angle Snap when turned on stops the port from actually engaging until the angle of the port you are docking to matches the setting given.
+When Angle snap is enabled, this is the angle interval of possible snap positions (see [above](#angle-snap)). Note that when Angle Snap is enabled, both Angles must be set to the same value for the ports to acquire and dock.
 
 ![magnetdiagram](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/magnet%20diagram.png)
 
