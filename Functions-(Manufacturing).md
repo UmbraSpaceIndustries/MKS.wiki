@@ -2,9 +2,9 @@ _Additional information can be found in the [KSPedia](https://github.com/dboi88/
 
 One of the key strategies of the mod is determining whether your base will be resupplied externally or provide for its own needs by manufacturing resources.
 
-There are different parts that can convert one or more resources into other resources.  All of them require  :zap:`ElectricCharge` and :gear:`Machinery`.  The larger parts are more efficient at the conversions, but require more :zap:`ElectricCharge` and :gear:`Machinery`.  Some of the conversion chains require resources that are [[minable | Functions: Mining]] while others must be manufactured.  Most parts have converters that only  produce a single resource, but two, the Tundra Recycling Plant and Tundra Assembly Plant, can produce more than one resource at a time.
+There are different parts that can convert one or more resources into other resources.  All of them require  :zap:`ElectricCharge` and :gear:`Machinery`.  The larger parts are more efficient at the conversions, but require more :zap:`ElectricCharge` and :gear:`Machinery`.  Some of the conversion chains require resources that are [[minable | Functions (Mining)]] while others must be manufactured.  Most parts have converters that only  produce a single resource, but two, the Tundra Recycling Plant and Tundra Assembly Plant, can produce more than one resource at a time.
 
-:zap:`ElectricCharge` is a special case in that it is stock resource.  MKS provides parts dedicated specifically to managing the resource chain for its [[reactors | Parts: Reactors]].
+:zap:`ElectricCharge` is a special case in that it is stock resource.  MKS provides parts dedicated specifically to managing the resource chain for its [[reactors | Parts (Reactors)]].
 
 The sections below show the parts that can produce each resource.  The tables list for each converter the required :zap:`ElectricCharge`, :gear:`Machinery', input resources, and output resource required per hour, along with their efficiency, calculated as the amount of output resource divided by the sum of the input resources.
 
