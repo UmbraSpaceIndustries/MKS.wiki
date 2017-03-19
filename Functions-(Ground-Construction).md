@@ -1,4 +1,4 @@
-_As of 0.50.17., Ground Construction is the primary solution for building sihps and bases on Kerbin and deploying them off world, replaceing Extraplanetary Launchpads (EL)._
+_As of 0.50.17., Ground Construction is the primary solution for building ships and bases on Kerbin and deploying them off world, replaceing Extraplanetary Launchpads (EL)._
 
 # Ground Construction
 
