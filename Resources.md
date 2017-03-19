@@ -14,7 +14,9 @@ _[click here for full size chart](http://i.imgur.com/YYDXetX.png)_
 
 ![](http://i.imgur.com/YYDXetX.png)
 
-A break out of all the resource conversions is also available as a set of [Google Slides](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/pub?start=false&loop=true&delayms=3000).
+A break out of all the resource conversions is also available as a set of [Google Slides](https://docs.google.com/presentation/d/1MF9iXJfcId5jF0TCA_gln0vcCXHmlHQK_Y83DvOLBvE/pub?start=false&loop=true&delayms=3000).  It contains several graphics showing how resources relate to wac other, including an example of how you can produce all the required manufacturing resources using one Tundra Assembly Plant and Two Tundra Industrial Refineries.
+
+![](http://imgur.com/a/YE5am)
 
 ## Resources Description
 
