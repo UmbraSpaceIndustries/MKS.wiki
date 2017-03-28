@@ -10,7 +10,7 @@ The resource conversions are covered below in order of progression - that is, yo
 
 The first converters are based on life support.  The simplest of these is the converter for life support itself (1).  These converters will provide everything your colony needs to be 100% self sufficient for your life support needs.  
 
-###(1) - Life Support
+### (1) - Life Support
 **1x**:green_apple:`Supplies` = **1x**:poop:`Mulch`
 
 Kerbals will consume `Supplies` and produce an equivalent mass of `Mulch`.  `Supplies` are an abstraction consisting of oxygen, food (in this case, a nutritious but unappealing algae-based paste), and water (over 90% of the mass of a unit of supplies).  Water represents not only drinking water, but also water used for hygiene and food preparation.  USI-LS recyclers can reduce Kerbal supply demand.
@@ -19,7 +19,7 @@ Kerbals will consume `Supplies` and produce an equivalent mass of `Mulch`.  `Sup
 
 `Supplies` can be added in the VAB or shipped to your colony or station as part of a resupply mission.  
 
-###(2) - Agroponics
+### (2) - Agroponics
 **10x**:poop:`Mulch` + **1x**:seedling:`Fertilizer` **= 11x**:green_apple:`Supplies`
 
 `Mulch` can be combined with a bit of `Fertilizer` and the power of agroponics to grow new `Supplies`. 
@@ -28,7 +28,7 @@ Kerbals will consume `Supplies` and produce an equivalent mass of `Mulch`.  `Sup
 
 `Fertilizer` can be added in the VAB or shipped to your colony or station as part of a resupply mission.  Shipping `Fertilizer` is significantly more space efficient than shipping `Supplies`.
 
-###(3) - Fertilizer (High Efficiency)
+### (3) - Fertilizer (High Efficiency)
 **10x**:chestnut:`Gypsum` = **1x**:seedling:`Fertilizer`
 
 `Gypsum` is a good source of calcium and sulfur, essential nutrients for plants, and can be converted into `Fertilizer`.
@@ -37,7 +37,7 @@ Kerbals will consume `Supplies` and produce an equivalent mass of `Mulch`.  `Sup
 
 `Gypsum` is a harvestable planetary resource.
  
-###(4) - Fertilizer (Low Efficiency)
+### (4) - Fertilizer (Low Efficiency)
 **25x**:small_orange_diamond:`Minerals` = **1x**:seedling:`Fertilizer`
 
 `Minerals` are a representation of non-metallic mineral deposits, and can be assumed to contain some crucial elements for plant growth, though the conversion rate is not as efficient as `Gypsum` (above).
