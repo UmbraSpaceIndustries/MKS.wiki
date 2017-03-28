@@ -5,7 +5,7 @@ MKS contains many systems within in, some of which depend on other mods, or chan
 While MKS should be compatible with most other addons, there are a few exceptions.  
 [Quoting RoverDude](http://forum.kerbalspaceprogram.com/threads/79588?p=2160319&viewfull=1#post2160319): "I make it a point not to be actively incompatible with anything"
 
-#Bundled - Must-Haves!
+# Bundled - Must-Haves!
 
 ## [Community Resource Pack](http://forum.kerbalspaceprogram.com/threads/91998)  
 MKS uses resources as defined in the CRP, and so is required and bundled with MKS.
@@ -16,7 +16,7 @@ The contents of MKS containers can be switched via FS, and will not work without
 ## [Module Manager](http://forum.kerbalspaceprogram.com/threads/55219)
 This is the thing that makes most mods possible, and allows you to dynamically modify parts upon loading.
 
-#Compatible & Recommended
+# Compatible & Recommended
 
 ## Umbra Space Industries [Catalog](http://bobpalmer.github.io/UmbraSpaceIndustries/)
 All other USI mods are explicitly supported and encouraged as they extend the MKS design space considerably and are built from the ground up to work with each other.  Specifically: 
@@ -36,18 +36,18 @@ MKS has parts contained within it, in its own style, which provide EPL functiona
 ## [Community Tech Tree](http://forum.kerbalspaceprogram.com/index.php?/topic/90530-122-community-tech-tree-dec-31-122-update/)
 All the parts in the USI catalog have .cfg's for placement in advanced nodes on the CTT. Community Tech Tree expands the stock tech tree to provide more of a challenge in career games, making it take thousands more science points to "max out". This mod is recommended for more dedicated players as it'll put a lot of the parts a little further out of reach in the early stages of a new career.
 
-##Kerbal Attachment System [(KAS)](http://forum.kerbalspaceprogram.com/index.php?/topic/83468-112-kerbal-attachment-system-kas-057/), Kerbal Inventory System [(KIS)](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/), & [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-11-ose-workshop-kis-addon-v0130-20160426/)
+## Kerbal Attachment System [(KAS)](http://forum.kerbalspaceprogram.com/index.php?/topic/83468-112-kerbal-attachment-system-kas-057/), Kerbal Inventory System [(KIS)](http://forum.kerbalspaceprogram.com/index.php?/topic/101928-112-kerbal-inventory-system-kis-129/), & [OSE Workshop](http://forum.kerbalspaceprogram.com/index.php?/topic/97537-11-ose-workshop-kis-addon-v0130-20160426/)
 These are three mods that build off of each other in order.  All MKS parts are encouraged to be used with KAS to assemble a base on-site, and you can't use Kerbitrail FlexOTube without it.  KIS allows you to pack those parts into shipping Kontainers provided with MKS, and even move MKS modules around!  Finally, OSE Workshop allows you to build parts on-site with MKS workshops and resource chains.  All three are highly recommended for a full base-building experience! 
 
-##[Infernal Robotics](http://forum.kerbalspaceprogram.com/index.php?/topic/104535-112-magic-smoke-industries-infernal-robotics-202/)
+## [Infernal Robotics](http://forum.kerbalspaceprogram.com/index.php?/topic/104535-112-magic-smoke-industries-infernal-robotics-202/)
 "This mod introduces robotics parts to the game, letting you create moving or spinning contraptions that just aren't possible under stock KSP."  This can make off-world Kolony building easier, not to mention opening up design space previously not possible, like walking Kolonies.
 
 # Compatible
 
-##[ScanSAT](http://forum.kerbalspaceprogram.com/index.php?/topic/72679-112-scansat-v161-real-scanning-real-science-at-warp-speed-may-2-2016/)
+## [ScanSAT](http://forum.kerbalspaceprogram.com/index.php?/topic/72679-112-scansat-v161-real-scanning-real-science-at-warp-speed-may-2-2016/)
 Revamping the resource scanning mechanic, SCANsat allows you to get detailed maps of MKS resources and using MKS parts in a way more realistic than stock KSP.
 
-##Near Future Electrical ([NFE](http://forum.kerbalspaceprogram.com/index.php?/topic/47786-112-near-future-technologies-may-10-most-stuff-updated/))
+## Near Future Electrical ([NFE](http://forum.kerbalspaceprogram.com/index.php?/topic/47786-112-near-future-technologies-may-10-most-stuff-updated/))
 Adding large batteries in underused form factors, nuclear reactors to fuel your Kolonies, and capacitors for those high-density storage needs, NFE has its own config bundled with MKS to allow compatibility. 
  
 
@@ -64,7 +64,7 @@ MKS comes with a MM-config [file that adjusts all converters](http://forum.kerba
 However you will need to bring your own storage containers.  
 In order to store TAC-LS resources in MKS modules, you have to change them with [MM-configs](http://forum.kerbalspaceprogram.com/threads/55219).
 
-###TAC-USI support (alpha) for 0.50.0
+### TAC-USI support (alpha) for 0.50.0
 
 Created by forum user [Paul23](http://forum.kerbalspaceprogram.com/index.php?/profile/120544-paul23/)
 The patch is still quite barebones: many USI parts become quite useless together with TAC (kerbitat etc). I have chosen to not do a 1-on-1 conversion of supplies -> (food/water/oxygen) with the agroponics. Rather the agroponics provides food and a small amount of oxygen. Actually the food/(co2 -> o2) distribution depends on the way you create the food (cultivate etc). I've done this to keep a bit in the spirit of both USI and TAC: different resources and a tree to produce those.
@@ -75,7 +75,7 @@ I've also updated all containers, the non liquid containers contain food & waste
 
 Please contact forum user [Paul23](http://forum.kerbalspaceprogram.com/index.php?/profile/120544-paul23/) with any feedback or issues.
 
-#Not Compatible
+# Not Compatible
 
 ## Kerbalism
 See here: http://forum.kerbalspaceprogram.com/index.php?/topic/72032-113-usi-kolonization-systems-mksoks-0404/&do=findComment&comment=2777658
