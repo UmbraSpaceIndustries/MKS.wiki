@@ -4,7 +4,7 @@ The USI Kolonization Systems mod introduces many new terms and abbreviations tha
 
 Any system on a part which has input and/or output, and can usually be turned on/off.  Examples include the PDU's Reactor or the Agriculture Module's Agroponics.  Part files have a `ModuleResourceConverter` that tell the game how to handle specific converters.
 
-### <a name="ism">ISM:
+### ISM:
 
 Inflatable Storage Module.
 
