@@ -17,7 +17,7 @@ Players will use these extracted resources to keep their bases supplied with lit
 
 Below is some information on where resources can be found in the environment, as well as how to detect and find these resources, and how to extract these resources with UKS parts.
 
-_Note: KSP 1.0 introduced stock `Ore` resource and a basic resource extraction and conversion system. UKS does not use or replace this stock KSP `Ore` resource or the stock extraction and conversion system. For that information, check the_ [KSP Wiki] (http://wiki.kerbalspaceprogram.com/wiki/Ore).
+_Note: KSP 1.0 introduced stock `Ore` resource and a basic resource extraction and conversion system. UKS does not use or replace this stock KSP `Ore` resource or the stock extraction and conversion system. For that information, check the_ [KSP Wiki](http://wiki.kerbalspaceprogram.com/wiki/Ore).
 
 ---
 
@@ -31,13 +31,13 @@ For detailed information on the stats of all UKS Resources visit the [Resource S
 
 ## <a name="detection" />Resource Detection
 
-The resource detection generally used is the same stock resource detection method in KSP, and used in the same manner as same manner as for stock `Ore`, except we will be looking for different resources. The stock system uses 3 parts to accomplish a full analysis of resources present on any planetary body in the Kerbol System. The [M700 Survey Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner] (http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) are stock parts that can be used in a polar orbit to locate surface resources and concentrations and display them as an overlay on the map. Simply put them in an acceptable orbit of the planetary body you wish to scan and then select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. 
+The resource detection generally used is the same stock resource detection method in KSP, and used in the same manner as same manner as for stock `Ore`, except we will be looking for different resources. The stock system uses 3 parts to accomplish a full analysis of resources present on any planetary body in the Kerbol System. The [M700 Survey Scanner](http://wiki.kerbalspaceprogram.com/wiki/M700_Survey_Scanner) and [M4435 Narrow-Band Scanner](http://wiki.kerbalspaceprogram.com/wiki/M4435_Narrow-Band_Scanner) are stock parts that can be used in a polar orbit to locate surface resources and concentrations and display them as an overlay on the map. Simply put them in an acceptable orbit of the planetary body you wish to scan and then select the scanner on the vessel and cycle through which resource to display. It will offer every resource it is capable of scanning for. 
 
 The M700 is used to give a general idea of what resources are present, while the M4435 can also be used while landed and is used to give a slightly more detailed idea of how much is present. To get more exact readings on how high of a concentration of a resource is actually present, a Surface scanner such as the stock Surface Scanning Module, or the UKS Scan-O-matic Soil Sampler must be used while landed. 
 
 Each resource is tied to a biome and once you find data on any biome those resources will be present in the same concentrations in that same type of biome across the planetary body. Any biome could possibly contain zero, one or many types of resources, depending on luck. This is generated randomly for each new game. 
 
-UKS also works with SCANsat ([thread] (http://forum.kerbalspaceprogram.com/threads/80369)/[github](https://github.com/S-C-A-N/SCANsat))which offers a more immersive resource scanning experience and more detailed mapping options. Its a slightly more complex method than stock and has a few different options on how it can function.
+UKS also works with SCANsat ([thread](http://forum.kerbalspaceprogram.com/threads/80369)/[github](https://github.com/S-C-A-N/SCANsat))which offers a more immersive resource scanning experience and more detailed mapping options. Its a slightly more complex method than stock and has a few different options on how it can function.
 
 Below is a nice step by step approach thanks to a post in the MKS thread from Admac. This outlines an approach to finding a nice area for resource extraction and base construction, as well as a few tips on what to look for in a site.
 
