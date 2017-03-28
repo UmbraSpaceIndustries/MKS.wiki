@@ -7,7 +7,7 @@ There are two configuration files which control USI's settings, one for USI-LS a
 \GameData\UmbraSpaceIndustries\LifeSupport\Settings.cfg  
 \GameData\UmbraSpaceIndustries\MKS\Settings.cfg  
 
-##Example Life Support Config File
+## Example Life Support Config File
 
 ```
 
