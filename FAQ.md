@@ -21,13 +21,13 @@ _Q: I have Ranger module "x" attached to my base, but I don't see a way to infla
 
 A: See [[Parts (Ranger Series)]].  Inflatable Ranger modules have to be opened by a Kerbal on EVA.  They also require a specific amount of `MaterialKits`, `ElectricCharge`, and possibly `SpecializedParts`.  The specific resources and amounts are shown in the VAB or SPH in the part description in the "USIAnimation" section.
 
-##Adding the MKS KSPedia
+## Adding the MKS KSPedia
 
 _Q. I hear there is a way to see more about MKS in the KSPedia.  How do I get that?_
 
 A. For now, drop the [asset file](https://github.com/dboi88/USI-MKS-KSPedia/raw/master/MKS%20KSPedia/AssetBundles/mkskspedia.ksp) anywhere in the Gamedata folder.  It was included in 0.50.8 but installs incorrectly.  It should be corrected in the next MKS release.
 
-##Resource Conversion Charts
+## Resource Conversion Charts
 
 _Q. Is there a chart that shows the processes for converting resources?_
 
@@ -35,13 +35,13 @@ A. The [[Resources]] page has the [Resources Flowcharts | Resources#resource-con
 
 For tables showing which resources are required to make another one, look at [[Functions (Manufacturing)]].
 
-##Changing Converters
+## Changing Converters
 
 _Q. I see an option to change a converter for a module that says "B1 Cultivate(S)=>Cultivate(D)". What exactly does that mean?_
 
 A. Most ranger parts can only be one kind of a converter at a time. If you want to change from one kind of converter to another, you have to "re-tool" all of the machines inside. So, the part before the arrow ("=>") is showing what mode the part is currently in (in this example, a substrate-based cultivator) and part after the arrow shows what the next option is (in your example, a dirt-based cultivator). Clicking on the previous and next B1 buttons will change the second part based on the available options. When you have the desired new second part, click the first button.  Note that in the VAB/SPH, clicking this button changes it for free, but any changes made after it has been launched will cost material kits.
 
-##Kolony Growth
+## Kolony Growth
 
 Q. I see a 'Kolony Growth' button on the 3.75m Colonization Module, what does this do?
 
