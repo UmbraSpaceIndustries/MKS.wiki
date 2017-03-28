@@ -13,7 +13,7 @@ Ship building requires Extraplanatery Launchpads (EL). To build, you need three 
 
 To build, right-click on your builder part (e.g., the Orbital Shipyard), open the construction window, then pick the desired sip from the VAB, SPH, or subassembly lists.  You'll be given the expected resources costs for the ship.  Only the `MaterialKits` and`SpecializedParts` matters at first.  Once the ship's hull is finished, the same window will pop up and you can choose to transfer resources such as fuel.
 
-##Parts
+## Parts
 
 Part | Description |
 :---:|:------------|
