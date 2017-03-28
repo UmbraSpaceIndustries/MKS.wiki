@@ -1,7 +1,10 @@
 _This data is as of USI-LS 0.5.4_
+
 ---
+
 ## Life Support in USI Kolonization System (UKS)
-As of KSP 1.1 and UKS 0.30.0 [USI-LS] (https://github.com/BobPalmer/USI-LS/wiki) is the new default life support system for UKS.  TAC-LS is not yet fully supported by UKS; contributions to creating the TAC-LS configurations would be appreciated.
+
+As of KSP 1.1 and UKS 0.30.0 [USI-LS](https://github.com/BobPalmer/USI-LS/wiki) is the new default life support system for UKS. TAC-LS is not yet fully supported by UKS; contributions to creating the TAC-LS configurations would be appreciated.
 
 * [USI Life Support](#usi-ls)
     * [LS Parts](#ls-parts)
@@ -20,10 +23,13 @@ As of KSP 1.1 and UKS 0.30.0 [USI-LS] (https://github.com/BobPalmer/USI-LS/wiki)
 * [Guidelines](#guidelines)
 
 ---
+
 ### <a name="usi-ls">USI Life Support (0.5.4) for USI Kolonization System (MKS 0.50.5)
+
 For more USI Life Support documentation, check **[the USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)**.
 
 USI Life Support is a simplified life support system that relies on four resources to keep your Kerbals alive:
+
 * :zap:`ElectricCharge`, a stock resource in the game.
 * :green_apple:`Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.) for your Kerbals.
 * :poop:`Mulch`, a byproduct of :green_apple:`Supplies` consumption which can be recycled back into :green_apple:`Supplies`.
@@ -33,13 +39,14 @@ USI Life Support is a simplified life support system that relies on four resourc
 
 :green_apple:`Supplies` are provided by USI Life Support containers. The supplies consumed by a single kerbal is set at 2.7/hour for USI-LS with and without UKS installed.
 
-                | Supplies Consumed            | Mulch Produced               
-----------------|------------------------------|------------------------------
-A single Kerbal | 1.8/hour (.0005 per second)  | 1.8/hour (.0005 per second)
+|  | Supplies Consumed | Mulch Produced |
+|---|---|---|
+|A single Kerbal | 1.8/hour (.0005 per second)  | 1.8/hour (.0005 per second)|
 
 Kerbals can go 90 hours without :green_apple:`Supplies` without incident. After 90 hours Kerbals will simply stop working. They'll stay in their seat but they won't EVA, they won't command the ship - they'll act like tourists. Once provided :green_apple:`Supplies`, they'll return to work.  By default this **includes** exceptional veteran Kerbals (Jeb, Bill, Bob, Valentina - those in orange suits) however you can change the 'NoSupplyEffectVets' configuration in the setting.cfg file so that they will be immune to the tourist effect.  Additionally, on Kerbin, Kerbals will not strike if below 25km altitude. They will still consume resources but will happily keep working. Assume they find some berries to eat if they run out of food. No need to manage :green_apple:`Supplies` for ground bases and most atmospheric craft on Kerbin. 
 
 ### <a name="ls-parts">Parts in USI Life Support Install
+
 * Life Support MiniPak (Supplies): 100 :green_apple:`Supplies`, surface mount
 * Life Support MiniPak (Fertilizer): 100 :pouch:`Fertilizer`, surface mount
 * Life Support MiniPak (Mulch): 100 :poop:`Mulch`, surface mount
@@ -51,11 +58,12 @@ Kerbals can go 90 hours without :green_apple:`Supplies` without incident. After 
 * Fertilizer Tank (3.75): 15,000 :pouch:`Fertilizer`, inline mount
 
 There are three Nom-O-Matic Greenhouses that use the recipe: :green_apple:`Supplies` = :poop:`Mulch` + :zap:`ElectricCharge` + :pouch:`Fertilizer`.
+
 * [[Nom-O-Matic 5000 Greenhouse|Parts (USI LS)#greenhouse]]
 * [[Nom-O-Matic 25000 Greenhouse|Parts (USI LS)#greenhouse]]
 * [[Nom-O-Matic 25000-I Greenhouse (Inline)|Parts (USI LS)#greenhouse]]
 
-**Quick Reference for how many days supplies will support a single Kerbal**
+#### Quick Reference for how many days supplies will support a single Kerbal
 
 Supplies | Kerbin Days |
 ---------|------------:|
@@ -65,16 +73,17 @@ Supplies | Kerbin Days |
 15,000   | 1388.89 (3.8 years) |
 
 ### <a name="usi-parts">Parts in USI Kolonization Install
+
 Recyclers reduce the need for supplies by assuming that your Kerbals will use the recyclers as needed to reduce the amount of supplies pulled from storage.
 
-USI-LS Recyclers
+#### USI-LS Recyclers
 
 | Part                                                       | Recycler % | Crew Affected |
 |:-----------------------------------------------------------|:----------:|:-------------:|
 | [[USI-LS RT-500 Recycling Module|Parts (USI LS)#recycler]] | 60%        | 1             |
 | USI-LS RT-5000 Recycling Module                            | 79%        | 3             | 
 
-MKS Recyclers
+#### MKS Recyclers
 
 | Part                                    | Recycler % | Crew Affected |
 |:----------------------------------------|:----------:|:-------------:|
@@ -85,7 +94,7 @@ MKS Recyclers
 | MKS 'Tundra' Kerbitat (3.5m)            | 96.5%      | 4             |
 | MKS 'Tundra' Pioneer - Logistics Module | 70%        | 4             |
 
-MKS Purifiers
+#### MKS Purifiers
 
 Purifiers are recyclers that consumer `Water` to provide a higher efficiency.
 
@@ -95,7 +104,7 @@ Purifiers are recyclers that consumer `Water` to provide a higher efficiency.
 | MKS 'Tundra' Kerbitat (2.5m) | 90.5%      | 4             |
 | MKS 'Tundra' Kerbitat (3.5m) | 93.25%     | 4             |
 
-Converters:
+#### Converters:
 
 Three MKS modules have converters that produce :green_apple:`Supplies`: the Ranger Agricultural Module, the Duna Agricultural Module, and the Tundra Agriculture Module.  There are three variants of converter: Agropnics; Cultivator(D) (for Dirt); and Cultivator(S) (for Substrate).  Each converter has a different recipe for producing :green_apple:`Supplies`:
 * Agroponics = :seedling:`Fertilizer` + :poop:`Mulch`
@@ -137,7 +146,9 @@ Kerbals automatically produce one unit of :poop:`Mulch` for each unit of :green_
 There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to :droplet:`Water`, :black_large_square:`Dirt`, and `Gypsum`/`Minerals`/`Ore` is required for self-sustaining colonies. Each unit of :seedling:`Fertilizer` that is brought or fabricated is capable of turning 8 units of :poop:`Mulch` into 9 units of :seedling:`Fertilizer`.
 
 ---
+
 ## <a name="tac-ls">TAC Life Support for OKS/MKS:
+
 _At this time (November 29, 2016) there are no updated TAC-LS configuration files.  This section is retained to show how it worked previously._
 
 _This was accurate as of [TAC Life Support (TAC-LS)](http://forum.kerbalspaceprogram.com/threads/40667) version 0.11.1.20 and MKS 0.31.6.  As TAC is not the default Life Support, this section is a low priority for updating._
@@ -145,9 +156,11 @@ _This was accurate as of [TAC Life Support (TAC-LS)](http://forum.kerbalspacepro
 The rough idea is the same for USI-LS, as the same converters will use and produce their counterparts in TAC-LS.
 
 ### <a name="short">Short Version
+
 Just want to know how to keep your Kerbals alive, read this. If you want more details skip to the sections below.
 
 In order to keep Kerbals alive, you will need:
+
 * 1 [[Aeroponics Module|Parts:-MK-II#aeroponics]] with 200 `Machinery`
 * 1 [[Kerbitat(tm)|Parts:-MK-II#kerbitat]] with 200 `Machinery`
 * For MKS: 1 [[MK-V Agricultural Module|MK V – Exploration#MKV_AgModule]] per 2 Kerbals and 1 [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]] per 4 Kerbals
@@ -158,18 +171,22 @@ In order to keep Kerbals alive, you will need:
 * Enough :zap:`ElectricCharge` to keep the modules running (approximate: 65 :zap:`ElectricCharge`/s and 1 :zap:`ElectricCharge`/min per Kerbal)
 
 ### <a name="long">Long Version
+
 To survive, Kerbals need each (Kerbin-)Day
+
 * Water (0,242 u)
 * Oxygen (37,012 u)
 * Food (0,366 u)
 * ElectricCharge (306 u)
 
 and they produce each (Kerbin-)Day:
+
 * WasteWater (0,308 u)
 * CarbonDioxide (31,971 u)
 * Waste (0,033 u)
 
 USI Kolonization Systems provide Converters to extend Life Support.
+
 * [[Pioneer Module|MK II – Life-Support#pioneer]]
 * [[Aeroponics Module|Parts:-MK-II#aeroponics]]
 * [[Kerbitat(tm)|Parts:-MK-II#kerbitat]]
@@ -177,12 +194,15 @@ USI Kolonization Systems provide Converters to extend Life Support.
 * [[Habitation Module|MK V – Exploration#MKV_HabModule]]
 
 ### <a name="flow">Resources Flows
+
 There are three recycling circuits for each pair of the needed/produced resources. These circuits are self-sustaining. You do not need to add additional resources to keep them going.
 
 **NOTE:** The following conversions are only added when TAC Life Support is installed.
 
 ### <a name="food">Food, Water and Oxygen
+
 #### <a name="short">The Fast Conversion
+
 The [[Greenhouse|MK II – Life Support#pioneer]] Converter of the Pioneer Module converts `Waste`, `WasteWater` and `CarbonDioxide` back into `Food`, `Water` and `Oxygen`.
 
 **Greenhouse Converter Production** (at 100% workload efficiency):
@@ -201,6 +221,7 @@ Recyclables    |                | 0.000001
 2000 `Machinery` required for full operation
 
 #### <a name="long">The Slower Conversion
+
 The [[Greenhouse|Parts:-MK-II#aeroponics]] Converter of the Aeroponics Module converts `Waste`, `WasteWater` and `CarbonDioxide` into `Organics`.
 
 **Greenhouse Converter Production** (at 100% workload efficiency):
@@ -248,6 +269,7 @@ Recyclables    |                | 0.000001
 2000 `Machinery` required for full operation
 
 #### <a name="organics">Using These Organics
+
 The [[Habitat|Parts:-MK-II#kerbitat]] Converter of the Kerbitat(tm) converts `Organics` into `Food`, `Water` and `Oxygen`.
 
 The same process can be achieved with the [[MK-V Habitation Module|MK V – Exploration#MKV_HabModule]].
@@ -266,16 +288,20 @@ Recyclables    |                | 0.000001
 2000 `Machinery` required for full operation
 
 ### <a name="eff">Efficiency
+
 The [[Aeroponics Module|Parts:-MK-II#aeroponics]] and [[Kerbitat(tm)|Parts:-MK-II#kerbitat]] can support an unlimited number of Kerbals based on the number of available:
+
 * [[MK-V Agricultural Modules|MK-V – Exploration#MKV_AgModule]] and [[MK-V Habitation Modules|MK-V – Exploration#MKV_HabModule]] for MKS
 * [[OKS Agricultural Modules|MK-II-–-Life-Support#agricultural]] and [[OKS Habitation Rings|MK-II – Life-Support#habitation]] for OKS
 
 A rough estimation is that for MKS, two MK-V Agriculture Modules with a single MK-V Habitation Module can support 2 Kerbals. For OKS, two Agricultural Modules and a Habitation Ring will support 10 Kerbals.
 
 ## <a name="guidelines"> Guidelines
+
 Quoting [Roverdude](http://forum.kerbalspaceprogram.com/threads/79588?p=2120950#post2120950):
+
 > On land bases, with water and substrate drills, Cultivator is best (free organics from renewable harvestables).
-
+>
 > For extending supplies on an orbital station, Agroponics is best. Always. It's mass neutral. (1 ton of waste/fertilizer stuff becomes 1 ton of organics). If the fertilizer runs out, you can use the greenhouse in a pinch.
-
-> Greenhouse + Cultivator is fine because there is no input overlap. Greenhouse + Agroponics is bad because the greenhouse is lossy wrt waste. 
+>
+> Greenhouse + Cultivator is fine because there is no input overlap. Greenhouse + Agroponics is bad because the greenhouse is lossy wrt waste.
