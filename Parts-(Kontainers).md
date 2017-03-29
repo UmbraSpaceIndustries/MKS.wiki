@@ -1,17 +1,17 @@
 Bundled with the MKS install are a variety of Kontainers for all your shipping needs.  Located in the game install under GameData/UmbraSpaceIndustries/Kontainers, and in the VAB under 'Logistics', these come in several different form factors and sizes, and most are customizable to hold specific payloads.  
 
 * Dry Resources
- * [Supply Redi-Pak](#supply-redi-pak)
- * [Kontainers](#kontainers)
- * [Flat Tank](#flat-tank)
+  * [Supply Redi-Pak](#supply-redi-pak)
+  * [Kontainers](#kontainers)
+  * [Flat Tank](#flat-tank)
 * Fluid Resources
- * [Saddle Tank](#saddle-tank)
- * [Tank](#tank)
- * [Tank - Round](#tank---round)
- * [Tank - Cluster](#tank---cluster)
+  * [Saddle Tank](#saddle-tank)
+  * [Tank](#tank)
+  * [Tank - Round](#tank---round)
+  * [Tank - Cluster](#tank---cluster)
 * Nuclear Containers
- * [Nuclear Fuel Container](#nuclear-fuel-container)
- * [Nuclear Waste Container](#nuclear-waste-container)
+  * [Nuclear Fuel Container](#nuclear-fuel-container)
+  * [Nuclear Waste Container](#nuclear-waste-container)
 
 ---
 
@@ -238,4 +238,4 @@ Use this tank to remove spent nuclear fuel from reactors.  It costs 3,800.
 
 |Resource|Max Amount|
 |:-------|---------:|
-|DeletedFuel| 300 |
+|DepletedFuel| 300 |
