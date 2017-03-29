@@ -142,9 +142,9 @@ The Saddle Tank costs 1,750 and uses the Ranger Module form-factor. It has multi
 
 ### Tank
 
-![Tank](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/round.png)
+![Tank](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/tank.png)
 
-These large spherical tanks come in seven sizes and one stacked arrangement. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+Tanks look like tall cans with rounded ends and can be attached in line or laterally. They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 | Size  | Cost |
 |------:|-----:|
@@ -169,9 +169,9 @@ These large spherical tanks come in seven sizes and one stacked arrangement. It 
 
 ### Tank - Round
 
-![Tank - Round](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/tank.png)
+![Tank - Round](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/round.png)
 
-Round tanks look like tall cans with rounded ends and can be attached in line or laterally. They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+These large spherical tanks come in seven sizes and one stacked arrangement. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 | Size    | Cost    |
 |--------:|--------:|
