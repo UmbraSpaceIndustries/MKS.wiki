@@ -143,7 +143,7 @@ Kerbals automatically produce one unit of :poop:`Mulch` for each unit of :green_
 
 ![Supply Chart courtesy of GrandByte posted to UKS forum thread.](http://i.imgur.com/Ejor79n.png)
 
-There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to :droplet:`Water`, :black_large_square:`Dirt`, and `Gypsum`/`Minerals`/`Ore` is required for self-sustaining colonies. Each unit of :seedling:`Fertilizer` that is brought or fabricated is capable of turning 8 units of :poop:`Mulch` into 9 units of :seedling:`Fertilizer`.
+There is currently no fully closed loop cycle without some form of ongoing resource extraction. Surface access to :droplet:`Water`, :black_large_square:`Dirt`, and `Gypsum`/`Minerals`/`Ore` is required for self-sustaining colonies. Each unit of :seedling:`Fertilizer` that is brought or fabricated is capable of turning 8 units of :poop:`Mulch` into 9 units of :green_apple:`Supplies`.
 
 ---
 
