@@ -33,7 +33,7 @@ USI Life Support is a simplified life support system that relies on four resourc
 * :zap:`ElectricCharge`, a stock resource in the game.
 * :green_apple:`Supplies`, or Nutritional Organic Meal Substitute (N.O.M.S.) for your Kerbals.
 * :poop:`Mulch`, a byproduct of :green_apple:`Supplies` consumption which can be recycled back into :green_apple:`Supplies`.
-* :pouch:`Fertilizer`, used in some early conversion cycles and for more an efficient production. Can be produced, if you have MKS installed.
+* :seedling:`Fertilizer`, used in some early conversion cycles and for more an efficient production. Can be produced, if you have MKS installed.
 
 :zap:`ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 :zap:`ElectricCharge` per second which 36 EC/hr. If you lack solar panels or RTGs, make sure you have a large enough battery for your mission!
 
@@ -53,11 +53,11 @@ Kerbals can go 90 hours without :green_apple:`Supplies` without incident. After 
 * Life Support Tank (1.25): 500 :green_apple:`Supplies`, inline mount
 * Life Support Tank (2.5): 4,500 :green_apple:`Supplies`, inline mount
 * Life Support Tank (3.75): 15,000 :green_apple:`Supplies`, inline mount
-* Fertilizer Tank (1.25): 500 :pouch:`Fertilizer`, inline mount
-* Fertilizer Tank (2.5): 4,500 :pouch:`Fertilizer`, inline mount
-* Fertilizer Tank (3.75): 15,000 :pouch:`Fertilizer`, inline mount
+* Fertilizer Tank (1.25): 500 :seedling:`Fertilizer`, inline mount
+* Fertilizer Tank (2.5): 4,500 :seedling:`Fertilizer`, inline mount
+* Fertilizer Tank (3.75): 15,000 :seedling:`Fertilizer`, inline mount
 
-There are three Nom-O-Matic Greenhouses that use the recipe: :green_apple:`Supplies` = :poop:`Mulch` + :zap:`ElectricCharge` + :pouch:`Fertilizer`.
+There are three Nom-O-Matic Greenhouses that use the recipe: :green_apple:`Supplies` = :poop:`Mulch` + :zap:`ElectricCharge` + :seedling:`Fertilizer`.
 
 * [[Nom-O-Matic 5000 Greenhouse|Parts (USI LS)#greenhouse]]
 * [[Nom-O-Matic 25000 Greenhouse|Parts (USI LS)#greenhouse]]
