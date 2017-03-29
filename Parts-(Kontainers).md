@@ -18,9 +18,10 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 ## Dry Resources
 
 ### Supply Redi-Pak
-| Part | Description |
-|------|:------------|
-| ![Supply Redi-Pak](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/redipack.png) | This small storage package costs 1,750 and is in the same form factor as the Ranger modules.  It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+
+![Supply Redi-Pak](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/redipack.png)
+
+This small storage package costs 1,750 and is in the same form factor as the Ranger modules.  It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 |Variant|Resource|Max Amount|
 |:------|:-------|---------:|
@@ -52,9 +53,9 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ### Kontainers
 
-| Desription |
-|:-----------|
-| Kontainers resemble shipping containers can be mounted inline or laterally.  They come in four sizes that all cost 3,800.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+![Kontainers](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/kon.png)
+
+Kontainers resemble shipping containers can be mounted inline or laterally.  They come in four sizes that all cost 3,800.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 |Variant|Resource|1.25m|2.50m|3.75m|5.00m|
 |:------|:-------|----:|----:|----:|----:|
@@ -85,9 +86,9 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ### Flat Tank
 
-| Description |
-|:------------|
-| Flat tanks look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability. They come in four sizes that all cost 95.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+![Flat Tank](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/flat.png)
+
+Flat tanks look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability. They come in four sizes that all cost 95.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 |Variant|Resource|1.25m|1.25m|2.50m|3.75m|5.00m|
 |:------|:-------|----:|----:|----:|----:|----:|
@@ -117,15 +118,13 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 |ColonySupplies|ColonySupplies|600|600|4500|15000|37500|
 |Organics|Organics|600|600|4500|15000|37500|
 
----
-
 ## Fluid Resources
 
 ### Saddle Tank
 
-| Part | Description |
-|------|:------------|
-| ![Saddle Tank](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/saddletnk.png) | The Saddle Tank costs 1,750 and uses the Ranger Module form-factor. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+![Saddle Tank](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/saddletnk.png)
+
+The Saddle Tank costs 1,750 and uses the Ranger Module form-factor. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 |Variant|Resource|Max Amount|
 |:------|:-------|---------:|
@@ -143,9 +142,9 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ### Tank
 
-| Description |
-|:------------|
-| These large spherical tanks come in seven sizes and one stacked arrangement. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+![Tank](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/round.png)
+
+These large spherical tanks come in seven sizes and one stacked arrangement. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 | Size  | Cost |
 |------:|-----:|
@@ -170,9 +169,9 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ### Tank - Round
 
-| Description |
-|:------------|
-| Round tanks look like tall cans with rounded ends and can be attached in line or laterally. They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. |
+![Tank - Round](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/tank.png)
+
+Round tanks look like tall cans with rounded ends and can be attached in line or laterally. They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 | Size    | Cost    |
 |--------:|--------:|
@@ -201,9 +200,9 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ### Tank - Cluster
 
-| Description |
-|:------------|
-| Cluster tanks have seven spherical tanks arranged in a horizontal hexagon that are attached inline.  They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. they cost 95, regardless of size. |
+![Tank - Cluster](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/cluster.png)
+
+Cluster tanks have seven spherical tanks arranged in a horizontal hexagon that are attached inline.  They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. they cost 95, regardless of size.
 
 |Resource|1.25m|2.50m|3.75m|5.00m|
 |:-------|----:|----:|----:|----:|
@@ -219,15 +218,13 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 |LiquidFuel|120|900|3000|7500|
 |MonoPropellant|120|900|3000|7500|
 
----
-
 ## Nuclear Fuel
 
 ### Nuclear Fuel Container
 
-| Description |
-|:------------|
-| Use this container to refuel nuclear reactors.  It cost 269,500. |
+![Nuclear Fuel Container](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/uran.png)
+
+Use this container to refuel nuclear reactors.  It costs 269,500.
 
 |Resource|Max Amount|
 |:-------|---------:|
@@ -235,9 +232,9 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ### Nuclear Waste Container
 
-| Description |
-|:------------|
-| Use this tank to remove spent nuclear fuel from reactors.  It costs 3,800 |
+![Nuclear Waste Container](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/depl.png)
+
+Use this tank to remove spent nuclear fuel from reactors.  It costs 3,800.
 
 |Resource|Max Amount|
 |:-------|---------:|
