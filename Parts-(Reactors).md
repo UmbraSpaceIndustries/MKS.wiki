@@ -14,7 +14,7 @@ Using these reactors then becomes a matter of choosing how much `ElectricCharge`
 
 Note that all units shown below _per hour_.
 
-##Production and Efficiency
+## Production and Efficiency
 
 |Part|EnrichedUranium|DepletedFuel|XenonGas|ElectricCharge|Efficiency (M)|
 |:---|--------------:|-----------:|-------:|-------------:|-------------:|
