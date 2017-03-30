@@ -6,35 +6,38 @@ The Ranger series also includes a series of lower capability production systems 
 
 Most of the modules can be established as one of several different [Resource Converters](https://github.com/BobPalmer/MKS/wiki/Converters) or [Capability Multiplier](https://github.com/BobPalmer/MKS/wiki/Efficiency-and-Load).  Before shipping the module, decide which converter or multiplier to use, as there is not only a cost to deploy the module, but also a cost to change the function of the multiplier.
 
-The Ranger [crewed modules](#crewed-modules) are:  
-1. [Agricultural](#mks-ranger-agricultural-module)  
-2. [Airlock](#mks-ranger-airlock)  
-3. [Auxillary Control Module](#mks-ranger-auxillary-control-module)  
-4. [Comm-Lab](#mks-ranger-comm-lab)  
-5. [Habitation](#mks-ranger-habitation)  
-6. [Inflatable Workshop](#mks-ranger-inflatable-workshop)  
+* [Crewed Modules](#crewed-modules)
+  * [Agricultural](#mks-ranger-agricultural-module)
+  * [Airlock](#mks-ranger-airlock)
+  * [Auxillary Control Module](#mks-ranger-auxillary-control-module)
+  * [Comm-Lab](#mks-ranger-comm-lab)
+  * [Habitation](#mks-ranger-habitation)
+  * [Inflatable Workshop](#mks-ranger-inflatable-workshop)
+* [Non-Crewed Modules](#non-crewed-modules)
+  * [Anchor Hub](#mks-ranger-anchor-hub)
+  * [Attachment Point](#mks-ranger-attachment-point)
+  * [Ball Hub](#mks-ranger-ball-hub)
+  * [Battery Pack](#mks-ranger-battery-pack)
+  * [Inflatable Storage Module](#mks-ranger-inflatable-storage-module)
+  * [2.5m stack adapter](#mks-ranger-25m-stack-adapter)
+  * [Thermal Control System](#mks-ranger-thermal-control-system)
+  * [Scout 200-Power Pack](#scout-200-power-pack)
+  * [Scout Landing Module - Mk2](#scout-landing-module)
+* [Manufacturing Modules](#manufacturing-modules)
+  * [MKS Ranger Crush-O-Matic Portable Extractor](#mks-ranger-crush-o-matic-portable-extractor)
+  * [MKS Ranger Regolith Sifter](#mks-ranger-regolith-sifter)
+  * [MKS Ranger Smelt-O-Matic Portable Smelter](#mks-ranger-smelt-o-matic-portable-smelter)
 
-[Non-crewed modules](#non-crewed-modules) include:  
-1. [Anchor Hub](#mks-ranger-anchor-hub)  
-2. [Attachment Point](#mks-ranger-attachment-point)  
-3. [Ball Hub](#mks-ranger-ball-hub)  
-4. [Battery Pack](#mks-ranger-battery-pack)  
-5. [Inflatable Storage Module](#mks-ranger-inflatable-storage-module)  
-6. [2.5m stack adapter](#mks-ranger-25m-stack-adapter)  
-7. [Thermal Control System](#mks-ranger-thermal-control-system)  
-8. [Scout 200-Power Pack](#scout-200-power-pack)  
-9. [Scout Landing Module - Mk2](#scout-landing-module)  
-
-[Manufacturing modules](#manufacturing-modules) include:  
-1. [MKS Ranger Crush-O-Matic Portable Extractor](#mks-ranger-crush-o-matic-portable-extractor)  
-2. [MKS Ranger Regolith Sifter](#mks-ranger-regolith-sifter)    
-3. [MKS Ranger Smelt-O-Matic Portable Smelter](#mks-ranger-smelt-o-matic-portable-smelter)  
+---
 
 ## Crewed Modules
+
 Not all crewed modules can be crewed at launch.  Some must be deployed first and have the crew transferred from another part of the base.
 
 ### MKS Ranger Agricultural Module
-![Expanded Ranger agriculture module](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20AG%20Expanded.png)  
+
+![Expanded Ranger agriculture module](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20AG%20Expanded.png)
+
 >An expandable greenhouse that can be configured as an algae-based farm and biological filter using either recycled waste (yuck!) or local resources (either substrate or dirt, plus water).  Requires fertilizer, and can be used to supplement larger greenhouse-type modules.  Ensure an experienced scientist is on board for optimal efficiency.
 
 Cost   | Mass (T) | Max Crew | Crew Requirements        |
@@ -54,17 +57,21 @@ Resource           | Default | Max   |
 `Fertilizer`       | 0       | 100   | 
 
 ### MKS Ranger Airlock
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/airlock.png)
+
+![MKS Ranger Airlock](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/airlock.png)
+
 >A small airlock suitable for attachment to MKS 'Ranger' or 'Duna' modules.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
 -----:|:--------:|:--------:|:-------------------|
 1,450 | 0.15     | 1        | None  |
 
-No resources are stored in this module.  
+No resources are stored in this module.
 
-### MKS Ranger Auxillary Control Module
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/auxcontrol.png)
+### MKS Ranger Auxiliary Control Module
+
+![MKS Ranger Auxiliary Control Module](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/auxcontrol.png)
+
 >When you don't have space for a full command pod, this Auxiliary Control Module includes basic flight controls and instrumentation for a single kerbal.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
@@ -78,7 +85,9 @@ Resource           | Default | Max  |
 `ElectricCharge`   | 500     | 500  |
 
 ### MKS Ranger Comm-Lab
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/commpack.png)
+
+![MKS Ranger Comm-Lab](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/commpack.png)
+
 >A small lab with integrated communication capabilities, suitable for initial planetary exploration and ongoing research.  While the capabilities are inferior to the MPL, its compact size and lower mass make this an attractive option.
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
@@ -92,7 +101,9 @@ Resource          | Default | Max  |
 `ElectricCharge`  | 500     | 500  |
 
 ### MKS Ranger Habitation
-![Expanded Ranger habitation unit](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png)  
+
+![MKS Ranger Habitation – Expanded](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Habitation%20Module%20Expanded.png)
+
 >All of the comforts of home in a convenient, expandable package.  Can be configured as private living space (Habitation Extension) or outfitted as shared space (Habitation Multiplier).
 
 Cost  | Mass (T) | Max Crew | Crew Requirements       |
@@ -110,8 +121,10 @@ Resource           | Default | Max   |
 `Supplies`         | 0       | 200   |
 `Mulch`            | 0       | 200   |
 
-### MKS Ranger Inflatable Workshop  
-![Expanded Ranger inflatable workshop](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Workshop%20Inflated.png)  
+### MKS Ranger Inflatable Workshop
+
+![MKS Ranger Inflatable Workshop – Expanded](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20Workshop%20Inflated.png)
+
 >An inflatable workshop suitable for small-scale fabrication.  Can also help increase efficiency when combined with a larger MKS Fabrication module.
 
 Cost   | Mass (T) | Max Crew | Crew Requirements       |
@@ -130,18 +143,23 @@ Resource           | Default | Max   |
 `SpecializedParts` | 0       | 200   |
 
 ## Non-Crewed Modules
+
 ### MKS Ranger Anchor Hub
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/anchorhub.png)
+
+![MKS Ranger Anchor Hub](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/anchorhub.png)
+
 >A small inflatable-style hub for connecting tubes - this version features landing struts, and includes a small probe core making it ideal for the starting point of a base.
 
 Cost  | Mass (T) |
 -----:|:--------:|
 500   | 0.35     |
 
-No resources are stored in this module.  
+No resources are stored in this module.
 
 ### MKS Ranger Attachment Point
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/mountpoint.png)
+
+![MKS Ranger Attachment Point](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/mountpoint.png)
+
 >A handy attachment point for MKS 'Ranger' style parts.  Allows easy positioning of small surface-attached modules (such as science equipment, etc.).  Also includes supplemental battery power.
 
 Cost  | Mass (T) |
@@ -155,7 +173,9 @@ Resource         | Default | Max   |
 `ElectricCharge` | 1,000   | 1,000 |
 
 ### MKS Ranger Ball Hub
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/BallHub.png)
+
+![MKS Ranger Ball Hub](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/BallHub.png)
+
 >A small inflatable-style hub for connecting tubes
 
 Cost  | Mass (T) | Max Crew | Crew Requirements  |
@@ -165,21 +185,25 @@ Cost  | Mass (T) | Max Crew | Crew Requirements  |
 No resources are stored in this module.
 
 ### MKS Ranger Battery Pack
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/batpack.png)
+
+![MKS Ranger Battery Pack](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/batpack.png)
+
 >An external battery pack for your power hungry colony operations!
 
 Cost   | Mass (T) |
 ------:|:--------:|
 1,000  | 0.30     |
 
-The following resources may be stored in this module:  
+The following resources may be stored in this module:
 
 Resource          | Default | Max   |
 ------------------|--------:|------:|
 `ElectricCharge`  | 6,000   | 6,000 |
 
 ### MKS Ranger Inflatable Storage Module
-![Expanded Ranger inflatable Supply module](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20ISM%20Inflated.png)  
+
+![MKS Ranger Inflatable Storage Module – Expanded](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/Rangerparts/Ranger%20ISM%20Inflated.png)
+
 >A smaller version of the MKS ILM, suitable for storing smaller quantities of materials.
 
 Cost   | Mass (T) |
@@ -202,9 +226,10 @@ Exotic Resources  | 0.75     | `RareMetals` (23.0)  `ExoticMinerals` (23.0)  `Re
 Advanced Parts    | 0.75     | `Silicates` (23.0)  `Silicon` (23.0) `SpecializedParts` (23.0)              |
 Advanced Supplies | 0.75     | `ColonySupplies` (35.0)  `Organics` (35)                                    |
 
+### MKS Ranger 2.5m Stack Adapter
 
-### MKS Ranger 2.5m Stack Adapter  
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/vbracket.png)
+![MKS Ranger 2.5m Stack Adapter](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/vbracket.png)
+
 >Attach the smaller ring to the top of an MKS 'Ranger' ball hub or anchor hub.  This lets you build a vertical stack MKS base off of a Tundra Multi-Truss but still fit in a 2.5 stack, and not lose the rear attachment node on the anchor / ball hub.
 
 Cost   | Mass (T) |
@@ -213,9 +238,11 @@ Cost   | Mass (T) |
 
 This module does not store any resources.
 
-### MKS Ranger Thermal Control System  
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/heatpump.png)
->This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles.  
+### MKS Ranger Thermal Control System
+
+![MKS Ranger Thermal Control System](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/heatpump.png)
+
+>This module utilizes geothermal wells to transfer and store excess heat in a planetary surface.  This module is more effective on cooler planets or during night cycles.
 
 Cost   | Mass (T) |
 ------:|:--------:|
@@ -224,7 +251,9 @@ Cost   | Mass (T) |
 This module does not store any resources.
 
 ### Scout 200-Power Pack
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/powerpack.png)
+
+![Scout 200-Power Pack](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/powerpack.png)
+
 >Using experimental technology, this self-contained power module can provide a steady power supply to your colony for several years, though its output will diminish over time.  Not refuelable.  Includes extension cords to power other nearby modules if an engineer is present.
 
 Cost  | Mass (T) |
@@ -239,7 +268,9 @@ Electric Charge   | 1,000   | 1,000 |
 Plutonium-238     | 20      | 20    |
 
 ### Scout Landing Module
-![](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/scoutlander.png)
+
+![Scout Landing Module](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/scoutlander.png)
+
 >Light, with a wide landing stance, the Scout landing module is ideal for landing your first colony modules, even on rough terrain.
 
 Cost  | Mass (T) |
@@ -254,10 +285,13 @@ Resource          | Default | Max   |
 
 
 ## Manufacturing Modules
+
 Manufacturing modules are designed to convert one or more resources into higher level resources.
 
-### MKS Ranger Crush-O-Matic Portable Extractor  
-![Ranger portable extractor](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/crusher.png)  
+### MKS Ranger Crush-O-Matic Portable Extractor
+
+![Ranger portable extractor](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/crusher.png)
+
 >A lightweight multi-resource extractor configured for agricultural use.  Can be set to convert either gypsum or raw minerals into fertilizer.  Ensure an experienced engineer is on board for optimal efficiency. 
 
 Cost   | Mass (T) | Crew Requirements                     |
@@ -271,8 +305,10 @@ Resource          | Default | Max  |
 `Machinery`       | 30      | 30   |
 `Recyclables`     | 0       | 30   |
 
-### MKS Ranger Regolith Sifter  
-![Ranger regolith sifter](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/sifter.png)  
+### MKS Ranger Regolith Sifter
+
+![Ranger regolith sifter](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/sifter.png)
+
 >Shovel in dirt, crank the handle, filter out useful stuff.  Useful during initial exploration due to it's light weight.  Limited to resources with a planetary abundance greater than 1%.
 
 Cost   | Mass (T) |
@@ -286,8 +322,10 @@ Resource          | Default | Max  |
 `Machinery`       | 50      | 50   |
 `Recyclables`     | 0       | 50   |
 
-### MKS Ranger Smelt-O-Matic Portable Smelter  
-![Ranger portable smelter](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/smelter.png)  
+### MKS Ranger Smelt-O-Matic Portable Smelter
+
+![Ranger portable smelter](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/smelter.png)
+
 >A lightweight multi-resource smelter designed for industrial use.  Can convert minerals, metallic ore, and substrate into useful products.  Ensure an experienced engineer is on board for optimal efficiency.
 
 Cost   | Mass (T) | Crew Requirements                     |
@@ -300,4 +338,3 @@ Resource          | Default | Max  |
 ------------------|--------:|-----:|
 `Machinery`       | 30      | 30   |
 `Recyclables`     | 0       | 30   |
-
