@@ -9,16 +9,17 @@ There are different parts that can convert one or more resources into other reso
 The sections below show the parts that can produce each resource.  The tables list for each converter the required :zap:`ElectricCharge`, :gear:`Machinery', input resources, and output resource required per hour, along with their efficiency, calculated as the amount of output resource divided by the sum of the input resources.
 
 > For example, Ranger Portable Smelter converts 6.48 `Substrate` into 0.26 `Chemicals` per hour
-
+>
 > 0.26 / 6.48 = 4%
-
+>
 > As another example, the Tundra Assembly plant uses 17.82 `Organics`, 5.94 `SpecializedParts`, and 5.94 `MaterialKits`  to produce 29.7 `ColonySupplies`
-
+>
 > 17.82 + 5.94 + 5.94 = 29.7 resources input
-
+>
 > 29.7 output / 29.7 input = 100%
 
 The resources that can be manufactured are:
+
 * [Chemicals](#chemicals)
 * [ColonySupplies](#colonysupplies)
 * [ElectricCharge](#electriccharge)
@@ -37,8 +38,6 @@ The resources that can be manufactured are:
 * [Supplies](#supplies)
 * [Water](#water)
 
----
-
 ## Chemicals 
 
 | Part                                  | Module  | :zap:        |:gear: | Input            | Output         |Ratio| 
@@ -50,22 +49,17 @@ The resources that can be manufactured are:
 |Material Processing Unit (2.5m)        |Chemicals|20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `Minerals`  |3.384(9.4E-4) `Chemicals`| 20% |
 |Material Processing Unit (3.75m)       |Chemicals|43,200 (12)    |4E-5|36(0.01) `Minerals`  |7.2(2E-3) `Chemicals`| 20% |
 
----
-
 ## ColonySupplies 
 
 | Part                    | Module         | :zap: | :gear:  | Input            | Output           | Ratio  | 
 |:------------------------|:---------------|:-----:|:-------:|:----------------:|:----------------:|:------:|
 | 'Tundra' Assembly Plant | ColonySupplies |59,400 (16.5)| 0.14333 | 17.82(4.95E-3) `Organics` + 5.94(1.65E-3) `SpecializedParts` + 5.94(1.65E-3) `MaterialKits` | 29.7(8.25E-3) `ColonySupplies` | 100% |
 
----
-
 ## ElectricCharge
 | Part                      | Module   | :zap:         |:gear:| Input                        | Output       | Ratio|
 |:--------------------------|:---------|:-------------:|:----:|:----------------------------:|:------------:|:----:|
 |'Tundra' Nuclear Fuel Plant|Breeder   |161,280 (44.88)|0.144 |146.88(0.0408) `DepletedFuel` |29.7(8.25E-3) `EnrichedUranium` | 20.2%|
 |'Tundra' Nuclear Fuel Plant|Centrifuge|161,280 (44.88)|0.144 |146.88(0.0408) `Uraninite`    |29.7(8.25E-3) `EnrichedUranium` | 20.2%  |
----
 
 ## Fertilizer
 
@@ -84,8 +78,6 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |Material Processing Unit (3.75m)       |Fertilizer(G)|43,200 (12)    |4E-5|21.6(6E-3) `Gypsum`  |10.8(3E-3) `Chemicals`<sup>[3](#footnote-1)</sup>| 50% |
 |Material Processing Unit (3.75m)       |Fertilizer(M)|43,200 (12)    |4E-5|36(0.01) `Minerals`  |7.2(2E-3) `Fertilizer`| 20% |
 
----
-
 ## LiquidFuel
 
 | Part                           | Module         | :zap:       |:gear:| Input             | Output     | Ratio | 
@@ -94,8 +86,6 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |Material Processing Unit (2.5m) |LiquidFuel|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `LiquidFuel`|200%<sup>[2](#footnote-2)</sup>|
 |Material Processing Unit (3.75m)|LiquidFuel|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `LiquidFuel`|200%<sup>[1](#footnote-2)</sup>2|
 
----
-
 ## Machinery
 
 | Part                  | Module  | :zap:       | :gear:| Input                          | Output           | Ratio | 
@@ -103,16 +93,12 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |'Tundra' Assembly Plant|Machinery|59,400 (16.5)|0.14333| 5.94(1.65E-3) `SpecializedParts` + 23.76(6.6E-3) `MaterialKits` | 29.7(8.25E-3) `Machinery` | 100% |
 |'Ranger' Workshop      |Machinery| 201,600 (56)|0.18   |20.16(5.6E-3) `SpecializedParts` + 80.64(0.0224) `MaterialKits` | 100.8(0.028) `Machinery` | 100% |
 
----
-
 ## MaterialKits
 
 | Part                  | Module     | :zap:       | :gear:| Input             | Output           | Ratio  | 
 |:----------------------|:-----------|:-----------:|:-----:|:-----------------:|:----------------:|:------:|
 |'Tundra' Assembly Plant|MaterialKits|59,400 (16.5)|0.14333|11.88(3.3E-3) `Metal` + 11.88(3.3E-3) `Polymers` + 5.94(1.65E-3) `Chemicals` | 29.7(8.25E-3) `MaterialKits` | 100% |
 |'Ranger' Workshop      |MaterialKits|201,600 (56) |0.18   |40.32(0.0112) `Metal` + 40.32(0.0112) `Polymers` + 20.16(5.6E-3) `Chemicals` | 100.8(0.028) `MaterialKits` | 100% |
-
----
 
 ## Metal
 
@@ -125,8 +111,6 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |Material Processing Unit (2.5m)         |Metals   |20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `MetallicOre`  |3.384(9.4E-4) `Metal`| 20% |
 |Material Processing Unit (3.75m)        |Metals   |43,200 (12)    |4E-5|36(0.01) `MetallicOre`  |7.2(2E-3) `Metal`| 20% |
 
----
-
 ## MonoPropellant
 
 | Part                           | Module         | :zap:       |:gear:| Input             | Output     | Ratio | 
@@ -134,8 +118,6 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |Material Processing Unit (1.25m)|MonoPropellant|5,616 (1.56) |1.8E-6|4.68(1.3E-3) `Ore` |9.36(2.6E-3) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
 |Material Processing Unit (2.5m) |MonoPropellant|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
 |Material Processing Unit (3.75m)|MonoPropellant|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `MonoPropellant`|200%<sup>[2](#footnote-2)</sup>|
-
----
 
 ## Organics
 
@@ -148,8 +130,6 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |'Tundra' Agriculture (3.75m)|Agriculture(S)|53,856 (14.96)|0.0288|23.58(6.55E-3) `Substrate` + 23.58(6.55E-3) `Water` + 1.89(1.31E-3) `Organics` + 0.094(2.62E-5) `Fertilizer`  | 4.72(1.31E-3) `Organics` | 9.6% |
 |'Tundra' Agriculture (3.75m)|Agriculture(D)|56,556 (15.71)|0.0288|25.92(7.2E-3) `Dirt` + 25.92(7.2E-3) `Water` + 2.07(5.76E-4) `Organics` + 0.05167(1.44E-5) `Fertilizer` | 2.59(7.2E-4) `Organics` | 4.8% | 
 
----
-
 ## Oxidizer
 
 | Part                           | Module   | :zap:       |:gear:| Input             | Output     | Ratio | 
@@ -158,9 +138,8 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |Material Processing Unit (2.5m) |'Oxidizer'|20,304 (5.64)|1.3E-5|16.92(4.7E-3) `Ore`|33.84(9.4E-3) `Oxidizer`|200%<sup>[2](#footnote-2)</sup>|
 |Material Processing Unit (3.75m)|'Oxidizer'|43,200 (12)  |4E-5  |36(0.01) `Ore`     |72(0.02) `Oxidizer`|200%<sup>[2](#footnote-2)</sup>|
 
----
-
 ## Polymers
+
 | Part                                  |Module   | :zap:         |:gear: | Input            | Output       |Ratio| 
 |:--------------------------------------|:--------|:-------------:|:-----:|:----------------:|:------------:|:---:|
 |'Ranger' Smelt-O-Matic Portable Smelter|Polymer  |  6,732 (1.872)|0.00167|6.48(1.8E-3) `Substrate`   |1.296(3.6E-4) `Polymers` | 20%   |
@@ -170,15 +149,11 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |Material Processing Unit (2.5m)         |Polymers |20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `Substrate`  |3.384(9.4E-4) `Polymers`| 20% |
 |Material Processing Unit (3.75m)        |Polymers |43,200 (12)    |4E-5|36(0.01) `Substrate`  |7.2(2E-3) `Polymers`| 20% |
 
----
-
 ## RefinedExotics
 
 | Part                       | Module       | :zap:        |:gear:| Input            | Output                | Ratio |
 |:---------------------------|:-------------|:------------:|:----:|:----------------:|:---------------------:|:-----:|
 |'Tundra' Industrial Refinery|RefinedExotics|98,928 (27.48)|0.1433|16.488(4.58E-3) `ExoticMinerals` + 16.488(4.58E-3) `RareMetals` + 49.464(0.01374) `Chemicals` | 49.464(4.58E-3) `RefinedExotics`  | 20% |
-
----
 
 ## Silicon
 
@@ -186,21 +161,18 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |:---------------------------|:------|:-------------:|:----:|:----------------------:|:---------------------:|:----:|
 |'Tundra' Industrial Refinery|Silicon|114,192 (31.72)|0.1433|109.8(0.0305) `Silicate`|21.96(6.1E-3) `Silicon`| 20%  |
 
----
-
 ## SpecializedParts
+
 | Part                  | Module         | :zap:        |:gear:| Input            | Output          | Ratio  | 
 |:----------------------|:---------------|:------------:|:----:|:----------------:|:---------------:|:------:|
 |'Tundra' Assembly Plant|SpecializedParts|81,792 (22.72)|0.1433|5.112(1.42E-3) `RefinedExotics` + 51.12(0.0142) `Silicon` | 25.56(7.1E-3) `SpecializedParts` | 45.45% |
 
----
 ## Supplies
 
 See [Agroponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agroponics) and [Cultivate](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#cultivate) in USI-LS
 
----
-
 ## Water
+
 | Part                              | Module   | :zap:         |:gear:| Input                   | Output    | Ratio  |
 |:----------------------------------|:---------|:-------------:|:----:|:-----------------------:|:---------:|:------:|
 |'Tundra' Agriculture Support Module|Water(Hyd)|107,712 (29.92)|0.1433|97.92(0.0272) `Hydrates` |48.96(0.0136) `Water`| 50% |
@@ -210,6 +182,7 @@ See [Agroponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agro
 ---
 
 ### Footnotes
+
 <a name="footnote-1"><sup>1</sup> The output efficiency is actually 60% as the Recycling Module  produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time 
 
 <a name="footnote-2"><sup>2</sup> Weight wise the output efficiency is actually 100% as Ore weighs twice as much as LiquidFuel, Monoprop or Oxidizer 
