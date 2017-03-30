@@ -1,54 +1,58 @@
-#Parts: Tundra Series
 _This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.50.0_
 
-The Tundra series contains larger, more permanent parts, that can be used for planetary or orbital stations.  Many of the components come in both a 2.5m and 3.75m configuration.  
+The Tundra series contains larger, more permanent parts, that can be used for planetary or orbital stations.  Many of the components come in both a 2.5m and 3.75m configuration.
 
 The parts can be divided into several general categories:
 
-[Construction](#construction) contains parts for connecting other parts together, including:  
-1. [Adapters](#mks-tundra-adapters)  
-2. [Airlocks](#mks-tundra-airlocks)  
-3. [Hubs](#mks-tundra-25m-hub)  
-4. [Trusses](#mks-tundra-trusses)  
-5. [Multihub](#mks-tundra-multihub)  
+* [Construction](#construction)
+  * [Adapters](#mks-tundra-adapters)
+  * [Airlocks](#mks-tundra-airlocks)
+  * [Hubs](#mks-tundra-25m-hub)
+  * [Trusses](#mks-tundra-trusses)
+  * [Multihub](#mks-tundra-multihub)
 
-The [Life Support](#life-support) modules work the the USI-LS mod to provide `Supplies`, create the components used to produce `Supplies`, or recycle resource to lower the need for new `Supplies`or recycle.  They include:  
-1. [Agriculture Module](#mks-tundra-agriculture-module)  
-2. [Agriculture Support Module](#mks-tundra-agriculture-support-module)  
-3. [Kerbitat](#mks-tundra-kerbitat)  
-4. [Colonization Module](#mks-tundra-colonization-module)  
-5. [Pioneer Logistics Module](#mks-tundra-pioneer---logistics-module)  
-6. [Recycling Module](#mks-tundra-recycling-module)  
+* [Life Support](#life-support)
+  * [Agriculture Module](#mks-tundra-agriculture-module)
+  * [Agriculture Support Module](#mks-tundra-agriculture-support-module)
+  * [Kerbitat](#mks-tundra-kerbitat)
+  * [Colonization Module](#mks-tundra-colonization-module)
+  * [Pioneer Logistics Module](#mks-tundra-pioneer---logistics-module)
+  * [Recycling Module](#mks-tundra-recycling-module)
 
-[Habitation](#habitation) modules expand the time Kerbals can stay away from Kerbin  
-1. [Kerbitat Modules](#kerbitat-modules)  
-2. [Expandable Habitats](#mks-tundra-expandable-habitats)  
-3. [Habitation Ring](#mks-tundra-habitation-ring)  
+* [Habitation](#habitation)
+  * [Kerbitat Modules](#kerbitat-modules)
+  * [Expandable Habitats](#mks-tundra-expandable-habitats)
+  * [Habitation Ring](#mks-tundra-habitation-ring)
 
-[Manufacturing](#manufacturing) modules are used to convert one or more resources into another one.  
-1. [Assembly Plant](#mks-tundra-assembly-plant)  
-2. [Industrial Refinery](#mks-tundra-industrial-refinery)  
-3. [Industrial Regolith Sifter](#mks-tundra-industrial-regolith-sifter)  
-4. [Mobile Workshop](#mks-tundra-mobile-workshop)  
-5. [Inflatable Storage Module (ISM)](#mks-tundra-inflatable-storage-module-ism)
+* [Manufacturing](#manufacturing)
+  * [Assembly Plant](#mks-tundra-assembly-plant)
+  * [Industrial Refinery](#mks-tundra-industrial-refinery)
+  * [Industrial Regolith Sifter](#mks-tundra-industrial-regolith-sifter)
+  * [Mobile Workshop](#mks-tundra-mobile-workshop)
+  * [Inflatable Storage Module (ISM)](#mks-tundra-inflatable-storage-module-ism)
 
-The two [Career](#career) modules are associated with the status of our Kerbals  
-1. [Training Akademy](#mks-tundra-training-akademy)  
-2. [MedicalBay](#mks-tundra-medical-bay)  
+* [Career](#career)
+  * [Training Akademy](#mks-tundra-training-akademy)
+  * [MedicalBay](#mks-tundra-medical-bay)
 
-[Power](#power) modules produce `ElectricCharge` or the materials required to produce it.  
-1. [Nuclear Fuel Plant](#mks-tundra-nuclear-fuel-plant)  
-2. [Power Distribution Unit](#mks-tundra-power-distribution-unit)  
+* [Power](#power)
+  * [Nuclear Fuel Plant](#mks-tundra-nuclear-fuel-plant)
+  * [Power Distribution Unit](#mks-tundra-power-distribution-unit)
+
 
 ---
 
+
 ## Construction
+
 The various construction parts allow you to connect the other pieces to each other or other KSP parts.
 
 
 ### MKS Tundra Adapters
-![2.5m End Cap](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/250cap.png)
-![3.75m End Cap](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/375cap.png)
+
+![2.5m End Cap](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/250cap.png)
+![3.75m End Cap](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/375cap.png)
+
 >Two endcap adapters are provided for merging modules of different sizes.  These are used for aesthethic purposes, not functional.
 
 
@@ -59,10 +63,11 @@ Size  | Cost | Mass (T) |
 
 
 ### MKS Tundra Airlocks
-![Mini Airlock](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/miniairlock.png)
-!['Tundra' Airlock](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/airlock.png)
->There are two airlocks provided:  The larger can be thought of as a separate docking module, complete with waiting area for four Kerbals.  The smaller (mini) version is a simple in-and-out affair for one Kerbal at a time.
 
+![Mini Airlock](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/miniairlock.png)
+!['Tundra' Airlock](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/airlock.png)
+
+>There are two airlocks provided:  The larger can be thought of as a separate docking module, complete with waiting area for four Kerbals.  The smaller (mini) version is a simple in-and-out affair for one Kerbal at a time.
 
 Variant        | Cost  | Mass (T) | Reqd EC | Max Crew |
 :--------------|------:|---------:|--------:|:--------:|
@@ -71,8 +76,10 @@ Airlock (Mini) | 1,500 | 0.05     | 0.0/min | 1        |
 
 
 ### MKS Tundra 2.5m Hub
-!['Tundra' Hub](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/hub250.png)
-![ShortHub](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/Shorthub.png)
+
+![2.5m Hub](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/hub250.png)
+![ShortHub](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/Shorthub.png)
+
 >When you have to branch your base out, use this hub to link trusses and other modules.  Suitable for Tundra-250 modules and other base components.
 
 There are two hub variants: the full one with endcaps; and the short one without endcaps, which works better for inline connections.
@@ -90,8 +97,10 @@ Resource         | Default | Max  |
 
 
 ### MKS Tundra Trusses
-![MiniTruss](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/minitruss.png)
-![MultiTruss](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multitruss.png)
+
+![MiniTruss](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/minitruss.png)
+![MultiTruss](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multitruss.png)
+
 > A tube suitable for connecting various MKS modules.  Attachment styles include 'Ranger' style doughnut connectors, standard 1.25m nodes, and flush mounts suitable for linking trusses together, or attaching to larger surfaces.
 
 Two variants of the truss are provided: the larger MultiTruss and the smaller MinTruss, which is half as long as the MultiTruss.
@@ -101,8 +110,11 @@ Variant    | Cost  | Mass (T) |
 MultiTruss | 500   | 0.05     |
 MiniTruss  | 500   | 0.03     |
 
+
 ### MKS Tundra MultiHub
-![MultiHub](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multihub.png)
+
+![MultiHub](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/tundra%20connectinos/multihub.png)
+
 > The Multi-Hub features attachment points at heights suitable at MKS 'Ranger', 'Tundra' (both 250 and 375) &'Duna' product lines.
 
 Cost  | Mass (T) | Max Crew |
@@ -116,23 +128,28 @@ Resource         | Default | Max  |
 `ElectricCharge` | 100     | 100  |
 
 Here are some examples in use.
-![Tundra - Duna Example](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/multihub%20duna-2.5.png)
-![2.5 - 3.75 example](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/base%20examples/multitruss2.5-3.75.png)
+
+![MultiHub - Duna Example](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/base%20examples/multihub%20duna-2.5.png)
+![MultiHub – 2.5 to 3.75 Example](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/base%20examples/multitruss2.5-3.75.png)
+
 
 ### MKS Tundra NodeHelper
+
 > When working with parts that have dynamic nodes, such as the MKS Tundra model, use this node to 'block' nodes that may be improperly selected during construction.  Remove once done.
 
 Cost  | Mass (T) |
 -----:|:--------:|
 200   | 0.05     |
 
----
 
 ## Life Support
-Life Support modules work the the USI-LS mod to provide `Supplies`.
+
+Life support modules work the the USI-LS mod to provide `Supplies`, create the components used to produce `Supplies`, or recycle resource to lower the need for new `Supplies`.
+
 
 ### MKS Tundra Agriculture Module
-![Agricultural Module](https://github.com/dboi88/USI-MKS-KSPedia/tree/master/MKS KSPedia/MKSWikiPics/TundraModules/AG2.5.png)
+
+![Agricultural Module](https://github.com/dboi88/USI-MKS-KSPedia/tree/master/MKS%20KSPedia/MKSWikiPics/TundraModules/AG2.5.png)
 
 >The MKS Tundra Agriculture module can be configured as an Agroponics Unit, Cultivator, or Agricultural unit, allowing a variety of configurations to produce supplies and/or organics.
 
@@ -152,7 +169,9 @@ Size  | `ElectricCharge` | `ReplacementParts` | `Machinery` | `Recyclables` | `O
 
 
 ### MKS Tundra Agriculture Support Module
-![ASM375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/ASM3.75.png)
+
+![ASM375](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/ASM3.75.png)
+
 >The Agricultural Support Module is designed to support off-world farming on an industrial scale, with three configurable bays that can be set up for fertilizer generation or water extraction from a variety of materials.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -169,8 +188,10 @@ Resource           | Default | Max  |
 
 
 ### MKS Tundra Kerbitat
-![Kerb250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
-![Kerb375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
+
+![Kerbitat - 2.5m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
+![Kerbitat - 3.75m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
+
 >The MKS Kerbitat crew support module can be configured as a life support recycler, crew quarters, or outfitted with comfort and exercise features to make your Kerbal more comfortable.
 
 There are two sizes of the Kerbitat module: 2.5m and 3.75m.
@@ -187,9 +208,12 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 2.5M  | 1000/1000        | 200/200            |
 3.75m | 1000/1000        | 200/200            |
 
+
 ### MKS Tundra Colonization Module
-![colon250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/colon2.5.png)
-![colon250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/colon3.75.png)
+
+![Colonization Module – 2.5m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/colon2.5.png)
+![Colonization Module - 3.75m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/colon3.75.png)
+
 > Designed for longer term settlements, this advanced Colonization Module provides ample room and ammenities for long term habitation.
 
 The 3.75m Module can enable 'Kolony Growth'.  This will generate a new Kerbal every 450 days so long as the module is active, you have crew capacity, and have at least one male and one female kerbal in your base.
@@ -208,8 +232,11 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 2.5M  | 1000/1000        | 200/200            |
 3.75m |                  | 600/600            |
 
+
 ### MKS Tundra Pioneer - Logistics Module
-![Pioneer250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/pioneer2.5.png)
+
+![Pioneer Logistics Module](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/pioneer2.5.png)
+
 > Designed to be one of the first parts of a long term colony, the Pioneer module features local logistics capabilities, basic training facilities, recycling facilities for life support, KerbNet access, and survey station capabilities for off-world construction.  Includes Logistics functionality that allows the vessel (and the resource warehouses attached directly to it) to participate in planetary logistics, taking or storing resources in planetary stockpiles.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -227,9 +254,10 @@ Resource           | Default | Max   |
 
 
 ### MKS Tundra Recycling Module
-![Recycle375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/recy3.75.png)
-> A large, mobile recycling plant that can take broken parts and othe recyclables, and reclaim a portion of their raw materials.
 
+![Recycle375](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/recy3.75.png)
+
+> A large, mobile recycling plant that can take broken parts and othe recyclables, and reclaim a portion of their raw materials.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
 -----:|-------:|---------:|--------:|:------:|:--------:|
@@ -243,21 +271,27 @@ Resource           | Default | Max   |
 `Machinery`        | 50      | 2000  |
 `Recyclables`      | 0       | 2000  |
 
----
 
 ## Habitation
+
 Habitation modules increase the time a Kerbal can stay away from Kerbin without dire effects.
 
+
 ### Kerbitat Modules
-![Kerbitat250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
-![kerbitat375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
+
+![Kerbitat – 2.5m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbitat2.5.png)
+![kerbitat – 3.75m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/kerbnitat3.75.png)
+
 >Habitation modules provide space for your Kerbals to live in and move around.  The more Habitation space you have, the longer Kerbals are willing to stay off-world.
 
-In addition to providing [Life Support](##mks-tundra-kerbitat) capabilities, Kerbitats provide a living space.
+In addition to providing [Life Support](#mks-tundra-kerbitat) capabilities, Kerbitats provide a living space.
+
 
 ### MKS Tundra Expandable Habitats
-![TundraExpanded2.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png)
-![TundraExpanded3.75](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png)
+
+![Expandable Habitat – Expanded 2.5m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab2.5mExt.png)
+![Expandable Habitat – Exponded 3.75m](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHab3.75mExt.png)
+
 > An expandable module that can be configured as agricultural space or living space.
 
 There are two sizes of the Expandable Habitats, 2.75m and 4.25m, which represent their expanded sizes.  These equate to 2.5m and 3.75m launch sizes, respectively.
@@ -281,8 +315,11 @@ Size  | `MaterialKits` | `ElectricCharge` |
 2.75m | 1,000          | 100              |
 4.25m | 8,000          | 500              |
 
+
 ### MKS Tundra Habitation Ring
-![Hab Ring](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHabRingExt.png)
+
+![Habitation Ring](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/TundraInflatHabs/TundraHabRingExt.png)
+
 >All of the comforts of home in a convenient, expandable package.  Not for use as a bouncy castle.  Can be configured as agricultural space or living space.
 
 Cost  | Mass (T) | 
@@ -306,13 +343,16 @@ Resource         | Required Amount (T) |
 `MaterialKits`   | 46,000              |
 `ElectricCharge` | 4,000               |
 
----
 
 ## Manufacturing
+
 Manufacturing modules are used to convert one or more resources into other resources.  These are typically used later-on in the game, after smaller bases have been established.
 
+
 ### MKS Tundra Assembly Plant
-![Assem375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/assem3.75.png)
+
+![Assembly Plant](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/assem3.75.png)
+
 >An off-world manufacturing facility, capable of creating a variety of finished goods.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -327,8 +367,11 @@ Resource           | Default | Max   |
 `Machinery`        | 100     | 2000  |
 `Recyclables`      | 0       | 2000  |
 
+
 ### MKS Tundra Industrial Refinery
-![IndRef375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/indref3.75.png)
+
+![Industrial Refinery](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/indref3.75.png)
+
 > A large refinery designed to support off-world resource exploitation on an industrial scale, with three configurable bays that can be set up to refine a variety of resources into useful products.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -343,8 +386,11 @@ Resource           | Default | Max   |
 `Machinery`        | 100     | 2000  |
 `Recyclables`      | 0       | 2000  |
 
+
 ### MKS Tundra Industrial Regolith Sifter
-![RegSift375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/regsift3.75.png)
+
+![Industrial Regolith Sifter](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/regsift3.75.png)
+
 > Designed to take in vast amounts of dirt and extract it's useful contents, this industrial sifter redefines the meaning of 'Resource Exploitation'
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -359,7 +405,9 @@ Resource           | Default | Max   |
 `Machinery`        | 50      | 2000  |
 `Recyclables`      | 0       | 2000  |
 
+
 ### MKS Tundra Mobile Workshop
+
 _Need Picture_
 
 >This workshop module is suitable for small-scale fabrication. Can also help increase efficiency when combined with a larger MKS Fabrication Module.'
@@ -379,10 +427,12 @@ Resource           | Default | Max   |
 `ReplacementParts` | 0       | 200   |
 `SpecializedParts` | 0       | 200   |
 
+
 ### MKS Tundra Inflatable Storage Module (ISM)
+
 _Need Picture_
 
->An expandable module that can be configured to store a variety of resources.  
+>An expandable module that can be configured to store a variety of resources.
 
  Cost   | Mass (T) |
 -------:|---------:|
@@ -404,15 +454,19 @@ Exotic Resources (`RareMetals`, `ExoticMinerals`, `RefinedExotics`) | 23 each | 
 Advanced Parts (`Silicates`, `Silicon`, `SpecializedParts`) | 23 each | 2300 each |
 Advanced Supplies (`ColonySupplies`, `Organics`) | 35 each | 3500 each |
 
----
 
 ## Career
-There are two types of career modules:  
-* The Akademy trains the Kerbals to improve their skill level  
-* The Medical Bays heal tourists of homesickness  
+
+There are two types of career modules:
+
+* The Akademy trains the Kerbals to improve their skill level
+* The Medical Bays heal tourists of homesickness
+
 
 ### MKS Tundra Training Akademy
-![Trainakad375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/akad3.75.png)
+
+![Training Akademy](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/akad3.75.png)
+
 >A field training center for training your Kerbonauts.  When training is conducted, attendees will gain experience based on the instructors present, and in their chosen field.  Up to one star when used on Kerbin, two stars while in orbit, and three stars if training takes place landed on another planet or moon.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -425,8 +479,11 @@ Resource           | Default | Max   |
 :------------------|--------:|------:|
 `ReplacementParts` | 1200    | 1200  |
 
+
 ### MKS Tundra Medical Bay
-![MedBay375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/medbay3.75.png)
+
+![Medical Bay](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/medbay3.75.png)
+
 >When mishaps befall your Kerbals, or when Kerbals become homesick, simply transfer them into the medical bay, and any scientist on your crew can help them become happy and healthy again.  Only works on Kerbals inside of the module, consumes ColonySupplies.
 
 There are two sizes of the Medical Bays: 2.5m and 3.75m.
@@ -443,13 +500,16 @@ Size  | `ElectricCharge` | `ReplacementParts` |
 2.5M  | 1000/1000        | 400/400            |
 3.75m |                  | 1200/1200          |
 
----
 
 ## Power
+
 Power modules produce `ElectricCharge` by converted `EnrichedUranium` into `DepletedFuel`.  One of these modules produces the power on an industrial scale while the other re-processes the spent fuel so it can be used again.  The Power Distribution Unit (PDU) is typically later in a colony's development when a large amount of power is required.  The Nuclear Fuel Plant is then deployed towards the end of a colony's development to allow the colony to be power independent.
 
+
 ### MKS Tundra Nuclear Fuel Plant
-![nuke375](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/nuck3.75.png)
+
+![Nuclear Fuel Plant](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/nuck3.75.png)
+
 > Processing plant for nuclear fuel production and refinement.  The centrifuge processes Uraninite using machines spinning really fast and produces EnrichedUranium.  DepletedFuel can also be reprocessed with USI Breeder technology, coaxing out every bit of EnrichedUranium left in the fuel. Suitible for interplanetary operations, spacecraft, stations, and surface bases (radiators not included.) Centrifuge not suitable for Kerbal entertainment purposes.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
@@ -466,8 +526,11 @@ Resource           | Default | Max   |
 `EnrichedUranium`  | 0       | 250   |
 `DepletedFuel`     | 0       | 250   |
 
+
 ### MKS Tundra Power Distribution Unit
-![PDU250](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/MKSWikiPics/TundraModules/PDU2.5.png)
+
+![Power Distribution Unit](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/TundraModules/PDU2.5.png)
+
 > This module is outfitted to provide long range power distribution, including large battery stores, and a small nuclear power plant.  Radiators not included.
 
 Size  | Cost   | Mass (T) | Reqd EC | Part # | Max Crew |
