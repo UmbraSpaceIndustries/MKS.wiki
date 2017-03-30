@@ -185,8 +185,6 @@ See [Agroponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agro
 
 ### Footnotes
 
-<a name="footnote-1"><sup>1</sup> The output efficiency is actually 60% as the Recycling Module  produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time 
+<a name="footnote-1"><sup>1</sup> The output efficiency is actually 60% as the Recycling Module  produces [Chemicals](#chemicals), [Metals](#metals), and [Polymers](#polymers) at the same time
 
-<a name="footnote-2"><sup>2</sup> Weight wise the output efficiency is actually 100% as Ore weighs twice as much as LiquidFuel, Monoprop or Oxidizer 
-
-<a name="footnote-3"><sup>3</sup> This will probably be fixed in the next release 
+<a name="footnote-2"><sup>2</sup> Weight wise the output efficiency is actually 100% as Ore weighs twice as much as LiquidFuel, Monoprop or Oxidizer
