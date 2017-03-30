@@ -9,7 +9,7 @@ Most of the modules can be established as one of several different [Resource Con
 * [Crewed Modules](#crewed-modules)
   * [Agricultural](#mks-ranger-agricultural-module)
   * [Airlock](#mks-ranger-airlock)
-  * [Auxillary Control Module](#mks-ranger-auxillary-control-module)
+  * [Auxiliary Control Module](#mks-ranger-auxiliary-control-module)
   * [Comm-Lab](#mks-ranger-comm-lab)
   * [Habitation](#mks-ranger-habitation)
   * [Inflatable Workshop](#mks-ranger-inflatable-workshop)
