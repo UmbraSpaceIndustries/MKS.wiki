@@ -38,6 +38,8 @@ The resources that can be manufactured are:
 * [Supplies](#supplies)
 * [Water](#water)
 
+---
+
 ## Chemicals 
 
 | Part                                  | Module  | :zap:        |:gear: | Input            | Output         |Ratio| 
