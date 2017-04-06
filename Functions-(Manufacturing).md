@@ -155,7 +155,7 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                       | Module       | :zap:        |:gear:| Input            | Output                | Ratio |
 |:---------------------------|:-------------|:------------:|:----:|:----------------:|:---------------------:|:-----:|
-|'Tundra' Industrial Refinery|RefinedExotics|98,928 (27.48)|0.1433|16.488(4.58E-3) `ExoticMinerals` + 16.488(4.58E-3) `RareMetals` + 49.464(0.01374) `Chemicals` | 49.464(4.58E-3) `RefinedExotics`  | 20% |
+|'Tundra' Industrial Refinery|RefinedExotics|98,928 (27.48)|0.1433|16.488(4.58E-3) `ExoticMinerals` + 16.488(4.58E-3) `RareMetals` + 49.464(0.01374) `Chemicals` | 16.488(4.58E-3) `RefinedExotics`  | 20% |
 
 ## Silicon
 
