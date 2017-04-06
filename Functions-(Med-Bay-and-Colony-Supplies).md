@@ -24,10 +24,22 @@ The Tundra Assembly Plant's ColonySupplies converter produces 29.7 ColonySupplie
 
 It requires a minimum of 2000 Machinery to operate.
 
-### Tundra Medical Bay
-There are two Medical bays, a  2.5m and 3.75m module.  They both have Life Support Extender modules that use `ColonySupplies` and `ElectricCharge` to increase your Hab timers.
+### Medical Bays
+There are three Medical bays, a Duna module, and 2.5m and 3.75m Tundra modules.  They all have Life Support Extender modules that use `ColonySupplies` and `ElectricCharge` to increase your Hab timers.  These are the only way to extend hab timers that have expired, and it only works on Tourists.
 
-| Module Size | `ColonySupplies` per hour |`ElectricCharge` per hour |
-|:------------|:----------------:|:---------------:|
-|       2.50m | 4                | 86,400          |
-|       3.75m | 12               | 259,200         |
+| Module Size | `ColonySupplies` per hour |`ElectricCharge` per hour |Supported Kerbals |
+|:------------|:----------------:|:---------------:|:---------------:|
+|      Duna   | 2                | 43,200          | 1+1 'two'|
+|       2.50m | 4                | 86,400          | 3+1 'four'|
+|       3.75m | 12               | 259,200         | 3+1 'twelve'|
+
+
+### Colonization Modules
+There are three Colonization modules, a Duna module, and 2.5m and 3.75m Tundra modules.  They all have Life Support Extender modules that use `ColonySupplies` and `ElectricCharge` to increase your Hab timers. 
+
+| Module Size | `ColonySupplies` per hour |`ElectricCharge` per hour | Supported Kerbals |
+|:------------|:----------------:|:---------------:|:---------------:|
+|      Duna   | 0.5              | 10,800          | 1 |
+|       2.50m | 1                | 21,600          | 2 |
+|       3.75m | 3                | 64,800          | 12 |
+
