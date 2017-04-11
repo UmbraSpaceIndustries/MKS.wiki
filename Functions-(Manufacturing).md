@@ -6,7 +6,7 @@ There are different parts that can convert one or more resources into other reso
 
 :zap:`ElectricCharge` is a special case in that it is stock resource.  MKS provides parts dedicated specifically to managing the resource chain for its [[reactors | Parts (Reactors)]].
 
-The sections below show the parts that can produce each resource.  The tables list for each converter the required :zap:`ElectricCharge`, :gear:`Machinery', input resources, and output resource required per hour, along with their efficiency, calculated as the amount of output resource divided by the sum of the input resources.
+The sections below show the parts that can produce each resource.  The tables list for each converter the required :zap:`ElectricCharge`, :gear:`Machinery`, input resources, and output resource required per hour, along with their efficiency, calculated as the amount of output resource divided by the sum of the input resources.
 
 > For example, Ranger Portable Smelter converts 6.48 `Substrate` into 0.26 `Chemicals` per hour
 >
