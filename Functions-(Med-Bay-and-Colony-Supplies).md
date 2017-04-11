@@ -7,6 +7,10 @@
 
 When a kerbal's Habitation and/or Home time run out, they become homesick and stop working.  To fix this simply transfer them into the medical bay, and any scientist on your crew can help them become happy and healthy again. This only works on Kerbals that are inside the module and only works on kerbals who have already turned into 'Tourists'.  Curing the kerbals consumes ColonySupplies.
 
+RoverDude response to concern about 3.75m Medbay not having 12 seats when the description says it can treat 12:
+>Technically it's correct, in that it can treat 6 times as many kerbals in a given time as the Duna part, or 3 times as many as the 2.5m part. However this could be explained better in the part info.
+>Basically, the Duna part has a TimeMultiplier of 2, the 2.5m of 4 and the 3.75m of 12, and this is divided by the number of kerbals in the part. So since it only has room for 4, that means it's treating them 3 times as fast (or 12 times with only a single occupant).
+
 ## Colonization 
 
 Colonization Modules are designed for longer term settlements.  The advanced Colonization Module provides ample room and amenities for long term habitation. The Colonist Module consumes ColonySupplies, and in return, increases both the Hab and Home timers for your Kerbals. Once your Hab timers reach the same level as the highest Habitat they've been in, the Colonization Module will freeze the Hab Timers at their maximum amount. 
