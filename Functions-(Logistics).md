@@ -29,7 +29,8 @@ Sometimes the stuff you want is on the other side of the planet. And sometimes y
 
 If the warehouse has too much stuff, it puts it in storage. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse. A Logistics Module is required for the craft to take part, currently either the 'Duna' Logistics Center or the 'Tundra' Pioneer - Logistics Module. Resources can be 'pushed' to planetary storage without Crew but require a 'Pilot' or 'QuarterMaster' to pull resources back out.
 
-##Summary
+## Summary
+
 A chart is provided below listing all Resource Warehouses currently implemented, as well as if they possess additional functionality. 
 
 Part|Planetary Logistics 
@@ -51,10 +52,13 @@ Kontainer (02.5m) |X|
 Kontainer (03.75m) |X| 
 Kontainer (05m) |X| 
 Kontainer - Flat (all sizes) |X|
+
 *=Logistics Consumer
 
 ### BELOW NEEDS UPDATING
+
 Logistics Consumers are listed below.  These are the only parts which can initiate a pull request. 
+
 * MK-V: 'Scout" Colony Pod, 'Koala' Colony Hub, Power-Pack, Sifter, Smelter, Workshop, Agriculture, Crusher, 
 * OKS: Aeroponics, Pioneer, Habitation Ring, Kerbitat, Workshop, Workspace
 * MKS: Aeroponics, Pioneer, Kerbitat, PDU, Workspace
