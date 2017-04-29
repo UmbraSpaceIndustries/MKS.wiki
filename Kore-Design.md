@@ -33,7 +33,7 @@ For more information, see [Life Support](https://github.com/BobPalmer/USI-LS/wik
 ## <a name="parts">Part Series
 
 There are three classes of kolonization parts.  Each has its purpose in the building of your kolony.
-* The smaller [[Ranger series | Parts (Ranger Series)]] is intended as the simplest way to deploy the basic modules.  They sacrfice small size with the need to deploy large Material Kits.  The parts also have a lower efficiency rate than the other two classes.
+* The smaller [[Ranger series | Parts (Ranger Series)]] is intended as the simplest way to deploy the basic modules.  They sacrifice small size with the need to deploy large Material Kits.  The parts also have a lower efficiency rate than the other two classes.
 * The middle [[Duna series | Parts (Duna Series)]] offers better performance based on standardized lander configurations.  They can use the Ranger modules either as direct support or as enhancers.
 * The [[Tundra series | Parts (Tundra series)]], the largest of the three, has both 2.5 and 3.75 form factor that serves well as either a landed or orbital base.
 
