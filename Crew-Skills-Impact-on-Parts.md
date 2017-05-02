@@ -131,7 +131,7 @@ The following descriptions are provided for each skill
 
 ## Scout
 
->Scouts do not get homesick and are immune to habitation effects. Good for long-range missions in cramped environments.
+>Scouts do not get homesick and are immune to habitation effects, provided the vessel they are in has at least one year of base habitation time. Good for long-range missions in cramped environments.
 
 ##### Notes
 _<a name="note1"><sup>1</sup> These bonuses are scaled by the ScienceSkill and DrillSkill attributes and thus increase with kerbal experience._
