@@ -23,6 +23,8 @@
 
 # Module Author Integration Notes
 
+https://www.youtube.com/watch?v=a0oqO3xbswk
+
 ## Distribution
 
 One of the main mechanics that USI-Colonization adds is it’s variety of disconnected distribution methods.  You’ll likely want to enable some or all of them in your parts if you want to fully support integration.
