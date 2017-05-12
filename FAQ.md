@@ -13,7 +13,7 @@ _These questions apply to releases after and including MKS 0.50_
 ## Where do I start?
 _Q: Wow, there's a lot here.  Here do I start?_
 
-A: Read over the [[Kore Design]] page to get a feeling for the different design concepts you'll need to address.  If you want to jump right in, look at the [[Example Stations and Bases]] and [[Example Craft Files]] pages.  And don't forget to read the [temporary MKS thread](http://forum.kerbalspaceprogram.com/index.php?/topic/154587-12x-temporary-mks-karbonite-support-thread/).  The members there are very good at answering questions, often before RoverDude even gets a chance to respond.
+A: Read over the [[Kore Design]] page to get a feeling for the different design concepts you'll need to address.  If you want to jump right in, look at the [[Example Stations and Bases]] and [[Example Craft Files]] pages.  And don't forget to read the [MKS thread](http://forum.kerbalspaceprogram.com/index.php?/topic/154587-12x-temporary-mks-karbonite-support-thread/).  The members there are very good at answering questions, often before RoverDude even gets a chance to respond.
 
 ## Inflating Ranger Modules
 
