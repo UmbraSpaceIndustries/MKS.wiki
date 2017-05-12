@@ -1,12 +1,11 @@
 _These questions apply to releases after and including MKS 0.50_
 
-* [Current](#current)
- * [Where do I start?](#where-do-I-start)
- * [Inflating Ranger Modules](#inflating-ranger-modules)
- * [Adding the MKS KSPedia](#adding-the-mks-kspedia)
- * [Resource Conversion Charts](#resource-conversion-charts)
- * [Changing Converters](#changing-converters)
- * [Kolony Growth](#kolony-growth)
+* [Where do I start?](#where-do-I-start)
+* [Inflating Ranger Modules](#inflating-ranger-modules)
+* [Adding the MKS KSPedia](#adding-the-mks-kspedia)
+* [Resource Conversion Charts](#resource-conversion-charts)
+* [Changing Converters](#changing-converters)
+* [Kolony Growth](#kolony-growth)
 
 ---
 
