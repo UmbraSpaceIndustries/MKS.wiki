@@ -32,7 +32,9 @@ Several items have been provided to help with constructing bases.  In addition t
 
 [Extraplanetary Launchpads](http://forum.kerbalspaceprogram.com/index.php?/topic/54284-12-extraplanetary-launchpads-v552/) is a separate mod that allows initially constructing ships, bases, and other items in the SPH or VAB and then using special parts and processes to construct them on other planetary objects using launchpads or stakes.  
 
-MKS has developed its own take on this, providing two capabilities for remotely building ships and other craft.  Each part can store a certain amount of `MaterialKits` and `SpecializedParts`.  These parts are purely cosmetic without EPL.
+MKS has developed its own take on this, providing two capabilities for remotely building ships and other craft.  Each part can store a certain amount of `MaterialKits` and `SpecializedParts`.  These parts are purely cosmetic without EL.
+
+Note that these parts are depreciated and will likely be removed in a future version of MKS, as EL support is being replaced with support and integration for Ground Construction.
 
 | Part | Cost | Mass (T) | Definition | `MaterialKits` | `SpecializedParts` |
 |:----:|-----:|---------:|:-----------|---------------:|-------------------:|
