@@ -37,7 +37,7 @@ USI Life Support is a simplified life support system that relies on four resourc
 
 :zap:`ElectricCharge` is simply the electric charge which is part of the stock game (solar panels, batteries, etc.). Kerbals require 0.01 :zap:`ElectricCharge` per second which 36 EC/hr. If you lack solar panels or RTGs, make sure you have a large enough battery for your mission!
 
-:green_apple:`Supplies` are provided by USI Life Support containers. The supplies consumed by a single kerbal is set at 2.7/hour for USI-LS with and without UKS installed.
+:green_apple:`Supplies` are provided by USI Life Support containers. The supplies consumed by a single kerbal is set at 1.8/hour for USI-LS with and without UKS installed.
 
 |  | Supplies Consumed | Mulch Produced |
 |---|---|---|
