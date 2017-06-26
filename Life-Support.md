@@ -117,12 +117,12 @@ The following table shows how they compare.  Numbers are in units per hour.
 
 Agriculture Module |   Converter   | :green_apple:`Supplies` Out |  :zap: EC    | :gear:`Machinery` | :droplet:` Water` | :seedling:`Fertilizer` | :poop:`Mulch`  |  :black_large_square:`Dirt`  | :gem:`Substrate` |
 :--------------|---------------|-------------:|--------:|----------:|-------:|-----------:|-------:|-------:|----------:|
-Ranger         | Agroponics    |         5.15 |  10,296 |    0.0067 |   0.00 |      0.500 |   4.68 |   0.00 |      0.00 |
-Ranger         | Cultivator(D) |         0.40 |  20,232 |    0.0067 |   9.00 |      0.040 |   0.00 |   9.00 |      0.00 |
-Ranger         | Cultivator(S) |         0.94 |  19,764 |    0.0067 |   9.36 |      0.893 |   0.00 |   0.00 |      9.36 |
-Duna           | Agroponics    |        20.08 |  40,140 |    0.0367 |   0.00 |      1.830 |  18.25 |   0.00 |      0.00 |
-Duna           | Cultivator(D) |         1.54 |  78,732 |    0.0367 |  36.00 |      0.153 |   0.00 |  36.00 |      0.00 |
-Duna           | Cultivator(S) |         3.62 |  72,792 |    0.0367 |  36.00 |      0.360 |   0.00 |   0.00 |     36.00 |
+Duna         | Agroponics    |         5.15 |  10,296 |    0.0067 |   0.00 |      0.500 |   4.68 |   0.00 |      0.00 |
+Duna         | Cultivator(D) |         0.40 |  20,232 |    0.0067 |   9.00 |      0.040 |   0.00 |   9.00 |      0.00 |
+Duna         | Cultivator(S) |         0.94 |  19,764 |    0.0067 |   9.36 |      0.893 |   0.00 |   0.00 |      9.36 |
+Ranger           | Agroponics    |        20.08 |  40,140 |    0.0367 |   0.00 |      1.830 |  18.25 |   0.00 |      0.00 |
+Ranger           | Cultivator(D) |         1.54 |  78,732 |    0.0367 |  36.00 |      0.153 |   0.00 |  36.00 |      0.00 |
+Ranger           | Cultivator(S) |         3.62 |  72,792 |    0.0367 |  36.00 |      0.360 |   0.00 |   0.00 |     36.00 |
 Tundra(2.5m)   | Agroponics    |         8.32 |  16,632 |    0.0067 |   0.00 |      0.760 |   7.56 |   0.00 |      0.00 |
 Tundra(2.5m)   | Cultivator(D) |         0.65 |  33,120 |    0.0067 |  16.20 |      0.390 |   0.00 |  16.20 |      0.00 |
 Tundra(2.5m)   | Cultivator(S) |         1.55 |  32,652 |    0.0067 |  15.48 |      0.155 |   0.00 |   0.00 |     15.48 |
