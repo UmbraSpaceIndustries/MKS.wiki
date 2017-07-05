@@ -13,7 +13,8 @@ This page covers the key concepts for habitation.
 
 The kerbal-months provided by your habitat space are multiplied by the vessel's total Hab Multiplier value. Every vessel has a base Hab Multiplier of 1. Any additional multipliers provided by parts are added to that to get the vessel's final Hab Multiplier. If the number of kerbals on board is higher than the 'crew affected' stat of a part, the multiplier provided will be divided by crew/crew affected.
 
-> For example: a Cupola has a Hab Multiplier of 1.76. If a vessel has two Cupola, its final Hab Multiplier is 1 + (1.76 * 2) = 4.52. If the vessel provides a base Habitation of 100 kerbal-months, the Hab Multiplier increases the ship's total Habitation to 452 kerbal-months. However, if the vessel has five kerbals on board, the overall multiplier will be reduced to 1 + ((1.76 * 2) / (5 / 1)) = 1.704, giving a disproportionately low 34.08 kerbal-months per kerbal.
+> For example: a Cupola has a Hab Multiplier of 1.76. If a vessel has two Cupola, its final Hab Multiplier is 1 + (1.76 * 2) = 4.52. If the vessel provides a base Habitation of 100 kerbal-months, the Hab Multiplier increases the ship's total Habitation to 452 kerbal-months.
+>However, if the vessel has five kerbals on board, the overall multiplier will be reduced to 1 + (((1.76 / (5 / 1)) * 2) = 1.704, giving a disproportionately low 34.08 kerbal-months per kerbal.
 
 ### Habitation and Homesickness
 
