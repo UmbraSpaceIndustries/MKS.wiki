@@ -6,9 +6,9 @@ All MKS processing and production parts have a 'load' feature dictating how fast
 
 ### Specialist Bonus
 
-This is a stock feature, calculated by 0.05 + ((lvl of most skilled relevant specialist on board + 1) * 0.2).
+This is a stock feature, calculated with the formula of 0.05 + ((lvl of most skilled relevant specialist on board + 1) * 0.2).
 
->For example, a 3-star engineer would provide a specialist multiplier of (0.05 + ((3 + 1) * 0.2) = 0.85
+>For example, a 3-star engineer would provide a relative specialist multiplier of (0.05 + ((3 + 1) * 0.2) = 0.85
 
 * Manufacturing parts (inc. stock ISRUs) use Engineers and Technicians as their specialists
 * Drills (inc. stock drills)  use Engineers and Miners as their specialists
@@ -44,6 +44,8 @@ Over time, Kerbals situated on a planet will accumulate points in the [[three ko
 Some parts have the option to set their bays to providing a buff to other parts rather than processing anything themselves. All parts with efficiency modules (which are installed in place of processing bays) have a displayed 'boost power' stat and a category, and parts able to be boosted in this way also have a category and 'consumption' stat. The efficiency multiplier for a processor being boosted by an efficiency part is 1 + ((boost power * No of efficiency modules [calculated individually, this stacks across multiple efficiency parts]) / efficiency part consumption).
 
 >For example, an Agriculture Support Module belongs to the 'crusher' category and has a 'consumption' of 4.48. If the vessel has a 2.5m Material Processing Unit with both bays set to 'crusher' and a Ranger Crush-O-Matic set to 'crusher, the efficiency part multiplier is 1 + ((1.728 * 2) + (0.83 * 1) / 4.48) = 1.96
+
+Efficiency parts will only boost parts with the same category as their efficiency module/s.
 
 ### The Governor
 
