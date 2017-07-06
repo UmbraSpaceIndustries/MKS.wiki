@@ -1,6 +1,6 @@
 All MKS processing and production parts have a 'load' feature dictating how fast they process things, displayed as a percentage of its stated VAB capacity. It is calculated with the following formula:
 
->([Specialist Bonus](#specialist-bonus)) * ([Number of Bays](#bays-multiplier)) * ([Resource Fill Amount](#resource-fill-amount)) * ([Planetary Bonus](#planetary-bonuses)) * ([Efficiency Parts Bonus](#efficiency-parts)) * ([Production Governor](#the-governor]))
+>([Specialist Bonus](#specialist-bonus)) * ([Number of Bays](#bay-multiplier)) * ([Resource Fill Amount](#resource-fill-amount)) * ([Planetary Bonus](#planetary-bonuses)) * ([Efficiency Parts Bonus](#efficiency-parts)) * ([Production Governor](#the-governor))
 
 ***
 
