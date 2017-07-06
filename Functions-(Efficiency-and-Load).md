@@ -1,4 +1,4 @@
-All MKS processing and production parts have a 'load' feature dictating how fast they process things, displayed as a percentage of its stated VAB capacity. It is calculated with the following formula:
+All MKS processing and production parts have a 'load' feature dictating how fast they process things, displayed as a percentage of its stated VAB capacity. It is always calculated with the following formula:
 
 >([Specialist Bonus](#specialist-bonus)) * ([Number of Bays](#bay-multiplier)) * ([Resource Fill Amount](#resource-fill-amount)) * ([Planetary Bonus](#planetary-bonuses)) * ([Efficiency Parts Bonus](#efficiency-parts)) * ([Production Governor](#the-governor))
 
@@ -49,6 +49,6 @@ Efficiency parts will only boost parts with the same category as their efficienc
 
 ### The Governor
 
-All processing parts have Governor tweakable, which is simply an output limiter. It's setting between 0 and 1 is the multiplier it applies to the processing speed-for example, in case you don't have the power supply capabilities to be running a resource processor at full tilt all day.
+All processing parts have Governor tweakable, which is simply an output limiter. Its setting between 0 and 1 is the multiplier it applies to the processing speed-for example, in case you don't have the power supply capabilities to be running a resource processor at full tilt all day.
 
 >For example, if the governor is set to 0.6, the governor multiplier is 0.6.
