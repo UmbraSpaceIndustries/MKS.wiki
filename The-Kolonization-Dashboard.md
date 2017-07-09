@@ -1,6 +1,6 @@
 You can access the Kolonization Dashboard by pressing either the ![Kolony Button](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/kolonybutton.png) button on the stock tool bar or ??? if you use Blizzy's Toolbar.
 
-From here you can monitor your **Kolony Statistics, Local Logistics, Planetary Logistics & Recruit Kolonists**.
+From here you can monitor your **Kolony Statistics, Local Logistics & Planetary Logistics**.
 
 ### Kolony Statistics
 Kolony Bonuses are accrued by kerbonauts spending time on the relevant body and which stat the contribute to depends on their [[specialisation|Crew-Skills-Impact-on-Parts#crew-skills-breakout-table]] (FundsBoost contritributes to Geology rating, ScienceBoost contributes to Botany rating and RepBoost contributes to Kolonisation rating). As these points are generated, in addition to providing [[production|Functions-(Efficiency-and-Load)#planetary-bonuses]] and [[habitation|Functions-(Habitation)#habitation-and-homesickness]] buffs, they will also generate their namesake resources over time, which can be collected from a Pioneer module on the vessel containing the points-generating crew.
