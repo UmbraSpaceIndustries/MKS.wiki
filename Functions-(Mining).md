@@ -22,6 +22,7 @@ The percentage varies by drill and by resource, as shown below
 | Separator Type | MEU-100 Pulse Drill | MEU-500 Pulse Drill | Industrial Strip Miner |
 |:---------------|--------------------:|--------------------:|-----------------------:|
 Dirt	         | 500% | 1000% | 3000% |
+Rock*            | 500% | 1000% | 3000% |
 ExoticMinerals	 | 100% | 200% | 600% |
 Gypsum	         | 100% | 200% | 600% |
 Hydrates	 | 100% | 200% | 600% |
@@ -32,12 +33,16 @@ Silicates	 | 100% | 200% | 600% |
 Substrate	 | 100% | 200% | 600% |
 Uraninite	 | 100% | 200% | 600% |
 Water	         | 100% | 200% | 600% |
+Ore              | 100% | 200% | 600% |
+Karbonite<sup>‡</sup>   | 25% | 50%| 150% |
+Karborundum<sup>‡</sup> | 25% | 50%| 150% |
 
 To produce these resources, the drills need `ElectricCharge` (shown per hour)
 
 | Separator Type | MEU-100 Pulse Drill | MEU-500 Pulse Drill | Industrial Strip Miner |
 |:---------------|--------------------:|--------------------:|-----------------------:|
 | Dirt         	 | 180,000.0 | 720,000.0 | 6,480,000.0 |
+| Rock*          | 180,000.0 | 720,000.0 | 6,480,000.0 |
 | ExoticMinerals |  36,000.0 | 144,000.0 | 1,296,000.0 |
 | Gypsum	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
 | Hydrates	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
@@ -48,6 +53,9 @@ To produce these resources, the drills need `ElectricCharge` (shown per hour)
 | Substrate	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
 | Uraninite	 |  36,000.0 | 144,000.0 | 1,296,000.0 |
 | Water	         |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Ore            |  36,000.0 | 144,000.0 | 1,296,000.0 |
+| Karbonite<sup>‡</sup>     |   9,000.0 |  36,000.0 |  324,000.0 |
+| Karborundum<sup>‡</sup>   |   9,000.0 |  36,000.0 |  324,000.0 |
 
 Swapping the separators for the drills can be done after they deploy but requires the following resources
 
@@ -57,3 +65,6 @@ Swapping the separators for the drills can be done after they deploy but require
 | MEU-500 Pulse Drill | 3 | 15 | 15 |
 | Industrial Strip Miner | 8  | 40 | 40 |
 
+\* Requires [ART](http://forum.kerbalspaceprogram.com/index.php?/topic/82809-13-asteroid-recycling-technologies-v090/)
+
+<sup>‡</sup>  Requires [Karbonite](https://github.com/BobPalmer/Karbonite)
