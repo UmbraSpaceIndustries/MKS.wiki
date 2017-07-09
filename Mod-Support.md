@@ -49,7 +49,10 @@ Revamping the resource scanning mechanic, SCANsat allows you to get detailed map
 
 ## Near Future Electrical ([NFE](http://forum.kerbalspaceprogram.com/index.php?/topic/47786-112-near-future-technologies-may-10-most-stuff-updated/))
 Adding large batteries in underused form factors, nuclear reactors to fuel your Kolonies, and capacitors for those high-density storage needs, NFE has its own config bundled with MKS to allow compatibility. 
- 
+
+## [SXT Continued](http://forum.kerbalspaceprogram.com/index.php?/topic/151129-13-sxt-continued/)
+
+SXT comes with a patch that converts several of its parts into additional habitation-capable modules to provide large, heavy-duty alternatives to kerbitats and stock parts for keeping kerbals on extended missions.
 
 ## [RasterPropMonitor](http://forum.kerbalspaceprogram.com/index.php?/topic/105821-105-rasterpropmonitor-still-putting-the-a-in-iva-v0242-24-december-2015/)
 A way to use IVA for more data, RPM is compatible, but may cause [lag](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-105-usi-kolonization-systems-mksoks-03112-20151109/&do=findComment&comment=2388452) with the Karibou Rover.  Additionally, not all parts have properly working IVA's, so won't work with RPM.
