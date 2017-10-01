@@ -22,9 +22,9 @@ This page covers the key design decisions that you'll encounter with MKS.
 
 ## <a name="ls">About Life Support
 
-Using the USI-LS life support mod with MKS can help provide an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried **life support Supplies**, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.  Once fully developed, a planetary MKS colony can provide for a self sustaining support loop. Due to the way MKS is designed, orbital colonies will always have some degree of lossiness and need to be supported with periodic supplies from Kerbin or a nearby ground base.
+Using the USI life support mod ([USI-LS](https://forum.kerbalspaceprogram.com/index.php?/topic/105202-13-usi-life-support-050/)) with MKS can help provide an appropriate challenge where players will weigh the costs, risks, and rewards of supplying missions exclusively with carried **life support `Supplies`**, or in making the investment in a permanent colony.  That being said, this is not just a single greenhouse part (although food production is part of the mod).  Rather, it brings an entire colonization end-game to KSP in a fun and challenging way.  Once fully developed, a planetary MKS colony can provide for a self sustaining support loop. Due to the way MKS is designed, orbital colonies will always have some degree of lossiness and need to be supported with periodic supplies from Kerbin or a nearby ground base.
 
-The USI_LS mod also includes the **Habitation** construct, where Kerbals need room to move around or they get grumpy.  They're also fond of Kerbin, and unless serious effort is made to create the kreature comforts of home, known as ColonySupplies, they'll eventually need to go back to Kerbin.
+The USI-LS mod also includes the **[Habitation](https://github.com/UmbraSpaceIndustries/MKS/wiki/Functions-(Habitation))** construct, where Kerbals need room to move around or they get grumpy.  They're also fond of Kerbin, and unless serious effort is made to create the kreature comforts of home, known as ColonySupplies, they'll eventually get homesick and need to go back to Kerbin.
 
 For more information, see [Life Support](https://github.com/BobPalmer/USI-LS/wiki)
 
@@ -45,16 +45,16 @@ For more information, see the [[Parts]] page.
 There are many trade-offs when designing a base.  Here are several of the main ones.
 
 ### Resource Consumption (Supplies/Mulch, Machinery/Recyclables, EnrichedUranium/DepletedFuel)
-USI-LS introduced the concept of Supplies being converted by Kerbals into Mulch just by the fact the Kerbals exist.  
-MKS introduces two other primary resource conversions.  First, everything that does "work" requires Machinery, which slowly wears down into Recyclables.  Similarly, there are replenishable nuclear power sources that work by converting EnrichedUranium into DepletedFuel and Xenon gas.  Both of these conversions take place whenever the modules are used and are at a fixed rate.
+USI-LS introduced the concept of `Supplies` being converted by Kerbals into `Mulch` just by the fact the Kerbals exist.  
+MKS introduces two other primary resource conversions.  First, everything that does "work" requires `Machinery`, which slowly wears down into `Recyclables`.  Similarly, there are replenishable nuclear power sources that work by converting `EnrichedUranium` into `DepletedFuel` and `Xenon` gas.  Both of these conversions take place whenever the modules are used and are at a fixed rate.
 
 ### Shipping-in vs producing supplies (Manufacturing)
 
-Beginning bases can normally service for quite some time on shipped in resources.  Each Kerbal requires 10.8 `Supplies` per 6-hour Kerbin-day. A single Mini-Pak will hold over 9 days worth of Supplies (100 / 10.8), and a single 1.25 flat tank hold enough for over 46 (500 / 10.8) days.  However, as you move further out and shipping becomes less convenient, you'll need to start producing your consumables.
+Beginning bases can normally operate for quite some time on shipped-in resources.  Each Kerbal requires 10.8 `Supplies` per 6-hour Kerbin-day. A single Mini-Pak will hold over 9 days worth of `Supplies` (100 / 10.8), and a single 1.25 flat tank hold enough for over 46 (500 / 10.8) days.  However, as you move further out and shipping becomes less convenient, you'll need to start producing your consumables.
 
 For more information, see [[Functions (Manufacturing)]].
 
-### Agroponics vs Agriculture
+### Agroponics vs Cultivation
 When evaluating how you'll produce Supplies, there are three paths:
 * Convert `Mulch` straight into `Supplies` with the Agroponics converter in an Agriculture module
 * Use `Water`, `Fertilizer`, and `Substrate` with the Cultivate(S) converter in an Agriculture module
@@ -62,7 +62,7 @@ When evaluating how you'll produce Supplies, there are three paths:
 
 This choice is often made based on what local resources you can find.  If you find a good location with a good supply of `Water` and either `Substrate` or `Dirt`, the Cultivate converters make more sense as they're more efficient.  If not, you can use the Agroponics converter.
 
-![USI Agriculture Options](https://camo.githubusercontent.com/815cde47f07a8d142a710eb411229bd87ed70f0d/687474703a2f2f692e696d6775722e636f6d2f456a6f7237396e2e706e67)
+![USI Agriculture Options](https://i.imgur.com/8vcfllA.png))
 
 ### Logistics and Planetary Resources
 MKS provides a means of transporting resources around without having to have parts physically connected.  Parts that are within 2000m of each other can be pulled from one part into another. In addition, [[ISM | Glossary#ism]] or Logistics module, resources can be moved into "Planetary Logistics" where they can be retrieved from any other ISM or Logistics module.
