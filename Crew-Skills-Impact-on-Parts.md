@@ -46,11 +46,11 @@ Function |  Biologist |  Farmer |  Geologist |  Kolonist |  Mechanic |  Medic | 
 :--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 AgronomySkill | | X | | | | | | | | | | | X |
 BotanySkill | X | | | | | | | | | | | | X |
-ConverterSkill | | | | | | | | | | X | | | |
-DrillSkill | | | | | | | X | | | | | | |
+ConverterSkill | | | | | | | | | | X | X | | |
+DrillSkill | | | | | | | X | | | | X | | |
 ExplorerSkill | | | | | | | | | X | | | X | |
 FundsBoost | | | X | X | X | | X | | | X | X | | |
-GeeForceTolerance | X | X | X | X | X | X | X | X | X | X | | | |
+GeeForceTolerance | X | X | X | X | X | X | X | X | X | X | X | X | X |
 GeologySkill | | | X | | | | | | | | X | | |
 LogisticsSkill | | | | | | | | X | | | | X | |
 MedicalSkill | | | | | | X | | | | | | | X |
