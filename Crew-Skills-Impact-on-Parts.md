@@ -54,7 +54,7 @@ GeeForceTolerance | X | X | X | X | X | X | X | X | X | X | | | |
 GeologySkill | | | X | | | | | | | | X | | |
 LogisticsSkill | | | | | | | | X | | | | X | |
 MedicalSkill | | | | | | X | | | | | | | X |
-RepairSkill | | | | | X | | | | | | | | |
+RepairSkill | | | | | X | | | | | | X | | |
 RepBoost | | X | | X | | X | | X | | | | X | |
 ScienceBoost | X | X | | X | | X | | | | | | | X |
 
