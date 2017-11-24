@@ -212,19 +212,31 @@ Cost   | Mass (T) |
 
 The resources stored in this module vary depending on the texture chosen:
 
-Cargo             | Dry Mass |  Available Resources                                                        |
-:-----------------|---------:|:----------------------------------------------------------------------------|
-Raw Materials 1   | 0.75     | `MetallicOre` (17.5)  `Substrate` (17.5)  `Minerals` (17.5)  `Water` (17.5) |
-Refined Goods     | 0.75     | `Chemicals` (23.0)  `Polymers` (23.0)  `Metals` (23.0)                      |
-Equipment         | 0.75     | `Machinery` (23.0)  `Recyclables` (23.0)  `MaterialKits` (23.0)             |
-Refueling-1       | 0.75     | `LiquidFuel` (4.6)  `Oxidizer` (4.6)  `Karbonite` (23.0)                    |
-Refueling-2       | 0.75     | `MonoPropellant` (4.6)  `SolidFuel` (4.6)  `LqdHydrogen` (23.0)             |
-Supplies          | 0.75     | `Supplies` (17.5)  `Mulch` (17.5)  `Fertilizer` (35.0)                      |
-Agriculture       | 0.75     | `Gypsum` (23.0)  `Hydrates` (230)  `Dirt` (23.0)                            |
-Raw Materials-2   | 0.75     | `Ore` (23.0)  `Uraninite` (23.0)                                            |
-Exotic Resources  | 0.75     | `RareMetals` (23.0)  `ExoticMinerals` (23.0)  `RefinedExotics` (23.0)       |
-Advanced Parts    | 0.75     | `Silicates` (23.0)  `Silicon` (23.0) `SpecializedParts` (23.0)              |
-Advanced Supplies | 0.75     | `ColonySupplies` (35.0)  `Organics` (35)                                    |
+Cargo                     |  Available Resources                                                                       |
+:------------------------:|:------------------------------------------------------------------------------------------|
+Refine Silicon            | `Silicates` (55.0)  `Silicon` (11.0)                                                       |
+Refine Polymers           | `Substrate` (55.0)  `Polymers` (11.0)                                                      |
+Refine RefinedExotics     | `ExoticMinerals` (11.5)  `RareMetals` (11.5)  `Chemicals` (34.5)  `RefinedExotics` (11.5)  |
+Refine Water(Hyd)         | `Hydrates` (46.0)  `Water` (23.0)                                                          |
+Refine Water(Kar)         | `Karbonite` (55.0)  `Water` (11.0)                                                         |
+Refine Water(Ore)         | `Ore` (55.0)  `Water` (11.0)                                                               |
+Refine Chemicals          | `Minerals` (55.0)  `Chemicals` (11.0)                                                      |
+Refine Fertilizer(G)      | `Gypsum` (46.0)  `Fertilizer` (23.0)                                                       |
+Refine Fertilizer(M)      | `Minerals` (55.0)  `Fertilizer` (11.0)                                                     |
+Refine Metals             | `MetallicOre` (55.0)  `Fertilizer` (11.0)                                                  |
+Refine LFO                | `Ore` (55.0)  `LiquidFuel` (6.05)  `Oxidizer` (4.95)                                       |
+Refine Liquid Fuel        | `Ore` (55.0)  `LiquidFuel` (11)                                                            |
+Refine Monopropellant     | `Ore` (55.0)  `MonoPropellant` (11)                                                        |
+Assemble SpecializedParts | `RefinedExotics` (4.38)  `Silicon` (43.75)  `SpecializedParts` (21.86)                     |
+Assemble MaterialKits     | `Metals` (14.0)  `Polymers` (14.0)  `Chemicals` (7.0)  `MaterialKits` (35.0)               |
+Assemble Organics(S)      | `Substrate` (30.6)  `Water` (30.6)  `Organics` (8.6)  `Fertilizer` (1.0)                   |
+Assemble Organics(D)      | `Dirt` (32.0)  `Water` (32.0)  `Organics` (5.8)  `Fertilizer` (1.0)                        |
+Assemble ColonySupplies   | `Organics` (21.0)  `SpecializedParts` (7.0)  `MaterialKits` (7.0)  `ColonySupplies` (35.0) |
+Assemble Machinery        | `SpecializedParts` (7.0)  `MaterialKits` (28.0)  `Machinery` (35.0)                        |
+Recycling                 | `Recyclables` (35.0)  `Metals` (7.0)  `Polymers` (7.0)  `Chemicals` (7.0)                  |
+Agroponics                | `Mulch` (31.5)  `Fertilizer` (3.5)  `Supplies` (35.0)                                      |
+Cultivate(S)              | `Substrate` (78.0)  `Water` (78.0)  `Fertilizer` (1.0)  `Supplies` (1.0)                   |
+Cultivate(D)              | `Dirt` (34.2)  `Water` (34.2)  `Fertilizer` (1.0)  `Supplies` (1.4)                        |
 
 ### MKS Ranger 2.5m Stack Adapter
 
