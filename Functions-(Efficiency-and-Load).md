@@ -16,6 +16,7 @@ This is a stock feature, calculated with the formula of 0.05 + ((lvl of most ski
 * Parts producing Organics use Scientists and Farmers as their specialists
 * Different [bays](#bays) use specialists independently, so a specialist may only buff one output of a part
 * Mobile Processing Units and automated drills do not use the specialist bonus, locking it at 1
+* As long as the specialists are on the same vessel, they will affect the load of ALL the related processors/extractors. (aka. it doesn't matter if they are sitting in that part.)
 
 ### Bay Multiplier
 
