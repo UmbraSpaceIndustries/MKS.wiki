@@ -55,10 +55,12 @@ This small storage package costs 1,750 and is in the same form factor as the Ran
 
 ![Kontainers](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/kon.png)
 
-Kontainers resemble shipping containers can be mounted inline or laterally.  They come in four sizes that all cost 3,800.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+Kontainers resemble shipping containers can be mounted inline or laterally.  They come in four sizes.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
-|Variant|Resource|1.25m|2.50m|3.75m|5.00m|
+|Variant|Resource|1.25m(490)|2.50m(8,000)|3.75m(25,740)|5.00m(63,360)|
 |:------|:-------|----:|----:|----:|----:|
+|Dry Mass||0.25t|2.0t|6.75t|16.0t|
+|Dry Cost||490|8000|25740|63360|
 |MetallicOre|MetallicOre|2000|16000|54000|128000|
 |Uraninite|Uraninite|2000|16000|54000|128000|
 |Substrate|Substrate|2000|16000|54000|128000|
