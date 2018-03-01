@@ -21,7 +21,7 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ![Supply Redi-Pak](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/redipack.png)
 
-This small storage package costs 1,750 and has a dry mass of 0.15625t (rounded in game) is in the same form factor as the Ranger modules.  It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+This small storage package costs 1,750 and has a dry mass of 0.15625t (rounded in game). It is in the same form factor as the Ranger modules.  It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 |Variant|Resource|Max Amount|
 |:------|:-------|---------:|
