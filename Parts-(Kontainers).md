@@ -21,7 +21,7 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ![Supply Redi-Pak](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/redipack.png)
 
-This small storage package costs 1,750 and is in the same form factor as the Ranger modules.  It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+This small storage package costs 1,750 and has a dry mass of 0.15625t (rounded in game) is in the same form factor as the Ranger modules.  It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 |Variant|Resource|Max Amount|
 |:------|:-------|---------:|
@@ -50,6 +50,9 @@ This small storage package costs 1,750 and is in the same form factor as the Ran
 |RefinedExotics|RefinedExotics|1250|
 |ColonySupplies|ColonySupplies|1250|
 |Organics|Organics|1250|
+|Rock*|Rock|1250|
+
+*Rock Redi-Paks cost 2375.
 
 ### Kontainers
 
@@ -57,7 +60,7 @@ This small storage package costs 1,750 and is in the same form factor as the Ran
 
 Kontainers resemble shipping containers can be mounted inline or laterally.  They come in four sizes.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
-|Variant|Resource|1.25m(490)|2.50m(8,000)|3.75m(25,740)|5.00m(63,360)|
+|Variant|Resource|1.25m|2.50m|3.75m|5.00m|
 |:------|:-------|----:|----:|----:|----:|
 |Dry Mass||0.25t|2.0t|6.75t|16.0t|
 |Dry Cost||490|8000|25740|63360|
@@ -85,15 +88,19 @@ Kontainers resemble shipping containers can be mounted inline or laterally.  The
 |RefinedExotics|RefinedExotics|2000|16000|54000|128000|
 |ColonySupplies|ColonySupplies|2000|16000|54000|128000|
 |Organics|Organics|2000|16000|54000|12800|
+|Rock*|Rock|2000|16000|54000|12800|
+
+*Rock kontainers cost 1490/16000/52739/127359, roughly double the cost of other cargoes.
 
 ### Flat Tank
 
 ![Flat Tank](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/flat.png)
 
-Flat tanks look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability. They come in four sizes that all cost 95.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+Flat tanks look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability. They come in four sizes that all cost 95*.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 |Variant|Resource|1.25m|1.25m|2.50m|3.75m|5.00m|
 |:------|:-------|----:|----:|----:|----:|----:|
+|Dry Mass||0.075t|0.5625t|1.875t|4.6875t|
 |MetallicOre|MetallicOre|600|600|4500|15000|37500|
 |Uraninite|Uraninite|600|600|4500|15000|37500|
 |Substrate|Substrate|600|600|4500|15000|37500|
@@ -119,6 +126,9 @@ Flat tanks look like flat cans and are good for inline shipping and station stor
 |RefinedExotics|RefinedExotics|600|600|4500|15000|37500|
 |ColonySupplies|ColonySupplies|600|600|4500|15000|37500|
 |Organics|Organics|600|600|4500|15000|37500|
+|Rock*|Rock|600|600|4500|15000|37500|
+
+*Rock tanks cost 395/2345/7595/18845.
 
 ## Fluid Resources
 
@@ -148,12 +158,12 @@ The Saddle Tank costs 1,750 and uses the Ranger Module form-factor. It has multi
 
 Tanks look like tall cans with rounded ends and can be attached in line or laterally. They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
-| Size  | Cost |
-|------:|-----:|
-| 1.25m | 345  |
-| 2.50m | 1770 |
-| 3.75m | 5770 |
-| 5.00m |14200 |
+| Size  | Cost | Dry Mass |
+|------:|-----:|---------:|
+| 1.25m | 345  |  0.3125t |
+| 2.50m | 1770 |  2.5t    |
+| 3.75m | 5770 |  8.125t  |
+| 5.00m |14200 | 20.0t    |
 
 |Variant|Resource|1.25m|2.50m|3.75m|5.00m|
 |:------|:-------|----:|----:|----:|----:|
