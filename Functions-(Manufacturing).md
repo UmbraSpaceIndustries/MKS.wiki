@@ -125,12 +125,12 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 | Part                       | Module       | :zap:       |:gear:| Input       | Output              | Ratio  | 
 |:---------------------------|:-------------|:-----------:|:----:|:-----------:|:-------------------:|:------:|
-|'Duna' Agricultural         |Agriculture(S)|18,504 (5.14)|7.2E-3|8.1(2.25E-3) `Substrate` + 8.1(2.25E-3) `Water` 0.648(1.8E-4) `Organics` + 0.0324(9E-6) `Fertilizer` | 1.62(4.5E-4) `Organics` | 9.6% |
-|'Duna' Agricultural         |Agriculture(D)|19,656 (5.46)|7.2E-3|9(2.5E-3) `Dirt` + 9(2.5E-3) `Water` + 0.72(2E-4) `Organics` + 0.018(5E-6) `Fertilizer` | 0.9(2.5E-4) `Organics` | 4.8% |
-|'Tundra' Agriculture (2.5m) |Agriculture(S)|30,852 (8.57)|7.2E-3|13.5(3.75E-3) `Substrate` + 13.5(3.75E-3) `Water` + 1.08(3E-4) `Organics` + 0.054(1.5E-5) `Fertilizer` | 2.7(7.5E-4) `Organics`| 9.6% |
-|'Tundra' Agriculture (2.5m) |Agriculture(D)|32,616 (9.06)|7.2E-3|14.94(4.15E-3) `Dirt` + 14.94(4.15E-3) `Water` 1.2(3.32E-4) `Organics` + 0.03(8.3E-6) `Fertilizer` | 1.494(4.15E-4) `Organics` | 4.8% |
-|'Tundra' Agriculture (3.75m)|Agriculture(S)|53,856 (14.96)|0.0288|23.58(6.55E-3) `Substrate` + 23.58(6.55E-3) `Water` + 1.89(1.31E-3) `Organics` + 0.094(2.62E-5) `Fertilizer`  | 4.72(1.31E-3) `Organics` | 9.6% |
-|'Tundra' Agriculture (3.75m)|Agriculture(D)|56,556 (15.71)|0.0288|25.92(7.2E-3) `Dirt` + 25.92(7.2E-3) `Water` + 2.07(5.76E-4) `Organics` + 0.05167(1.44E-5) `Fertilizer` | 2.59(7.2E-4) `Organics` | 4.8% | 
+|'Duna' Agricultural         |Agriculture(S)|18,504 (5.14)|7.2E-3|8.1(2.25E-3) `Substrate` + 8.1(2.25E-3) `Water` + 0.0324(9.0E-6) `Fertilizer` | 0.972(2.7E-4) `Organics` | 6% |
+|'Duna' Agricultural         |Agriculture(D)|19,656 (5.46)|7.2E-3|9(2.5E-3) `Dirt` + 9(2.5E-3) `Water` + 0.018(5E-6) `Fertilizer` | 0.18(5.0E-5) `Organics` | 1% |
+|'Tundra' Agriculture (2.5m) |Agriculture(S)|30,852 (8.57)|7.2E-3|13.5(3.75E-3) `Substrate` + 13.5(3.75E-3) `Water` + 0.054(1.5E-5) `Fertilizer` | 1.62(4.5E-4) `Organics`| 6% |
+|'Tundra' Agriculture (2.5m) |Agriculture(D)|32,616 (9.06)|7.2E-3|14.94(4.15E-3) `Dirt` + 14.94(4.15E-3) `Water` + 0.03(8.3E-6) `Fertilizer` | 0.2988(8.3E-5) `Organics` | 1% |
+|'Tundra' Agriculture (3.75m)|Agriculture(S)|53,856 (14.96)|0.0288|23.58(6.55E-3) `Substrate` + 23.58(6.55E-3) `Water` + 0.094(2.62E-5) `Fertilizer`  | 2.8296(7.86E-4) `Organics` | 6% |
+|'Tundra' Agriculture (3.75m)|Agriculture(D)|56,556 (15.71)|0.0288|25.92(7.2E-3) `Dirt` + 25.92(7.2E-3) `Water` + 0.05184(1.44E-5) `Fertilizer` | 0.5184(1.44E-4) `Organics` | 1% | 
 
 ## Oxidizer
 
