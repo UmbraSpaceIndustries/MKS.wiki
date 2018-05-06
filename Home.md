@@ -40,6 +40,7 @@ You've made the right choice in coming here for information!  This wiki will hel
 * [[Configuration]] - An explanation of the USI-LS and MKS configuration files
 * [[Helpful Mods]] - Other mods that are helpful for using MKS
 * [[Mod Support]] - How to integrate other mods with MKS
+* [[Modules]] - For mod integrators, this shows the modules used in MKS and which ones are used by which parts.
 * [[FAQ | FAQ]] - Frequently asked questions
 * [[Changelog]]
 * [[Glossary]]
