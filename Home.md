@@ -21,10 +21,13 @@ You've made the right choice in coming here for information!  This wiki will hel
   * [[Parts (Kontainers)]]
   * [[Parts (Reactors)]]
   * [[Parts (MKS General Components)]]
+  * [[Parts (Ground Construction)]]
 * [[Functions]] - Descriptions of the key game play areas with the parts that are used
   * [[Logistics | Functions (Logistics)]]
   * [[Habitation | Functions (Habitation)]]
   * [[Resources]]
+    * [[Resources (Stats)]]
+    * [[Resources (Scanning and Extracting)]]
   * [[Life Support]]
   * [[Med Bay and Colony Supplies | Functions (Med Bay and Colony Supplies)]]
   * [[Mining | Functions (Mining)]]
