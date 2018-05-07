@@ -38,13 +38,15 @@ You've made the right choice in coming here for information!  This wiki will hel
   * [[Konstruction | Functions (Konstruction)]]
 * [[Crew Skills Impact on Parts]]
 * [[Base Construction]]
+* [[Core Conversions]]
 * [[The Kolonization Dashboard]]
 * [[Tutorials]]
 * [[Configuration]] - An explanation of the USI-LS and MKS configuration files
 * [[Helpful Mods]] - Other mods that are helpful for using MKS
 * [[Mod Support]] - How to integrate other mods with MKS
+* [[Supporting MKS in your mod]] - How to integrate MKS in your mod
 * [[Modules]] - For mod integrators, this shows the modules used in MKS and which ones are used by which parts.
-* [[FAQ | FAQ]] - Frequently asked questions
+* [[FAQ]] - Frequently asked questions
 * [[Changelog]]
 * [[Glossary]]
 
