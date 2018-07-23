@@ -36,6 +36,8 @@ This will open the following window. From here you can control every joint indiv
 ## Construction Ports
 The three variants of construction ports (Jr., Regular, and Sr.) behave like the stock ports except that they have a "Compress Parts" option that removes the docks and welds the parts together.  This is extremely handy for orbital ship building.  You can design your large final ship in the VAB, and then break off parts with construction docks to ship into orbit.  Once there, compress the parts and you'll have the ship as if it had been constructed in the VAB as a single piece.
 
+**Make sure your construction ports are not the root node before you leave the VAB!** Construction ports cannot be compressed if they're the root node. Make sure you move the root node to the "inside" of your ship/station part relative to any construction ports to avoid any possible movement of the root node during construction / flight that might assign the construction port as the root node.
+
 **Note that stock ports and construction ports are _not_ compatible.**
 
 ![port1](https://github.com/dboi88/USI-MKS-KSPedia/blob/master/MKS%20KSPedia/Assets/Pages/Konstruction%20Parts/Port1.png)
