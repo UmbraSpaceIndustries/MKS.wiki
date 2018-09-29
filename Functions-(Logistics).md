@@ -35,17 +35,17 @@ A Logistics Module is required for the craft to take part, currently either the 
 
 As of KSP 1.4.1 and MKS 0.55.0, a fourth logistics mechanic has been created: Orbital Logistics.
 
-This mechanic allows transfer between any two vehicles within a single sphere of influence (SOI), whether they are grounded or in orbit. Of course this comes at a (steep) cost, in a new resource called `Transfer Credits`.
+This mechanic allows transfers between vessels with a Logistics Module, whether they are grounded or in orbit, within a single sphere of influence (SOI). Of course this comes at a (steep) cost, in a new resource called `Transport Credits`.
 
-In order to transport resource, you must first convert `Liquid Fuel`, `Oxidizer`, and `Material Kits` into `Transfer Credits` at the rate of 5 TC = 1MK + 2.25 LF + 2.75 Ox. This process is performed in one of the Logistics Modules by clicking on "Start T-Credits".
+In order to transport resources, you must first convert `Liquid Fuel`, `Oxidizer`, and `Material Kits` into `Transport Credits` at the rate of 5 TC = 1MK + 2.25 LF + 2.75 Ox. This process is performed in one of the Logistics Modules by clicking on "Start T-Credits".
 
-Each transfer requires a certain amount of time to complete, which is based on the distance of the vehicles, and their ground-to-orbit relationship. 
+Each transfer requires a certain amount of time to complete, which is based on the distance of the vehicles, and their ground-to-orbit relationship:
 
-* Ground-to-ground transport is dependent upon the distance of the two vehicles. 
-* Ground-to orbit or orbit-to-ground takes into account the orbital period of the orbiting site and an average of 1.5 orbits to align with the ground site. 
-* Orbit-to-orbit uses the difference in the major axis of the orbits and assumes four (4) orbits to align for docking.
+* Ground-to-ground transport is dependent upon the distance of the two vessels. 
+* Ground-to-orbit or orbit-to-ground takes into account the orbital period of the orbiting vessel and an average of 1.5 orbits to rendezvous with the ground vessel. 
+* Orbit-to-orbit also takes into account the orbital period of the vessels and assumes four (4) orbits to rendezvous. If the semi major axis of the vessels is similar, an additional two (2) orbits are added to account for transfer orbit maneuvers.
 
-(There's also a small constant adder for docking and refueling time on both ends of the trip.)
+Additionally, time for docking, refueling and resource transfer is taken into account on both ends of the trip. The resource transfer time is calculated per tonne.
 
 To schedule a transfer, click on "Orbital Logistics" in a Logistics Module's context menu, then select "New Transfer".  The top of the New Transfer window shows the other logistics modules within the SOI. Use the arrow buttons to select one as the Destination, select the resources and amounts to transfer, and then schedule the job. All scheduled transfers can be viewed in the "Orbital Logistics" tab of the Kolonization Dashboard.
 
