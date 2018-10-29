@@ -78,16 +78,16 @@ Recyclers reduce the need for supplies by assuming that your Kerbals will use th
 
 #### USI-LS Recyclers
 
-| Part                                                       | Recycler % | Crew Affected |
-|:-----------------------------------------------------------|:----------:|:-------------:|
-| [[USI-LS RT-500 Recycling Module|Parts (USI LS)#recycler]] | 60%        | 1             |
-| USI-LS RT-5000 Recycling Module                            | 79%        | 3             | 
+| Part                               | Recycler % | Crew Affected |
+|:-----------------------------------|:----------:|:-------------:|
+| USI-LS RT-500 Recycling Module     | 60%        | 1             |
+| USI-LS RT-5000 Recycling Module    | 79%        | 3             | 
 
 #### MKS Recyclers
 
 | Part                                    | Recycler % | Crew Affected |
 |:----------------------------------------|:----------:|:-------------:|
-| Stock [[Mobile Processing Lab|http://wiki.kerbalspaceprogram.com/wiki/Mobile_Processing_Lab_MPL-LG-2]] | 70% | 5 |
+| Stock [Mobile Processing Lab](http://wiki.kerbalspaceprogram.com/wiki/Mobile_Processing_Lab_MPL-LG-2) | 70% | 5 |
 | MKS 'Duna' Kerbitat                     | 77%        | 4             |
 | MKS 'Duna' Pioneer                      | 70%        | 4             |
 | MKS 'Tundra' Kerbitat (2.5m)            | 81%        | 4             |
