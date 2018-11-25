@@ -1,10 +1,11 @@
 # USI Life Support: To Feed and Grow!
-_This is accurate as of [USI Kolonization Systems (MKS)](http://forum.kerbalspaceprogram.com/index.php?/topic/72032-12-usi-kolonization-systems-mksoks-0500/) version 0.55.0.0 and [USI-LS](http://forum.kerbalspaceprogram.com/index.php?/topic/105202-12-usi-life-support-050/) 0.9.0.0.  Please note that these parts are explicitly *NOT* bundled with MKS.  However, they are heavily used by MKS players, and thus are included here for completeness.  More details at the [USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)_
+_This is accurate as of [USI Kolonization Systems (MKS)](https://forum.kerbalspaceprogram.com/index.php?/topic/154587-13-modular-kolonization-system-mks/) version 0.55.0.0 and [USI-LS](https://forum.kerbalspaceprogram.com/index.php?/topic/105202-13-usi-life-support-050/) 0.9.0.0.  Please note that these parts are explicitly *NOT* bundled with MKS.  However, they are heavily used by MKS players, and thus are included here for completeness.  More details at the [USI-LS wiki](https://github.com/BobPalmer/USI-LS/wiki)_
 
 * [Overview](#overview)
 * [Storage](#storage)
 * [Nom-O-Matics](#nom-o-matics)
 * [Recyclers](#recyclers)
+* [Habitation](#habitation)
 
 
 ![Representation of the four types of USI-LS parts](http://i.imgur.com/4Tm4BUr.png)
