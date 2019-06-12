@@ -9,6 +9,8 @@ This mod is part of USI [catalog of products](http://umbraspaceindustries.github
 
 You've made the right choice in coming here for information!  This wiki will help you through each step of the mod, from Installation to optimizing that Eeloo research base!  Before you dive in, it will be helpful to get an overview of what resources are available on the wiki from the following Table of Contents. **Please Note:** this wiki assumes that you are using USI-LS in conjunction with MKS. MKS has many parts that provide functions supported by USI-LS, and the two mods are designed to work well together. If you are NOT using USI-LS, then some sections will not apply to you (specifically, any section referring to Supplies, Fertilizer, or Mulch.)
 
+**New!** A [[Future Plans]] page has been added to discuss the new Atlas parts and coming W.O.L.F. mod, both Coming Soon(tm)!
+
 * [[Home]] You are here!  :triangular_flag_on_post:
 * [[Kore Design]] - An overview of the design goals and key considerations when using this mod
 * [[Parts]] - A breakdown of all the MKS parts
