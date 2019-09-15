@@ -1,6 +1,6 @@
 Habitation is measured in "Kerbal-Months" (30 six-hour Kerbin-Days). All parts that have crew capacity provide 1/4 of a Kerbal-Month of habitation per seat (For example, the Mk1 Command Pod provides 7.5 six-hour days of Habitation). Habitation time is divided equally by all kerbals on board. For example, a Mk1-2 Command Pod has 22.5 kerbal days of Habitation time for one kerbal (7.5 days x 3 seats / 1 kerbal). When that pod is full, each kerbal only has 7.5 kerbal-days of hab time available (7.5 days x 3 seats / 3 kerbals). More specialized parts may provide additional Habitation. 
 
->For example: the Hitchhiker Can provides 660 kerbal-days of Habitation (in addition to the 28 kerbal-days provided by its 4 seats).
+>For example: the Hitchhiker Can provides 660 kerbal-days of Habitation (in addition to the 30 kerbal-days provided by its 4 seats).
 
 This page covers the key concepts for habitation.
 * [Habitat Multipliers](#habitat-multipliers)
