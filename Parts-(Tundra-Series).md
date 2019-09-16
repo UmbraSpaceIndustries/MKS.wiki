@@ -420,7 +420,7 @@ The following resources may be stored in this module:
 
 Resource           | Default | Max   |
 :------------------|--------:|------:|
-'ElectricCharge`   | 1000    | 1000  |
+`ElectricCharge`   | 1000    | 1000  |
 `Machinery`        | 50      | 500   |
 `MaterialKite`     | 0       | 200   |
 `Recyclables`      | 0       | 500   |
