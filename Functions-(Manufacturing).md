@@ -75,9 +75,9 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 |'Tundra' Agriculture Support Module      |Fertilizer(M)|114,192 (31.72)|0.144  |109.8(0.0305) `Minerals` | 21.96(6.1E-3) `Fertilizer` | 20% |
 |Material Processing Unit (1.25m)       |Fertilizer(G)|4,428 (1.23)   |1.8E-6|2.952(8.2E-4) `Gypsum`   |1.476(4.1E-4) `Fertilizer`| 50% |
 |Material Processing Unit (1.25m)       |Fertilizer(M)|5,616 (1.56)   |1.8E-6|4.68(1.3E-3) `Minerals`   |0.936(2.6E-4) `Fertilizer`| 20% |
-|Material Processing Unit (2.5m)        |Fertilizer(G)|16,200 (4.5)  |1.3E-5|10.8(3E-3) `Gypsum`  |21.6(6E-3) `Fertilizer`<sup>[3](#footnote-1)</sup>| 200%<sup>[3](#footnote-1)</sup> |
+|Material Processing Unit (2.5m)        |Fertilizer(G)|16,200 (4.5)  |1.3E-5|10.8(3E-3) `Gypsum`  |21.6(6E-3) `Fertilizer`|
 |Material Processing Unit (2.5m)        |Fertilizer(M)|20,304 (5.64)  |1.3E-5|16.92(4.7E-3) `Minerals`  |3.384(9.4E-4) `Fertilizer`| 20% |
-|Material Processing Unit (3.75m)       |Fertilizer(G)|43,200 (12)    |4E-5|21.6(6E-3) `Gypsum`  |10.8(3E-3) `Fertilizer`<sup>[3](#footnote-1)</sup>| 50% |
+|Material Processing Unit (3.75m)       |Fertilizer(G)|43,200 (12)    |4E-5|21.6(6E-3) `Gypsum`  |10.8(3E-3) `Fertilizer`| 50% |
 |Material Processing Unit (3.75m)       |Fertilizer(M)|43,200 (12)    |4E-5|36(0.01) `Minerals`  |7.2(2E-3) `Fertilizer`| 20% |
 
 ## LiquidFuel
