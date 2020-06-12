@@ -37,6 +37,8 @@ There are three classes of kolonization parts.  Each has its purpose in the buil
 * The middle [[Duna series | Parts (Duna Series)]] offers better performance based on standardized lander configurations.  They can use the Ranger modules either as direct support or as enhancers.
 * The [[Tundra series | Parts (Tundra series)]], the largest of the three, has both 2.5 and 3.75 form factor that serves well as either a landed or orbital base.
 
+For the most part, inflatable/deployable, like the Ranger habitat and greenhouse, and the Tundra parts require a kerbal on EVA to deploy. There is also a cost in MaterialKits, which must be on the vessel at the time of deployment. This is because an undeployed inflatable module is more or less just an empty structure. The MaterialKits cost is meant to represent the components needed to flesh it out into a usable module instead of just a rigid balloon.
+
 For more information, see the [[Parts]] page.
 
 ---
