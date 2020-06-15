@@ -4,7 +4,7 @@ The Ranger series is designed to be the simplest way to start a base.  Most of t
 
 The Ranger series also includes a series of lower capability production systems such as sifters, smelters, and extractors.  All of these can be attached to the [Scout Landing Module](#scout-landing-module) or the [[Duna | Parts (Duna Series)]] parts. These are intended to start a base on the path of self sufficiency, but have very low efficiencies compared to the larger production modules in the [[Tundra Series | Parts (Tundra Series)]].
 
-Most of the modules can be established as one of several different [Resource Converters](https://github.com/BobPalmer/MKS/wiki/Converters) or [Capability Multiplier](https://github.com/BobPalmer/MKS/wiki/Efficiency-and-Load).  Before shipping the module, decide which converter or multiplier to use, as there is not only a cost to deploy the module, but also a cost to change the function of the multiplier.
+Most of the modules can be established as one of several different [Resource Converters](https://github.com/BobPalmer/MKS/wiki/Converters) or [[Capability Multiplier|Functions (Efficiency and Load)]].  Before shipping the module, decide which converter or multiplier to use, as there is not only a cost to deploy the module, but also a cost to change the function of the multiplier.
 
 * [Crewed Modules](#crewed-modules)
   * [Agricultural](#mks-ranger-agricultural-module)
