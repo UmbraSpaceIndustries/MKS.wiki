@@ -21,7 +21,7 @@ This table relates the skills to the different functions as [spelled out by Rove
 
 <a name="skills-to-function-table">
 
-Function | Pilot | Engineer | Scientist | Miner | Technician | Mechanic | Biologist | Geologist | Farmer | Medic | Quartermaster | Scout |
+Function | Pilot | Eng | Sci | Miner | Tech | Mech | Bio | Geo | Farm | Medic | QM | Scout |
 :--------|:-----:|:--------:|:---------:|:-----:|:----------:|:--------:|:---------:|:---------:|:------:|:-----:|:-------------:|:-----:|
 Warehousing          | X |   |   |   |   |   |   |   |   |   | X |   |
 Planetary Logistics  | X |   |   |   |   |   |   |   |   |   | X |   |
@@ -42,7 +42,7 @@ Hab/Home Timer Immunity | X |   |   |   |   |   |   |   |   |   |   | X |
 ### Crew Skills Breakout Table
 This table shows which effect each Skill has:
 
-Function |  Biologist |  Farmer |  Geologist |  Kolonist |  Mechanic |  Medic |  Miner |  Quartermaster |  Scout |  Technician | Engineer | Pilot |Scientist |
+Function |  Bio |  Farm |  Geo |  Kolonist |  Mech |  Medic |  Miner |  QM|  Scout |  Tech | Eng| Pilot |Sci|
 :--|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 AgronomySkill | | X | | | | | | | | | | | X |
 BotanySkill | X | | | | | | | | | | | | X |
