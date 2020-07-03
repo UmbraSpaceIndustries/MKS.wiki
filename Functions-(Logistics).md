@@ -19,7 +19,7 @@ In MKS, Logistics is the process of moving things from one vessel (the Warehouse
 
 Sometimes you need stuff from far away. Even without dedicated storage of their own, these vessels can relay resources between parts within range so long as they are piloted. Qualifying rover parts include the Karibou Expedition Rover cockpit, and the surface Pioneer Module. 
 
-Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in range of both, and resources will flow automatically to the ship that needs them.
+Example: Your mining rig is over a kilometer away from your processing plant. Just toss a qualifying rover in range (150m) of both, and resources will flow automatically to the ship that needs them.
 
 ## Planetary Logistics (Surface-Wide)
 
