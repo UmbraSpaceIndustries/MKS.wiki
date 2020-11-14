@@ -173,6 +173,19 @@ Intended for initial, small bases as the output is low.  Units are shown per hou
 
 See [Agroponics](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#agroponics) and [Cultivate](https://github.com/BobPalmer/USI-LS/wiki/Parts:-Converters#cultivate) in USI-LS
 
+#### Cultivate
+
+| Part                       | Module     | :zap:       |:gear:| Input             | Output           | Ratio  | 
+|:---------------------------|:-----------|:-----------:|:----:|:-----------------:|:----------------:|:------:|
+|'Duna' Agricultural         |Cultivate(S)|19,764 (5.49)|0.0067|9.36(2.6E-3) `Substrate` + 9.36(2.6E-3) `Water` + 0.093(2.59E-5) `Fertilizer` | 0.93(2.6E-4) `Supplies` | 5% |
+|'Duna' Agricultural         |Cultivate(D)|20,232 (5.62)|0.0067|9.9(2.75E-3) `Dirt` + 9.9(2.75E-3) `Water` + 0.04(1.11E-5) `Fertilizer` | 0.39(1.1E-4) `Supplies` | 2% |
+|'Ranger' Agricultural       |Cultivate(S)|72,792 (20.22)|0.0367|36.217(0.01) `Substrate` + 36.217(0.01) `Water` + 0.362(1.0E-4) `Fertilizer` | 3.62(1.0E-3) `Supplies` | 5% |
+|'Ranger' Agricultural       |Cultivate(D)|78,696 (21.87)|0.0367|38.54(.011) `Dirt` + 38.54(.011) `Water` + 0.153(4.26E-5) `Fertilizer` | 1.54(4.28E-4) `Supplies` | 2% |
+|'Tundra' Agriculture (2.5m) |Cultivate(S)|32,652 (9.07)|0.0067|15.48(4.3E-3) `Substrate` + 15.48(4.3E-3) `Water` + 0.16(4.44E-5) `Fertilizer` | 1.55(4.3E-4) `Supplies` | 5% |
+|'Tundra' Agriculture (2.5m) |Cultivate(D)|33,120 (9.20)|0.0067|16.2(4.5E-3) `Dirt` + 16.2(4.5E-3) `Water` + 0.065(1.8E-5) `Fertilizer` | 0.65(1.8E-4) `Supplies` | 2% |
+|'Tundra' Agriculture (3.75m)|Cultivate(S)|56,196 (15.61)|0.0283|26.64(7.4E-3) `Substrate` + 26.64(7.4E-3) `Water` + 0.267(7.41E-5) `Fertilizer` | 2.66(7.4E-4) `Supplies` | 5% |
+|'Tundra' Agriculture (3.75m)|Cultivate(D)|57,960 (16.10)|0.0283|28.35(7.88E-3) `Dirt` + 28.35(7.88E-3) `Water` + 0.113(3.15E-5) `Fertilizer` | 1.13(3.15E-4) `Supplies` | 2% |
+
 ## Water
 
 | Part                              | Module   | :zap:         |:gear:| Input                   | Output    | Ratio  |
