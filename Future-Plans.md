@@ -49,3 +49,14 @@ DoktoKrog had some more to say on W.O.L.F. [in the Forum on April 25](https://fo
 > Q: Sounds pretty awesome even though it is a trade-off between engineering and game performance. I will wait for this update to drop and start a new career on 1.7.
 
 > A: Oh there will still be plenty of engineering required, it just shifts from "how do I attach my base pieces together and keep it from exploding" to "how can I make the trip from Minmus to Ike with the biggest payload while using the least fuel" and "is it more efficient to deliver equipment to the Mun from Kerbin or build it in situ".
+
+
+WOLF first release as part of MKS on 2020-12-21, with this information:
+>Also  - handy doc for understanding what WOLF does and getting past the initial learning curve:
+https://docs.google.com/document/d/1zft2Ka9gubOYQf4CQgvReTxpnP8_LQYNyHouEjQZqjw/edit?usp=sharing
+
+>and here's a cheat sheet of all of the WOLFy conversions!  Read the doc first, it's not that scary once you understand how WOLF works.
+https://kerbal-forum-uploads.s3.us-west-2.amazonaws.com/monthly_2020_12/wolf.thumb.png.b6238f4e2609598d6421db558fc6da02.png
+
+>Info on Transport Credits and Routes - the glue that lets you set up supply lines and interplanetary transport hubs!
+https://docs.google.com/document/d/1BEqW60RrnYiVJKpAIFHAUqhdBrzbwwQ7KsaJ8hZjH4w/edit
