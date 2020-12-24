@@ -1,5 +1,5 @@
 Coming Soon:
-* WOLF From Scratch: A Walkthrough
+* [WOLF From Scratch: A Walkthrough](#wolf-from-scratch)
   * WOLF Biomes
   * WOLF Modules
   * KSC Biome: Depot
