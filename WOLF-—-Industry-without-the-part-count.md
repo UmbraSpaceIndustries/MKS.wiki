@@ -93,7 +93,7 @@ Note that there are also 5 units of power required to run the MHU-500. Since the
 
 The various WOLF Crew Points are provided by Kerbals with the indicated specialisation. Each Kerbal will provide 10 crew points in their specialisation. So for an Engineer Crew Point we'll have to add an Engineer — at which point the depot will have 10 Engineer Crew Points.
 
-The Maintenance point will be provided by a WOLF Maintenance Module. The WOLF Maintenance Module will have more requirements to be satisfied, and so on and so forth. The first bunch of modules you add to a depot will generally be the largest batch. On Kerbin you'll be able to shortcut the build a little because Kerrin-based Biome Depots get some free power and maintenance to help you out.
+The Maintenance point will be provided by a WOLF Maintenance Module. The WOLF Maintenance Module will have more requirements to be satisfied, and so on and so forth. The first bunch of modules you add to a depot will generally be the largest batch. On Kerbin you'll be able to shortcut the build a little because Kerbin-based Biome Depots get some free power and maintenance to help you out.
 
 Now clear the construction area, since you can't deploy WOLF infrastructure without first deploying the Depot Module to get the Biome Depot established.
 
