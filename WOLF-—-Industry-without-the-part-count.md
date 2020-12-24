@@ -73,7 +73,7 @@ Click the *Harvestable Resources* button:
 You'll have one Body/Biome option: Kerbin:KSC. There are four columns here which help you understand what resources you have access to:
 
 1. Resource name, which represents the WOLF version of resources (as opposed to the "surface" resources)
-2. Abundance, which is the WOLF equivalent to surface resource "concentration"
+2. Abundance, which is the WOLF equivalent to surface resource "concentration" (but not really, it's more like the maximum yield of that resource from this biome)
 3. Harvested, which is how much of the abundance you are currently extracting
 4. Remaining, which is how much of the abundance is left to extract
 
