@@ -5,6 +5,7 @@ Coming Soon:
   * [WOLF Modules](#wolf-modules)
   * [KSC Biome: Depot](#ksc-biome-depot)
   * KSC Biome: Fabrication Module for Material Kits
+  * WOLF Transport Credits and Transport Routes
   * KSC Biome: Transport Module for Transport Credits
 * Intermediate WOLF
   * Multiple Biomes: Kerbin Grasslands, Kerbin Orbit, Minmus Orbit, Minmus Greater Flats (I haven't tested any of this yet so I have no idea what I'm doing here)
@@ -159,9 +160,13 @@ Now launch this mass of modules and select the **connect to depot** action:
 
 ![The assembled WOLF modules ready to be connected to the KSC depot](https://i.imgur.com/6ocmxfV.jpg)
 
-## KSC Biome: Transport Module for Transport Credits
+## WOLF Transport Credits and Routes
 
 It's all well and good having that production chain set up, but what do we do with those WOLF Material Kit resources? The next step is getting those resources to orbit, where we want to use Material Kits to assemble DIY Kits (the DIY kits will be launched from KSC to start with).
+
+WOLF handles transport of resources from one biome to another by way of *Routes* which involve an abstract representation of *Shipments*. You establish a route by travelling between biomes using the WOLF Transport Computer. This will add a *Shipment* to that *Route*. Each shipment has a certain capacity, you'll allocate a number of units of resource to a shipment, then that resource will be reduced in the source biome and increased in the target biome.
+
+## KSC Biome: Transport Module for Transport Credits
 
 Build yourself an orbital shipyard, and remember to include:
 
