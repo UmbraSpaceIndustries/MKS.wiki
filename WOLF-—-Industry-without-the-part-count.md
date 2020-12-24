@@ -162,4 +162,4 @@ Now launch this mass of modules and select the **connect to depot** action:
 
 It's all well and good having that production chain set up, but what do we do with those WOLF Material Kit resources? The next step is getting those resources to orbit, where we want to use Material Kits to assemble DIY Kits (the DIY kits will be launched from KSC to start with).
 
-Build yourself an orbital shipyard, and remember to include the WOLF Manufacturing Hopper in either 2.5m or 3.75m variant (the 3.75m variant just has higher output, the conversion rate is the same).
+Build yourself an orbital shipyard, and remember to include the WOLF Manufacturing Hopper in either 2.5m or 3.75m variant (the 3.75m variant just has higher output, the conversion rate is the same), along with storage to hold the Material Kits delivered to the shipyard.
