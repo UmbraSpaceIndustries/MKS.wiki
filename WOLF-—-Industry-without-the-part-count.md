@@ -1,6 +1,7 @@
 Coming Soon:
 * [WOLF From Scratch: A Walkthrough](#wolf-from-scratch)
-  * WOLF Biomes
+  * [The Plan](#the-plan) (what the walkthrough will cover)
+  * [WOLF Biomes](#wolf-biomes)
   * WOLF Modules
   * KSC Biome: Depot
   * KSC Biome: Fabrication Module for Material Kits
@@ -56,7 +57,7 @@ Let's have a look at how this works. First, launch a survey satellite, then buil
 
 ![Packrat rover on the KSC runway, with Survey Scanner Module highlighted showing the survey results window](https://i.imgur.com/tbamdi2.png)
 
-You'll see the usual resource details in the Surface Scanning Module's window. For each resource there's a concentration tagged "[Surf]" (because it's a resource on the surface) which is then combined with harvester efficiency to determine how much of that resource you'll be extracting per second.
+You'll see the usual resource details in the Surface Scanning Module's window. For each resource there's a concentration tagged "[Surf]" (because it's a resource on the surface) which is then combined with harvester efficiency to determine how much of that resource you'll be extracting per second. This number is used for stock and MKS mining, WOLF doesn't use it.
 
 You'll also notice the new button in that windows, "Survey WOLF Biome." Click it!
 
