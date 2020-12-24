@@ -3,7 +3,7 @@ Coming Soon:
   * [The Plan](#the-plan) (what the walkthrough will cover)
   * [WOLF Biomes](#wolf-biomes)
   * [WOLF Modules](#wolf-modules)
-  * KSC Biome: Depot
+  * [KSC Biome: Depot](#ksc-biome-depot)
   * KSC Biome: Fabrication Module for Material Kits
   * KSC Biome: Transport Module for Transport Credits
 * Intermediate WOLF
