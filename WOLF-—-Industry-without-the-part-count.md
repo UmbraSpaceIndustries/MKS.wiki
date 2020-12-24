@@ -2,7 +2,7 @@ Coming Soon:
 * [WOLF From Scratch: A Walkthrough](#wolf-from-scratch)
   * [The Plan](#the-plan) (what the walkthrough will cover)
   * [WOLF Biomes](#wolf-biomes)
-  * WOLF Modules
+  * [WOLF Modules](#wolf-modules)
   * KSC Biome: Depot
   * KSC Biome: Fabrication Module for Material Kits
   * KSC Biome: Transport Module for Transport Credits
