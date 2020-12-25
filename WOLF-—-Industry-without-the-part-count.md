@@ -9,7 +9,7 @@ Coming Soon:
   * KSC Biome: Transport Module for Transport Credits
   * Transport Routes and Shipments
 * Intermediate WOLF
-  * Multiple Biomes: Kerbin Grasslands, Kerbin Orbit, Minmus Orbit, Minmus Greater Flats (I haven't tested any of this yet so I have no idea what I'm doing here)
+  * Multiple Biomes: Kerbin KSC, Kerbin Grasslands, Kerbin Orbit, Minmus Orbit, Minmus Greater Flats (I haven't tested any of this yet so I have no idea what I'm doing here)
   * Combining WOLF with MKS
     * WOLF Material Kits + MKS Specialized Parts on Kerbin
     * WOLF, MKS and Stock fuel plant on Minmus
@@ -54,7 +54,7 @@ You can imagine WOLF Biomes as stuff that happens "behind the scenes" in the KSP
 
 Where the world of MKS is concerned with resource concentrations, extractor efficiency, engineer multipliers and storage capacity, the world of WOLF is concerned with resource availability, expressed as one single number. Each WOLF biome has a certain availability for each resource. There are no concentrations to worry about, nor are there survey maps to ponder and prime locations to target for resource extraction. There's just a number for each resource in each biome.
 
-Let's have a look at how this works. First, launch a survey satellite, then build yourself a survey rover. You'll need the Surface Scanning Module from the stock game. Here's my Packrat rover with RTGs providing power, the WOLF Transport Computer which we'll discuss later, and the Bon Voyage Autopilot module which I highly recommend (but more about that later).
+Let's have a look at how this works. First, launch a survey satellite, then build yourself a survey rover. You'll need the Surface Scanning Module from the stock game. Here's my Packrat rover with RTGs providing power, the WOLF Transport Computer which we'll discuss later, and the Bon Voyage Autopilot module which I highly recommend (but more about that later). a
 
 ![Packrat rover on the KSC runway, with Survey Scanner Module highlighted showing the survey results window](https://i.imgur.com/tbamdi2.png)
 
@@ -166,9 +166,60 @@ FIXME: missed a step here, need to show the results of this action in the WOLF D
 
 It's all well and good having that production chain set up, but what do we do with those WOLF Material Kit resources? The next step is getting those resources to orbit, where we want to use Material Kits to assemble DIY Kits (the DIY kits will be launched from KSC to start with).
 
-WOLF handles transport of resources from one biome to another by way of *Routes* which involve an abstract representation of *Shipments*. You establish a route by travelling between biomes using the WOLF Transport Computer. This will add a *Shipment* to that *Route*. Each shipment has a certain capacity, you'll allocate a number of units of resource to a shipment, then that resource will be reduced in the source biome and increased in the target biome.
+WOLF handles transport of resources from one biome to another by way of *Routes* which are a known path for *Shipments*. You establish a route by travelling between biomes using the WOLF Transport Computer. This will add *Route* between the source biome and the destination biome. You can then add resources to shipments on that route. Each shipment has a certain capacity, you'll allocate a number of units of resource to a shipment, then that resource will be reduced in the source biome and increased in the target biome.
+
+From the top, let's look at setting up routes and configuring shipments.
+
+## Transport Routes and Shipments
+
+To introduce you to transport routes and shipments, let's create ourselves a Frankenstein rover. Why? Because sometimes the best way to get stuff to where you need it, is to stick wheels or rockets onto it.
+
+**I highly recommend you get the Bon Voyage add-on, it makes the process of deploying biome depots much, much easier**
+
+The ingredients are:
+
+ * Main Rover Body — provides a small kickstart to a depot infrastructure and demonstrates one technique for delivering WOLF components to a biome
+     * WOLF Habitation Module
+     * WOLF Maintenance Module
+     * WOLF Life Support Module
+     * WOLF Power Module
+     * Mk1-3 Command Pod
+     * 2 x Clamp-O-Tron Sr
+     * 2 x Rovermax Model XL 3 wheels
+ * Depot chassis
+     * WOLF Depot
+     * Probe core
+     * Clamp-O-Tron Sr to connect to main rover body
+ * Power and Navigation
+     * MKS 'Duna' Power Distribution Unit
+     * 4 x Radiator Panel (Large)
+     * MKS 'Duna' Logistics Center
+     * Surface Scanning Module
+     * WOLF Transport Computer
+     * Bon Voyage Autopilot
+     * Container Tank - Flat (2.5m) for Material Kits from disassembling wheels from WOLF components
+     * Any probe core (I use M-315 Probe Core from one of the USI constellation of mods)
+     * I have a PPD-10 Hitchhiker Storage Container and a ladder to get my engineer to the ground
+
+I'll try to get a craft file for this published somewhere, not that it's particularly complicated.
+
+Why this complicated? Because simple is boring!
+
+The game plan is to drive this Frankenstein's Monster of a rover out to a new biome, scan the biome, deploy the depot, connect the modules we're delivering, then build the transport route back to KSC biome.
+
+
 
 ## KSC Biome: Transport Module for Transport Credits
+
+## WOLF Transport Credits and Transport Routes
+
+## KSC Biome: Transport Module for Transport Credits
+
+# Intermediate WOLF
+
+Now that you have the basics done, time to expand off Kerbin.
+
+## Multiple Biomes
 
 Build yourself an orbital shipyard, and remember to include:
 
