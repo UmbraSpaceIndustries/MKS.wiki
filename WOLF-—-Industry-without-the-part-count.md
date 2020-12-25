@@ -4,12 +4,12 @@ Coming Soon:
   * [WOLF Biomes](#wolf-biomes)
   * [WOLF Modules](#wolf-modules)
   * [KSC Biome: Depot](#ksc-biome-depot)
-  * KSC Biome: Fabrication Module for Material Kits
+  * [KSC Biome: Fabrication Module for Material Kits(#ksc-biome-fabrication-module-for-material-kits)
   * WOLF Transport Credits and Transport Routes
   * KSC Biome: Transport Module for Transport Credits
+  * Transport Routes and Shipments
 * Intermediate WOLF
   * Multiple Biomes: Kerbin Grasslands, Kerbin Orbit, Minmus Orbit, Minmus Greater Flats (I haven't tested any of this yet so I have no idea what I'm doing here)
-  * Transport Routes
   * Combining WOLF with MKS
     * WOLF Material Kits + MKS Specialized Parts on Kerbin
     * WOLF, MKS and Stock fuel plant on Minmus
@@ -159,6 +159,8 @@ Add the required modules (the modules are named after the resource they provide,
 Now launch this mass of modules and select the **connect to depot** action:
 
 ![The assembled WOLF modules ready to be connected to the KSC depot](https://i.imgur.com/6ocmxfV.jpg)
+
+FIXME: missed a step here, need to show the results of this action in the WOLF Dashboard.
 
 ## WOLF Transport Credits and Routes
 
