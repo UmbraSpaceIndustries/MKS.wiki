@@ -1,5 +1,6 @@
 Coming Soon:
 * [WOLF From Scratch: A Walkthrough](#wolf-from-scratch)
+  * FIXME: Correctly installing the USI Constellation, or specific components
   * [The Plan](#the-plan) (what the walkthrough will cover)
   * [WOLF Biomes](#wolf-biomes)
   * [WOLF Modules](#wolf-modules)
