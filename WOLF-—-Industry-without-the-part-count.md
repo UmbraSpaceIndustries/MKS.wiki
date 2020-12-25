@@ -4,7 +4,7 @@ Coming Soon:
   * [WOLF Biomes](#wolf-biomes)
   * [WOLF Modules](#wolf-modules)
   * [KSC Biome: Depot](#ksc-biome-depot)
-  * [KSC Biome: Fabrication Module for Material Kits(#ksc-biome-fabrication-module-for-material-kits)
+  * [KSC Biome: Fabrication Module for Material Kits](#ksc-biome-fabrication-module-for-material-kits)
   * WOLF Transport Credits and Transport Routes
   * KSC Biome: Transport Module for Transport Credits
   * Transport Routes and Shipments
