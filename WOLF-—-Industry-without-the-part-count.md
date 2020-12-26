@@ -1,6 +1,6 @@
 + [WOLF For The Adventurous](#wolf-for-the-adventurous)
   + [WOLF Resource Conversions](#wolf-resource-conversions)
-+ [WOLF From Scratch: A Walkthrough](#wolf-from-scratch)
++ [WOLF From Scratch: A Walkthrough](#wolf-from-scratch-a-walkthrough)
   + Correctly installing the USI mods
   + [The Plan](#the-plan) (what the walkthrough will cover)
   + [WOLF Biomes](#wolf-biomes)
