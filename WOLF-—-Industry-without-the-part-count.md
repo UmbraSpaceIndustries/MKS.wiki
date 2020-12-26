@@ -12,7 +12,7 @@
     + [WOLF Transport Routes](#wolf-transport-routes)
     + [WOLF Shipments](#wolf-shipments)
   + [KSC Biome: Transport Module for Transport Credits](#ksc-biome-transport-module-for-transport-credits)
-+ [Transport Routes and Transport Credit Costs](#transport-routes-and-transport-credit-costs)
++ [Transport Routes and Transport Credit Costs](#transport-routes-and-transport-credits-costs)
   + [Quick and Dirty Transport Credit Example Flights](#quick-and-dirty-transport-credit-example-flights)
   + [KSC Biome: Transport Module for Transport Credits](#ksc-biome-transport-module-for-transport-credits)
   + [WOLF Hopper for Resource Delivery](#wolf-hopper-for-resource-delivery)
