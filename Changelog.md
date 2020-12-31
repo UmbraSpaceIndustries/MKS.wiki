@@ -5,6 +5,7 @@ Periodically the USI/MKS constellation of mods undergo both minor and significan
 [USI-LS Changelog](https://github.com/BobPalmer/USI-LS/blob/master/FOR_RELEASE/GameData/UmbraSpaceIndustries/LifeSupport/ChangeLog.txt) 
 
 Below is a list of many of the recent changes, sorted chronologically in descending order. 
+* [December 2020](#Dec2020)
 * [October 2016](#Oct2016)
 * [January 2016](#Jan2016)
     * [Tutorial](#Jan2016-tutorial)
@@ -17,6 +18,14 @@ Below is a list of many of the recent changes, sorted chronologically in descend
     * [Wear and Tear](#Jan2016-wear)
     * [Supply Resource Chart](#Jan2016-supplychart)
 
+
+---
+## <a name="Dec2020"> December 2020
+Two new long awaited components have ben added to this mod: Atlas parts and the WOLF resource distribution mechanism.
+
+The Atlas series introduces some B-I-G parts that are intended for "end game" colonies. The parts are intended to be built on site, not flown in, and hold 12 to 96 (!) kerbals each. 
+
+WOLF provides a means for gathering, producing, and distributing resources not only on a planet but across planets. A good overview from RoverDude can be found [in this document](https://docs.google.com/document/d/1zft2Ka9gubOYQf4CQgvReTxpnP8_LQYNyHouEjQZqjw/edit). More Wiki pages explaining WOLF are in the works.
 
 ---
 ## <a name="Oct2016"> October 2016
