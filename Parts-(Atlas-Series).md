@@ -6,7 +6,7 @@ There are three domed parts and a Harvester part under the Atlas class.
 * [Kerbitat Module](#kerbitats) (available in Kolonization section) come in 10m or 20m.  
 * [Harvesters](#harvesters) (available in the Utilities section) come in Large and Small variants and can be Crewed or Automated. The Small are designed to be connected to the 10m domes and the Large to the 20m domes.
 
-The domes can hold up to 12 kerbals in the 10m domes and 96(!) kerbals in the 20m domes. They all have six (6) bays to perform their respective processing, regardless of their size.
+The 10m domes can hold up to 12 kerbals and the 20m domes can hold 96(!) kerbals. All the domes have six (6) bays to perform their respective processing, regardless of their size.
 
 # Factories
 
