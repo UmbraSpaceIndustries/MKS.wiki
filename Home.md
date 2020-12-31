@@ -1,8 +1,6 @@
 # MKS: USI Modular Kolonization Systems
 
-_**Due to the great [thread calamity of 2017](http://forum.kerbalspaceprogram.com/index.php?/topic/154537-missing-addon-threads/), RoverDude has started a [new MKS Thread](http://forum.kerbalspaceprogram.com/index.php?/topic/154587-12x-temporary-mks-karbonite-support-thread/).**_
-
-_This page reflects changes implemented in 0.50, but prior to 0.50.9.  Some of the ratios may be off unless noted otherwise_
+_This page reflects changes implemented in 1.4.1.  Changes are always happening, so always check the in-game numbers_
 
 Welcome to the wide and wonderful worlds of Umbra Space Industries' latest venture.  A world leader in corrugated paper products, Umbra Space Industries is now applying their formidable boxing and packaging skills to their latest product - USI Kolonization Systems! UKS introduces a series of orbital and surface parts for habitation, resource exploitation, and construction.  While the parts can be used purely for aesthetics, it is designed to provide a richer gameplay experience through the extension of existing mods, and/or enhancement of career mode.
 This mod is part of USI [catalog of products](http://umbraspaceindustries.github.io/UmbraSpaceIndustries/), all of which support and build on each other.
@@ -18,6 +16,7 @@ You've made the right choice in coming here for information!  This wiki will hel
   * [[Parts (Ranger Series)]]
   * [[Parts (Duna Series)]]
   * [[Parts (Tundra Series)]]
+  * [[Parts (Atlas Series)]]
   * [[Parts (Karibou)]]
   * [[Parts (Konstruction)]]
   * [[Parts (Kontainers)]]
