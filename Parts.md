@@ -32,6 +32,7 @@ This is the main component of the mod and includes multiple modules.  These incl
 * [[Parts (Ranger Series)]]
 * [[Parts (Duna Series)]]
 * [[Parts (Tundra Series)]]
+* [[Parts (Atlas Series)]]
 * [[Parts (Konstruction)]]
 * [[Parts (Kontainers)]]
 * [[Parts (Reactors)]]
