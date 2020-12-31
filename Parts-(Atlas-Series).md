@@ -46,31 +46,18 @@ Factories also provide these adders or capabilities:
 
 ## MKS 'Atlas' Factory (10m)
 
-Cost    | Mass (T) | Size Class | Max Crew |
---------|:--------:|:----------:|:--------:|
-227,400 | 52.0     | 10m        | 12       |
+Variant                   | Cost      | Mass (T) | Size Class | Max Crew |
+--------------------------|----------:|:--------:|:----------:|:--------:|
+MKS 'Atlas' Factory (10m) |   227,400 | 52.0     | 10m        | 12       |
+MKS 'Atlas' Factory (20m) | 1,772,000 | 421.5    | 20m        | 96       |
 
 The following resources may be stored in this module:  
 
-Resource           | Default | Max    |
--------------------|--------:|-------:|
-`ElectricCharge`   | 12,000  | 12,000 |
-`Machinery`        | 800     |  8,000 |
-`Recyclables`      | 0       |  8,000 | 
-
-## MKS 'Atlas' Factory (20m)
-
-Cost      | Mass (T) | Size Class | Max Crew |
-----------|:--------:|:----------:|:--------:|
-1,772,000 | 421.5    | 20m        | 96       |
-
-The following resources may be stored in this module:  
-
-Resource           | Default | Max     |
+Resource           | 10m max | 20m max |
 -------------------|--------:|--------:|
-`ElectricCharge`   | 960,000 | 960,000 |
-`Machinery`        | 6,000   |  60,000 |
-`Recyclables`      | 0       |  60,000 |
+`ElectricCharge`   | 12,000  | 960,000 |
+`Machinery`        |  8,000  |  60,000 |
+`Recyclables`      |  8,000  |  60,000 |
 
 # Agriculture
 
@@ -100,34 +87,19 @@ Agricultural modules also provide these adders or capabilities:
 
 ## MKS 'Atlas' Agriculture Module (10m)
 
-Cost    | Mass (T) | Size Class | Max Crew |
---------|:--------:|:----------:|:--------:|
- 80,815 | 24.223   | 10m        | 12       |
+Variant                              | Cost    | Mass (T) | Size Class | Max Crew |
+-------------------------------------|--------:|:--------:|:----------:|:--------:|
+MKS 'Atlas' Agriculture Module (10m) |  80,815 | 24.223   | 10m        | 12       |
+MKS 'Atlas' Agriculture Module (20m) | 503,055 | 155.915  | 20m        | 96       |
 
-The following resources may be stored in this module:  
+The following resources may be stored in these modules:  
 
-Resource           | Default | Max    |
+Resource           | 10m max |20m max |
 -------------------|--------:|-------:|
-`ElectricCharge`   | 12,000  | 12,000 |
-`Machinery`        | 200     |  2,000 |
-`Organics`         | 10      |    100 |
-`Recyclables`      | 0       |  2,000 |
-
-## MKS 'Atlas' Agriculture Module (20m)
-
-Cost    | Mass (T) | Size Class | Max Crew |
---------|:--------:|:----------:|:--------:|
-503,055 | 155.915  | 20m        | 96       |
-
-The following resources may be stored in this module:  
-
-Resource           | Default | Max    |
--------------------|--------:|-------:|
-`ElectricCharge`   | 96,000  | 96,000 |
-`Machinery`        | 1,000   | 10,000 |
-`Organics`         | 10      |    100 |
-`Recyclables`      | 0       | 10,000 |
-
+`ElectricCharge`   |  12,000 | 96,000 |
+`Machinery`        |   2,000 | 10,000 |
+`Organics`         |     100 |    100 |
+`Recyclables`      |   2,000 | 10,000 |
 
 # Kerbitats
 >The MKS Kerbitat crew support module can be configured as a life support recycler, crew quarters, or outfitted with comfort and exercise features to make your Kerbal more comfortable.
@@ -156,30 +128,49 @@ Kerbitats also provide these adders or capabilities:
 
 ## MKS 'Atlas' Kerbitat (10m)
 
-Cost    | Mass (T) | Size Class | Max Crew |
---------|:--------:|:----------:|:--------:|
- 35,165 | 24.223     | 10m        | 12       |
+Variant                    | Cost    | Mass (T) | Size Class | Max Crew |
+---------------------------|--------:|:--------:|:----------:|:--------:|
+MKS 'Atlas' Kerbitat (10m) |  35,165 | 24.223   | 10m        | 12       |
+MKS 'Atlas' Kerbitat (20m) | 275,005 | 155,915  | 20m        | 96       |
 
-The following resources may be stored in this module:  
+The following resources may be stored in these modules:  
 
-Resource           | Default | Max    |
--------------------|--------:|-------:|
-`ElectricCharge`   | 12,000  | 12,000 |
-
-
-## MKS 'Atlas' Kerbitat (20m)
-
-Cost    | Mass (T) | Size Class | Max Crew |
---------|:--------:|:----------:|:--------:|
-275,005 | 155,915  | 20m        | 96       |
-
-The following resources may be stored in this module:  
-
-Resource           | Default | Max    |
--------------------|--------:|-------:|
-`ElectricCharge`   | 96,000  | 96,000 |
+Resource           | 10m max | 20m max |
+-------------------|--------:|--------:|
+`ElectricCharge`   | 12,000  | 96,000  |
 
 # Harvesters 
 
-TBD
+>The final word in planetary-scale resource exploitation.  The Atlas harvester features rotating scoops and pulverizers to help extract vast quantities of raw materials for your most ambitions construction projects.
 
+There are two sizes of harvester (large and small) and two variants (crewed and automatic), giving four (4) harvester parts. All four All four are found in the Utility section. The small variants are intended to be used with the 10m domes and the large variants with the 20m domes.
+
+All harvesters produce heat so be sure to include radiators.
+
+All harvesters have a single bay that can be configured for a single resource. These resources are:
+* `Dirt`
+* `Gypsum`
+* `Minerals`
+* `Substrate`
+* `MetallicOre`
+* `Water`
+* `Hydrates`
+* `Uraninite`
+* `RareMetals`
+* `ExoticMinerals`
+* `Silicates`
+* `Rock`
+* `Ore`
+* `Karbonite` (if Karbonite mod is used)
+* `Karborundum` (if Karbonite mod is used)
+
+The four variants are shown below:
+
+Variant                           | Cost     | Mass       | EC/sec |
+----------------------------------|---------:|:----------:|:------:|
+Crewed ATLAS Harvester (Small)    |  45,040  |  32.75     |   262  |
+Crewed ATLAS Harvester (Large)    | 259,200  | 131.00     | 1,048  |
+Automated ATLAS Harvester (Small) |  45,040  |  32.75     |   262  |
+Automated ATLAS Harvester (Large) | 354,000  | 131.00     | 1,048  |
+
+The harvesters do not store any resources.
