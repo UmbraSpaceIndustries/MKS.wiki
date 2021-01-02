@@ -35,7 +35,8 @@ For more information, see [Life Support](https://github.com/BobPalmer/USI-LS/wik
 There are three classes of kolonization parts.  Each has its purpose in the building of your kolony.
 * The smaller [[Ranger series | Parts (Ranger Series)]] is intended as the simplest way to deploy the basic modules.  They sacrifice small size with the need to deploy large Material Kits.  The parts also have a lower efficiency rate than the other two classes.
 * The middle [[Duna series | Parts (Duna Series)]] offers better performance based on standardized lander configurations.  They can use the Ranger modules either as direct support or as enhancers.
-* The [[Tundra series | Parts (Tundra series)]], the largest of the three, has both 2.5 and 3.75 form factor that serves well as either a landed or orbital base.
+* The [[Tundra series | Parts (Tundra series)]], has both 2.5 and 3.75 form factor that serves well as either a landed or orbital base.
+* The [[Atlas series | Parts (Atlas series)]], the largest of the four, is for "end game" bases that are built on site as the parts are too large to realistically be flown in.
 
 For the most part, inflatable/deployable parts (like the [[Ranger | Parts (Ranger Series)]] [[habitat | Parts (Ranger Series)#mks-ranger-habitation]] and [[agricultrual| Parts (Ranger Series)#mks-ranger-agricultural-module]] modules, as well as the [[Tundra | Parts (Tundra Series)]] [[habitat ring|Parts (Tundra Series)#mks-tundra-habitation-ring]]) require a kerbal on EVA to deploy. There is also a cost in MaterialKits, which must be on the vessel at the time of deployment. This is because an inflatable module is more or less just an empty structure. The MaterialKits cost is meant to represent the components needed to flesh it out into a usable module instead of just a rigid balloon.
 
@@ -64,7 +65,7 @@ When evaluating how you'll produce Supplies, there are three paths:
 
 This choice is often made based on what local resources you can find.  If you find a good location with a good supply of `Water` and either `Substrate` or `Dirt`, the Cultivate converters make more sense as they're more efficient.  If not, you can use the Agroponics converter.
 
-![USI Agriculture Options](https://i.imgur.com/8vcfllA.png))
+![USI Agriculture Options](https://i.imgur.com/8vcfllA.png)
 
 ### Logistics and Planetary Resources
 MKS provides a means of transporting resources around without having to have parts physically connected.  Parts that are within 2000m of each other can be pulled from one part into another. In addition, [[ISM | Glossary#ism]] or Logistics module, resources can be moved into "Planetary Logistics" where they can be retrieved from any other ISM or Logistics module.
@@ -72,6 +73,8 @@ MKS provides a means of transporting resources around without having to have par
 Resources are only pulled when necessary by a part that is performing an operation.  The resources are pulled in bulk when required, instead of of trickling in.
 
 See [[Functions (Logistics)]] for more information.
+
+Note that a new game mechanic, WOLF, added in December 2020, provides a means for extracting, manufacturing, and transferring resources between biomes on a planet, into orbit, and between planets. More information is in the process of being added to the wiki.
 
 ### Landed vs Orbital
 Orbital stations can be created from any of the MKS parts, but the Tundra parts are especially designed for that task, as well as the Expandable Habitats.  By design, orbital stations can never be 100% self sufficient as they have no source of resources.  They also cannot participate in Planetary Logistics, at least not yet.
