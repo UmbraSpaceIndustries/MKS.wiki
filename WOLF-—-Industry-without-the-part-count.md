@@ -69,15 +69,19 @@ You can imagine WOLF Biomes as stuff that happens "behind the scenes" in the KSP
 
 Where the world of MKS is concerned with resource concentrations, extractor efficiency, engineer multipliers and storage capacity, the world of WOLF is concerned with resource availability, expressed as one single number. Each WOLF biome has a certain availability for each resource. There are no concentrations to worry about, nor are there survey maps to ponder and prime locations to target for resource extraction. There's just a number for each resource in each biome.
 
+### Surveying Harvestable Biome Resources
+
 Let's have a look at how this works. Create a new sandbox game. First thing to do when you start the new sandbox game is launch a survey satellite, then build yourself a survey rover. You'll need the Surface Scanning Module from the stock game. Here's my Packrat rover with RTGs providing power, the WOLF Transport Computer which we'll discuss later, and the Bon Voyage Autopilot module which I highly recommend (but more about that later).
 
 ![Packrat rover on the KSC runway, with Survey Scanner Module highlighted showing the survey results window](https://i.imgur.com/tbamdi2.png)
+
+FIXME: this screen shot, but circle the button and highlight the WOLF biome.
 
 You'll see the usual resource details in the Surface Scanning Module's window. For each resource there's a concentration tagged "[Surf]" (because it's a resource on the surface) which is then combined with harvester efficiency to determine how much of that resource you'll be extracting per second. This number is used for stock and MKS mining, WOLF doesn't use it.
 
 Below that list is one line specifying the "WOLF biome". You'll also see the "Survey WOLF Biome" action. Click it!
 
-Now switch scenes to the VAB or SPF and open the WOLF dashboard:
+Now to use those resources. Switch scenes to the VAB or SPF and open the WOLF dashboard:
 
 ![VAB scene showing WOLF Dashboard open to Depots pane](https://i.imgur.com/3LUj6WM.png)
 
@@ -90,7 +94,7 @@ Click the *Harvestable Resources* button:
 You'll have one Body/Biome option: Kerbin:KSC. There are four columns here which help you understand what resources you have access to:
 
 1. Resource name, which represents the WOLF version of resources (as opposed to the "surface" resources)
-2. Abundance, which is the WOLF equivalent to surface resource "concentration" (but not really, it's more like the maximum yield of that resource from this biome)
+2. Abundance, which is the WOLF equivalent to surface resource "concentration" (but it works completely differently)
 3. Harvested, which is how much of the abundance you are currently extracting
 4. Remaining, which is how much of the abundance is left to extract
 
@@ -108,9 +112,9 @@ In the **depot summary** the row for Dirt shows that we have 10 units of Dirt be
 
 Note that there are also 5 units of power required to run the MHU-500. Since there's no power supply in the KSC Biome Depot yet, there's a deficit of 5 power. To get that power, add a WOLF Power Module. Each WOLF Power Module will add 50 **Power** to the depot, but it requires 1 **EngineerCrewPoint** and 1 **Maintenance**.
 
-The various WOLF Crew Points are provided by Kerbals with the indicated specialisation. Each Kerbal will provide 10 crew points in their specialisation. So for an Engineer Crew Point we'll have to add an Engineer — at which point the depot will have 10 Engineer Crew Points.
+The various WOLF Crew Points are provided by Kerbals with the indicated specialisation. Each Kerbal will provide 10 crew points in their specialisation. So for an Engineer Crew Point we'll have to add an Engineer — at which point the depot will have 10 Engineer Crew Points, one of which is already used, the remaining 9 points are still available.
 
-The Maintenance point will be provided by a WOLF Maintenance Module. The WOLF Maintenance Module will have more requirements to be satisfied, and so on and so forth. The first bunch of modules you add to a depot will generally be the largest batch. On Kerbin you'll be able to shortcut the build a little because Kerbin-based Biome Depots get some free power and maintenance to help you out.
+The Maintenance point will be provided by a WOLF Maintenance Module. The WOLF Maintenance Module will have more requirements to be satisfied, and so on and so forth. The first bunch of modules you add to a depot will generally be the largest single batch. On Kerbin you'll be able to shortcut the build a little because Kerbin-based Biome Depots get some free power and maintenance to help you out.
 
 Now clear the construction area, since you can't deploy WOLF infrastructure without first deploying the Depot Module to get the Biome Depot established.
 
@@ -118,7 +122,7 @@ Now clear the construction area, since you can't deploy WOLF infrastructure with
 
 To establish the KSC Biome Depot, create a new vessel which is just the WOLF Depot Module and the smallest probe core. You don't need much, just the ability to control the vessel once it's launched. We're going to launch this Depot and immediately hand it over to the WOLF system.
 
-**Warning: Any other parts attached to the WOLF modules will be consumed along with those modules when you hand them over to the biome depot, including any crew.**
+**Warning: Any other parts attached to the WOLF modules will be consumed along with those modules when you hand them over to the biome depot, including any crew. In addition the WOLF Depot can not have any other WOLF components attached, not even the Survey Scanner.**
 
 Now that you have your two-component vessel (the WOLF Depot Module and a cheap probe core), it's time to commit them to the void! I mean … establish your KSC Biome Depot:
 
