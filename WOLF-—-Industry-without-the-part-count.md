@@ -81,7 +81,7 @@ You'll see the usual resource details in the Surface Scanning Module's window. F
 
 Below that list is one line specifying the "WOLF biome". You'll also see the "Survey WOLF Biome" action. Click it!
 
-Now to use those resources. Switch scenes to the VAB or SPF and open the WOLF dashboard:
+Now to use those resources. Switch scenes to the VAB or SPH and open the WOLF dashboard:
 
 ![VAB scene showing WOLF Dashboard open to Depots pane](https://i.imgur.com/3LUj6WM.png)
 
