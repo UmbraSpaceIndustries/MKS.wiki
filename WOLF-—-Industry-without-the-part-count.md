@@ -148,7 +148,7 @@ Add a WOLF Maintenance Module to supply the required Maintenance points, and a W
 
 At this point you should have something along these lines:
 
-* 3 sets of Harvester + Refinery (chemicals, metal, polymers)
+* 3 sets of 1 Harvester (minerals, metallic ore, substrate) + 2 Refinery (chemicals, metal, polymers)
 * Fabrication Module
 * Maintenance Module
 * Power Module
