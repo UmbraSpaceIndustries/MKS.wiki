@@ -75,7 +75,7 @@ Let's have a look at how this works. Create a new sandbox game. First thing to d
 
 ![Packrat rover on the KSC runway, with Survey Scanner Module highlighted showing the survey results window](https://i.imgur.com/tbamdi2.png)
 
-FIXME: this screen shot, but circle the button and highlight the WOLF biome.
+FIXME: this screen shot, but circle the button and highlight the WOLF biome.  Describe what science experiment needs to be on the survey satellite. 
 
 You'll see the usual resource details in the Surface Scanning Module's window. For each resource there's a concentration tagged "[Surf]" (because it's a resource on the surface) which is then combined with harvester efficiency to determine how much of that resource you'll be extracting per second. This number is used for stock and MKS mining, WOLF doesn't use it.
 
