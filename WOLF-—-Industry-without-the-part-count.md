@@ -112,7 +112,7 @@ In the **depot summary** the row for Dirt shows that we have 10 units of Dirt be
 
 Note that there are also 5 units of power required to run the MHU-500. Since there's no power supply in the KSC Biome Depot yet, there's a deficit of 5 power. To get that power, add a WOLF Power Module. Each WOLF Power Module will add 50 **Power** to the depot, but it requires 1 **EngineerCrewPoint** and 1 **Maintenance**.
 
-The various WOLF Crew Points are provided by Kerbals with the indicated specialisation. Each Kerbal will provide 10 crew points in their specialisation. So for an Engineer Crew Point we'll have to add an Engineer — at which point the depot will have 10 Engineer Crew Points, one of which is already used, the remaining 9 points are still available.
+The various WOLF Crew Points are provided by Kerbals with the indicated specialisation. Each Kerbal will provide 10 crew points in their specialisation. So for an Engineer Crew Point we'll have to add an Engineer — at which point the depot will have 10 Engineer Crew Points, one of which is already used, the remaining 9 points are still available.  To add crew, you'll need to add a part with crew capacity, such as a Command Pod.  There are no WOLF parts with crew capacity and the Habitation Module is for another purpose.
 
 The Maintenance point will be provided by a WOLF Maintenance Module. The WOLF Maintenance Module will have more requirements to be satisfied, and so on and so forth. The first bunch of modules you add to a depot will generally be the largest single batch. On Kerbin you'll be able to shortcut the build a little because Kerbin-based Biome Depots get some free power and maintenance to help you out.
 
