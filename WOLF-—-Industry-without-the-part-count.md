@@ -71,7 +71,9 @@ Where the world of MKS is concerned with resource concentrations, extractor effi
 
 ### Surveying Harvestable Biome Resources
 
-Let's have a look at how this works. Create a new sandbox game. First thing to do when you start the new sandbox game is launch a survey satellite, then build yourself a survey rover. You'll need the Surface Scanning Module from the stock game. Here's my Packrat rover with RTGs providing power, the WOLF Transport Computer which we'll discuss later, and the Bon Voyage Autopilot module which I highly recommend (but more about that later).
+Let's have a look at how this works. Create a new sandbox game. Ensure that when you create the game, under _Difficulty Options_ > _Advanced_, you deselect _Enable Kerbal Experience_.  This will give all of your Kerbals maximum experience.  Since Kerbal experience affects resource production, the rest of this tutorial will make more sense.
+
+First thing to do when you start the new sandbox game is launch a survey satellite, then build yourself a survey rover. You'll need the Surface Scanning Module from the stock game. Here's my Packrat rover with RTGs providing power, the WOLF Transport Computer which we'll discuss later, and the Bon Voyage Autopilot module which I highly recommend (but more about that later).
 
 ![Packrat rover on the KSC runway, with Survey Scanner Module highlighted showing the survey results window](https://i.imgur.com/tbamdi2.png)
 
