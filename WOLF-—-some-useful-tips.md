@@ -45,5 +45,7 @@ Transport x 1
 Life Support x 1
 Several crewmates
 
+![](https://imgur.com/tYpY4Lw.png)
+
 * Finally I need 4 x fuel, 4 x material kits and 5 x water which y lift from Kerbin. 
 
