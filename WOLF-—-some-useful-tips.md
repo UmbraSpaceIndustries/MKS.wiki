@@ -9,7 +9,7 @@ A couple of design documents by Roverdude
 
 If you want to check the forums for WOLF related posts, start here [WOLF is born](https://forum.kerbalspaceprogram.com/index.php?/topic/154587-111x-modular-kolonization-system-mks/page/393/)
 
-First check [[WOLF — Industry without the part count]] if you haven't already
+Check [[WOLF — Industry without the part count]] if you haven't already
 
 The planner is your friend
 
