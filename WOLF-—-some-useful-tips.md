@@ -54,5 +54,5 @@ Several crewmates
 
 ![](https://imgur.com/tYpY4Lw.png)
 
-* Finally I need 4 x fuel, 4 x material kits and 5 x water which y lift from Kerbin. 
+* Finally I need 4 x fuel, 4 x material kits and 5 x water which I lift from Kerbin. 
 
