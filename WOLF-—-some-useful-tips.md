@@ -1,5 +1,12 @@
 WIP
 # General tips
+
+A couple of design documents by Roverdude
+
+[Introduction to WOLF](https://docs.google.com/document/d/1zft2Ka9gubOYQf4CQgvReTxpnP8_LQYNyHouEjQZqjw/edit)
+
+[WOLF - Transport credits and routes](https://docs.google.com/document/d/1BEqW60RrnYiVJKpAIFHAUqhdBrzbwwQ7KsaJ8hZjH4w/edit)
+
 If you want to check the forums for WOLF related posts, start here [WOLF is born](https://forum.kerbalspaceprogram.com/index.php?/topic/154587-111x-modular-kolonization-system-mks/page/393/)
 
 First check [[WOLF — Industry without the part count]] if you haven't already
