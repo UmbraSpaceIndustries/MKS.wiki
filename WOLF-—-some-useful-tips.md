@@ -54,5 +54,16 @@ Several crewmates
 
 ![](https://imgur.com/tYpY4Lw.png)
 
-* Finally I need 4 x fuel, 4 x material kits and 5 x water which I lift from Kerbin. 
+* Finally I need 4 x fuel, 4 x material kits and 5 x water which I lift from Kerbin.
+
+I check the WOLF Dashboard and see I am missing some resources
+
+![](https://imgur.com/qNgrTG0.png)
+
+so I start adding modules to get the resources I need while solving all the negatives in the planner
+
+![](https://imgur.com/5MlWzNp)
+
+And then add the resources to the Kerbin:Orbit to make the TC modulo in orbit work.
+
 
