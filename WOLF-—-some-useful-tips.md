@@ -33,7 +33,7 @@ And to resume, we need to bring 5 units of _WOLF Karbonite_ to the depot _Kerbin
 
 ![](https://imgur.com/zomRKKx.png)
 
-After connecting it to the depot I increase my capacity by 2 at the cost of 7 _Transport Credits_, so to transport my 5 Karbonite to _Kerbin:Orbit_ I will need 3 rockets, for a total of 21 TC in Kerbin:KSC (Now you need TC in the depot to connect the route and know the capacity it provides. In the future this will change and you will know the capacity of the vehicle before connecting it to the depot so you can test several designs until you find what you need and the start developing the depot to provide the necessary TC)
+After connecting it to the depot I increase my capacity by 2 at the cost of 7 _Transport Credits_, so to transport my 5 Karbonite to _Kerbin:Orbit_ I will need 3 rockets, for a total of 21 TC in Kerbin:KSC (Now you need TC in the depot to connect the route and know the capacity it provides. In the future this will change and you will know the capacity of the vehicle before connecting it to the depot so you can test several designs until you find what you need and then start developing the depot to provide the necessary TC)
 
 With this data go back to the VAB, open the planner and drag 3 x Transport Module and 1 x MHU-500 Bulk Harvester (Karbonite) and keep adding modules and crew until all the negative numbers dissapear.
 
