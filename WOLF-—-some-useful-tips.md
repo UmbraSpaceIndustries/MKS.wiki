@@ -22,7 +22,10 @@ To configure the module, check the available recipes in the previous pic, then p
 
 ![](https://imgur.com/fEOjduQ.png)
 
-And to resume, we need to bring 5 units of _WOLF Karbonite_ to the depot _Kerbin:Orbit_ for the hopper to work.
+And to resume, we need to bring 5 units of _WOLF Karbonite_ to the depot _Kerbin:Orbit_ for the hopper to work. To lift this to Kerbin:Orbit we need 5 route capacity and so, I launch a cargo rocket to LKO
+
+![](https://imgur.com/zomRKKx.png)
+
 
 # Phase II - Kerbin SOI
 
