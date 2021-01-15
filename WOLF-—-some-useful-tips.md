@@ -17,7 +17,7 @@ In Kerbin, make fuel from water
 
 I will add a Fuel Hopper to my LKO station to refill its Karbonite tanks. Then, with a BSX-100 Karbonite Distiller I can get water, LH2, Oxygen and monopropelant. With a BSP-125 Karbonite Converter I can get LF and oxidizer. Simple.
 
-![](https://imgur.com/ciG55Cy)
+![](https://imgur.com/ciG55Cy.png)
 
 # Phase II - Kerbin SOI
 
