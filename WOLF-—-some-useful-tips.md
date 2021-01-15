@@ -1,4 +1,6 @@
 WIP
+# General tips
+First check this if you haven't already [[WOLF — Industry without the part count]]
 
 # Phase I - KSP to orbit
 
