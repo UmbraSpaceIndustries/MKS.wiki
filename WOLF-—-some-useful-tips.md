@@ -19,13 +19,16 @@ I will add a Fuel Hopper to my LKO station to refill its Karbonite tanks. Then, 
 ![](https://imgur.com/ciG55Cy.png)
 
 To configure the module, check the available recipes in the previous pic, then press the button marked in black until the text marked in red shows the correct, recipe.
+
 ![](https://imgur.com/fEOjduQ.png)
+
+And to resume, we need to bring 5 units of _WOLF Karbonite_ to the depot _Kerbin:Orbit_ for the hopper to work.
 
 # Phase II - Kerbin SOI
 
 Time to transport things to the moons and back.
 We need TC to move resources to and from the depots, but we can't transport them, so we need to manufacture them in orbit.
-* In the VAB, open the WOLF Dashboard, select planner and with the arrows select Depot Kerbin:Orbit
+* In the VAB, open the WOLF Dashboard, select planner and with the arrows select Depot _Kerbin:Orbit_
 * Drag a WOLF transport module to the build area
 * Start adding modules as necessary to cover all necessities but resources. I had to add:
 
