@@ -40,7 +40,7 @@ With this data go back to the VAB, open the planner and drag 3 x Transport Modul
 # Phase II - Kerbin SOI
 
 Time to transport things to the moons and back.
-We need TC to move resources to and from the depots, but we can't transport them, so we need to manufacture them in orbit.
+We need TC to move resources to and from the depots, but we can't transport TC, so we need to manufacture them in orbit.
 * In the VAB, open the WOLF Dashboard, select planner and with the arrows select Depot _Kerbin:Orbit_
 * Drag a WOLF transport module to the build area
 * Start adding modules as necessary to cover all necessities but resources. To get 10TC to use in routes from _Kerbin:Orbit_ I had to add:
