@@ -63,6 +63,6 @@ so I start adding modules to get the resources I need while solving all the nega
 
 ![](https://imgur.com/5MlWzNp)
 
-And then add the resources to the Kerbin:Orbit to make the TC modulo in orbit work.
+And then transport the resources to the _Kerbin:Orbit_ depot to make the TC module in orbit work.
 
 
