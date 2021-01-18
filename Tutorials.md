@@ -2,6 +2,8 @@ This page is designed to capture runthroughs and tutorials from different player
 
 * Follow these steps to **[[install MKS | Tutorial (Installation)]]** correctly.
 
+* User bigcalm posted a great tutorial on [on the forums in September 2020](https://forum.kerbalspaceprogram.com/index.php?/topic/196934-mks-guide/).
+
 * The **[[original tutorial series | Outdated Tutorials Archive]]** written by RoverDude contains information that is still relevant, though the referenced parts are no longer correct.
 
 * **[Crabman's 0.50 Tutorial](http://forum.kerbalspaceprogram.com/index.php?/topic/150396-wip-mks-tutorial-291016/)** This is a great source for understanding the post 0.50 design philosophy, including Crabman's recommendations on design strategy.
