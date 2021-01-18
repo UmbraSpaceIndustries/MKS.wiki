@@ -201,7 +201,7 @@ To introduce you to transport routes and shipments, let's expand the biome depot
 
 The ingredients are:
 
-(To fix?: You can't see where you put the Mk1-3 Command Pod.  The Hitchhiker seems to be attached to the Main Body not the Power and Navigation section)
+(To fix?: You can't see where you put the Mk1-3 Command Pod.  The Hitchhiker seems to be attached to the Main Body. The Power and Navigation section one is very hard to see in the picture and it might be confusing.  List of Kerbals needed?)
 
  + Main Rover Body — provides a small kickstart to a depot infrastructure and demonstrates one technique for delivering WOLF components to a biome
      + WOLF Habitation Module
