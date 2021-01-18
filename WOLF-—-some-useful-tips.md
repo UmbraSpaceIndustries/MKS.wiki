@@ -21,6 +21,8 @@ In Kerbin, make fuel from water
 
 The surface scanner is considered a WOLF part when establishing a depot.
 
+Every part that is connected to a depot needs all its prerequisites provided in advance, so if you are going to separate the modules in different launches you need to plan their order.
+
 # Phase I - LKO station
 
 I will add a Fuel Hopper to my LKO station to refill its Karbonite tanks. Then, with a BSX-100 Karbonite Distiller I can get water, LH2, Oxygen and monopropelant. With a BSP-125 Karbonite Converter I can get LF and oxidizer. Simple.
