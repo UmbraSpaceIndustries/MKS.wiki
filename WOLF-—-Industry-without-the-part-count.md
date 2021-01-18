@@ -201,6 +201,8 @@ To introduce you to transport routes and shipments, let's expand the biome depot
 
 The ingredients are:
 
+(To fix?: You can't see where you put the Mk1-3 Command Pod.  The Hitchhiker seems to be attached to the Main Body not the Power and Navigation section)
+
  + Main Rover Body — provides a small kickstart to a depot infrastructure and demonstrates one technique for delivering WOLF components to a biome
      + WOLF Habitation Module
      + WOLF Maintenance Module
@@ -208,11 +210,12 @@ The ingredients are:
      + WOLF Power Module
      + Mk1-3 Command Pod
      + 2 x Clamp-O-Tron Sr
-     + 2 x Rovermax Model XL 3 wheels
+     + 4 x Rovermax Model XL 3 wheels
      + Probe core
  + Depot chassis
      + WOLF Depot
      + Probe core
+     + 4 x Rovermax Model XL 3 wheels
      + Clamp-O-Tron Sr to connect to main rover body
  + Power and Navigation
      + MKS 'Duna' Power Distribution Unit
@@ -221,6 +224,7 @@ The ingredients are:
      + Surface Scanning Module
      + WOLF Transport Computer
      + Bon Voyage Autopilot
+     + 4 x Rovermax Model XL 3 wheels
      + Container Tank - Flat (2.5m) for Material Kits from disassembling wheels from WOLF components
      + Any probe core (I use M-315 Probe Core from one of the USI constellation of mods)
      + I have a PPD-10 Hitchhiker Storage Container and a ladder to get my engineer to the ground
