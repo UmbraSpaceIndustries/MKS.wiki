@@ -74,3 +74,5 @@ And then transport the resources to the _Kerbin:Orbit_ depot to make the TC modu
 For Kerbin SOI created this ship. It takes 13 capacity to The Mun for 4 TC.
 ![](https://imgur.com/J16wNfS.png)
 
+LifeSupport Hopper arriving to Mun Station.
+![](https://imgur.com/sZ9wH3B.png)
