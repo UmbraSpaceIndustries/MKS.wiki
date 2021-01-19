@@ -23,7 +23,7 @@ The surface scanner is considered a WOLF part when establishing a depot. It also
 
 Every part that is connected to a depot needs all its prerequisites provided in advance, so if you are going to separate the modules in different launches you need to plan in which order.
 
-When managing hoppers don't use the stop or disconnect button unless you are planning to stop using the module. Best practice is to connect the hopper only when it is in its definitive depot and once started only switch it off if you plan to decommission it. In my case, I had problems with stations assembled in LKO, where I connect the hoppers to Kerbin:Orbit depot to refill the tanks.
+When managing hoppers don't use the stop or disconnect button unless you are planning to stop using the module. Best practice is to connect the hopper only when it is in its definitive depot and once started only switch it off if you plan to decommission it. In my case, I had problems with stations assembled in LKO, where I connect the hoppers to Kerbin:Orbit depot to refill the tanks and later tried to connect them in Mun:Orbit.
 
 # Phase I - LKO station
 
