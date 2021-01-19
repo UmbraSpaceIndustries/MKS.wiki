@@ -19,7 +19,7 @@ Karbonite is simpler
 
 In Kerbin, make fuel from water
 
-The surface scanner is considered a WOLF part when establishing a depot.
+The surface scanner is considered a WOLF part when establishing a depot. It also stops hoppers to joining a depot, so, if you get an alarm saying that "depots must be detached from other WOLF parts before deployment" look for a surface scanner in your ship and remove it from tour ship.
 
 Every part that is connected to a depot needs all its prerequisites provided in advance, so if you are going to separate the modules in different launches you need to plan in which order.
 
