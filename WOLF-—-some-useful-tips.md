@@ -69,9 +69,9 @@ so I start adding modules to get the resources I need while solving all the nega
 
 ![](https://imgur.com/5MlWzNp)
 
-And then transport the resources to the _Kerbin:Orbit_ depot to make the TC module in orbit work.
+And then transport the resources to Kerbin:Orbit_ depot to make the TC module in orbit work.
 
-For Kerbin SOI created this ship. It takes 13 capacity to The Mun for 4 TC.
+For Kerbin SOI created this ship. It creates 13 Cargo Space from Kerbin:Orbit to Mun:Orbit for 4 TC.
 ![](https://imgur.com/J16wNfS.png)
 
 And use this route to take suplies to Mun:Orbit
