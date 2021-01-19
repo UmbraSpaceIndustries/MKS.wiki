@@ -79,3 +79,6 @@ And use this route to take suplies to Mun:Orbit
 
 LifeSupport Hopper arriving to Mun Station. You can see 2 Fuel Hoppers and a lander. As the lander has a Surface Scanner it is necessary to undock it every time I want to connect a hopper to the depot.
 ![](https://imgur.com/sZ9wH3B.png)
+
+Everything working. A continuous supply of Karbonite, supplies and monopropellant, directly from Kerbin.
+![](https://imgur.com/3u6Oqlr.png)
