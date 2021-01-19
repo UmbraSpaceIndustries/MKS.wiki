@@ -74,5 +74,8 @@ And then transport the resources to the _Kerbin:Orbit_ depot to make the TC modu
 For Kerbin SOI created this ship. It takes 13 capacity to The Mun for 4 TC.
 ![](https://imgur.com/J16wNfS.png)
 
+And use this route to take suplies to Mun:Orbit
+![](https://imgur.com/XmEp7o0.png)
+
 LifeSupport Hopper arriving to Mun Station. You can see 2 Fuel Hoppers and a lander. As the lander has a Surface Scanner it is necessary to undock it every time I want to connect a hopper to the depot.
 ![](https://imgur.com/sZ9wH3B.png)
