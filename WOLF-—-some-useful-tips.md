@@ -42,6 +42,10 @@ After connecting it to the depot I increase my cargo space by 2 at the cost of 7
 
 With this data go back to the VAB, open the planner and drag 3 x Transport Module and 1 x MHU-500 Bulk Harvester (Karbonite) and keep adding modules and crew until all the negative numbers dissapear.
 
+This is one that will provide 10 Cargo Space for 29 transport Credits.
+
+![](https://imgur.com/GD2uaNe.png)
+
 # Phase II - Kerbin SOI
 
 Time to transport things to the moons and back.
