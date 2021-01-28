@@ -88,3 +88,15 @@ LifeSupport Hopper arriving to Mun Station. You can see 2 Fuel Hoppers and a lan
 
 Everything working. A continuous supply of Karbonite, supplies and monopropellant, directly from Kerbin.
 ![](https://imgur.com/3u6Oqlr.png)
+
+# Phase III - Mining Planets
+
+When you have your orbital depots working, you can start to plan your planet and moon infrastructure. The mechanics are the same, go to the VAB, select in the planner your preferred biome (you can plan for any biome that you have scanned. It is not necessary to stablish a depot) and start adding the required modules, starting from the final product. It is not going to be easy. Here is what you need to transport or build in the chosen biome.
+
+![](https://imgur.com/nRjmQoa.png)
+
+And checking the harvestable resource part at the bottom of the planer tab I can see that although I added the extractors for all the necessary resources, there are some that are missing, so I will have to get them elsewhere and bring them here.
+
+![](https://imgur.com/xEtwmPI.png)
+
+It is useful to design the full infrastructure and then, in the planner, switch the target depot at the top until you find the place where less resources are missing. Or, if you have knowledge of the geography, plan all the supply chain so you minimize the distance to the rest of the resources. Remember that on land you can have free (TC wise routes) using electric rovers.
