@@ -118,3 +118,7 @@ It is possible, like in Minmus in this example, that some resources are not pres
 ![](https://imgur.com/cJ9ZFdd.png)
 
 It is useful to design the full infrastructure and then, in the planner, switch the target depot at the top until you find the place where less resources are missing. Or, if you have knowledge of the geography, plan all the supply chain so you minimize the distance to the rest of the resources. Remember that on land you can have free (TC wise routes) using electric rovers.
+
+By the way. I said it was going to be difficult. And you still have to take it to its destiny.
+
+![](https://imgur.com/F2vgogf)
