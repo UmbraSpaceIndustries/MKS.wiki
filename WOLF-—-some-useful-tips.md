@@ -103,8 +103,12 @@ When you have your orbital depots working, you can start to plan your planet and
 
 ![](https://imgur.com/nRjmQoa.png)
 
-And checking the harvestable resource part at the bottom of the planer tab I can see that although I added the extractors for all the necessary resources, there are some that are missing, so I will have to get them elsewhere and bring them here. It is possible, like this example, that some resources are not present in the whole planet. In this case you can import them or use indirect production chains, using extractors. You can then dump the harvesters that where allocated for that.
+And checking the harvestable resource part at the bottom of the planer tab I can see that although I added the extractors for all the necessary resources, there are some that are missing, so I will have to get them elsewhere and bring them here.
 
-![](https://imgur.com/xEtwmPI.png)![](https://imgur.com/cJ9ZFdd.png)
+![](https://imgur.com/xEtwmPI.png)
+
+It is possible, like in Minmus in this example, that some resources are not present in the whole planet. In this case you can import them or use indirect production chains, using extractors. You can then dump the harvesters that where allocated for that.
+
+![](https://imgur.com/cJ9ZFdd.png)
 
 It is useful to design the full infrastructure and then, in the planner, switch the target depot at the top until you find the place where less resources are missing. Or, if you have knowledge of the geography, plan all the supply chain so you minimize the distance to the rest of the resources. Remember that on land you can have free (TC wise routes) using electric rovers.
