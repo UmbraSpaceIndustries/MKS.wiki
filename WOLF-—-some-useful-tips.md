@@ -99,7 +99,9 @@ Everything working. A continuous supply of Karbonite, supplies and monopropellan
 
 # Phase III - Mining Planets
 
-When you have your orbital depots working, you can start to plan your planet and moon infrastructure. The mechanics are the same, go to the VAB, select in the planner your preferred biome (you can plan for any biome that you have scanned. It is not necessary to stablish a depot) and start adding the required modules, starting from the final product. It is not going to be easy. Here is what you need to transport or build in the chosen biome.
+When you have your orbital depots working, you can start to plan your planet and moon infrastructure. The mechanics are the same, go to the VAB, select in the planner your preferred biome (you can plan for any biome that you have scanned. It is not necessary to stablish a depot) and start adding the required modules, starting from the final product. It is not going to be easy.
+
+This is what you need to transport or build in the chosen biome to get 10 Transport Credits. If you use this Cargo Space to take Karbonite to orbit you will be able to connect 2 x Fuel 3.75 hoppers able to produce 4000 units/day
 
 ![](https://imgur.com/nRjmQoa.png)
 
