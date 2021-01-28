@@ -1,5 +1,7 @@
 WIP
 
+You can send comments to https://forum.kerbalspaceprogram.com/index.php?/profile/191092-tacombel/
+
 # Introduction
 
 This is not meant as a step by step guide, so I recommend reading it from start to finish.
