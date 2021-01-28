@@ -1,4 +1,8 @@
 WIP
+
+# Introduction
+
+This is not meant as a step by step guide, so I recommend reading from start to finish.
 # General tips
 
 A couple of design documents by Roverdude
