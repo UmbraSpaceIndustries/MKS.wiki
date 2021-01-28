@@ -3,7 +3,6 @@ WIP
 # Introduction
 
 This is not meant as a step by step guide, so I recommend reading it from start to finish.
-# General tips
 
 A couple of design documents by Roverdude
 
@@ -16,6 +15,8 @@ A couple of design documents by Roverdude
 If you want to check the forums for WOLF related posts, start here [WOLF is born](https://forum.kerbalspaceprogram.com/index.php?/topic/154587-111x-modular-kolonization-system-mks/page/393/)
 
 Check [[WOLF — Industry without the part count]] if you haven't already
+
+# General tips
 
 A lot of WOLF parts are far to the right in the tech tree, but there is also extra science when you perform a WOLF biome survey with the Surface Scanning Module. 50 for each biome in kerbin and 250 for each one in The Mun and Minmus.
 
