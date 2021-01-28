@@ -1,6 +1,6 @@
 WIP
 
-You can send comments to https://forum.kerbalspaceprogram.com/index.php?/profile/191092-tacombel/
+You can send comments to [Tacombel](https://forum.kerbalspaceprogram.com/index.php?/profile/191092-tacombel/)
 
 # Introduction
 
