@@ -7,6 +7,8 @@ A couple of design documents by Roverdude
 
 [WOLF - Transport credits and routes](https://docs.google.com/document/d/1BEqW60RrnYiVJKpAIFHAUqhdBrzbwwQ7KsaJ8hZjH4w/edit)
 
+[Resource Diagram](https://kerbal-forum-uploads.s3.us-west-2.amazonaws.com/monthly_2020_12/wolf.png.53d635bf5f1f4cc0e4e2f6286409d827.png)
+
 If you want to check the forums for WOLF related posts, start here [WOLF is born](https://forum.kerbalspaceprogram.com/index.php?/topic/154587-111x-modular-kolonization-system-mks/page/393/)
 
 Check [[WOLF — Industry without the part count]] if you haven't already
