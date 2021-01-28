@@ -29,6 +29,8 @@ When starting a depot, the MHU-100 doesn't need power to operate -at the price o
 
 Some resources (top area of the planner) have the same name that the harvestable resources (bottom area of the planner), but they are not the same.
 
+There are products (fuel, food) that can be produced from recycling your waste, but there is not enough of it until your colony grows.
+
 Every part that is connected to a depot needs all its prerequisites provided in advance, so if you are going to separate the modules in different launches you need to plan in which order.
 
 When managing hoppers don't use the stop or disconnect button unless you are planning to stop using the module. Best practice is to connect the hopper only when it is in its definitive depot and once started only switch it off if you plan to decommission it. In my case, I had problems with stations assembled in LKO, where I connect the hoppers to Kerbin:Orbit depot to refill the tanks and later tried to connect them in Mun:Orbit.
