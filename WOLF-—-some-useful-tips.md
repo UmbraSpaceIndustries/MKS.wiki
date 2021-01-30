@@ -20,7 +20,7 @@ Check [[WOLF — Industry without the part count]] if you haven't already for a 
 
 # General tips
 
-A lot of WOLF parts are far to the right in the tech tree, but there is also extra science when you perform a WOLF biome survey with the Surface Scanning Module. 50 for each biome in kerbin and 250 for each one in The Mun and Minmus.
+A lot of WOLF parts are far to the right in the tech tree, but there is also extra science when you perform a WOLF biome survey with the Surface Scanning Module. 50 for each biome in kerbin and 250 for each one in The Mun and Minmus. There are also science points for deploying depots.
 
 The planner is your friend
 
