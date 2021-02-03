@@ -364,4 +364,6 @@ So now we have a decent amount of payload to Kerbin Orbit, time to set up shipme
 
 Let's send all of those to orbit:
 
+![WOLF Routes Dashboard showing transfer of 82 availability of Material Kits to orbit](https://i.imgur.com/7HkvfNw.jpeg)
+
 Then we can go to the orbital shipyard and take delivery of all those units at this one facility. To do that, activate the Material Kits Hopper. That hopper will now "produce" Material Kits as an MKS resource at the rate of 2000/day (for the 2.5m hopper) or 5000/day (for the 5m hopper) while consuming 2 units of availability from the biome depot.
