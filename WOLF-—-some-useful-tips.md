@@ -42,6 +42,10 @@ Every part that is connected to a depot needs all its prerequisites provided in 
 
 When managing hoppers don't use the stop or disconnect button unless you are planning to stop using the module. Best practice is to connect the hopper only when it is in its definitive depot and once started only switch it off if you plan to decommission it. In my case, I had problems with stations assembled in LKO, where I connect the hoppers to Kerbin:Orbit depot to refill the tanks and later tried to connect them in Mun:Orbit.
 
+# Cheatsheet to WOLF Modules
+
+![](https://imgur.com/RzB54ca.png)
+
 # Phase I - LKO station
 
 I will add a Fuel Hopper to my LKO station to refill its Karbonite tanks. Then, with a BSX-100 Karbonite Distiller I can get water, LH2, Oxygen and monopropelant. With a BSP-125 Karbonite Converter I can get LF and oxidizer. Simple.
