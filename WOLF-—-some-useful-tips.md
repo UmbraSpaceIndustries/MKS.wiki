@@ -146,5 +146,4 @@ If I want to advance toward autonomy I can set up a depot that produces fertiliz
 
 ![](https://imgur.com/n6aQYbC.png)
 
-Or instead of fertilizer supply food directly
-Or I could take a ship and create a route between Kerbin and my base and supply the fertilizer directly from KSC.
+Or instead of fertilizer supply food directly. Or I could take a ship and create a route between Kerbin and my base and supply the fertilizer directly from KSC.
