@@ -133,3 +133,18 @@ It is useful to design the full infrastructure and then, in the planner, switch 
 By the way. I said it was going to be difficult. And you still have to take it to its destiny.
 
 ![](https://imgur.com/F2vgogf)
+
+# Phase IV - Supporting your base
+
+Just as with the stations, you can mix an MKS base from your WOLF depot. Just keep in mind that in most cases it is going to be easier to supply directly from Kerbin Orbit than setting up local infrastructure, so the decision of what you are going to do is a matter of choice. Economically is not worth.
+
+Usually I set up a base that is capable of supporting itself just bringing fertilizer. The supply ship to the left has 4500 fertilizer, enough for +5k days worth of suplies.
+
+![](https://imgur.com/rmWhff1.png)
+
+If I want to advance toward autonomy I can set up a depot that produces fertilizer, like this one.
+
+![](https://imgur.com/n6aQYbC.png)
+
+Or instead of fertilizer supply food directly
+Or I could take a ship and create a route between Kerbin and my base and supply the fertilizer directly from KSC.
