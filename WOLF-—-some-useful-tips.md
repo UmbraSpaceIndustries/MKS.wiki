@@ -67,6 +67,26 @@ This is one that will provide 10 Cargo Space for 29 transport Credits.
 
 ![](https://imgur.com/GD2uaNe.png)
 
+# Routes
+
+Plan your routes ahead. You can modify what is transported by a route, but you can't recover the TC invested. Think about, for example, a base at the Mun. I can make a simple ship that will create a route with 3 cargo space at my Mun Base. Mass at the launchpad is 50 Tons.
+
+![](https://imgur.com/rZMjb6h.png)
+
+If I take it directly from KSC to the Mun it will cost 46 TC payed at KSC. But I can divide the trip in legs.
+
+1- KSC-->LKO: Mass in LKO 8T-->Cost 42 TC, so I have a route of 8CS for 42TC payed by KSC 
+
+2- LKO-->LMO: Mass 6T-->Cost 2TC, so I have a route of 6CS for 2TC payed by LKO.
+
+3- LMO-->Mun: I discard the stage that took me to the Mun before starting the WOLF route calculator, so I start with 4T. Mass landed 3T--> Cost 1TC
+
+The second option is going to be more cost effective TC wise, but it implies setting up TC infrastructure in LKO and LMO.
+
+And the second option is more flexible. If I stop using my Mun base, in the first case all 46 TC at KSC are lost, while in the second case I can use the first leg to carry things to LKO.
+
+By the way, this ship is horrible. Previously I sent another one that was 10CSx29TC to LKO.
+
 # Phase II - Kerbin SOI
 
 Time to transport things to the moons and back.
