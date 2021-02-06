@@ -147,3 +147,13 @@ If I want to advance toward autonomy I can set up a depot that produces fertiliz
 ![](https://imgur.com/n6aQYbC.png)
 
 Or instead of fertilizer supply food directly. Or I could take a ship and create a route between Kerbin and my base and supply the fertilizer directly from KSC.
+
+This ship provides 3 cargo space for 46TC from KSC to The Mun.
+
+![](https://imgur.com/HMCgiHC.png)
+
+Then I expand my infrastructure in KSC with 45TC and 2 fertilizer for 3.5 million and setup the route.
+
+![](https://imgur.com/QTo9JFq.png)
+
+And the only remaining thing is to move a hopper to my Muna base.
