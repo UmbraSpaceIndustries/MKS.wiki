@@ -6,9 +6,16 @@ Many resources can be harvested directly from the planetary object you're sittin
 These will allow you to excavate resources from the body's surface at a speed dependent on concentration at that location. These resources can then be used to make more useful products. All three drills come equipped with multiple separators that can be switched between resources in situ, but doing so requires `SpecializedParts`, `MaterialKits`, and `ElectricCharge`.  The separator slots in drills can all be configured for a single resource or multiple resources.  The total efficiency of the drill is divided equally across the separators.
 
 ## Sifter and Refinery
-The 'Ranger' Regolith sifter processes 9.0 `Dirt` per hour using 9,180 `ElectricCharge` per hour.  Output is set at 0.18 units per hour per resource.
+The 'Ranger' Regolith sifter processes 54 `Dirt` per day using 55,080 `ElectricCharge` per day. 
 
-The Tundra Industrial Refinery processes 3,420 `Dirt` per hour using 348,840 `ElectricCharge` per hour.  Output is set at 3600 units per hour per resource.
+The Tundra Industrial Refinery processes 2,052 `Dirt` per day using 2,093,040 `ElectricCharge` per day. 
+
+Outputs for sifting are based off planetary abundance, the Ranger version is limited to resources at more than 1% abundance. The results below are based off testing at KSC with the Tundra Industrial Refinery
+
+> Dirt Sifted * ore abundance * 0.225 = Resources gained 
+
+> For example, using the Tundra refinery on a moon or planet with 15% abundance of ore and 5% of minerals at a 50% load on the sifter. 2052 dirt * 0.5 = 1026 dirt sifted per day. Of this dirt sifted you would gain 1026 * 0.15 * 0.225 = 34.6275 ore per day, at the same time you would also gain 11.54 minerals per day. 
+
 
 ## Drills
 Drill output is determined by taking the percentage of the planetary efficiency multiplied by the local planetary percentage of that resource, multiplied by one per second, or 3600 per hour.  
