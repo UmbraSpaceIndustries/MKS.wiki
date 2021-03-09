@@ -26,7 +26,7 @@ The planner is your friend
 
 Plan backwards
 
-Karbonite is simpler
+Karbonite is simpler. Although I am now replanning my logistics, sending ore everywhere, as I can convert it to LF, OX, MP, LH2, Fertilizer and several other fuels with convert-o-trons.
 
 In Kerbin, make fuel from water
 
