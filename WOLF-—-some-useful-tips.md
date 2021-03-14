@@ -1,6 +1,6 @@
 WIP
 
-If you are using the [latest pre-release](https://github.com/BobPalmer/USI_Constellation/releases/tag/2021.03.12.01) constellation, some of this info is already wrong.
+If you are using the [latest pre-release](https://github.com/BobPalmer/USI_Constellation/releases/tag/2021.03.12.01) constellation, some of this info is already wrong. The constellation is a package with all Umbra Space Industries mods together. It is recommended to delete the previous installation when updating.
 
 You can send comments or questions to [Tacombel](https://forum.kerbalspaceprogram.com/index.php?/profile/191092-tacombel/)
 
