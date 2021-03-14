@@ -1,5 +1,9 @@
 WIP
 
+If you are using the latest Pre-Release constellation, some of this info is already wrong.
+
+[Latest release](https://github.com/BobPalmer/USI_Constellation/releases/tag/2021.03.12.01)
+
 You can send comments to [Tacombel](https://forum.kerbalspaceprogram.com/index.php?/profile/191092-tacombel/)
 
 # Introduction
