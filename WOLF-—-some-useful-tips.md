@@ -8,7 +8,7 @@ You can send comments to [Tacombel](https://forum.kerbalspaceprogram.com/index.p
 
 This is not meant as a step by step guide, so I recommend reading it from start to finish.
 
-A couple of design documents by Roverdude
+Some of design documents by Roverdude
 
 [Introduction to WOLF](https://docs.google.com/document/d/1zft2Ka9gubOYQf4CQgvReTxpnP8_LQYNyHouEjQZqjw/edit)
 
