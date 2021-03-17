@@ -40,6 +40,6 @@ Orbital shipyard in two sizes. Ground shipyard.
 
 New UI that allows to transfer resources to nearby ships in flight.
 
-Konfabricator, to print small parts in situ.
+Konfabricator, to print small parts in-situ.
 
 
