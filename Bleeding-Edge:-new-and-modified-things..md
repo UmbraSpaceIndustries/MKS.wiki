@@ -4,6 +4,8 @@ Latest version: [Constellation pre-release](https://github.com/BobPalmer/USI_Con
 
 Construction ports are being depreciated. Look for the functionality in the stock docking ports.
 
+There are MKS containers compatible with KSP stock inventory. Plenty of space for your parts.
+
 There are parts that can modify the mass limits for EVA construction. Each one adds some Konstruction Points.
 
 PAL Hump --- 4
