@@ -2,7 +2,7 @@ The purpose of this section is to describe changes and functions present in the 
 
 Latest version: [Constellation pre-release](https://github.com/BobPalmer/USI_Constellation/releases/tag/2021.03.12.01)
 
-Construction ports are being depreciated. Look for the functionality in the stock docking ports.
+Construction ports are being deprecated. Look for the functionality in the stock docking ports.
 
 There are MKS containers compatible with KSP stock inventory. Plenty of space for your parts.
 
