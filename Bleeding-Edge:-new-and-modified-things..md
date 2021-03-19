@@ -6,6 +6,8 @@ Construction ports are being deprecated. Look for the functionality in the stock
 
 There are MKS containers compatible with KSP stock inventory. Plenty of space for your parts.
 
+Now, to create your routes, you have to transport MKS containers created specifically for that purpose. The cost is still the mass lost in tones, but the cargo capacity created is that of the kontainer.
+
 There are parts that can modify the mass limits for EVA construction. Each one adds some Konstruction Points.
 
 PAL Hump --- 4
