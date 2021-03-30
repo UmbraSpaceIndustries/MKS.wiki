@@ -48,4 +48,20 @@ New UI that allows to transfer resources to nearby ships in flight.
 
 Konfabricator, to print small parts in-situ.
 
+--
 
+Passenger routes.
+
+1. Setup routes the same way you would for cargo transport routes. One difference though is that the duration of the route is also now recorded and used later when you transfer the Kerbals.
+
+2. Setup a terminal anywhere in the origin and destination biomes.
+
+3. Kerbals need to be near or in a terminal to send them on their way. They will get locked into the system (similar to the way the new cryo freeze function in USI-LS works). The duration recorded in the first step will be used to determine when the Kerbals arrive at the destination biome.
+
+4. Once the Kerbals have arrived, they can disembark into any terminal in the destination biome.
+
+Additional notes:
+
+- Repeating a crew transfer route creates a new "flight", it doesn't expand the capacity of existing flights. So you could setup an efficient, slow route initially and then once your infrastructure can support it, create an additional flight that's fast but less efficient. Then you can choose which flight to send Kerbals on based on whatever makes sense for your game.
+
+- Tourists require luxury seats. Other Kerbals can fly in either an economy or luxury seat.
