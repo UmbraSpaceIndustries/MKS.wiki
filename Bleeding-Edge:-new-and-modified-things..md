@@ -42,7 +42,7 @@ Tundra Workshop --- 16
 
 ---------------------------------------------------------------
 
-Orbital shipyard in two sizes. Ground shipyard.
+Orbital shipyard in two sizes (at the moment there is no difference between them, both can build anything). Ground shipyard.
 
 ![](https://imgur.com/GxAe4lX.png)
 
