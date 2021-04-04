@@ -44,7 +44,7 @@ Tundra Workshop --- 16
 
 Orbital shipyard in two sizes. Ground shipyard.
 
-![](https://imgur.com/GxAe4lX)
+![](https://imgur.com/GxAe4lX.png)
 
 New UI that allows to transfer resources to nearby ships in flight.
 
