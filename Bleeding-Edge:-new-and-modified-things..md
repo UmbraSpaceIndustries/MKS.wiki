@@ -8,9 +8,23 @@ There are MKS containers compatible with KSP stock inventory. Plenty of space fo
 
 Now, to create your routes, you have to transport MKS containers created specifically for that purpose. The cost is still the mass lost in tones, but the cargo capacity created is that of the kontainer.
 
+New passenger routes, using special containers to set up the route. They come in two flavors, standard and luxury. Tourists are restricted to the last one.
+
 ---
 
 There are parts that can modify the mass limits for EVA construction. Each one adds some Konstruction Points.
+
+You can check the current limit at the bottom right of the screen, in EVA konstruction mode. This is for the Mun.
+
+![](https://imgur.com/R20Yj9X.png)
+
+Then I enable konstruction in the Pioneer module
+
+![](https://imgur.com/FR6e9Ff.png)
+
+And get an increased mass limit. You will see that when you activate the module there will be a screen message stating a diferent mass limit, The one that is correct is the bottom left one.
+
+![](https://imgur.com/mb2vcMP.png)
 
 PAL Hump --- 4
 
