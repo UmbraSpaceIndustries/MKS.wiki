@@ -14,7 +14,7 @@ New passenger routes, using special containers to set up the route. They come in
 
 There are parts that can modify the mass limits for EVA construction. Each one adds some Konstruction Points.
 
-You can check the current limit at the bottom right of the screen, in EVA konstruction mode. This is for the Mun.
+You can check the current limit at the bottom left of the screen, in EVA konstruction mode. This is for the Mun.
 
 ![](https://imgur.com/R20Yj9X.png)
 
