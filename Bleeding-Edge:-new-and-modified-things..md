@@ -10,7 +10,7 @@ Now, to create your routes, you have to transport MKS containers created specifi
 
 New passenger routes, using special containers to set up the route. They come in two flavors, standard and luxury. Tourists are restricted to the last one. You need your kerbals close to the ne terminals to use this passenger routes.
 
-![](https://imgur.com/bldUuZZ) 
+![](https://imgur.com/bldUuZZ.png) 
 
 ---
 
