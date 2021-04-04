@@ -46,7 +46,13 @@ Orbital shipyard in two sizes. Ground shipyard.
 
 ![](https://imgur.com/GxAe4lX.png)
 
-New UI that allows to transfer resources to nearby ships in flight.
+Konstructor UI
+
+![](https://imgur.com/vYeirKA.png)
+
+New UI that allows to transfer resources to nearby ships in flight (TODO: change picture to one with ships present)
+
+![](https://imgur.com/OzVxCsu.png)
 
 Konfabricator, to print small parts in-situ.
 
