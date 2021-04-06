@@ -66,7 +66,7 @@ Konstructor UI
 
 ![](https://imgur.com/vYeirKA.png)
 
-New UI that allows to transfer resources to nearby ships in flight (TODO: change picture to one with ships present)
+New UI that allows to transfer resources to nearby ships in flight (TODO: change picture to one with ships present). Now you can't transfer some things, like EC or nuclear fuel, but in future releases it will be possible.
 
 ![](https://imgur.com/OzVxCsu.png)
 
