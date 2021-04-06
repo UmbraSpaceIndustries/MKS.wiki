@@ -70,7 +70,7 @@ New UI that allows to transfer resources to nearby ships in flight (TODO: change
 
 ![](https://imgur.com/OzVxCsu.png)
 
-Konfabricator, to print small parts in-situ.
+Konfabricator, to print small parts in-situ. It is incorporated to the shipyards, accessible through the PAW.
 
 ---
 
