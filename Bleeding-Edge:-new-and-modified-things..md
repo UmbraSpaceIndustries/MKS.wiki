@@ -56,7 +56,7 @@ And get an increased mass limit. You will see that when you activate the module 
 
 ![](https://imgur.com/mb2vcMP.png)
 
-EVA construction in Minmus: Stock, pioneer and pioneer+workshop
+EVA construction at Minmus: Stock, pioneer and pioneer+workshop
 
 ![](https://imgur.com/qhz50Qj.png) ![](https://imgur.com/6REVkxT.png) ![](https://imgur.com/BvuftzF.png)
 
