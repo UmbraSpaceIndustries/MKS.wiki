@@ -62,7 +62,7 @@ EVA construction in Minmus: Stock, pioneer and pioneer+workshop
 
 ---------------------------------------------------------------
 
-Orbital shipyard in two sizes (at the moment there is no difference between them, both can build anything). Ground shipyard.
+Orbital shipyard in two sizes (at the moment there is no difference between them, both can build anything). It also has a printer for parts up to 600 liters in volume.
 
 ![](https://imgur.com/GxAe4lX.png)
 
