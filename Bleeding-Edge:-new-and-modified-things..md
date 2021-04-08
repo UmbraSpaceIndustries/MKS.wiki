@@ -16,22 +16,6 @@ New passenger routes, using special containers to set up the route. They come in
 
 There are parts that can modify the mass limits for EVA construction. Each one adds some Konstruction Points.
 
-You can check the current limit at the bottom left of the screen, in EVA konstruction mode. This is for the Mun.
-
-![](https://imgur.com/R20Yj9X.png)
-
-Then I enable konstruction in the Pioneer module
-
-![](https://imgur.com/FR6e9Ff.png)
-
-And get an increased mass limit. You will see that when you activate the module there will be a on screen message stating a different mass limit, The one that is correct is the bottom left one.
-
-![](https://imgur.com/mb2vcMP.png)
-
-EVA construction in Minmus: Stock, pioneer and pioneer+workshop
-
-![](https://imgur.com/qhz50Qj.png) ![](https://imgur.com/6REVkxT.png) ![](https://imgur.com/BvuftzF.png)
-
 PAL Hump --- 4
 
 PAL Multimount --- 2
@@ -59,6 +43,22 @@ Duna Pioneer --- 8
 Ranger Workshop --- 4
 
 Tundra Workshop --- 16
+
+You can check the current limit at the bottom left of the screen, in EVA konstruction mode. This is for the Mun.
+
+![](https://imgur.com/R20Yj9X.png)
+
+Then I enable konstruction in the Pioneer module
+
+![](https://imgur.com/FR6e9Ff.png)
+
+And get an increased mass limit. You will see that when you activate the module there will be a on screen message stating a different mass limit, The one that is correct is the bottom left one.
+
+![](https://imgur.com/mb2vcMP.png)
+
+EVA construction in Minmus: Stock, pioneer and pioneer+workshop
+
+![](https://imgur.com/qhz50Qj.png) ![](https://imgur.com/6REVkxT.png) ![](https://imgur.com/BvuftzF.png)
 
 ---------------------------------------------------------------
 
