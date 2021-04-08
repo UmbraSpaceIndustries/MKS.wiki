@@ -24,6 +24,12 @@ Then I enable konstruction in the Pioneer module
 
 ![](https://imgur.com/FR6e9Ff.png)
 
+EVA construction in Minmus. Stock, pioneer and pioneer+workshop
+
+:--------|:-----:|:--------:|
+
+![](https://imgur.com/qhz50Qj.png) ![](https://imgur.com/6REVkxT.png) ![](https://imgur.com/BvuftzF.png)
+
 And get an increased mass limit. You will see that when you activate the module there will be a on screen message stating a different mass limit, The one that is correct is the bottom left one.
 
 ![](https://imgur.com/mb2vcMP.png)
