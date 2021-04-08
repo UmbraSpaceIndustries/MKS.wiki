@@ -66,6 +66,8 @@ Orbital shipyard in two sizes (at the moment there is no difference between them
 
 ![](https://imgur.com/GxAe4lX.png)
 
+Ground shipyard.
+
 Konstructor UI
 
 ![](https://imgur.com/vYeirKA.png)
