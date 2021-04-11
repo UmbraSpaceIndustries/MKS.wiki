@@ -6,6 +6,8 @@ Construction ports are being deprecated. Look for the functionality in the stock
 
 There are MKS containers compatible with KSP stock inventory. Plenty of space for your parts.
 
+Kerbcicle-250 Cryotank
+
 Now, to create your routes, you have to transport MKS containers created specifically for that purpose. The cost is still the mass lost in tones, but the cargo capacity created is that of the kontainer.
 
 New passenger routes, using special containers to set up the route. They come in two flavors, standard and luxury. Tourists are restricted to the last one. You need your kerbals close to the new terminals to use this passenger routes.
