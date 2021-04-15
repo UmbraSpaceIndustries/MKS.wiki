@@ -74,6 +74,11 @@ Konstructor UI
 
 ![](https://imgur.com/vYeirKA.png)
 
+Now there are new materials to better represent the fabrication of ships. In Roverdude's own words
+
+´´´
+Short version:  MatKits cover mass.  SpecParts through Prototypes cover cost.  So bulky cheap things are matkits only, small expensive things use more specialized bits up through prototypes (which are 30,000 funds or so per unit).
+´´´
 New UI that allows to transfer resources to nearby ships in flight (TODO: change picture to one with ships present). Now you can't transfer some things, like EC or nuclear fuel, but in future releases it will be possible.
 
 ![](https://imgur.com/OzVxCsu.png)
