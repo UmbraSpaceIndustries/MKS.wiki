@@ -78,7 +78,9 @@ Now there are new materials to better represent the fabrication of ships. In Rov
 
 ```
 
-Short version:  MatKits cover mass.  SpecParts through Prototypes cover cost.  So bulky cheap things are matkits only, small expensive things use more specialized bits up through prototypes (which are 30,000 funds or so per unit).
+Short version:  MatKits cover mass.  SpecParts through Prototypes cover cost.  So bulky cheap things are matkits only,
+
+small expensive things use more specialized bits up through prototypes (which are 30,000 funds or so per unit).
 
 ```
 
