@@ -17,6 +17,7 @@ You've made the right choice in coming here for information!  This wiki will hel
   * [[Parts (Duna Series)]]
   * [[Parts (Tundra Series)]]
   * [[Parts (Atlas Series)]]
+  * [[Parts (WOLF)]]
   * [[Parts (Karibou)]]
   * [[Parts (Konstruction)]]
   * [[Parts (Kontainers)]]
