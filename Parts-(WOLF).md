@@ -13,7 +13,7 @@ WOLF parts are designed to provide the "plumbing" required to support your colon
 Note that depots, containers, modules, and harvesters will disappear when used. This is intentional and is one of the selling points for WOLF, in that it allows you to define the functioning of the base without having to have a large part count.
 
 # Preparation Parts
-The Surface Scanning Module allows you to run a survey a WOLF Biome before building a depot. This allows the biome to know what resources are available for use. Always scan a biome before building a depot.
+The Surface Scanning Module allows you to survey a WOLF Biome before building a depot. This allows the depot to know what resources are available for use. Always scan a biome before building a depot.
 
 The WOLF Transport Computer is placed on vehicles before travelling from one biome to another in order to build routes between depots. Two different routes can be built, one for crew and one for cargo. See the WOLF sections for more information.
 
