@@ -70,30 +70,34 @@ Modules come in only the 1.25m form factor. They convert standard resources from
 
 When adding modules to a depot, use the Planner tab on the WOLF Dashboard to know what additional modules are required. The following table identifies which module is required to produce each WOLF resource. Note that some resources can be produced by multiple modules, the difference being the required inputs.
 
-To produce This... | Use this module. |
-:------------------|-----------------:|
-`Biomass`            | Agriculture      |
-`Biomass`            | Waste Recycler   |
-`Chemicals`          | Bioreactor       |
-`Colony Supplies`    | Fabricator       |
-`Fertilizer`         | Extractor        |
-`Food`               | Agriculture      |
-`Food`               | Bioreactor       |
-`Fuel`               | Bioreactor       |
-`Habitation`         | Habitation       |
-`Habitation`         | Habitation       |
-`Lab`                | Science          |
-`Life Support`       | Life Support     |
-`Life Support`       | Life Support     |
-`Machinery`          | Fabricator       |
-`Maintenance`        | Maintenance      |
-`MaterialKits`       | Fabricator       |
-`Oxygen`             | Extractor        |
-`Polymers`           | Bioreactor       |
-`Power`              | Power            |
-`Specilized Parts`   | Fabricator       |
-`Transport Credits`  | Transport        |
-`Water`              | Extractor        |
+To produce this...  | Use this module... | With these inputs...                        | And these skills...             | And these other modules |
+:-------------------|:-------------------|:--------------------------------------------|:--------------------------------|:------------------------|
+`Biomass`           | Agriculture        | `Power`, `Water`, `Fertilizer`, `Dirt`      | Farmer                          | Maintenance             |
+`Biomass`           | Waste Recycler     | `Power`, `CarbonDioxide`, `Mulch`, `WasteWater` |                             | Lab, Maintenance        |
+`CarbonDioxide`     | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
+`Chemicals`         | Bioreactor         | `Power`, `Biomass`                          | Biologist, Technician           | Lab                     |
+`Colony Supplies`   | Fabricator         | `Power`, `Machinery`, `MaterialKits`, `SpecializedParts` | Technician         | Maintenance             |                               
+`Fertilizer`        | Extractor          | `Power`, `Gypsum`                           |                                 | Lab, Maintenance        |
+`Food`              | Agriculture        | `Power`, `Water`, `Fertilizer`, `Dirt`      | Farmer                          | Maintenance             | 
+`Food`              | Bioreactor         | `Biomass`                                   | Biologist, Engineer, Technician | Lab, Maintenance        |
+`Food`              | Bioreactor         | `Power`, `Biomass` , `Dirt`, `Water`        | Biologist, Farmer               | Lab                     |
+`Fuel`              | Bioreactor         | `Power`, `Biomass`                          | Biologist, Technician           | Lab                     |
+`Habitation`        | Habitation         | `Power`, `MaterialKits`                     |                                 |                         |
+`Lab`               | Science            | `Power`                                     | Kolonist, Medic, Scientist      | Maintenance             |
+`Life Support`      | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
+`Machinery`         | Fabricator         | `Power`, `MaterialKits`, `SpecializedParts` | Technician                      | Maintenance             | 
+`Maintenance`       | Maintenance        | `Power`, `MaterialKits`                     | Engineer, Kolonist, Mechanic    |                         |
+`MaterialKits`      | Fabricator         | `Power`, `Chemicals`, `Metals`, `Polymers`  | Technician                      | Maintenance             | 
+`Mulch`             | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
+`Oxygen`            | Extractor          | `Power`, `Water`                            |                                 | Lab, Maintenance        |
+`Oxygen`            | Waste Recycler     | `Power`, `CarbonDioxide`, `Mulch`, `WasteWater` |                             | Lab, Maintenance        |
+`Polymers`          | Bioreactor         | `Power`, `Biomass`                          | Biologist, Technician           | Lab                     |
+`Power`             | Power              |                                             | Engineer                        | Maintenance             |
+`SpecializedParts`  | Fabricator         | `Power`, `RefinedExotics`, `Silicon`        | Technician                      | Maintenance             | 
+`TransportCredits`  | Transport          | `Fuel`, `MaterialKits`                      | Quartermaster, Pilot            | Maintenance             |
+`WasteWater`        | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
+`Water`             | Extractor          | `Power`, `Hydrates`                         |                                 | Lab, Maintenance        |
+`Water`             | Waste Recycler     | `Power`, `CarbonDioxide`, `Mulch`, `WasteWater` |                             | Lab, Maintenance        |
 
 # Terminals
 Terminals allow transport of kerbals from one depot to another, once a crew route has been established. They come in two sizes, 3.75m and 10m.
