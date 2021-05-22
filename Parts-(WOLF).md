@@ -18,7 +18,8 @@ The Surface Scanning Module allows you to survey a WOLF Biome before building a 
 The WOLF Transport Computer is placed on vehicles before travelling from one biome to another in order to build routes between depots. Two different routes can be built, one for crew and one for cargo. See the WOLF sections for more information.
 
 # Depot
-The depot is the first part of any WOLF installation. It is required for every WOLF installation.
+The depot is the first part of any WOLF installation. It is required for every WOLF installation.  All new depots come with 5 `Power`. Depots created in Kerbin biomes come with additional starter resources: 5 `Water`, 1 `Oxygen`, 1 `Food`, and 5 `MaterialKits`, plus additional 5 `Power`. In addition
+
 
 # Containers
 Containers are used when you want to define routes between depots. Attach the appropriate type of container, crew or cargo, in the appropriate size to your vehicle, then use the WOLF Transport Computer to start and end the route.
@@ -49,7 +50,7 @@ Hoppers come in two sizes, 2.5m and 3.75m, and convert WOLF resources into stand
 * Manufacturing
 
 # Modules
-Modules come in only the 1.25m form factor. They convert standard resources from a biome into WOLF resources. There are several different functions:
+Modules come in only the 1.25m form factor. They convert standard resources from a biome into WOLF resources. There are several different functions, shown graphically in [this diagram created by RoverDude](https://kerbal-forum-uploads.s3.us-west-2.amazonaws.com/monthly_2020_12/wolf.png.53d635bf5f1f4cc0e4e2f6286409d827.png) and listed below:
 * Agriculture
 * Bioreactor
 * Extractor
@@ -63,7 +64,32 @@ Modules come in only the 1.25m form factor. They convert standard resources from
 * Transport
 * Waste Recycler
 
-When adding modules to a depot, use the Planner tab on the WOLF Dashboard to know what additional modules are required.
+When adding modules to a depot, use the Planner tab on the WOLF Dashboard to know what additional modules are required. The following table identifies which module is required to produce each WOLF resource. Note that some resources can be produced by multiple modules, the difference being the required inputs.
+
+To produce This... | Use this module. |
+:------------------|-----------------:|
+`Biomass`            | Agriculture      |
+`Biomass`            | Waste Recycler   |
+`Chemicals`          | Bioreactor       |
+`Colony Supplies`    | Fabricator       |
+`Fertilizer`         | Extractor        |
+`Food`               | Agriculture      |
+`Food`               | Bioreactor       |
+`Fuel`               | Bioreactor       |
+`Habitation`         | Habitation       |
+`Habitation`         | Habitation       |
+`Lab`                | Science          |
+`Life Support`       | Life Support     |
+`Life Support`       | Life Support     |
+`Machinery`          | Fabricator       |
+`Maintenance`        | Maintenance      |
+`MaterialKits`       | Fabricator       |
+`Oxygen`             | Extractor        |
+`Polymers`           | Bioreactor       |
+`Power`              | Power            |
+`Specilized Parts`   | Fabricator       |
+`Transport Credits`  | Transport        |
+`Water`              | Extractor        |
 
 # Terminals
 Terminals are used to transport kerbals from one depot to another, once a crew route has ben established. They come in two sizes, 3.75m and 10m.
@@ -78,3 +104,19 @@ Each harvester can be configured to extract one resource. The smaller harvester 
 
 * WOLF MHU-100 Bulk Harvester
 * WOLF MHU-500 Bulk Harvester
+
+Harvesters extract the following resources (note that other mods may extend this list):
+
+* `Dirt`
+* `ExoticMinerals`
+* `Gypsum`
+* `Hydrates`
+* `MetallicOre`
+* `Minerals`
+* `Ore`
+* `Oxygen`
+* `RareMetals`
+* `Silicates`
+* `Substrate`
+* `Water`
+* `Xenon`
