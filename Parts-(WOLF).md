@@ -1,11 +1,11 @@
 _**This page is under construction. Some part descriptions need to be expanded.**_
 
-WOLF parts are designed to provide the "plumbing" required to support your colonization efforts without having multiple large bases with huge part counts. The parts ae divided into several type:
+WOLF parts are designed to provide the "plumbing" required to support your colonization efforts without having multiple large bases with huge part counts. The parts are divided into several types:
 
-* [Preparation parts](*preparation-parts) The Surface Scanning Module and WOFL Transport Computer allow you to prepare and connect your depots. 
-* [Depot](#depot) The depot is the first part of a WOLF depot that is placed once in a biome after a WOLF survey has been done.
-* [Containers](#containers) Crew or cargo containers are used to build routes between depots in different biomes. They come in four different sizes from 1.25m to 5.0m.
-* [Hoppers](#hoppers) Attach hoppers to your bases to bases to convert extracted WOLF resources into normal resources. Hoppers come in 2.5m or 3.75m sizes.
+* [Preparation parts](*preparation-parts) The Surface Scanning Module and WOLF Transport Computer allow you to prepare and connect your depots. 
+* [Depot](#depot) The depot is the first part placed in a biome after a WOLF survey has been done. Only one depot is placed per biome.
+* [Containers](#containers) Use crew or cargo containers to build routes between depots in different biomes. Containers come in four different sizes from 1.25m to 5.0m.
+* [Hoppers](#hoppers) Attach hoppers to your bases to convert extracted WOLF resources into standard resources. Hoppers come in 2.5m or 3.75m sizes.
 * [Modules](#modules) Modules perform functions at your depot to process WOLF resources
 * [Terminals](#terminals) Terminals allow the transport of Kerbals from any biome to another, if a transport route has been established.
 * [Harvesters](#harvesters) Harvesters allow depots to extract resources from a biome and convert them into WOLF resources.
@@ -13,18 +13,17 @@ WOLF parts are designed to provide the "plumbing" required to support your colon
 Note that depots, containers, modules, and harvesters will disappear when used. This is intentional and is one of the selling points for WOLF, in that it allows you to define the functioning of the base without having to have a large part count.
 
 # Preparation Parts
-The Surface Scanning Module allows you to survey a WOLF Biome before building a depot. This allows the depot to know what resources are available for use. Always scan a biome before building a depot.
+Use the Surface Scanning Module to perform a WOLF biome scan before building a depot. This allows the depot to know what resources are available for use. You must click 'Survey WOLF Biome' before building a depot.
 
-The WOLF Transport Computer is placed on vehicles before travelling from one biome to another in order to build routes between depots. Two different routes can be built, one for crew and one for cargo. See the WOLF sections for more information.
+The WOLF Transport Computer is placed on vehicles before travelling from one biome to another in order to build routes between depots. Two different routes can be built, one for crew and one for cargo. See the other WOLF sections for more information.
 
 # Depot
-The depot is the first part of any WOLF installation. It is required for every WOLF installation.  All new depots come with 5 `Power`. Depots created in Kerbin biomes come with additional starter resources: 5 `Water`, 1 `Oxygen`, 1 `Food`, and 5 `MaterialKits`, plus additional 5 `Power`. In addition
-
+The depot is the first part of any WOLF installation. It is required for every WOLF installation.  All new depots come with 5 `Power` resources. Depots created in Kerbin biomes come with additional resources: 5 `Water`, 1 `Oxygen`, 1 `Food`, and 5 `MaterialKits`, and 5 additional `Power`.
 
 # Containers
 Containers are used when you want to define routes between depots. Attach the appropriate type of container, crew or cargo, in the appropriate size to your vehicle, then use the WOLF Transport Computer to start and end the route.
 
-The different sizes of the crew containers allow transport of kerbals in either Economy or Luxury class, as shown below.
+Crew containers allow transport of kerbals between biomes in either Economy or Luxury class, as shown below.
 
 Size | Mass (tons) | Economy | Luxury |
 -----|------------:|--------:|-------:|
@@ -33,7 +32,7 @@ Size | Mass (tons) | Economy | Luxury |
 3.75m|        21.0 |      14 |      7 |
 5.0m |        45.0 |      30 |     15 |
 
-The cargo containers also come in different sizes and allow transport of different WOLF units
+Cargo containers  allow transport of different WOLF units
 
 Size | Mass (tons) | Payload |
 -----|------------:|--------:|
@@ -43,11 +42,16 @@ Size | Mass (tons) | Payload |
 5.0m |          15 |      15 |
 
 # Hoppers
-Hoppers come in two sizes, 2.5m and 3.75m, and convert WOLF resources into standard resources at a fixed rate. There are four different functions: 
-* Fuel
-* Harvesting
-* Life Support
-* Manufacturing
+The four hoppers each come in two sizes, 2.5m and 3.75m, and convert WOLF resources into standard resources at a fixed rate. Attach these parts to your bases to retrieve standard KSP resources that have ben extracted, refined, or transported by the WOLF system. 
+
+There are four different functions: 
+
+Hopper        | Options                                                                                       |
+:-------------|:----------------------------------------------------------------------------------------------|
+Fuel          | `Lf+Ox`, `Lf`, `Monopropellant`, `Xenon`, `LH`, `LOx`, `Oxidizer`, `Karbonite`, `Karborundum` |
+Harvesting    | `RareMetals`, `Silicates`, `Substrate`, `Water`, `Karbonite`, `Karborundum`                   |
+Life Support  | `ColonySupplies`, `Fertilizer`, `Organics`, `Supplies`, `Water`                               |
+Manufacturing | `Chemcals`, `Machinery`, `MaterialKits`, `Polymers`, `RefinedExotics`, `Silicon`, `SpecializedParts`, `Alloys`, `Electronics`, `Prototypes`, `Robotics`, `Synthetics`|
 
 # Modules
 Modules come in only the 1.25m form factor. They convert standard resources from a biome into WOLF resources. There are several different functions, shown graphically in [this diagram created by RoverDude](https://kerbal-forum-uploads.s3.us-west-2.amazonaws.com/monthly_2020_12/wolf.png.53d635bf5f1f4cc0e4e2f6286409d827.png) and listed below:
@@ -92,15 +96,15 @@ To produce This... | Use this module. |
 `Water`              | Extractor        |
 
 # Terminals
-Terminals are used to transport kerbals from one depot to another, once a crew route has ben established. They come in two sizes, 3.75m and 10m.
+Terminals allow transport of kerbals from one depot to another, once a crew route has been established. They come in two sizes, 3.75m and 10m.
 
-Size  | Mass (tons) | Crew Capacity |
-------|------------:|---------------:|
-3.75m |      11.436 |             6 |
-10.00m|      23.095 |            12 |
+Size   | Mass (tons) | Crew Capacity |
+-------|------------:|--------------:|
+3.75m  |      11.436 |             6 |
+10.00m |      23.095 |            12 |
 
 # Harvesters
-Each harvester can be configured to extract one resource. The smaller harvester does not require power but produces less product.
+Each harvester can be configured to extract a single resource. The smaller harvester does not require power but produces less product.
 
 * WOLF MHU-100 Bulk Harvester
 * WOLF MHU-500 Bulk Harvester
