@@ -76,23 +76,31 @@ To produce this...  | Use this module... | With these inputs...                 
 `Biomass`           | Waste Recycler     | `Power`, `CarbonDioxide`, `Mulch`, `WasteWater` |                             | Lab, Maintenance        |
 `CarbonDioxide`     | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
 `Chemicals`         | Bioreactor         | `Power`, `Biomass`                          | Biologist, Technician           | Lab                     |
+`Chemicals`         | Refinery           | `Power`, `Minerals`                         | Miner, Technician               | Maintenance             |
 `Colony Supplies`   | Fabricator         | `Power`, `Machinery`, `MaterialKits`, `SpecializedParts` | Technician         | Maintenance             |                               
 `Fertilizer`        | Extractor          | `Power`, `Gypsum`                           |                                 | Lab, Maintenance        |
 `Food`              | Agriculture        | `Power`, `Water`, `Fertilizer`, `Dirt`      | Farmer                          | Maintenance             | 
 `Food`              | Bioreactor         | `Biomass`                                   | Biologist, Engineer, Technician | Lab, Maintenance        |
 `Food`              | Bioreactor         | `Power`, `Biomass` , `Dirt`, `Water`        | Biologist, Farmer               | Lab                     |
 `Fuel`              | Bioreactor         | `Power`, `Biomass`                          | Biologist, Technician           | Lab                     |
+`Fuel`              | Refinery           | `Power`, `Karbonite`                        | Geologist                       | Maintenance             |
+`Fuel`              | Refinery           | `Power`, `Ore`                              | Geologist                       | Maintenance             |
+`Fuel`              | Refinery           | `Power`, `Water`                            | Geologist                       | Maintenance             |
 `Habitation`        | Habitation         | `Power`, `MaterialKits`                     |                                 |                         |
 `Lab`               | Science            | `Power`                                     | Kolonist, Medic, Scientist      | Maintenance             |
 `Life Support`      | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
 `Machinery`         | Fabricator         | `Power`, `MaterialKits`, `SpecializedParts` | Technician                      | Maintenance             | 
 `Maintenance`       | Maintenance        | `Power`, `MaterialKits`                     | Engineer, Kolonist, Mechanic    |                         |
 `MaterialKits`      | Fabricator         | `Power`, `Chemicals`, `Metals`, `Polymers`  | Technician                      | Maintenance             | 
+`Metals`            | Refinery           | `Power`, `MetalicOre`                       | Miner, Technician               | Maintenance             |
 `Mulch`             | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
 `Oxygen`            | Extractor          | `Power`, `Water`                            |                                 | Lab, Maintenance        |
 `Oxygen`            | Waste Recycler     | `Power`, `CarbonDioxide`, `Mulch`, `WasteWater` |                             | Lab, Maintenance        |
 `Polymers`          | Bioreactor         | `Power`, `Biomass`                          | Biologist, Technician           | Lab                     |
+`Polymers`          | Refinery           | `Power`, `Substrate`                        | Miner, Technician               | Maintenance             |
 `Power`             | Power              |                                             | Engineer                        | Maintenance             |
+`RefinedExotics`    | Refinery           | `Power`, `ExoticMinerals`, `RareMetals`     | Miner, Technician               | Maintenance             |
+`Silicon`           | Refinery           | `Power`, `Silicates`                        | Miner, Technician               | Maintenance             |
 `SpecializedParts`  | Fabricator         | `Power`, `RefinedExotics`, `Silicon`        | Technician                      | Maintenance             | 
 `TransportCredits`  | Transport          | `Fuel`, `MaterialKits`                      | Quartermaster, Pilot            | Maintenance             |
 `WasteWater`        | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
