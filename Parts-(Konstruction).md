@@ -10,8 +10,8 @@ Great for large bases and stations, or building larger vessels in orbit!
 
    * [KonFabricators and KonStructors](#konfabricators-and-konstructors)
       * [KF-250 KonFabricator](#kf-250-konfabricator)
-      * [KS-250-O KonStructor - Orbital Shipyard](ks-250-o-konstructor)
-      * [KS-500-O KonStructor - Orbital Shipyard](ks-500-o-konstructor)
+      * [KS-250-O KonStructor - Orbital Shipyard](#ks-250-o-konstructor)
+      * [KS-500-O KonStructor - Orbital Shipyard](#ks-500-o-konstructor)
    * [Construction Ports](#construction-ports)
    * [Part Movers](#pal-part-movers)
       * [Manipulator Claw](#pal-manipulator-claw)
