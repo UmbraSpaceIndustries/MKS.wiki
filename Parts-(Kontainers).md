@@ -1,3 +1,5 @@
+_Updates as of MKS 1.4.1_
+
 Bundled with the MKS install are a variety of Kontainers for all your shipping needs.  Located in the game install under GameData/UmbraSpaceIndustries/Kontainers, and in the VAB under 'Logistics', these come in several different form factors and sizes, and most are customizable to hold specific payloads.  
 
 * Dry Resources
@@ -17,118 +19,150 @@ Bundled with the MKS install are a variety of Kontainers for all your shipping n
 
 ## Dry Resources
 
+### Stow-Packs
+_A radial stowage pack for transporting various goods._
+
+This very small storage package costs 95 and has a dry mass of 0.0563t .
+
+|Variant|Resource|Max Amount|
+|:------|:-------|---------:|
+|MetallicOre|MetallicOre|250|
+|Uraninite|Uraninite|250|
+|Substrate|Substrate|250|
+|Minerals|Minerals|250|
+|Karbonite|Karbonite|250|
+|Commodities|ExoticMinerals|125|
+|Commodities|RareMetals|125|
+|MaterialKits|MaterialKits|250|
+|Metals|Metals|250|
+|Polymers|Polymers|250|
+|Supplies|Supplies|240|
+|Supplies|Mulch|10|
+|Ore|Ore|50|
+|Machinery|Machinery|250|
+|Recyclables|Recyclables|250|
+|SpecializedParts|SpecializedParts|250|
+|Fertilizer|Fertilizer|250|
+|Hydrates|Hydrates|250|
+|Gypsum|Gypsum|250|
+|Dirt|Dirt|250|
+|Silicates|Silicates|250|
+|Silicon|Silicon|250|
+|RefinedExotics|RefinedExotics|250|
+|ColonySupplies|ColonySupplies|250|
+|Organics|Organics|250|
+|Rock|Rock|250|
+
 ### Supply Redi-Pak
 
 ![Supply Redi-Pak](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/redipack.png)
+
+_When you just need a small amount of supplies._
 
 This small storage package costs 1,750 and has a dry mass of 0.15625t (rounded in game). It is in the same form factor as the Ranger modules.  It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
 |Variant|Resource|Max Amount|
 |:------|:-------|---------:|
-|MetallicOre|MetallicOre|1250|
-|Uraninite|Uraninite|1250|
-|Substrate|Substrate|1250|
-|Minerals|Minerals|1250|
-|Karbonite|Karbonite|1250|
+|MetallicOre|MetallicOre|1,250|
+|Uraninite|Uraninite|1,250|
+|Substrate|Substrate|1,250|
+|Minerals|Minerals|1,250|
+|Karbonite|Karbonite|1,250|
 |Commodities|ExoticMinerals|625|
 |Commodities|RareMetals|625|
-|MaterialKits|MaterialKits|1250|
-|Metals|Metals|1250|
-|Polymers|Polymers|1250|
-|Supplies|Supplies|1200|
+|MaterialKits|MaterialKits|1,250|
+|Metals|Metals|1,250|
+|Polymers|Polymers|1,250|
+|Supplies|Supplies|1,200|
 |Supplies|Mulch|50|
 |Ore|Ore|250|
-|Machinery|Machinery|1250|
-|Recyclables|Recyclables|1250|
-|SpecializedParts|SpecializedParts|1250|
-|Fertilizer|Fertilizer|1250|
-|Hydrates|Hydrates|1250|
-|Gypsum|Gypsum|1250|
-|Dirt|Dirt|1250|
-|Silicates|Silicates|1250|
-|Silicon|Silicon|1250|
-|RefinedExotics|RefinedExotics|1250|
-|ColonySupplies|ColonySupplies|1250|
-|Organics|Organics|1250|
-|Rock*|Rock|1250|
-
-*Rock Redi-Paks cost 2375.
+|Machinery|Machinery|1,250|
+|Recyclables|Recyclables|1,250|
+|SpecializedParts|SpecializedParts|1,250|
+|Fertilizer|Fertilizer|1,250|
+|Hydrates|Hydrates|1,250|
+|Gypsum|Gypsum|1,250|
+|Dirt|Dirt|1,250|
+|Silicates|Silicates|1,250|
+|Silicon|Silicon|1,250|
+|RefinedExotics|RefinedExotics|1,250|
+|ColonySupplies|ColonySupplies|1,250|
+|Organics|Organics|1,250|
+|Rock*|Rock|1,250|
 
 ### Kontainers
 
 ![Kontainers](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/kon.png)
 
-Kontainers resemble shipping containers can be mounted inline or laterally.  They come in four sizes.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+Kontainers resemble shipping containers and can be mounted inline or laterally.  They come in four sizes.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
-|Variant|Resource|1.25m|2.50m|3.75m|5.00m|
-|:------|:-------|----:|----:|----:|----:|
-|Dry Mass||0.25t|2.0t|6.75t|16.0t|
-|Dry Cost||490|8000|25740|63360|
-|MetallicOre|MetallicOre|2000|16000|54000|128000|
-|Uraninite|Uraninite|2000|16000|54000|128000|
-|Substrate|Substrate|2000|16000|54000|128000|
-|Minerals|Minerals|2000|16000|54000|128000|
-|Karbonite|Karbonite|2000|16000|54000|128000|
-|Commodities|ExoticMinerals|1000|8000|27000|64000|
-|Commodities|RareMetals|1000|8000|27000|64000|
-|MaterialKits|MaterialKits|2000|16000|54000|128000|
-|Metals|Metals|2000|16000|54000|128000|
-|Polymers|Polymers|2000|16000|54000|128000|
-|Supplies|Supplies|2000|16000|54000|128000|
-|Ore|Ore|400|3200|10800|25600|
-|Machinery|Machinery|2000|16000|54000|128000|
-|Recyclables|Recyclables|2000|16000|54000|128000|
-|SpecializedParts|SpecializedParts|2000|16000|54000|128000|
-|Fertilizer|Fertilizer|2000|16000|54000|128000|
-|Hydrates|Hydrates|2000|16000|54000|128000|
-|Gypsum|Gypsum|2000|16000|54000|128000|
-|Dirt|Dirt|2000|16000|54000|128000|
-|Silicates|Silicates|2000|16000|54000|128000|
-|Silicon|Silicon|2000|16000|54000|128000|
-|RefinedExotics|RefinedExotics|2000|16000|54000|128000|
-|ColonySupplies|ColonySupplies|2000|16000|54000|128000|
-|Organics|Organics|2000|16000|54000|12800|
-|Rock*|Rock|2000|16000|54000|12800|
+| Size | Mass(t) | Cost |
+|:-----|--------:|-----:|
+|1.25m |0.25     |490   |
+|2.50m |2.00     |8,000 |
+|3.75m |6.75     |25,740|
+|5.00m |16.0     |63,360|
 
-*Rock kontainers cost 1490/16000/52739/127359, roughly double the cost of other cargoes.
+|Resource                    |1.25m       |2.50m        |3.75m          |5.00m          |
+|:---------------------------|-----------:|------------:|--------------:|--------------:|
+|MetallicOre                 |2,000       |16,000       |54,000         |128,000        |
+|Uraninite                   |2,000       |16,000       |54,000         |128,000        |
+|Substrate                   |2,000       |16,000       |54,000         |128,000        |
+|Minerals                    |2,000       |16,000       |54,000         |128,000        |
+|Karbonite                   |2,000       |16,000       |54,000         |128,000        |
+|ExoticMinerals / RareMetals |1,000 /1,000|8,000 / 8,000|27,000 / 27,000|64,000 / 64,000|
+|MaterialKits                |2,000       |16,000       |54,000         |128,000        |
+|Metals                      |2,000       |16,000       |54,000         |128,000        |
+|Polymers                    |2,000       |16,000       |54,000         |128,000        |
+|Supplies                    |2,000       |16,000       |54,000         |128,000        |
+|Ore                         |400         |3,200        |10,800         |25,600         |
+|Machinery                   |2,000       |16,000       |54,000         |128,000        |
+|Recyclables                 |2,000       |16,000       |54,000         |128,000        |
+|SpecializedParts            |2,000       |16,000       |54,000         |128,000        |
+|Fertilizer                  |2,000       |16,000       |54,000         |128,000        |
+|Hydrates                    |2,000       |16,000       |54,000         |128,000        |
+|Gypsum                      |2,000       |16,000       |54,000         |128,000        |
+|Dirt                        |2,000       |16,000       |54,000         |128,000        |
+|Silicates                   |2,000       |16,000       |54,000         |128,000        |
+|Silicon                     |2,000       |16,000       |54,000         |128,000        |
+|RefinedExotics              |2,000       |16,000       |54,000         |128,000        |
+|ColonySupplies              |2,000       |16,000       |54,000         |128,000        |
+|Organics                    |2,000       |16,000       |54,000         |128,000        |
+|Rock                        |2,000       |16,000       |54,000         |128,000        |
 
 ### Flat Tank
 
 ![Flat Tank](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/flat.png)
 
-Flat tanks look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability. They come in four sizes that all cost 95*.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+Flat tanks look like flat cans and are good for inline shipping and station storage.  They do not come in different variants, but only one or two resources.  They can be changed by a Kerbal on EVA using the Repaint capability. They come in four sizes that all cost 95.  Each tank has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
-|Variant|Resource|1.25m|1.25m|2.50m|3.75m|5.00m|
-|:------|:-------|----:|----:|----:|----:|----:|
-|Dry Mass||0.075t|0.5625t|1.875t|4.6875t|
-|MetallicOre|MetallicOre|600|600|4500|15000|37500|
-|Uraninite|Uraninite|600|600|4500|15000|37500|
-|Substrate|Substrate|600|600|4500|15000|37500|
-|Minerals|Minerals|600|600|4500|15000|37500|
-|Karbonite|Karbonite|600|600|4500|15000|37500|
-|Commodities|ExoticMinerals|300|300|2250|7500|18750|
-|Commodities|RareMetals|300|300|2250|7500|18750|
-|MaterialKits|MaterialKits|600|600|4500|15000|37500|
-|Metals|Metals|600|600|4500|15000|37500|
-|Polymers|Polymers|600|600|4500|15000|37500|
-|Supplies|Supplies|600|600|4500|15000|37500|
-|Supplies|Mulch|0|0|0|0|0|
-|Ore|Ore|600|600|4500|15000|37500|
-|Machinery|Machinery|600|600|4500|15000|37500|
-|Recyclables|Recyclables|600|600|4500|15000|37500|
-|SpecializedParts|SpecializedParts|600|600|4500|15000|37500|
-|Fertilizer|Fertilizer|600|600|4500|15000|37500|
-|Hydrates|Hydrates|600|600|4500|15000|37500|
-|Gypsum|Gypsum|600|600|4500|15000|37500|
-|Dirt|Dirt|600|600|4500|15000|37500|
-|Silicates|Silicates|600|600|4500|15000|37500|
-|Silicon|Silicon|600|600|4500|15000|37500|
-|RefinedExotics|RefinedExotics|600|600|4500|15000|37500|
-|ColonySupplies|ColonySupplies|600|600|4500|15000|37500|
-|Organics|Organics|600|600|4500|15000|37500|
-|Rock*|Rock|600|600|4500|15000|37500|
-
-*Rock tanks cost 395/2345/7595/18845.
+|Resource                   |1.25m    |2.50m        |3.75m       |5.00m          |
+|:--------------------------|--------:|------------:|-----------:|--------------:|
+|Dry Mass                   |0.075t   |0.5625t      |1.875t      |4.6875t        |
+|MetallicOre                |600      |4,500        |15,000      |37,500         |
+|Uraninite                  |600      |4,500        |15,000      |37,500         |
+|Substrate                  |600      |4,500        |15,000      |37,500         |
+|Minerals                   |600      |4,500        |15,000      |37,500         |
+|Karbonite                  |600      |4,500        |15,000      |37,500         |
+|ExoticMinerals / RareMetals|300 / 300|2,250 / 2,250|7,50 / 7,500|18,750 / 18,750|
+|MaterialKits               |600      |4,500        |15,000      |37,500         |
+|Metals                     |600      |4,500        |15,000      |37,500         |
+|Polymers                   |600      |4,500        |15,000      |37,500         |
+|Supplies                   |600      |4,500        |15,000      |37,500         |
+|Ore                        |120      |900          |3,000       |7,500          |
+|Machinery                  |600      |4,500        |15,000      |37,500         |
+|Recyclables                |600      |4,500        |15,000      |37,500         |
+|SpecializedParts           |600      |4,500        |15,000      |37,500         |
+|Fertilizer                 |600      |4,500        |15,000      |37,500         |
+|Hydrates                   |600      |4,500        |15,000      |37,500         |
+|Gypsum                     |600      |4,500        |15,000      |37,500         |
+|Dirt                       |600      |4,500        |15,000      |37,500         |
+|Silicates                  |600      |4,500        |15,000      |37,500         |
+|Silicon                    |600      |4,500        |15,000      |37,500         |
+|RefinedExotics             |600      |4,500        |15,000      |37,500         |
+|ColonySupplies             |600      |4,500        |15,000      |37,500         |
+|Organics                   |600      |4,500        |15,000      |37,500         |
+|Rock                       |600      |4,500        |15,000      |37,500         |
 
 ## Fluid Resources
 
@@ -136,21 +170,17 @@ Flat tanks look like flat cans and are good for inline shipping and station stor
 
 ![Saddle Tank](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/ranger%20parts/saddletnk.png)
 
-The Saddle Tank costs 1,750 and uses the Ranger Module form-factor. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
+The Saddle Tank costs 450 and uses the Ranger Module form-factor. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
-|Variant|Resource|Max Amount|
-|:------|:-------|---------:|
-|Karborundum|Karborundum|0|
-|Xenon|XenonGas|0|
-|Argon|ArgonGas|0|
-|LFO|LiquidFuel|112.5|
-|LFO|Oxidizer|137.5|
-|Water|Water|1250|
-|Chemicals|Chemicals|1250|
-|Mulch|Mulch|1250|
-|LH2|LqdHydrogen|5000|
-|LiqudFuel|LiquidFuel|250|
-|MonoPropellant|MonoPropellant|250|
+|Resource             |Max Amount     |
+|:--------------------|--------------:|
+|Oxidizer / LiquidFuel| 137.5 / 112.5 |
+|Water                | 1,250.0       |
+|Chemicals            | 1,250.0       |
+|Mulch                | 1,250.0       |
+|LqdHydrogen          | 1,875.0       |
+|LiquidFuel           |   250.0       |
+|Monopropellant       |   250.0       |
 
 ### Tank
 
@@ -158,26 +188,25 @@ The Saddle Tank costs 1,750 and uses the Ranger Module form-factor. It has multi
 
 Tanks look like tall cans with rounded ends and can be attached in line or laterally. They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
-| Size  | Cost | Dry Mass |
-|------:|-----:|---------:|
-| 1.25m | 345  |  0.3125t |
-| 2.50m | 1770 |  2.5t    |
-| 3.75m | 5770 |  8.125t  |
-| 5.00m |14200 | 20.0t    |
+| Size  | Cost  | Dry Mass (t) |
+|------:|------:|-------------:|
+| 1.25m |   345 |  0.3125 |
+| 2.50m | 1,770 |  2.5000 |
+| 3.75m | 5,770 |  8.1250 |
+| 5.00m |14,200 | 20.0000 |
 
-|Variant|Resource|1.25m|2.50m|3.75m|5.00m|
-|:------|:-------|----:|----:|----:|----:|
-|Karborundum|Karborundum|2500|20000|65000|160000|
-|Xenon|XenonGas|25000|200000|650000|1600000|
-|Argon|ArgonGas|250000|2000000|65000000|16000000|
-|LFO|LiquidFuel|225|1800|5850|14400|
-|LFO|Oxidizer|275|2200|7150|17600|
-|Water|Water|2500|20000|65000|160000|
-|Chemicals|Chemicals|2500|20000|65000|160000|
-|Mulch|Mulch|2500|20000|65000|160000|
-|LH2|LqdHydrogen|10000|80000|260000|640000|
-|LiqudFuel|LiquidFuel|500|4000|13000|32000|
-|MonoPropellant|MonoPropellant|500|4000|13000|32000|
+|Resource             |1.25m    |2.50m        |3.75m        |5.00m          |
+|:--------------------|--------:|------------:|------------:|--------------:|
+|Karborundum          |2,500    |20,000       |65,000       |160,000        |
+|XenonGas             |2,500    |200,000      |650,000      |1,600,000      |
+|ArgonGas             |800,000  |6,400,000    |20,800,000   |51,200,000     |
+|Oxidizer / LiquidFuel|275 / 225|2,200 / 1,800|7,150 / 5,850|17,600 / 14,400|
+|Water                |2,500    |20,000       |65,000       |160,000        |
+|Chemicals            |2,500    |20,000       |65,000       |160,000        |
+|Mulch                |2,500    |20,000       |65,000       |160,000        |
+|LqdHydrogen          |3,750    |30,000       |97,500       |240,000        |
+|LiquidFuel           |500      |4,000        |13,000       |32,000         |
+|MonoPropellant       |500      |4,000        |13,000       |32,000         |
 
 ### Tank - Round
 
@@ -185,69 +214,59 @@ Tanks look like tall cans with rounded ends and can be attached in line or later
 
 These large spherical tanks come in seven sizes and one stacked arrangement. It has multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources.
 
-| Size    | Cost    |
-|--------:|--------:|
-|  0.313m |      95 |
-|  1.800m |     405 |
-| Quad Round |  405 |
-|  3.750m |   2,640 |
-|  5.600m |   8,875 |
-|  7.500m |  20,400 |
-| 11.000m |  66,600 |
-| 15.000m | 159,750 |
+| Size    | Cost    |  Mass(t) |
+|--------:|--------:|---------:|
+|  0.313m |      95 |   0.0563 |
+|  1.800m |     405 |   0.4375 |
+| Quad Round |  405 |   1.7500 |
+|  3.750m |   2,640 |   3.7500 |
+|  5.600m |   8,875 |  12.5000 |
+|  7.500m |  20,400 |  28.7500 |
+| 11.000m |  66,600 |  93.7500 |
+| 15.000m | 159,750 | 225.0000 |
 
-|Variant|Resource|0.313m|1.8M|Quad Round|3.75M|5.6M|7.5M|11M|15M|
-|:------|:-------|-----:|---:|---------:|----:|---:|---:|---:|--:|
-|Karborundum|Karborundum|450|3500|14000|30000|100000|230000|750000|1800000|
-|Xenon|XenonGas|4500|35000|140000|300000|1000000|2300000|7500000|18000000|
-|Argon|ArgonGas|45000|350000|1400000|3000000|10000000|23000000|75000000|180000000|
-|LFO|LiquidFuel|40.5|315|1260|2700|9000|20700|67500|162000|
-|LFO|Oxidizer|49.5|385|1540|3300|11000|25300|82500|198000|
-|Water|Water|450|3500|14000|30000|100000|230000|750000|1800000|
-|Chemicals|Chemicals|450|3500|14000|30000|100000|230000|750000|1800000|
-|Mulch|Mulch|450|3500|14000|30000|100000|230000|750000|1800000|
-|LH2|LqdHydrogen|1800|14000|56000|120000|400000|920000|3000000|7200000|
-|LiqudFuel|LiquidFuel|90|700|2800|6000|20000|46000|150000|360000|
-|MonoPropellant|MonoPropellant|90|700|2800|6000|20000|46000|150000|360000|
+|Resource             |0.313m     |1.8M     |Quad Round   |3.75M        |5.6M          |7.5M           |11M            |15M              |
+|:--------------------|----------:|--------:|------------:|------------:|-------------:|--------------:|--------------:|----------------:|
+|Karborundum          |450        |3,500    |14,000       |30,000       |100,000       |230,000        |750,000        |1,800,000        |
+|XenonGas             |4,500      |35,000   |140,000      |300,000      |1,000,000     |2,300,000      |7,500,000      |18,000,000       |
+|ArgonGas             |144,000    |1,120,000|4,480,000    |9,600,000    |32,000,000    |73,600,000     |24,000,000     |57,600,000       |
+|Oxidizer / LiquidFuel|49.5 / 40.5|385 / 315|1,540 / 1,260|3,300 / 2,700|11,000 / 9,000|25,300 / 20,700|82,500 / 67,500|198,000 / 162,000|
+|Water                |450        |3,500    |14,000       |30,000       |100,000       |230,000        |750,000        |1,800,000        |
+|Chemicals            |450        |3,500    |14,000       |30,000       |100,000       |230,000        |750,000        |1,800,000        |
+|Mulch                |450        |3,500    |14,000       |30,000       |100,000       |230,000        |750,000        |1,800,000        |
+|LqdHydrogen          |675        |5,250    |21,000       |45,000       |150,000       |345,000        |1,125,000      |2,700,000        |
+|LiquidFuel           |90         |700      |2,800        |6,000        |20,000        |46,000         |150,000        |360,000          |
+|MonoPropellant       |90         |700      |2,800        |6,000        |20,000        |46,000         |150,000        |360,000          |
 
 ### Tank - Cluster
 
 ![Tank - Cluster](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/cluster.png)
 
-Cluster tanks have seven spherical tanks arranged in a horizontal hexagon that are attached inline.  They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. they cost 95, regardless of size.
+Cluster tanks have seven spherical tanks arranged in a horizontal hexagon that are attached inline.  They have multiple variants available in the VAB or SPH.  Each variant allows you to store one or two resources. They cost 95, regardless of size.
 
-|Resource|1.25m|2.50m|3.75m|5.00m|
-|:-------|----:|----:|----:|----:|
-|Karborundum|600|4500|15000|37500|
-|XenonGas|6000|45000|150000|375000|
-|ArgonGas|60000|450000|1500000|3750000|
-|LiquidFuel|54|405|1350|3375|
-|Oxidizer|66|495|1650|4125|
-|Water|600|4500|15000|37500|
-|Chemicals|600|4500|15000|37500|
-|Mulch|600|4500|15000|37500|
-|LqdHydrogen|2400|18000|60000|150000|
-|LiquidFuel|120|900|3000|7500|
-|MonoPropellant|120|900|3000|7500|
+|Resource              |1.25m  |2.50m    |3.75m        |5.00m        |
+|:---------------------|------:|--------:|------------:|------------:|
+|Karborundum           |600    |4,500    |15,000       |37,500       |
+|XenonGas              |6,000  |45,000   |150,000      |375,000      |
+|ArgonGas              |192,000|1,440,000|4,800,000    |12,000,000   |
+|Oxidizer / LiquidFuel |66 / 54|495 / 405|1,650 / 1,350|4,125 / 3,375|
+|Water                 |600    |4,500    |15,000       |37,500       |
+|Chemicals             |600    |4,500    |15,000       |37,500       |
+|Mulch                 |600    |4,500    |15,000       |37,500       |
+|LqdHydrogen           |900    |6,750    |22,500       |56,250       |
+|LiquidFuel            |120    |900      |3,000        |7,500        |
+|MonoPropellant        |120    |900      |3,000        |7,500        |
 
 ## Nuclear Fuel
 
-### Nuclear Fuel Container
-
 ![Nuclear Fuel Container](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/uran.png)
-
-Use this container to refuel nuclear reactors.  It costs 269,500.
-
-|Resource|Max Amount|
-|:-------|---------:|
-|EnrichedUranium|300|
-
-### Nuclear Waste Container
-
 ![Nuclear Waste Container](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/Assets/Pages/kontainers/depl.png)
 
-Use this tank to remove spent nuclear fuel from reactors.  It costs 3,800.
+Use these containers to refuel nuclear reactors. There are separate containers for carrying fuel and waste and both come in a standard and a large version.
 
-|Resource|Max Amount|
-|:-------|---------:|
-|DepletedFuel| 300 |
+| Variant                         | Contents        | Mass(t) | Cost      | Capacity |
+|:--------------------------------|:----------------|--------:|----------:|---------:|
+| Nuclear Fuel Container          | EnrichedUranium | 0.1     |   269,500 |      300 |
+| Nuclear Fuel Container (Large)  | EnrichedUranium | 0.8     | 2,156,000 |    2,400 |
+| Nuclear Waste Container         | DepletedFuel    | 0.1     |     3,800 |      300 |
+| Nuclear Waste Container (Large) | DepletedFuel    | 0.8     |    30,400 |    2,400 |
