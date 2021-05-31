@@ -35,6 +35,8 @@ Great for large bases and stations, or building larger vessels in orbit!
 
 ## KonFabricators and KonStructors
 
+_Note: These parts are introduced in the [Constellation 2021.03.21.01 Pre-Release](https://github.com/UmbraSpaceIndustries/UmbraSpaceIndustries/releases/tag/2021.03.12.01)_
+
 KonFabricators allow you to create any part and work with it using the stock inventory system while KonStructors allow you to build entire vessels. When paired with [WOLF Hoppers](https://github.com/UmbraSpaceIndustries/MKS/wiki/Parts-(WOLF)#hoppers), they can be used in remarkably compact stations to build large vessels.
 
 ### Using KonFabricators
@@ -72,7 +74,7 @@ The KF-250 KonFabricator provides two other capabilities:
 Konstruction adds the ability to Clamp-O-Tron Jr, Sr, and standard docking ports that allows them to be fused. No additional parts are required. When to ports are docked, use the "Compress Parts" or "Compress Parts (Rotate)". In a puff of smoke, the docks will be removed and the parent parts will be joined together in their place. 
 
 ### Legacy Parts
-_The following parts have ben deprecated and are no longer included with this mod. This section will be removed at a future date._
+_The following parts are being deprecated and will no longer be included with this mod. This section will be removed at a future date._
 
 | Part | Description | Cost | Mass(t) |
 |------|:------------|-----:|--------:| 
