@@ -1,4 +1,4 @@
-_The Akita Core has mounting locations for wheels, cargo racks, and a crew cage. It also includes illumination, integrated monopropellant generator, and a ground tether module.
+_The Akita Core has mounting locations for wheels, cargo racks, and a crew cage. It also includes illumination, integrated monopropellant generator, and a ground tether module._
 
 This small vehicle has only four parts, but works wonderfully with the small storage [Kontainers](https://github.com/UmbraSpaceIndustries/MKS/wiki/Parts-%28Konstruction%29) and items available with the Pack Rat, part of the [USI Exploration Pack](https://github.com/UmbraSpaceIndustries/ExplorationPack/releases).
 
