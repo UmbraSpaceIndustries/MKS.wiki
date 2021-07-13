@@ -21,14 +21,14 @@ MiniPaks come in three flavors, one each  for `Supplies`, `Mulch`, and `Fertiliz
 
 Storage Name                      | Mass (T) | Max `Fertilizer` | Max `Mulch` | Max `Supplies` |
 ----------------------------------|---------:|-----------------:|------------:|---------------:|
-Life Support MiniPak (Fertilizer) | 0.02     | 100.0            |             |                |
-Life Support MiniPak (Mulch)      | 0.02     |                  | 100.0       |                |
-Life Support MiniPak (Supplies)   | 0.02     |                  |             | 100.0          |
+Life Support MiniPak (Fertilizer) | 0.12     | 100.0            |             |                |
+Life Support MiniPak (Mulch)      | 0.12     |                  | 100.0       |                |
+Life Support MiniPak (Supplies)   | 0.12     |                  |             | 100.0          |
 Fertilizer Tank (1.25)            | 0.60     | 500.0            |             |                |
 Fertilizer Tank (2.5)             | 5.40     | 4500.0           |             |                |
 Fertilizer Tank (3.75)            | 18.0     | 15,000.0         |             |                |
-Life Support Tank (1.25)          | 0.60     |                  | 10.0        | 50.0           | 
-Life Support Tank (2.5)           | 5.40     |                  | 150.0       | 4,500.0        |
+Life Support Tank (1.25)          | 0.60     |                  | 10.0        | 500.0          | 
+Life Support Tank (2.5)           | 5.40     |                  | 150.0       | 4500.0         |
 Life Support Tank (3.75)          | 18.0     |                  | 300.0       | 15,000.0       |
 
 ---
