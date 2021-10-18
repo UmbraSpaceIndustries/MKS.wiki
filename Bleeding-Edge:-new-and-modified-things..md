@@ -1,6 +1,6 @@
 The purpose of this section is to describe changes and functions present in the latest pre-release version of the constellation.
 
-Latest version: [Constellation pre-release](https://github.com/BobPalmer/USI_Constellation/releases/tag/2021.03.12.01)
+Latest version: [Constellation pre-release](https://github.com/UmbraSpaceIndustries/UmbraSpaceIndustries/releases/tag/v112.0.1-bleeding-edge.1)
 
 Konstruction ports are being deprecated. Look for the functionality in the stock docking ports.
 
