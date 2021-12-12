@@ -76,12 +76,14 @@ When adding modules to a depot, use the Planner tab on the WOLF Dashboard to kno
 
 To produce this...  | Use this module... | With these inputs...                        | And these skills...             | And these other modules |
 :-------------------|:-------------------|:--------------------------------------------|:--------------------------------|:------------------------|
+`Alloy`             | Fabricator         | `Power`, `Metals`, `RareMetals`             | Scientist                       | Lab, Maintenance        |
 `Biomass`           | Agriculture        | `Power`, `Water`, `Fertilizer`, `Dirt`      | Farmer                          | Maintenance             |
 `Biomass`           | Waste Recycler     | `Power`, `CarbonDioxide`, `Mulch`, `WasteWater` |                             | Lab, Maintenance        |
 `CarbonDioxide`     | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
 `Chemicals`         | Bioreactor         | `Power`, `Biomass`                          | Biologist, Technician           | Lab                     |
 `Chemicals`         | Refinery           | `Power`, `Minerals`                         | Miner, Technician               | Maintenance             |
-`Colony Supplies`   | Fabricator         | `Power`, `Machinery`, `MaterialKits`, `SpecializedParts` | Technician         | Maintenance             |                               
+`Colony Supplies`   | Fabricator         | `Power`, `Machinery`, `MaterialKits`, `SpecializedParts` | Technician         | Maintenance             |    
+`Electronics`       | Fabricator         | `Power`, `MaterialKits`, `Synthetics`       | Engineer                        | Lab, Maintenance        |
 `Fertilizer`        | Extractor          | `Power`, `Gypsum`                           |                                 | Lab, Maintenance        |
 `Food`              | Agriculture        | `Power`, `Water`, `Fertilizer`, `Dirt`      | Farmer                          | Maintenance             | 
 `Food`              | Bioreactor         | `Biomass`                                   | Biologist, Engineer, Technician | Lab, Maintenance        |
@@ -102,10 +104,13 @@ To produce this...  | Use this module... | With these inputs...                 
 `Oxygen`            | Waste Recycler     | `Power`, `CarbonDioxide`, `Mulch`, `WasteWater` |                             | Lab, Maintenance        |
 `Polymers`          | Bioreactor         | `Power`, `Biomass`                          | Biologist, Technician           | Lab                     |
 `Polymers`          | Refinery           | `Power`, `Substrate`                        | Miner, Technician               | Maintenance             |
+`Prototypes`        | Fabricator         | `Power`, `Electroncs`, `Robotics`, `SpecializedParts` | Engineer, Scientist   | Lab, Maintenance        |
 `Power`             | Power              |                                             | Engineer                        | Maintenance             |
 `RefinedExotics`    | Refinery           | `Power`, `ExoticMinerals`, `RareMetals`     | Miner, Technician               | Maintenance             |
+`Robotics`          | Fabricator         | `Power`, `Alloys`, `MaterialKits`           | Engineer                        | Lab, Maintenance        |
 `Silicon`           | Refinery           | `Power`, `Silicates`                        | Miner, Technician               | Maintenance             |
-`SpecializedParts`  | Fabricator         | `Power`, `RefinedExotics`, `Silicon`        | Technician                      | Maintenance             | 
+`SpecializedParts`  | Fabricator         | `Power`, `RefinedExotics`, `Silicon`        | Technician                      | Maintenance             |
+`Synthetics`        | Fabricator         | `Power`, `Polymers`                         | Scientist                       | Lab, Maintenance        |
 `TransportCredits`  | Transport          | `Fuel`, `MaterialKits`                      | Quartermaster, Pilot            | Maintenance             |
 `WasteWater`        | Life Support       | `Power`, `MaterialKits`, `Food`, `Water`, `Oxygen` |                          |                         |
 `Water`             | Extractor          | `Power`, `Hydrates`                         |                                 | Lab, Maintenance        |
