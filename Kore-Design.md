@@ -37,6 +37,8 @@ There are four classes of kolonization parts.  Each has its purpose in the build
 * The middle [[Duna series | Parts (Duna Series)]] offers better performance based on standardized lander configurations.  They can use the Ranger modules either as direct support or as enhancers.
 * The [[Tundra series | Parts (Tundra series)]], has both 2.5 and 3.75 form factor that serves well as either a landed or orbital base.
 * The [[Atlas series | Parts (Atlas series)]], the largest of the four, is for "end game" bases that are built on site as the parts are too large to realistically be flown in.
+* The [[WOLF series | Parts (WOLF)]] provides a behind-the-scenes mechanism to simplify resource harvesting, conversion, and transport.
+
 
 For the most part, inflatable/deployable parts (like the [[Ranger | Parts (Ranger Series)]] [[habitat | Parts (Ranger Series)#mks-ranger-habitation]] and [[agricultrual| Parts (Ranger Series)#mks-ranger-agricultural-module]] modules, as well as the [[Tundra | Parts (Tundra Series)]] [[habitat ring|Parts (Tundra Series)#mks-tundra-habitation-ring]]) require a kerbal on EVA to deploy. There is also a cost in MaterialKits, which must be on the vessel at the time of deployment. This is because an inflatable module is more or less just an empty structure. The MaterialKits cost is meant to represent the components needed to flesh it out into a usable module instead of just a rigid balloon.
 
