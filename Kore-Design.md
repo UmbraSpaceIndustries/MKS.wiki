@@ -26,7 +26,7 @@ Using the USI life support mod ([USI-LS](https://forum.kerbalspaceprogram.com/in
 
 The USI-LS mod also includes the **[Habitation](https://github.com/UmbraSpaceIndustries/MKS/wiki/Functions-(Habitation))** construct, where Kerbals need room to move around or they get grumpy.  They're also fond of Kerbin, and unless serious effort is made to create the kreature comforts of home, known as ColonySupplies, they'll eventually get homesick and need to go back to Kerbin.
 
-For more information, see [Life Support](https://github.com/BobPalmer/USI-LS/wiki)
+For more information, see [Life Support](https://github.com/UmbraSpaceIndustries/USI-LS/wiki)
 
 ---
 
