@@ -29,7 +29,7 @@ Sometimes the stuff you want is on the other side of the planet. And sometimes y
 
 If a local storage has too much stuff - it's over half full - it puts some in the planetary warehouse. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse.
 
-A Logistics Module is required for the craft to take part, currently either the 'Duna' Logistics Center or the 'Tundra' Pioneer - Logistics Module. Resources can be 'pushed' to planetary storage without Crew provided a Logistics module or Material Processing Unit is present, but require a 'Pilot' or 'QuarterMaster' and a Logistics module to pull resources back out.
+A Logistics Module is required for the craft to take part, currently either the 'Duna' Logistics Center or the 'Tundra' Pioneer - Logistics Module. Resources can be 'pushed' to planetary storage without Crew provided a Material Processing Unit is present, but require a 'Pilot' or 'QuarterMaster' and a Logistics module to pull resources back out.
 
 ## Orbital Logistics (Within a Sphere of Influence)
 
