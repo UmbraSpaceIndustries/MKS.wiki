@@ -366,22 +366,17 @@ To build ships, first select the ship, make sure you have the required parts, th
 
 In addition to allowing transport of materials and fuel, WOLF can build routes to transport kerbals between depots. Crew routes require WOLF terminals at both the originating and destination depots. Adding the depots is as simple as connecting the WOLF part to the depot, but before you can use them, you may have to add additional Habitation to the depot in order to support the Kerbals that will pass through. Once you have the depots, you fly a ship with WOLF Crew Kontainers and a WOLF Transport Computer to create flights that require TCs, similar to how we made the Fuel and MK flight routes.
 
-Save File: Chapter 4 - Transport Kerbals (start)
-
 ## Building Terminals
 
 We’ll build a KSC terminal using the WOLF Terminal (10m). For the orbital end, we’ll use the WOLF Terminal (3.75m). Note that these have different capacities: the dome supports twelve (12) kerbals while the 3.75m terminal only supports six (6) kerbals at a time. We’ll place the 10m terminal on wheels so that we can explore our options on creating a crew route, using either the launch pad or runway. The crew transport craft’s Transport Computer must be within 500m of the terminal and in the same biome in order to begin a route.
 
-VAB Ship: KSC Terminal
+![screenshot124](https://github.com/user-attachments/assets/98f356a7-b974-43c7-9040-f5343a695f65)
 
-
-
-
-Save File: Chapter 4 - Built KSC Terminal
+![screenshot126](https://github.com/user-attachments/assets/62ce2a00-d908-4627-9fb1-98d6767fe7fc)
 
 I use the Malemute Rover to ship crew to the Terminal when the route is finally opened. Here’s an example. I include an engineer to remove the struts, wheels, and landing legs. The engineer and another kerbal adjust the Malemute port as needed so the Malemute can dock. . Finally, the ground tether is turned on and the terminal connected to the depot.
 
-
+![screenshot154](https://github.com/user-attachments/assets/694ec0b5-07bb-4b6a-8944-e7e693cd83fd)
 
 Next, we’ll build a terminal on the orbital station. We’ll build the component in orbit using the Konstructor then use the station taxi to retrieve it and attach it to the station. We’ll not use a Konstruction port on the top end as this is the last planned module of the station.
 
@@ -389,10 +384,8 @@ Also included in this module is another PPD-10 Hitchhiker Storage Container, mor
 
 A RC-001S Remote Guidance Unit is included with a small thruster solely to keep the module stable until the taxi attaches. It has both Clamp-O-Tron regular and senior ports so it can be held out of the way at the station until it can be recycled at the station later by an engineer.
 
-VAB Ship: WOLF Orbital Terminal
+![screenshot155](https://github.com/user-attachments/assets/89e9aa65-fd70-4f91-8071-34b1e9b26327)
 
-
-Save File: Chapter 4 - Build Orbital Terminal
 Opening the Konstructor window on the station shows that to build this module we need:
 * 17,391 MKs
 * 93 SP 
@@ -401,47 +394,46 @@ Opening the Konstructor window on the station shows that to build this module we
 * 1 Robotics
 We’ll use a small resupply ship to bring up the extra pieces, as well as Supplies and Monopropellant to fill up the tanks.
 
-VAB Ship: Orbital Resupply
+![screenshot156](https://github.com/user-attachments/assets/fc781e41-06e2-452d-97d5-b116a6b6e3a5)
 
+![screenshot158](https://github.com/user-attachments/assets/f9f331b9-5fd5-4d88-9dfc-4745baae3fa0)
 
+Once attached to the station, transfer all the resources to the larger tanks. I found it easier to use the Transfer Resources tool before actually connecting to the station rather than moving them once docked.
 
-Once attached to the station, transfer all the resources to the larger tanks. I found it easier to use the Transfer Resources tool before actually connecting to the station.
-
+![screenshot163](https://github.com/user-attachments/assets/3d40f026-d0ca-4353-a249-2943a9246483)
 
 
 Now we only have to wait a while to get the needed MaterialKits, not quite eight (8) days.
 
+![screenshot165](https://github.com/user-attachments/assets/dfbdcf1f-3a35-420b-b868-ad9b77fce24a)
+
+![screenshot166](https://github.com/user-attachments/assets/d7f6c813-3c68-4025-940d-aec539bdc377)
+
 While writing this tutorial, I encountered a “feature” where the Konstructor said I was “missing one or more required resources” even though there were enough. I went to the tracking station and then back to the orbital station, and the message was gone.
 
-
-
-Save File: Chapter 4 - Deploy Orbital Terminal
+![screenshot167](https://github.com/user-attachments/assets/154b73b8-f5a0-400f-9697-28d28e700b3f)
 
 Use the taxi to pull the terminal module into the station. You’ll need to detach the small controller before connecting the terminal to the station.
 
+![screenshot170](https://github.com/user-attachments/assets/2da23bc1-d5fb-4c0b-bce6-eaf3835be012)
 
 Once the terminal module is in place, compress the construction ports between the modules to wind up with a single long station.
 
+![screenshot174](https://github.com/user-attachments/assets/5c6c3bfd-cd33-461a-9424-0fc5c3c7a070)
 
 Go ahead and start the Habitat and Converter options on the PPD-10 Hitchhiker Storage Containers, as well as the Life Support on the RT-500 Recycling Modules in preparation for crew arriving. And finally, before returning to the space center, don’t forget to connect the terminal to the depot.
 
-
-Save File: Chapter 4 - Built Orbital Terminal
-
 ## Adding Habitation For The Terminal
-
-Save File: Chapter 4 - Add Habitation For Terminal
 
 Whether you use the SSTO or launched transports below, you’ll be notified that four (4) additional Habitation are required before the route can be started.  Adding the Habitation requires adding several other Components, resulting in a situation like this:
 
-Hanger Ship: WOLF Add Habitation
+![screenshot140](https://github.com/user-attachments/assets/b197aea8-804e-47ee-a635-fc6d3f4290ee)
 
 The bottom right shows that we have enough resources remaining in this biome. If we didn’t, we can get some from other biomes. See Chapter 5 - Adding Depots for a tutorial on this topic.
 
 Adding the ship shows we now have plenty of Habitation.
 
-
-Save File: Chapter 4 - Added Habitation For Terminal
+![screenshot142](https://github.com/user-attachments/assets/49ca1ce8-c378-46a1-b559-38c908ee2fab)
 
 ## Build Crew Route From KSC To KO
 
@@ -449,82 +441,83 @@ Crew routes, like any routes, are built by using the Transport Computer to track
 
 ### Launched Crew Transport
 
-VAB Ship: WOLF Crew Route Builder
-
+![screenshot143](https://github.com/user-attachments/assets/f1e079a7-b1f8-4661-a002-60fcbd6303ee)
 
 Before launching, if you didn’t earlier, be sure to connect the terminal to the depot
 
-Save File: Chapter 4 - Build Launched Crew Route
-
 Now, connect the crew route to the KSC depot before launch and go into an orbit that brings you within 500m of the station.
 
+![screenshot146](https://github.com/user-attachments/assets/d82603dd-bb66-4e7e-9ec0-c2471787857c)
 
 Attempting to connect to the terminal without refueling requires an additional 63 TCs at the KSC depot (yours may be different).
 
+![screenshot175](https://github.com/user-attachments/assets/7be976b7-6c83-49bd-866c-5a80931c16d2)
 
 It may be easier to go with a flown crew transport instead of a launched one to save on the number of modules we need to build.
 
 ### Flown Crew Transport
 
-The SSTO ship can be in any configuration that works for you, but we need to ensure it at least can carry the 2.5 Crew Cargo Kontainer and Transport Computer,
+The SSTO ship can be in any configuration that works for you, but we need to ensure it at least can carry the 2.5 Crew Cargo Kontainer and Transport Computer.
 
-Hanger Ship: WOLF SSTO Crew Transport
-
-
+![screenshot198](https://github.com/user-attachments/assets/0cf68952-edce-4dcd-8ade-8947d234cf6e)
 
 To fly a crew transport from the KSC runway, place the terminal near but not on the runway. I find placing it near the water tower is a good location. When you take off, connect to the terminal when you’re within 500m.
 
-
+![screenshot195](https://github.com/user-attachments/assets/d622baac-5da4-4e09-bf56-e5af95f99eef)
 
 Connecting without using Logistics requires an additional 21 Transport Credits at KSC while using Logistics allows for connection with no additional TCs.
 
+![screenshot197](https://github.com/user-attachments/assets/df2a767a-ec59-4d35-a575-c78ae2c52fb6)
 
 Given the difference in launch approach, it makes most sense to use the SSTO ship and add 21 TCs to the KSC depot.
 
+![screenshot202](https://github.com/user-attachments/assets/68bc1837-6a11-4bca-a1fc-1f940b47c2e8)
 
 Once this is connected to the depot, we can go back to to the space plane and connect to the depot.
 
+![screenshot203](https://github.com/user-attachments/assets/0fa215c4-e1d9-4225-af4b-fc434594d6c6)
 
 Now when you click on the airport icon in the menu bar, you get the Crew Transfers window, and it shows the flight from KSC to Kerbin.
 
-
-Save File: Chapter 4 - Built Launched Crew Route
+![screenshot204](https://github.com/user-attachments/assets/8bb5058f-79b3-4ffc-ad26-fde2f257e90d)
 
 ## Transferring Crew
 
 However you build the crew route, with launcher or spaceplane, once the route is established, the airplane icon on the menu bar opens the Crew Transfers window.
 
+![screenshot205](https://github.com/user-attachments/assets/f40a33ad-614c-4923-9eb1-f5568d41c71d)
 
 In order to schedule a flight, there needs to be Kerbals in the KSC terminal. We’ll use the terminal bus to help move the crew into the KSC terminal. And send an Engineer to the station as a demonstration.
-
-Save File: Chapter 4 - Send Engineer to Station
 
 For demonstration, we’ll move a single kerbal engineer to the station to do some cleanup. The kerbal does not have to be transferred into the terminal as long as the bus is connected. If you need to take the bus away, go ahead and transfer the kerbal inside the terminal. Note that there is no IVA for inside the terminal. Also note that though we created two terminals, one near the launch pad and one near the runway, since the completed route was from the runway, you must depart from that terminal.
 
 Once we have the kerbal attached to the terminal, he shows up on the Crew Transfers window. Select the flight on the left side, select the kerbal in the middle section, then click Launch on the right. Two notes: 
-Kerbals are not available during flights. There is no means of getting them back other than them completing the trip.
-The warning on the right side that this is not a full flight. Ideally, we’ll fly full or mostly full flights going forward.
+1. Kerbals are not available during flights. There is no means of getting them back other than them completing the trip.
+2. The warning on the right side that this is not a full flight. Ideally, we’ll fly full or mostly full flights going forward.
 
-
+![screenshot208](https://github.com/user-attachments/assets/ee945dce-5e5d-4bb0-9d10-1b577fef3809)
 
 This flight takes slightly over two days. You can check the crew transfer window while doing other things later to see the flights’ progress. The time remaining is shown on the right side of the Crew Transfer window.
 
-Save File: Chapter 4 - Disembark Engineer at Station
+![screenshot209](https://github.com/user-attachments/assets/e4fbb063-8a84-414a-b26e-9f2efe264528)
 
 Once the time is up, you can go to the orbital terminal and find the passenger. The Crew Transfer window shows a countdown to zero, then allows you to disembark the passenger(s). This is done by selecting the passengers in the middle pain and clicking Disembark.
 
+![screenshot212](https://github.com/user-attachments/assets/f35ff65e-249a-4ccc-be1f-2bc2a5c892cc)
 
-The passengers are placed in the terminal (which does not have an IVA). 
+The passengers are placed in the terminal (which does not have an IVA).
+
+![screenshot213](https://github.com/user-attachments/assets/29b2a3cf-d6b5-4890-959b-da90d460f9b0)
+
 You can click on the 3.75m Terminal and click Transfer Crew to move the kerbal to a different part of the station. This makes room for other kerbals to come later. I’ll move him into one of the KS-250-O Konstructor - Orbital Shipyard for now.
 
 Looking at the Life Support Status window, the kerbal should be good for a few years. However, as more kerbals arrive, the resources may become strained. At that point, you may want to add other non-WOLF MKS modules to the station such as the Agroponics and Kerbitat components in order to extend the supplies and habitation timers. Look at the MKS Wiki for strategies in those areas.
 
+![screenshot214](https://github.com/user-attachments/assets/3ff0fc9b-ff83-49b9-bc31-611086e16b4d)
 
 The final step is being able to return Kerbals. This could be done by trying to reuse the crew transport that was originally sent up, refueling it, and returning it to the KSC. Alternatively, you could either send up a better lander with the Crew Transport container, or even build it with the Konstructor. Whichever way you choose, the techniques are the same as what we’ve already developed. 
 
 One note: you will need to have TCs at the originating depot, the KO depot, so you would need to either send all the raw materials to KO, then add the WOLF parts, or build the TCs somewhere else and ship them to KO. I have not attempted this yet.
-
-Save File: Chapter 4 - Engineer Sent to Station
 
 # Chapter 5 - Adding Depots
 
