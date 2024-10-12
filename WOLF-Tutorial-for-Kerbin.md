@@ -23,53 +23,44 @@ Using these same methods, depots can be similarly made on and around any other p
 
 # Chapter 2. Kerbin Operations
 
-Save File: Chapter 2 - Create KSC Depot
 ## Survey KSC And Create A Depot
 
 The first task is to create a depot on Kerbin. Any biome can support depots, but the simplest to start with is the KSC biome. This one is alo the easiest to connect to for routes going to orbit since all ships start in the KSC biome.
 
 Creating a depot involves two steps: surveying the biome with the WOLF Surface Scanning Module and connecting a WOLF Depot part to the biome.
 
-Save File: Chapter 2 - Build KSC Depot
-
-Hanger Ship: WOLF Biome and Depot Starter
-
 A simple construction allows us to do this. Note that the survey cannot be done when attached to a Depot, so we use a separator to physically separate the two.
-
+![screenshot0](https://github.com/user-attachments/assets/b3c964a6-6bc0-412e-9958-bed5303add12)
 
 When launched on the KSC runway, stage the ship to separate the depot, then use the Surface Scanning Module’s part action window (PAW) to “Survey WOLF Biome”. 
+![screenshot7](https://github.com/user-attachments/assets/7a724035-1ace-4da1-b02a-42f10e820f2a)
 
 Also shown in this screenshot is the WOLF Dashboard. It is accessed by clicking on the wolf icon in the menu bar.
-
+![WOLF_dashboard_icon](https://github.com/user-attachments/assets/9899b8e7-4ea6-44e2-921e-e07bc40f6753)
 
 Once you see the message that the biome is surveyed, change to the depot and use its PAW to “Establish Depot”. 
+![screenshot8](https://github.com/user-attachments/assets/931f0d50-e30e-4bd2-9f14-66e4657a7f3e)
 
 The Depot will vanish, so you can reconnect to the Surface Scanning Module part and recover the vessel.
-
+![screenshot9](https://github.com/user-attachments/assets/8ce379ff-bd1e-4ebf-86ec-a348f4027868)
 
 The WOLF Dashboard has changes now under both the Depots and Harvestable Resources tabs. By default, on Kerbin, new depots come with a starter set of Food, MaterialKits (MK), Oxygen, Power, and Water. Depots created off-world, including Kerbin orbit, only have Power.
-
+![screenshot10](https://github.com/user-attachments/assets/ae36b732-da74-4a60-b264-ebcd89b5ce14)
 
 The Harvestable Resources are available for use with other WOLF components now. Generally, you use Harvesters to harvest the resources and then use Extractors, Refineries, and Fabricators to make more complex materials. 
-
-
-Save File: Chapter 2 - Built KSC Depot 
+![screenshot11](https://github.com/user-attachments/assets/8c637d52-eb69-499a-b4ff-a2c9a29f15fc)
 
 Switch to the remaining part and recover the vessel to clear the runway.
 
-One key note here: if you go to the tracking station, you will not see any parts. WOLF depots and their extensions do not stay around, but rather work in the background. TO find out what depots have been created and what resources are available, use the WOLF Dashboard.
+One key note here: if you go to the tracking station, you will not see any parts. WOLF depots and their extensions do not stay around, but rather work in the background. To find out what depots have been created and what resources are available, use the WOLF Dashboard.
 
 ## Survey Kerbin Orbit And Create A Depot
 
 Next, we’ll establish a depot in Kerbin orbit (KO). Orbital depots do not need to be at a specific altitude, other than in a “low” orbit. This again requires first surveying the biome with the WOLF Surface Scanning Module and then connecting a WOLF Depot part to the biome.
-
-Save File: Chapter 2 - Build Orbital Depot
-
-VAB Ship: WOLF Biome and Depot Orbital
-
+![screenshot13](https://github.com/user-attachments/assets/9afa8df5-56ea-45db-91eb-b53a5e04bd1d)
 
 Note that the TS-12 Stack separator is not enabled; this is to prevent accidentally releasing the depot too soon.
-
+![screenshot16](https://github.com/user-attachments/assets/1261f003-7dce-4f3f-8c83-ec47433c1615)
 
 I used MechJeb to insert the ship into a 80k orbit. Once there, the same steps are performed as on the runway:
 * separate the depot
@@ -77,114 +68,97 @@ I used MechJeb to insert the ship into a 80k orbit. Once there, the same steps a
 * establish the depot
 
 Once the depot is established, it appears on the WOLF Dashboard
-
+![screenshot22](https://github.com/user-attachments/assets/a59c4c79-d4cf-4856-ac4a-185a32c72be7)
 
 Note that the KO depot does not have the same default resources as the KSC depot
-
+![screenshot23](https://github.com/user-attachments/assets/2e966c73-44fd-4a38-8843-c315ee0de62c)
 
 There are also (not surprisingly) no harvestable resources in orbit. Seeing that two USI resources are listed, as well as water, implies that these are potentially harvestable in other orbits, though.
-
+![screenshot24](https://github.com/user-attachments/assets/c9c22672-dbb9-4cf7-8795-01af23b017e4)
 
 Now we can begin expanding the depots with additional capabilities, connecting them and sending WOLF materials between them with routes, and extracting those WOLF materials into usable KSP materials.
 
 Note for cleanup, I used the tracking station to switch to and deorbit the booster so there is less orbital debris.
 
-Save File: Chapter 2 - Built Orbital Depot
-
 ## Build Refuel Station
 
-Save File: Chapter 2 - Build Refuel Station
-
-VAB Ship: WOLF Kerbin Station
-
 Build a station in LKO with a WOLF Fuel Hopper (2.5m). This part uses two WOLF Fuel resources to produce 180 Liquid Fuel and 220 Oxidizer a day once connected to a depot.
-
+![screenshot26](https://github.com/user-attachments/assets/48613f13-d43f-49ed-bb4d-fec4cd47612c)
 
 Note that this part can be changed after it is installed to one of the other fuel types for a cost of 22 SpecializedParts (SP) and 110 MKs.
-
+![screenshot27](https://github.com/user-attachments/assets/19bec648-0dff-4000-96cb-a3f57b34215a)
 
 Four ports are added to the bottom if we want to expand the fuel storage later. For now, we’ll keep the empty booster stage for Lf+Ox storage.
 
 The Clamp-O-Tron Construction Port Sr. ports on the top and bottom of the station are from the USI Konstruction mod, part of the USI Constellation, and allow parts to be welded together at a later date. This will be useful when we add other key structures to the station.
-
-
+![screenshot28](https://github.com/user-attachments/assets/326bf462-66fc-4546-80be-ce05bd08380f)
 
 A large tank of monopropellant is included on the bottom for later storage, though it will have to be manually replenished with a ship from Kerbin. If decided later, another hopper could be added that only does monopropellant. There are many different fuel types included, including Karbonite and Karborundum. 
 
 My standard practice is to put Kerbin stations in a 120 km orbit. I used MechJeb to get there, then used MechJeb’s Maneuver Planner to circularize the orbit myself and aligned the orbital plane to have as close to zero inclination as possible by matching planes with the Mun..
 
 Once there, attempting to connect the Fuel Hopper to the depot gives a message that there must first be “(2) Fuel” available, so we need to produce the fuel at the KSC depot and develop a route from the KSC depot to the KO depot before connecting the hopper.
-
-
-
-Save File: Chapter 2 - Kerbin Station in Orbit
+![screenshot29](https://github.com/user-attachments/assets/3ee69d21-e5be-4df1-892a-b6e4f8a69f10)
 
 ## Refine WOLF Fuel
-
-Save File: Chapter 2 - Produce Fuel
-
-Hanger Ship: WOLF Produce Fuel
 
 Use WOLF modules to refine 2 WOLF fuel units from water in the KSC biome. To do this, use the Planner in the WOLF Dashboard by clicking on the WOLF in the hangar and then clicking on the Planner tab along the top of the window. Make sure the Depot is set to “Kerbin: KSC” as this is where we plan to place this depot.
 
 We’ll add WOLF parts as necessary until all the Available column is no longer red. First, a Refinery is chosen and changed to the “Fuel (Ore)”Recipe. To choose the recipe, either repeatedly click “Next Recipe” or “Previous Recipe” until the desired recipe appears at the top of the dialog window, or repeatedly click the button above “Next Recipe” until the desired recipe appears at the top of the dialog window.
-
-
+![screenshot32](https://github.com/user-attachments/assets/b1fd0b6c-9ce3-4dea-be31-dc246fb67578)
 
 Once chosen, positive Fuel and Power appear in the resource list, but negative GeologistCrewPoint, Maintenance, and Ore values appear. Crew points are handled by actually adding crew members of that particular skill. I tend to wait until all other resources are addressed before adding crew just to reduce the number of times I have to go to the Astronaut Complex.
 
 Adding the Maintenance module adds plenty of Maintenance points, but brings along the need for an Engineer, Kolonist, and Mechanic.
-
+![screenshot33](https://github.com/user-attachments/assets/345bf929-fec0-406e-b586-4eb67ca37156)
 
 Adding a MHU-500 configured for Ore takes care of the Ore needs.
-
+![screenshot34](https://github.com/user-attachments/assets/d8ad9e32-40ce-45d3-a298-368f241533e0)
 
 At this point, we need to add crew, so we go to the Astronaut Complex and hire the needed people.
-
+![screenshot35](https://github.com/user-attachments/assets/4476ef56-05b8-4fd0-b648-51273fec76df)
 
 Using whatever parts you want, add enough room for the new crew and place them in there. I used two MK1 Crew cabins (two seats per part at 550 funds each), though I could have used something like a PD-10 Hitchhiker Storage Container (four seats at 4000 funds). It’s up to your personal choice.
-
+![screenshot36](https://github.com/user-attachments/assets/3e281bd0-b680-410b-b7f5-01660de0f8b7)
 
 Adding the crew now requires adding Habitation and LifeSupport.
+![screenshot38](https://github.com/user-attachments/assets/058902a5-7e48-4ef5-a82e-7c6e31a403f1)
 
 Once these two parts are added, all Available resources are green so we’re good to go so we can deploy the ship. First though, there is no controlling part, so I added a simple USI Avionics package before deploying.
-
+![screenshot39](https://github.com/user-attachments/assets/b2a2940d-4c78-4c80-bfb7-b7b3a790349e)
 
 Once on the runway, select any part and use the “Connect to depot” option in the PAW.
-
+![screenshot40](https://github.com/user-attachments/assets/17e4066d-ac79-4eb3-8b8e-be70cb037cc2)
 
 The WOLF Dashboard shows now that there is a lot more going on in the depot.
+![screenshot41](https://github.com/user-attachments/assets/e47e22a0-9fbc-4824-8077-8804503f99de)
 
 The WOLF Dashboard also shows on the Harvestable Resources that we’ve harvested five (5) Ore, leaving 20 for future use.
+![screenshot42](https://github.com/user-attachments/assets/27ed375b-acfa-4378-9753-37cf725e0ab0)
 
 Two notes here: 
 1. Any crew on this ship are no longer available in the game, you can’t retrieve them. If you have special kerbals or ones with high stars, you may want to hire a new one and use them.
 2. The actual numbers for the resources may change between games. If your numbers differ from mine, you may have to use additional Harvesters to get what you need.
 
-Save File: Chapter 2 - Producing Fuel
-
 ## Try To Build A Cargo Route To KO
-
-Save File: Chapter 2 - Build Fuel Route
 
 Now that Fuel is available at the KSC depot, we need to get it to the KO depot so we can connect our fuel hopper.
 
-VAB Ship: WOLF Cargo Orbital
-
 Build a simple booster to send two WOLF Cargo Kontainer (1.25m), each of which provides a single transport unit, from KSC to LKO. We only need two at this point as the hopper requires two Fuel resources.
+![screenshot43](https://github.com/user-attachments/assets/64017239-54b8-4e95-9787-3a88a0221539)
 
 The ship needs a WOLF Transport Computer to record the stop and stop of the transport route. I recommend mapping the “Connect to origin depot” and “Connect to  destination depot” to hot keys for ease during launch and flight.
-
-
+![screenshot44](https://github.com/user-attachments/assets/cac31dff-77ec-45c6-8f0d-104116f18d76)
+![screenshot45](https://github.com/user-attachments/assets/f6535d7c-1a3f-4647-b415-c1fc3419bcc2)
 
 Ensure there is enough dV to reach low KO. 
-
+![screenshot47](https://github.com/user-attachments/assets/2fdd2c06-60e6-4e2b-b502-ac1f5a42ecd0)
 
 Before launching,  connect to the origin depot on the WOLF Transport Computer. There should be a message stating you’ve started the route.
-
+![screenshot48](https://github.com/user-attachments/assets/9dd9af19-8540-47e7-b45c-ee91bfcc09ad)
 
 Once you reach a stable orbit and attempt to connect to the destination depot on the WOLF Transport Computer’s PAW, you’ll find out you need transport credits. Exactly how many depends on how efficiently you flew the ship to orbit and how high you went. This example requires thirty-six (36)..
-
+![screenshot49](https://github.com/user-attachments/assets/12d937ff-0f1b-4bc1-aa3a-6eda4fb34e96)
 
 We cannot complete this route until there are enough TransportCredits (TCs).
 
@@ -194,82 +168,64 @@ Note 2: You can use the MKS Transfer Resources capability to reduce TC costs. Ac
 
 ## Create Transport Credits
 
-Save File: Chapter 2 - Create Transport Credits For Fuel
-
 TCs represent the cost in fuel and materials required to move supplies from one depot to another. If we use an electric rover to move between depots in Kerbin biomes, the cost is zero. However, for ships that consume fuel, the cost is higher. There is no means of predicting the TC cost of building a route without actually attempting the route.
 
-Hanger Ship:WOLF Transport Credits Production
-
-Open the WOLF Dashboard and go to the PLanner tab. Make sure that the Depot is set to “Kerbin: KSC”.
+Open the WOLF Dashboard and go to the Planner tab. Make sure that the Depot is set to “Kerbin: KSC”.
 
 Use the WOLF modules to create the necessary WOLF transport credits. The first step is to use multiple WOLF Transport modules, each one providing ten (10) TCs.
-
+![screenshot51](https://github.com/user-attachments/assets/fb8637fa-bd66-47ab-8822-0aa46c071c65)
 
 From here, we do the same process as when we created the Fuel resources earlier: repeat adding parts and crew until all Available resources are green. For this need, I wound up with a large ship with a crew of five. Again, I used a USI Avionics Package to control the ship. 
-
+![screenshot50](https://github.com/user-attachments/assets/e7a9bc4a-6e66-4c84-bba8-7eef03bd1262)
 
 Once launched to the runway, use the PAW for any WOLF part to connect to the depot.
-
+![screenshot52](https://github.com/user-attachments/assets/5155d883-53ca-4930-bfbf-8a8f8659df1c)
 
 There are now forty (40) TCs available.
-
-
-Save File: Chapter 2 - Created Transport Credits For Fuel
+![screenshot53](https://github.com/user-attachments/assets/cba9c522-8263-4e22-9f2e-cc85e5c4ecf6)
 
 Now we can go back to the transport ship and to add the route from KSC to KO. This time, when you connect to the destination depot, you should have success.
-
+![screenshot54](https://github.com/user-attachments/assets/e1bca4e4-ebb3-44f9-b25e-7abafe26bc6a)
 
 The WOLF Dashboard, under the Routes tab, now shows the two cargo spaces area available going from KSC to KO.
+![screenshot55](https://github.com/user-attachments/assets/31e5c6a0-be09-47ba-9f45-b42542ebc1f2)
 
 ## Build Fuel Route From KSC to KO
 
-Save File: Chapter 2 - Connect Fuel Transport
-
 We’d now like to build the route from KSC to KO so we can connect the hopper at the station, But looking at the Resources that are available at the KSC depot, we see there are zero (0) Fuel available. When we built the ship to produce the TCs, we used the fuel we had already produced. Therefore, we need to add another production of two WOLF fuel credits. 
- 
+![screenshot56](https://github.com/user-attachments/assets/466db322-4036-4a0d-8bc6-7239f18cbc05)
 
 Note that not as many WOLF parts are required this time since there are extra resources already in the depot.
-
-Hanger Ship: WOLF Fuel
-
-
+![screenshot57](https://github.com/user-attachments/assets/652e6697-b4a5-4006-b506-db8f4214a0ff)
 
 Deploy this ship to the runway and attach to the depot.
-
-
+![screenshot58](https://github.com/user-attachments/assets/70d265eb-9d45-487d-be21-6ae2be5baf33)
+![screenshot59](https://github.com/user-attachments/assets/48d62a20-06c6-4c44-b9d5-c92276aca0b7)
 
 Now there are enough additional fuel resources so we can build a cargo route from KSC to KO for the fuel. This is done by clicking on the Routes tab in the WOLF Dashboard.
-
+![screenshot60](https://github.com/user-attachments/assets/5f28211d-6c97-40ae-82f6-ba8d8a61d5ff)
 
 Click “Manage Transfers”, and in the new popup window, ensure the route is “Kerbin:KSC => Kerbin:Orbit”. Click on the Fuel option, change the Transfer Amount to 2, then click Transfer. The new route appears in the bottom of the window as well as showing up on the Routes tab of the WOLF Dashboard.
-
+![screenshot61](https://github.com/user-attachments/assets/7a06941c-0755-4847-9d23-2b84f70ba1c0)
 
 You are now transporting two Fuel resources from the KSC biome to Kerbin Orbit. This is a continual process, meaning, you don’t have to manage this anymore. Behind the scenes, whether you're in view of Kerbin or time warping, there will always be two fuel resources available in Kerbin orbit. We’ll work next on seeing how to use those resources.
-
-Save File: Chapter 2 - Connected Fuel Route
 
 ## Connect KO Refuel Station
 
 Return to the station and notice that the WOLF Dashboard shows there are tow (2) Fuel resources available in the KO depot.
- 
+![screenshot62](https://github.com/user-attachments/assets/fed7e19e-b36d-41d8-a903-5d1a6fd2a045)
 
 Connect the station to the depot.
-
+![screenshot63](https://github.com/user-attachments/assets/add8d7c3-2d10-4f25-b353-71904f0caf25)
 
 Start the hopper and notice that there are small amounts of Liquid Fuel (Lf) and Oxidizer coming into the station.
+![screenshot64](https://github.com/user-attachments/assets/a7377fad-6090-4ef7-81a0-d9017b1efb00)
 
-
-Save File: Chapter 2 - Built Refuel Station
-
-This is the smaller hopper, 2.75m, so the refresh will be slow, but the fuel tank will refill. For this station, it takes 96 days to completely fill the remainder of the fuel tank. For the Lf , it loads at 180 Lf / day. This station has three tanks, each holding 6480 L, so it requires 
-
-	> (3 * 6480 Lf) ÷ 180 Lf per day =  19,440 ÷ 180 = 108 days to completely fill.
+This is the smaller hopper, 2.75m, so the refresh will be slow, but the fuel tank will refill. For this station, it takes 96 days to completely fill the remainder of the fuel tank. For the Lf , it loads at 180 Lf / day. This station has three tanks, each holding 6480 L, so it requires (3 * 6480 Lf) ÷ 180 Lf per day =  19,440 ÷ 180 = 108 days to completely fill.
 
 What this means from a game playing standpoint is that you can now have ships return to KO and refuel instead of having to land and relaunch from Kerbin.
 
 # Chapter 3. Expand Kerbin Operations
-
-Save File: Chapter 3 - Expand Kerbin Operations
 
 Instead of building ships on Kerbin and using a booster to get them into orbit, we can instead build them in orbit using the Konstructor parts. These require additional resources such as SpecialParts, Alloys, Polymers, etc., but mostly MKs.
 
