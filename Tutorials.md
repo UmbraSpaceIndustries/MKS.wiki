@@ -13,5 +13,7 @@ This page is designed to capture runthroughs and tutorials from different player
 * **[[Example Stations and Bases]]** contains some older samples but also images of some newer bases.
 
 * **[[Example Craft Files]]** contains some craft files with usage and images.
+
 * MaraRinn created a very thorough **[walkthrough including KSP ship and save files](https://github.com/MaraRinn/WOLF-Walkthrough/blob/development/Walkthrough/wiki_page.md)** for the WOLF series. Download from Github **[here](https://github.com/MaraRinn/WOLF-Walkthrough)**.
 
+* A walkthrough of how to create a **[WOLF setup on Kerbin](https://github.com/UmbraSpaceIndustries/MKS/wiki/WOLF-Tutorial-for-Kerbin)** from scratch is available, focused on creating a Kerbin orbital station that can build and resupply ships with minimal resupply from Kerbin.
