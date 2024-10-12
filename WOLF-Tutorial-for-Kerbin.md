@@ -550,23 +550,27 @@ We then switch back to the transport, use the WOLF Transport Computer to connect
 
 ![screenshot379](https://github.com/user-attachments/assets/e4d964eb-3a54-4d11-a911-4e514030806b)
 
+![screenshot380](https://github.com/user-attachments/assets/7d5c57d2-3817-4a23-8603-e164d9dcec05)
 
 The WOLF Dashboard shows there are two routes now: our original one from KSC to Kerbin orbit, and now one from Shores to KSC
 
-
+![screenshot381](https://github.com/user-attachments/assets/93d0d2a1-c257-4935-9eb9-564b47e0110b)
 
 The Harvestable Resources tab shows that we have 25 Substrate available in the Shores.
 
+![screenshot382](https://github.com/user-attachments/assets/04ea819a-1702-4b9f-98e0-699c14642660)
 
 Using the Routes tab on the WOLF Dashboard, we’ll click the “Manage Transfers” button and see that there is no Substrate resource available. We have to harvest it first.
 
+![screenshot383](https://github.com/user-attachments/assets/9d2dc0f6-9d13-4077-b96c-5d11df2863f5)
 
 Before leaving though, we may as well create a route from KSC to Shores in case we need it later. This is done by using the WOLF Transport Computer to connect to the KSC depot, rolling back into the Shores biome, and connecting to the Shores as the destination depot.
 
+![screenshot384](https://github.com/user-attachments/assets/6dcba4a6-7cd3-44d9-b141-da231499a68b)
+
+![screenshot385](https://github.com/user-attachments/assets/7402ee65-2831-458e-8082-f52f2265a67d)
 
 At this point, we can recover the vessel.
-
-Save File: Chapter 3 - Shore Depot Created And Connected
 
 # Chapter 6 - Other Topics
 
@@ -574,9 +578,9 @@ Save File: Chapter 3 - Shore Depot Created And Connected
 
 MKS Provides a means to move resources from one ship to another when they are within 500m of each other, without having to actually be connected. Called Transfer Resources, it can be used to refill a ship that is building a cargo or crew route, significantly lowering or removing the TC costs for routes.
 
-The screenshots below show how we could have built the crew transport route from KSC to KOwithout a TC cost.
+The screenshot below shows how we could have built the crew transport route from KSC to KOwithout a TC cost.
 
-
+![screenshot414](https://github.com/user-attachments/assets/93697883-963e-4a15-acd2-9b0622c6a777)
 
 It’s up to you to determine if this is “cheating” in your game. At times, I’ve justified that the cost of moving the fuel to the station is already paid for, so taking advantage of it is fair game.
 
@@ -586,10 +590,6 @@ Transfer Resources is also useful when resupplying a station. Often, attaching a
 
 Ships and parts that are no longer needed can be recycled by an Engineer on EVA by clicking on a part and using the “Disassemble Part” in the PAW. If the part is near an MK storage container, the part will be converted into some number of MKs and stored.
 
-Save File: Chapter 7 - Recycle MaterialKits
-
 For example, the engineer that was sent to the station at the end of the tutorial can be used to break down the resupply ship, rather than sending it back to Kerbin for disposal. The Poodle engine when disassembled equates to 875 MKs that are added to the station's MK store. This can be done for the rest of the ship to help restock the station. Be sure to move any consumable resources out of the part first, like Lf/OX, Monopropellant, etc., before disassembling the part or the consumable resources will be lost.
 
-
-
-Save File: Chapter 7 - Recycled MaterialKits
+![screenshot217](https://github.com/user-attachments/assets/3079bbc8-2107-4ea2-836f-84b42070f685)
