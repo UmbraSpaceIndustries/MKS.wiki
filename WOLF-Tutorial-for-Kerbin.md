@@ -529,8 +529,7 @@ A simple vehicle can be used to explore the Shores biome, which surrounds the KS
 
 When we build the route, we want to use the largest WOLF Cargo Kontainer available, the 5m, and multiples of them so we can build a large route quickly. By using an electric vehicle, there will be no associated transport costs.
 
-Hanger Ship: WOLF Depot Plus Transport
-
+![screenshot371](https://github.com/user-attachments/assets/0bdb8c6f-a224-401b-876f-fdbe19ee2b02)
 
 When launched, we back up off the end of the runway and once stopped:
 
@@ -541,8 +540,20 @@ When launched, we back up off the end of the runway and once stopped:
 
 We then switch back to the transport, use the WOLF Transport Computer to connect to the origin depot, drive back to the runway, and use the WOLF Transport Computer to connect to the destination depot.
 
+![screenshot374](https://github.com/user-attachments/assets/761668dd-bf4e-4afb-94f0-e9d88d014418)
 
-The WOLF Dashboard shows there are two routes now: our original one from KSC to Kerbin orbit, and now one from Shores to KSC 
+![screenshot375](https://github.com/user-attachments/assets/228f1e97-e9b4-4ae5-9eb9-946ff1eb4b1f)
+
+![screenshot377](https://github.com/user-attachments/assets/f002d78a-dd0a-4ce4-a141-3c71c52b6bb9)
+
+![screenshot378](https://github.com/user-attachments/assets/cf2d0754-751e-40e9-875a-fa57dd2c23e4)
+
+![screenshot379](https://github.com/user-attachments/assets/e4d964eb-3a54-4d11-a911-4e514030806b)
+
+
+The WOLF Dashboard shows there are two routes now: our original one from KSC to Kerbin orbit, and now one from Shores to KSC
+
+
 
 The Harvestable Resources tab shows that we have 25 Substrate available in the Shores.
 
