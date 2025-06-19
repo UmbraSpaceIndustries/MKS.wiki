@@ -29,9 +29,15 @@ Note: As long as the rover is in range of 150m to the vessel/station (in the cas
 
 Sometimes the stuff you want is on the other side of the planet. And sometimes you make so much stuff that you run out of a place to put it. Planetary Logistics is like a giant warehouse shared by every vessel on the planet, and uses special warehouses that can tap into planetary storage (which is infinite!).
 
-If a local storage has too much stuff - it's over half full - it puts some in the planetary warehouse. If it has too little, it pulls it out. There's a GUI where you can see how much stuff you have in the giant global warehouse.
+If a local storage has too much stuff - it's over half full - it puts some (max 25% of the local storage's size) in the planetary warehouse ("push"). This will cost you a "tax" of 5% paid in raw resources. There's a GUI where you can see how much stuff you have in the giant global warehouse.
 
-A Logistics Module is required for the craft to take part, currently either the 'Duna' Logistics Center or the 'Tundra' Pioneer - Logistics Module. Resources can be 'pushed' to planetary storage without Crew provided a Material Processing Unit is present, but require a 'Pilot' or 'QuarterMaster' and a Logistics module to pull resources back out.
+If the local storage has too little (below 50%), it will take some (max up to the local storage's size being half full) out. 
+
+For both pulling and pushing the "Planetary Warehouse" switch of the local container needs to be set to "on". In contrast to Scavenging, pulling even works if there is no factory module available, which "requires" the material - the flow just happens because the receiving local storage (e.g. a Kontainer) is there.
+
+For pulling, a Logistics Module is required for the craft to take part, currently either the 'Duna' Logistics Center or the 'Tundra' Pioneer - Logistics Module. The vessel requires a 'Pilot' or 'QuarterMaster' and a Logistics module to pull resources back out (does not need to sit in the module). In this setup, the craft can also push to the "Planetary Warehouse".
+
+Alternatively, resources can be pushed to planetary storage (no pull!) without crew provided a Material Processing Unit (MPU) is present. That neither requires any crew nor does not the MPU need to be switched on (just the module needs to exist on the craft).
 
 ## Orbital Logistics (Within a Sphere of Influence)
 
