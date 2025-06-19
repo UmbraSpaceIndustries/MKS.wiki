@@ -51,6 +51,9 @@ Additionally, time for docking, refueling and resource transfer is taken into ac
 
 To schedule a transfer, click on "Orbital Logistics" in a Logistics Module's context menu, then select "New Transfer".  The top of the New Transfer window shows the other logistics modules within the SOI. Use the arrow buttons to select one as the Destination, select the resources and amounts to transfer, and then schedule the job. All scheduled transfers can be viewed in the "Orbital Logistics" tab of the Kolonization Dashboard.
 
+## Additional Way of Transferring Goods
+In addition to the methods described above, manual transfer of goods is also possible using [Local Logistics](https://github.com/UmbraSpaceIndustries/MKS/wiki/The-Kolonization-Dashboard#local-logistics). This method is not further described on this page.
+
 ## Summary
 
 A chart is provided below listing all Resource Warehouses currently implemented, as well as if they possess additional functionality. 
