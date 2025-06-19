@@ -33,13 +33,13 @@ If a local storage has too much stuff - it's over half full - it puts some (max 
 
 If the local storage has too little (below 50%), it will take some (max up to the local storage's size being half full) out. 
 
-"Planetary Warehouse" processing takes place every six hours (i. e. you still can run out of resources, if you consume more within that timeframe). 
+"Planetary Warehouse" processing takes place every six hours, if you are not with the vessel (i. e. you still can run out of resources, if you consume more within that timeframe). 
 
 For both pulling and pushing the "Planetary Warehouse", the switch of the local container needs to be set to "on". In contrast to Scavenging, pulling even works if there is no factory module available, which "requires" the material - the flow just happens because the receiving local storage (e.g. a Kontainer) is there.
 
 For pulling, a Logistics Module is required for the craft to take part, currently either the 'Duna' Logistics Center or the 'Tundra' Pioneer - Logistics Module. The vessel requires a 'Pilot' or 'QuarterMaster' (neither of them need to really "sit" in the module) and a Logistics module to pull resources back out. In this setup, the craft can also push to the "Planetary Warehouse".
 
-Alternatively, resources can be pushed to planetary storage (no pull!) without crew provided a Material Processing Unit (MPU) is present. That neither requires any crew nor does not the MPU need to be switched on (the module just needs to exist on the craft).
+Alternatively, resources can be pushed to planetary storage (no pull!), provided a Material Processing Unit (MPU) is present. This neither requires any crew nor does the MPU need to be switched on (the module just needs to exist on the craft). The MPU also does not require to have any Machinery equipped. Using MPUs is very handy for remote mining stations.
 
 ## Orbital Logistics (Within a Sphere of Influence)
 
