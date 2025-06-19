@@ -8,6 +8,9 @@ Kolony Bonuses are accrued by kerbonauts spending time on the relevant body and 
 # Local Logistics
 From the Dashboard, resources can be manually transferred from one vessel to another within the 150m range, as long as one or both of the vessels has the resource for transfer stored in a local-logistics-enabled container. This is especially useful for refueling landed vessels or loading/unloading cargo shuttles without having to physically link them to whatever vessel has the resource.
 
+Transferring requires that at least one of the vessels is crewed ([code](https://github.com/UmbraSpaceIndustries/MKS/blob/ed0f6aa6047a34e1d0b6bfd6e26c0aa58b363cec/Source/KolonyTools/Kolonization/ManualLocalLogistics.cs#L65)). Moreover, it does not work in space/orbit but only in state "landed" ([code](https://github.com/UmbraSpaceIndustries/MKS/blob/ed0f6aa6047a34e1d0b6bfd6e26c0aa58b363cec/Source/KolonyTools/Kolonization/ManualLocalLogistics.cs#L51)).
+This prohibits refueling of newly built vessels (through [Konstructors](https://github.com/UmbraSpaceIndustries/MKS/wiki/Parts-(Konstruction))) in space/orbit without manually docking them first (e.g. by using a tug).
+
 # Planetary Logistics
 You can also now view the status of Planetary Logistics (PL) in the same Dashboard. This simply displays the total amount of each resource currently stored in PL.
 
