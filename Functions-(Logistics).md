@@ -29,9 +29,9 @@ Note: As long as the rover is in range of 150m to the vessel/station (in the cas
 
 Sometimes the stuff you want is on the other side of the planet. And sometimes you make so much stuff that you run out of a place to put it. Planetary Logistics is like a giant warehouse shared by every vessel on the planet, and uses special warehouses that can tap into planetary storage (which is infinite!).
 
-If a local storage has too much stuff - it's over half full - it puts some (max 25% of the local storage's size) in the planetary warehouse ("push"). This will cost you a "tax" of 5% paid in raw resources (deducted on pushing). There's a GUI where you can see how much stuff you have in the giant global warehouse.
+If a local storage has too much stuff - it's over half full - it puts some (max 25% of the local storage's size) in the planetary warehouse ("push"). This will cost you a "tax" of 5% paid in raw resources (deducted on pushing). There's a GUI where you can see how much stuff you have in the giant global warehouse. Pushing will never make the local storage to drop below 50%.
 
-If the local storage has too little (below 50%), it will take some (max up to the local storage's size being half full) out. 
+If the local storage has too little (below 25%), it will take some (max up to the local storage's size being half full) out ("pull"). 
 
 "Planetary Warehouse" processing takes place every six hours, if you are not with the vessel (i. e. you still can run out of resources, if you consume more within that timeframe). 
 
