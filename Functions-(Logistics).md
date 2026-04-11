@@ -13,7 +13,7 @@ In MKS, Logistics is the process of moving things from one vessel (the Warehouse
 ![](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/Scavenging%204.png)
 ![](https://raw.githubusercontent.com/dboi88/USI-MKS-KSPedia/master/MKS%20KSPedia/MKSWikiPics/Scavenging%205.png)
 
-If you see Scavenging happening unintentionally (e.g. you have landed a transported next to a base and want to transfer resources into the transporter, but the resources get pull out again), you can disable Scavenging by setting "Local Warehouse" to "Off" at the kontainer from where the resource is pulled (here: at the transporter).
+If you see Scavenging happening unintentionally (e.g. you have landed a transporter next to a base and want to transfer resources into the transporter, but the resources get pull out again), you can disable Scavenging by setting "Local Warehouse" to "Off" at the kontainer from where the resource is pulled (here: at the transporter).
 
 ## Resource Distribution (2 km)
 
