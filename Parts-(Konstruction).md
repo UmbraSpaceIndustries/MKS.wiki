@@ -44,7 +44,7 @@ KonFabricators allow you to create any part and work with it using the stock inv
 Use the KonFabricator menu to build individual parts. In the dialog,
 1. Choose the part Category
 2. Choose the specific part
-3. If you have enough `MaterialKits`, `SpecializedParts`, and volume, click the Start KonFabricator! button.
+3. If you have enough `MaterialKits`, `SpecializedParts` (and potentially `Alloys`, `Synthetics`, `Robotics`, and/or `Prototypes` in descending order of quantity usually needed), and volume, click the Start KonFabricator! button.
 
 The part instantly appears in the first available stock inventory slot.
 
@@ -52,7 +52,7 @@ The part instantly appears in the first available stock inventory slot.
 
 Vessels are created using the KonStructor dialog in three easy steps:
 1. Select the ship from those available in the VAB or SPH
-2. Review the materials required for this build
+2. Review the materials required for this build (`MaterialKits`, `SpecializedParts, `Alloys`, `Synthetics`, `Robotics`, and/or `Prototypes`, in descending order of quantity usually needed)
 3. Click the Build! button
 
 After a few seconds, the ship will appear in space near the KonStructor. You can then use local logistics to transfer resources such as `Supplies` or fuel to the new vessel.
@@ -67,7 +67,7 @@ There are three parts that provide KonFabricator and KonStructor capabilities
 
 The KF-250 KonFabricator provides two other capabilities:
 * Legomatic mode convert `Ore` and `EC` into `MaterialKits`
-* Dekonstructor mode allows you to convert the parts in the inventory slots into their basic materials, such as `MaterialKits`, provided you have enough storage for the resulting materials.
+* Dekonstructor mode allows you to convert the parts in its inventory slots into their basic materials, such as `MaterialKits`, provided you have enough storage for the resulting materials.
 
 ## Construction Ports
 
