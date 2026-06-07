@@ -52,7 +52,7 @@ The part instantly appears in the first available stock inventory slot.
 
 Vessels are created using the KonStructor dialog in three easy steps:
 1. Select the ship from those available in the VAB or SPH
-2. Review the materials required for this build (`MaterialKits`, `SpecializedParts, `Alloys`, `Synthetics`, `Robotics`, and/or `Prototypes`, in descending order of quantity usually needed)
+2. Review the materials required for this build (`MaterialKits`, `SpecializedParts`, `Alloys`, `Synthetics`, `Robotics`, and/or `Prototypes`, in descending order of quantity usually needed)
 3. Click the Build! button
 
 After a few seconds, the ship will appear in space near the KonStructor. You can then use local logistics to transfer resources such as `Supplies` or fuel to the new vessel.
